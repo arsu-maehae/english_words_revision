@@ -14,7 +14,7 @@
       "verified": false
     },
     "3000-pool-n": {
-      "thai": "สระว่ายน้ำ, สระ",
+      "thai": "สระว่ายน้ำ, สระ, พูล",
       "exampleEn": "We swim in the pool every Sunday.",
       "exampleTh": "เราว่ายน้ำในสระทุกวันอาทิตย์",
       "verified": false
@@ -602,14 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-point-n",
-    "3000-pool-n",
-    "3000-post-n",
-    "3000-post-v",
-    "3000-pound-n",
-    "3000-pretty-adv",
-    "3000-right-adv",
-    "3000-right-n"
-  ]
+  "uncertain": []
 }

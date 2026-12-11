@@ -182,7 +182,7 @@
       "verified": false
     },
     "3000-by-prep": {
-      "thai": "โดย, ด้วย, ข้าง ๆ",
+      "thai": "ด้วย, โดย, ข้าง ๆ",
       "exampleEn": "I go to school by bus.",
       "exampleTh": "ฉันไปโรงเรียนด้วยรถเมล์",
       "verified": false
@@ -242,7 +242,7 @@
       "verified": false
     },
     "3000-capital-n": {
-      "thai": "เมืองหลวง",
+      "thai": "เมืองหลวง, ตัวพิมพ์ใหญ่, ทุน",
       "exampleEn": "Bangkok is the capital of Thailand.",
       "exampleTh": "กรุงเทพฯ เป็นเมืองหลวงของประเทศไทย",
       "verified": false
@@ -602,10 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-by-prep",
-    "3000-capital-adj",
-    "3000-capital-n",
-    "3000-common-n"
-  ]
+  "uncertain": []
 }

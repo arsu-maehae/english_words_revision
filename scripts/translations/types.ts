@@ -1,5 +1,6 @@
 import type { Level, ListId, PartOfSpeech, VocabEntry } from '../../src/types/vocab.ts'
 import type { TranslationEntry } from '../../src/types/translation.ts'
+import type { StyleIssueCode } from './checks.ts'
 
 /** What a translator needs to see for one word. */
 export interface TodoEntry {
@@ -37,7 +38,8 @@ export type ErrorCode =
   | 'verified-not-false'
   | 'example-en-too-long'
 
-export type FlagCode = 'example-missing-word' | 'uncertain' | 'missing-example' | 'incomplete-batch'
+export type FlagCode =
+  'example-missing-word' | 'uncertain' | 'missing-example' | 'incomplete-batch' | StyleIssueCode
 
 /** Something that makes the build fail. */
 export interface BuildError {

@@ -494,7 +494,7 @@
       "verified": false
     },
     "3000-behind-adv": {
-      "thai": "ข้างหลัง, ตามหลัง",
+      "thai": "ข้างหลัง, ตามหลัง, ล้าหลัง",
       "exampleEn": "The dog walked slowly behind.",
       "exampleTh": "สุนัขเดินตามมาช้า ๆ ข้างหลัง",
       "verified": false
@@ -602,11 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-across-adv",
-    "3000-around-adv",
-    "3000-be-auxiliary-v",
-    "3000-behind-adv",
-    "3000-bike-n"
-  ]
+  "uncertain": []
 }

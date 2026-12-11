@@ -86,3 +86,27 @@ These rules refine the `thai` field. They apply to every batch from 001 on.
 **c) Kinship words and other concepts where Thai is more specific than English.** List each Thai term with who it refers to, e.g. _aunt_ → `ป้า (พี่สาวของพ่อหรือแม่), น้า (น้องสาวของแม่), อา (น้องสาวของพ่อ)`. These per-term parentheses are the one allowed exception to (b).
 
 **d) "..." marks word position only when necessary** (e.g. `...ที่แล้ว`, `อีก...หนึ่ง`). Always write it as three ASCII full stops, never the single character `…`.
+
+## Revision 3
+
+**a) Several common senses.** A word with several COMMON senses for that part of speech lists them in the `thai` field, up to 3, most common first. Example: _glass_ n. → `แก้ว, กระจก`; _capital_ n. → `เมืองหลวง, ตัวพิมพ์ใหญ่`. The example sentence shows the most common sense (the first one listed).
+
+**b) "uncertain" means doubt, not ambiguity.** List an id in `uncertain` ONLY when you genuinely doubt that the translation is correct. Having several senses is not a reason by itself; list the senses (rule a) instead.
+
+**c) Flags are advice, not targets.** Never reword a natural example just to silence an advisory flag. An example for _tooth_ that uses "teeth" is fine. Accept the flag and move on.
+
+### Style checks (advisory flags)
+
+`npm run translations:build` also reports these as advisory flags. They never fail the build.
+
+| Flag | Meaning |
+| ---- | ------- |
+| `multiple-notes` | more than one parenthesised usage note in `thai` |
+| `note-not-at-end` | a usage note that is not at the end of `thai` |
+| `ellipsis-character` | the single character `…` instead of three full stops |
+| `particle-as-meaning` | a bare particle (เลย, บ้าง, นะ, หรอก, …) listed as a meaning |
+| `too-many-meanings` | more than 3 comma-separated meanings |
+| `example-over-12-words` | `exampleEn` has more than 12 words (the build fails above 15) |
+
+Entries where every comma-separated item has its own parenthesis (the kinship style in Revision 2 rule c, e.g. `ป้า (...), น้า (...), อา (...)`) are exempt from `multiple-notes`, `note-not-at-end` and `too-many-meanings`.
+

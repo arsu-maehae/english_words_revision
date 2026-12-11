@@ -153,8 +153,8 @@
     },
     "3000-win-v": {
       "thai": "ชนะ, ได้รับรางวัล",
-      "exampleEn": "I hope our team will win.",
-      "exampleTh": "ฉันหวังว่าทีมของเราจะชนะ",
+      "exampleEn": "Our team won the game.",
+      "exampleTh": "ทีมของเราชนะการแข่งขัน",
       "verified": false
     },
     "3000-window-n": {
@@ -603,10 +603,6 @@
     }
   },
   "uncertain": [
-    "3000-all-adv",
-    "3000-along-adv",
-    "3000-any-adv",
-    "3000-any-more-adv",
-    "3000-would-modal-v"
+    "3000-any-adv"
   ]
 }

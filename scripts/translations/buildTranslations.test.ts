@@ -235,3 +235,22 @@ describe('buildTranslations: determinism', () => {
     expect(JSON.stringify([a, b])).toBe(snapshot)
   })
 })
+
+describe('buildTranslations: style flags', () => {
+  it('flags style problems without failing the build', () => {
+    const files = [
+      batch('001', {
+        '3000-apple-n': good('apple', { thai: 'ก (ข), ค (ง), จ' }),
+        '3000-bank-n': good('bank', { thai: 'บ้าง, เลย' }),
+      }),
+      batch('002', { '3000-cat-n': good('cat'), '3000-dog-n': good('dog') }),
+    ]
+    const out = run(files)
+    expect(out.errors).toEqual([])
+    expect(out.flags.map((f) => [f.code, f.wordId])).toEqual([
+      ['multiple-notes', '3000-apple-n'],
+      ['note-not-at-end', '3000-apple-n'],
+      ['particle-as-meaning', '3000-bank-n'],
+    ])
+  })
+})

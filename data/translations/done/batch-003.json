@@ -93,8 +93,8 @@
     },
     "3000-day-n": {
       "thai": "วัน, กลางวัน",
-      "exampleEn": "It was a long day at work.",
-      "exampleTh": "เป็นวันที่ยาวนานในที่ทำงาน",
+      "exampleEn": "I work six days a week.",
+      "exampleTh": "ฉันทำงานสัปดาห์ละหกวัน",
       "verified": false
     },
     "3000-dear-adj": {
@@ -278,7 +278,7 @@
       "verified": false
     },
     "3000-draw-v": {
-      "thai": "วาด, เขียนภาพ",
+      "thai": "วาด, ดึง, ลาก",
       "exampleEn": "Can you draw a cat?",
       "exampleTh": "คุณวาดแมวได้ไหม",
       "verified": false
@@ -441,8 +441,8 @@
     },
     "3000-end-v": {
       "thai": "จบ, สิ้นสุด, ยุติ",
-      "exampleEn": "The lesson will end at four o'clock.",
-      "exampleTh": "บทเรียนจะจบตอนสี่โมงเย็น",
+      "exampleEn": "The lesson ends at four o'clock.",
+      "exampleTh": "บทเรียนจบตอนสี่โมงเย็น",
       "verified": false
     },
     "3000-enjoy-v": {
@@ -602,7 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-draw-v"
-  ]
+  "uncertain": []
 }

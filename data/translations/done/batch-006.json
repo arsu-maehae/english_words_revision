@@ -416,7 +416,7 @@
       "verified": false
     },
     "3000-much-adv": {
-      "thai": "มาก",
+      "thai": "มาก, มากนัก (ใช้ในประโยคคำถามและประโยคปฏิเสธ)",
       "exampleEn": "I do not like it much.",
       "exampleTh": "ฉันไม่ค่อยชอบมันเท่าไร",
       "verified": false
@@ -446,7 +446,7 @@
       "verified": false
     },
     "3000-must-modal-v": {
-      "thai": "ต้อง, จำเป็นต้อง",
+      "thai": "ต้อง, จำเป็นต้อง, คงจะ",
       "exampleEn": "You must wear a seat belt.",
       "exampleTh": "คุณต้องคาดเข็มขัดนิรภัย",
       "verified": false
@@ -602,11 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-lot-adv",
-    "3000-miss-v",
-    "3000-model-n",
-    "3000-much-adv",
-    "3000-must-modal-v"
-  ]
+  "uncertain": []
 }

@@ -237,8 +237,8 @@
     },
     "3000-tooth-n": {
       "thai": "ฟัน",
-      "exampleEn": "I have a pain in my tooth.",
-      "exampleTh": "ฉันปวดฟัน",
+      "exampleEn": "I brush my teeth twice a day.",
+      "exampleTh": "ฉันแปรงฟันวันละสองครั้ง",
       "verified": false
     },
     "3000-topic-n": {
@@ -602,12 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-that-pron",
-    "3000-through-adv",
-    "3000-title-n",
-    "3000-turn-n",
-    "3000-under-adv",
-    "3000-up-adv"
-  ]
+  "uncertain": []
 }

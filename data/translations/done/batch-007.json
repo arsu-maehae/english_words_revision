@@ -303,8 +303,8 @@
     },
     "3000-over-adv": {
       "thai": "ข้ามไป, จบแล้ว, ซ้ำอีกครั้ง",
-      "exampleEn": "Come over and see my new flat.",
-      "exampleTh": "แวะมาดูแฟลตใหม่ของฉันหน่อยสิ",
+      "exampleEn": "He walked over and said hello.",
+      "exampleTh": "เขาเดินข้ามมาทักทาย",
       "verified": false
     },
     "3000-over-prep": {
@@ -446,7 +446,7 @@
       "verified": false
     },
     "3000-pepper-n": {
-      "thai": "พริกไทย, พริก",
+      "thai": "พริกไทย, พริก, พริกหยวก",
       "exampleEn": "Add some salt and pepper.",
       "exampleTh": "ใส่เกลือและพริกไทยลงไปหน่อย",
       "verified": false
@@ -602,11 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-o-clock-adv",
-    "3000-on-adv",
-    "3000-one-pron",
-    "3000-over-adv",
-    "3000-pepper-n"
-  ]
+  "uncertain": []
 }

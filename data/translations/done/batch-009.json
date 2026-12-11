@@ -602,12 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-shower-n",
-    "3000-so-adv",
-    "3000-spring-n",
-    "3000-stop-n",
-    "3000-take-v",
-    "3000-text-n"
-  ]
+  "uncertain": []
 }

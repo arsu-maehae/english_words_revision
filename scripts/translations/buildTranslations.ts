@@ -1,7 +1,7 @@
 import { LEVELS, LISTS, type VocabEntry } from '../../src/types/vocab.ts'
 import type { TranslationEntry } from '../../src/types/translation.ts'
 import { prepareBatches } from './prepareBatches.ts'
-import { countWords, exampleMentionsWord, hasThaiCharacters } from './checks.ts'
+import { countWords, exampleMentionsWord, hasThaiCharacters, styleIssues } from './checks.ts'
 import type {
   BuildError,
   BuildFlag,
@@ -134,6 +134,13 @@ export function buildTranslations(
         flags.push({ code: 'missing-example', batch: fileBatch, wordId })
       } else if (!exampleMentionsWord(word.word, exampleEn)) {
         flags.push({ code: 'example-missing-word', batch: fileBatch, wordId, detail: exampleEn })
+      }
+
+      for (const code of styleIssues(
+        thai as string,
+        typeof exampleEn === 'string' ? exampleEn : undefined,
+      )) {
+        flags.push({ code, batch: fileBatch, wordId })
       }
 
       // Fixed key order keeps the output byte-stable.

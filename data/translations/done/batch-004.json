@@ -164,7 +164,7 @@
       "verified": false
     },
     "3000-fine-adj": {
-      "thai": "สบายดี, ดี, ไม่เป็นไร",
+      "thai": "สบายดี, ไม่เป็นไร, ละเอียด",
       "exampleEn": "I am fine, thank you.",
       "exampleTh": "ฉันสบายดี ขอบคุณ",
       "verified": false
@@ -272,7 +272,7 @@
       "verified": false
     },
     "3000-form-n": {
-      "thai": "แบบฟอร์ม, รูปแบบ",
+      "thai": "แบบฟอร์ม, รูปแบบ, รูปร่าง",
       "exampleEn": "Please fill in this form.",
       "exampleTh": "กรุณากรอกแบบฟอร์มนี้",
       "verified": false
@@ -422,7 +422,7 @@
       "verified": false
     },
     "3000-glass-n": {
-      "thai": "แก้ว (ทั้งภาชนะและวัสดุ)",
+      "thai": "แก้ว, กระจก",
       "exampleEn": "She drank a glass of milk.",
       "exampleTh": "เธอดื่มนมหนึ่งแก้ว",
       "verified": false
@@ -602,10 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-fine-adj",
-    "3000-floor-n",
-    "3000-form-n",
-    "3000-glass-n"
-  ]
+  "uncertain": []
 }

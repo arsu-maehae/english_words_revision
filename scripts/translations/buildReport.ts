@@ -29,6 +29,12 @@ const FLAG_TITLES: Record<FlagCode, string> = {
   'example-missing-word': 'English example does not seem to contain the word',
   'missing-example': 'Missing exampleEn or exampleTh',
   'incomplete-batch': 'Incomplete batches (words with no translation)',
+  'multiple-notes': 'Style: more than one usage note',
+  'note-not-at-end': 'Style: usage note is not at the end',
+  'ellipsis-character': 'Style: "…" character instead of "..."',
+  'particle-as-meaning': 'Style: particle listed as a meaning',
+  'too-many-meanings': 'Style: more than 3 meanings',
+  'example-over-12-words': 'Style: English example over 12 words',
 }
 
 /** Render the translations report. Deterministic: no timestamps. */

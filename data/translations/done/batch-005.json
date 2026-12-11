@@ -272,7 +272,7 @@
       "verified": false
     },
     "3000-include-v": {
-      "thai": "รวม, รวมถึง, มี...อยู่ด้วย",
+      "thai": "รวม, รวมถึง, ประกอบด้วย",
       "exampleEn": "The price includes breakfast.",
       "exampleTh": "ราคานี้รวมอาหารเช้าแล้ว",
       "verified": false
@@ -416,7 +416,7 @@
       "verified": false
     },
     "3000-keep-v": {
-      "thai": "เก็บ, เก็บไว้, ทำต่อไป",
+      "thai": "เก็บไว้, รักษา, ทำต่อไป",
       "exampleEn": "Please keep the receipt.",
       "exampleTh": "กรุณาเก็บใบเสร็จไว้",
       "verified": false
@@ -602,11 +602,5 @@
       "verified": false
     }
   },
-  "uncertain": [
-    "3000-in-adv",
-    "3000-include-v",
-    "3000-just-adv",
-    "3000-keep-v",
-    "3000-let-v"
-  ]
+  "uncertain": []
 }
