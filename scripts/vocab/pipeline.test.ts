@@ -105,6 +105,32 @@ describe('buildVocab', () => {
     ])
   })
 
+  it('dropping the standalone "an" by override clears the possible-duplicate flag', () => {
+    const dropAn: Override = {
+      match: { list: '3000', word: 'an', pos: 'indefinite article' },
+      drop: true,
+      reason: 'duplicate of "a, an"',
+    }
+    const out = buildVocab(files, [...overrides, dropAn])
+    expect(out.entries.some((e) => e.id === '3000-an-indefinite-article')).toBe(false)
+    expect(out.entries.find((e) => e.id === '3000-a-an-indefinite-article')?.flags).toEqual([])
+    expect(out.droppedByOverride.map((d) => d.entry.word)).toEqual(['an'])
+    expect(out.files.map((f) => f.droppedByOverride)).toEqual([1, 0])
+    expect(buildReport(out)).toContain('## Dropped by override (1)')
+  })
+
+  it('disambiguates identical rows with occurrence overrides', () => {
+    const notes: Override[] = [1, 2].map((occurrence) => ({
+      match: { list: '3000', word: 'tear', pos: 'n.', occurrence },
+      set: { note: occurrence === 1 ? 'rip/hole' : 'from the eye' },
+      reason: 'two senses',
+    }))
+    const out = buildVocab(files, [...overrides, ...notes])
+    const ids = out.entries.filter((e) => e.word === 'tear').map((e) => e.id)
+    expect(ids).toEqual(['3000-tear-n-rip-hole', '3000-tear-n-from-the-eye'])
+    expect(out.entries.some((e) => e.flags.includes('duplicate-no-note'))).toBe(false)
+  })
+
   it('has unique ids', () => {
     expect(new Set(result.entries.map((e) => e.id)).size).toBe(result.entries.length)
   })

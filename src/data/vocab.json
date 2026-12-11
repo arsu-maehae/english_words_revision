@@ -8,9 +8,7 @@
     "posRaw": "indefinite article",
     "level": "A1",
     "list": "3000",
-    "flags": [
-      "possible-duplicate"
-    ]
+    "flags": []
   },
   {
     "id": "3000-about-prep",
@@ -319,19 +317,6 @@
     "level": "A1",
     "list": "3000",
     "flags": []
-  },
-  {
-    "id": "3000-an-indefinite-article",
-    "word": "an",
-    "pos": [
-      "article"
-    ],
-    "posRaw": "indefinite article",
-    "level": "A1",
-    "list": "3000",
-    "flags": [
-      "possible-duplicate"
-    ]
   },
   {
     "id": "3000-and-conj",
@@ -5472,7 +5457,7 @@
     "flags": []
   },
   {
-    "id": "3000-lie-v",
+    "id": "3000-lie-v-be-flat-lie-down",
     "word": "lie",
     "pos": [
       "verb"
@@ -5480,8 +5465,9 @@
     "posRaw": "v.",
     "level": "A1",
     "list": "3000",
+    "note": "be flat / lie down",
     "flags": [
-      "duplicate-no-note"
+      "overridden"
     ]
   },
   {
@@ -18994,9 +18980,7 @@
     "posRaw": "v.",
     "level": "A2",
     "list": "3000",
-    "flags": [
-      "duplicate-no-note"
-    ]
+    "flags": []
   },
   {
     "id": "3000-professional-adj",
@@ -19752,7 +19736,7 @@
     "flags": []
   },
   {
-    "id": "3000-ring-n",
+    "id": "3000-ring-n-circle-jewellery",
     "word": "ring",
     "pos": [
       "noun"
@@ -19760,8 +19744,9 @@
     "posRaw": "n.",
     "level": "A2",
     "list": "3000",
+    "note": "circle/jewellery",
     "flags": [
-      "duplicate-no-note"
+      "overridden"
     ]
   },
   {
@@ -30031,7 +30016,7 @@
     "flags": []
   },
   {
-    "id": "3000-ring-n-2",
+    "id": "3000-ring-n-sound-phone-call",
     "word": "ring",
     "pos": [
       "noun"
@@ -30039,8 +30024,9 @@
     "posRaw": "n.",
     "level": "B1",
     "list": "3000",
+    "note": "sound/phone call",
     "flags": [
-      "duplicate-no-note"
+      "overridden"
     ]
   },
   {
@@ -38830,16 +38816,17 @@
     "flags": []
   },
   {
-    "id": "3000-produce-v-2",
+    "id": "3000-produce-n-food-grown",
     "word": "produce",
     "pos": [
-      "verb"
+      "noun"
     ],
-    "posRaw": "v.",
+    "posRaw": "n.",
     "level": "B2",
     "list": "3000",
+    "note": "food grown",
     "flags": [
-      "duplicate-no-note"
+      "overridden"
     ]
   },
   {
@@ -40779,7 +40766,7 @@
     "flags": []
   },
   {
-    "id": "3000-tear-n",
+    "id": "3000-tear-n-rip-hole",
     "word": "tear",
     "pos": [
       "noun"
@@ -40787,12 +40774,13 @@
     "posRaw": "n.",
     "level": "B2",
     "list": "3000",
+    "note": "rip/hole",
     "flags": [
-      "duplicate-no-note"
+      "overridden"
     ]
   },
   {
-    "id": "3000-tear-n-2",
+    "id": "3000-tear-n-from-the-eye",
     "word": "tear",
     "pos": [
       "noun"
@@ -40800,8 +40788,9 @@
     "posRaw": "n.",
     "level": "B2",
     "list": "3000",
+    "note": "from the eye",
     "flags": [
-      "duplicate-no-note"
+      "overridden"
     ]
   },
   {

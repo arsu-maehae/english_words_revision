@@ -8,5 +8,40 @@
     "match": { "list": "5000", "word": "diplomatic", "pos": "n." },
     "set": { "pos": "adj." },
     "reason": "Oxford lists diplomatic as an adjective; source typo"
+  },
+  {
+    "match": { "list": "3000", "word": "lie", "pos": "v.", "occurrence": 1 },
+    "set": { "note": "be flat / lie down" },
+    "reason": "distinguish from lie v. B1 \"tell a lie\""
+  },
+  {
+    "match": { "list": "3000", "word": "ring", "pos": "n.", "occurrence": 1 },
+    "set": { "note": "circle/jewellery" },
+    "reason": "two noun senses"
+  },
+  {
+    "match": { "list": "3000", "word": "ring", "pos": "n.", "occurrence": 2 },
+    "set": { "note": "sound/phone call" },
+    "reason": "two noun senses"
+  },
+  {
+    "match": { "list": "3000", "word": "tear", "pos": "n.", "occurrence": 1 },
+    "set": { "note": "rip/hole" },
+    "reason": "two identical source rows; first follows tear v. (rip)"
+  },
+  {
+    "match": { "list": "3000", "word": "tear", "pos": "n.", "occurrence": 2 },
+    "set": { "note": "from the eye" },
+    "reason": "second noun sense (teardrop)"
+  },
+  {
+    "match": { "list": "3000", "word": "produce", "pos": "v.", "occurrence": 2 },
+    "set": { "pos": "n.", "note": "food grown" },
+    "reason": "likely source error; Oxford lists produce as a noun (fruit/vegetables)"
+  },
+  {
+    "match": { "list": "3000", "word": "an", "pos": "indefinite article" },
+    "drop": true,
+    "reason": "duplicate of \"a, an\"; likely a PDF extraction artifact"
   }
 ]

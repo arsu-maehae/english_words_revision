@@ -13,6 +13,7 @@ import type {
   IdentifiedEntry,
   InvalidRow,
   Override,
+  OverrideDrop,
   ParsedRow,
   WorkingEntry,
 } from './types.ts'
@@ -32,7 +33,10 @@ export interface FileStat {
   rowsRead: number
   invalidRows: number
   entriesOutput: number
+  /** Dropped because the other list has the same word + pos. */
   entriesDropped: number
+  /** Dropped by a "drop" override. */
+  droppedByOverride: number
 }
 
 export interface BuildResult {
@@ -40,6 +44,7 @@ export interface BuildResult {
   files: FileStat[]
   invalid: InvalidRow[]
   dropped: DroppedEntry[]
+  droppedByOverride: OverrideDrop[]
   overrides: AppliedOverride[]
 }
 
@@ -131,9 +136,17 @@ export function buildVocab(
     invalidRows: invalid.filter((row) => row.list === file.list).length,
     entriesOutput: entries.filter((entry) => entry.list === file.list).length,
     entriesDropped: dropped.filter((item) => item.entry.list === file.list).length,
+    droppedByOverride: overridden.dropped.filter((item) => item.entry.list === file.list).length,
   }))
 
-  return { entries, files: stats, invalid, dropped, overrides: overridden.applied }
+  return {
+    entries,
+    files: stats,
+    invalid,
+    dropped,
+    droppedByOverride: overridden.dropped,
+    overrides: overridden.applied,
+  }
 }
 
 /** Stable, pretty-printed JSON with a trailing newline. */

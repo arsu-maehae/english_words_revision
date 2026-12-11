@@ -45,15 +45,32 @@ export interface WorkingEntry {
 export type IdentifiedEntry = WorkingEntry & { id: string }
 
 export interface Override {
-  match: { list: ListId; word: string; pos: string }
-  set: { word?: string; pos?: string }
+  match: {
+    list: ListId
+    /** Raw CSV word. */
+    word: string
+    /** Raw CSV pos. */
+    pos: string
+    /** 1-based; selects the Nth matching row in file order. Required when several rows match. */
+    occurrence?: number
+  }
+  /** Fields to change. Exactly one of `set` and `drop` is given. */
+  set?: { word?: string; pos?: string; note?: string }
+  /** Remove the row. */
+  drop?: true
   reason: string
 }
 
 export interface AppliedOverride {
   override: Override
-  /** Rows the override changed, as they were before the change. */
-  matched: { row: number; word: string; posRaw: string }[]
+  /** The row the override acted on, as it was before the change. */
+  target: { row: number; word: string; posRaw: string; level: Level; note: string | undefined }
+}
+
+/** A row removed by a "drop" override. */
+export interface OverrideDrop {
+  entry: WorkingEntry
+  reason: string
 }
 
 export interface DroppedEntry {

@@ -28,7 +28,7 @@ const ENTRY_HEADER = ['id', 'word', 'pos', 'level', 'list', 'note', 'flags']
 
 /** Render the data-quality report. Deterministic: no timestamps. */
 export function buildReport(result: BuildResult): string {
-  const { entries, files, invalid, dropped, overrides } = result
+  const { entries, files, invalid, dropped, droppedByOverride, overrides } = result
   const out: string[] = []
   /** Append blocks, each followed by a blank line. */
   const add = (...blocks: string[]) => out.push(...blocks.flatMap((block) => [block, '']))
@@ -41,25 +41,37 @@ export function buildReport(result: BuildResult): string {
   // Summary
   const flagged = entries.filter((entry) => entry.flags.length > 0)
   add('## Summary')
+  const sum = (pick: (file: (typeof files)[number]) => number) =>
+    String(files.reduce((total, file) => total + pick(file), 0))
   add(
     table(
-      ['File', 'List', 'Rows read', 'Invalid rows', 'Entries output', 'Entries dropped'],
+      [
+        'File',
+        'List',
+        'Rows read',
+        'Invalid rows',
+        'Dropped by override',
+        'Dropped as cross-list overlap',
+        'Entries output',
+      ],
       [
         ...files.map((f) => [
           f.name,
           f.list,
           String(f.rowsRead),
           String(f.invalidRows),
-          String(f.entriesOutput),
+          String(f.droppedByOverride),
           String(f.entriesDropped),
+          String(f.entriesOutput),
         ]),
         [
           '**Total**',
           '',
-          String(files.reduce((n, f) => n + f.rowsRead, 0)),
+          sum((f) => f.rowsRead),
           String(invalid.length),
-          String(entries.length),
+          String(droppedByOverride.length),
           String(dropped.length),
+          String(entries.length),
         ],
       ],
     ),
@@ -67,7 +79,8 @@ export function buildReport(result: BuildResult): string {
   add(
     [
       `- Entries output: **${String(entries.length)}**`,
-      `- Entries dropped: **${String(dropped.length)}** (all cross-list overlaps: same word and part of speech in both lists, the 5000 entry is dropped)`,
+      `- Dropped by override: **${String(droppedByOverride.length)}**`,
+      `- Dropped as cross-list overlap: **${String(dropped.length)}** (same word and part of speech in both lists; the 5000 entry is dropped)`,
       `- Overrides applied: **${String(overrides.length)}**`,
       `- Entries with at least one flag: **${String(flagged.length)}**`,
       `- Invalid rows: **${String(invalid.length)}**`,
@@ -140,19 +153,41 @@ export function buildReport(result: BuildResult): string {
     overrides.length === 0
       ? 'None.'
       : table(
-          ['list', 'word', 'pos', 'change', 'reason', 'rows matched'],
-          overrides.map(({ override, matched }) => [
+          ['list', 'word', 'pos', 'occurrence', 'data row', 'action', 'reason'],
+          overrides.map(({ override, target }) => [
             override.match.list,
             override.match.word,
             override.match.pos,
-            [
-              override.set.word === undefined ? '' : `word → ${override.set.word}`,
-              override.set.pos === undefined ? '' : `pos → ${override.set.pos}`,
-            ]
-              .filter((change) => change !== '')
-              .join(', '),
+            override.match.occurrence === undefined ? '' : String(override.match.occurrence),
+            String(target.row),
+            override.drop
+              ? 'drop'
+              : [
+                  override.set?.word === undefined ? '' : `word → ${override.set.word}`,
+                  override.set?.pos === undefined ? '' : `pos → ${override.set.pos}`,
+                  override.set?.note === undefined ? '' : `note → ${override.set.note}`,
+                ]
+                  .filter((change) => change !== '')
+                  .join(', '),
             override.reason,
-            String(matched.length),
+          ]),
+        ),
+  )
+
+  add(`## Dropped by override (${String(droppedByOverride.length)})`)
+  add(
+    droppedByOverride.length === 0
+      ? 'None.'
+      : table(
+          ['list', 'data row', 'word', 'pos', 'level', 'note', 'reason'],
+          droppedByOverride.map(({ entry, reason }) => [
+            entry.list,
+            String(entry.row),
+            entry.word,
+            entry.posRaw,
+            entry.level,
+            entry.note ?? '',
+            reason,
           ]),
         ),
   )

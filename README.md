@@ -36,6 +36,6 @@ See [CLAUDE.md](CLAUDE.md) for project rules and the folder layout.
 
 ## Data
 
-Source word lists live in `data/raw/` and are never edited. `npm run build:vocab` turns them into `src/data/vocab.json` (5,922 entries) and writes `data/reports/vocab-report.md`. Both outputs are committed, so the app build does not depend on running the script.
+Source word lists live in `data/raw/` and are never edited. `npm run build:vocab` turns them into `src/data/vocab.json` (5,921 entries) and writes `data/reports/vocab-report.md`. Both outputs are committed, so the app build does not depend on running the script.
 
 The pipeline (`scripts/vocab/`) parses and validates the CSVs, normalizes parts of speech, cleans words, applies the manual corrections in `data/overrides.json`, flags questionable rows, resolves overlaps between the two lists (the 3000 entry wins) and assigns stable ids. It fails loudly on unexpected row counts, unknown parts of speech and stale overrides, and the output is deterministic. Read the [data-quality report](data/reports/vocab-report.md) for every flag, overlap and override.
