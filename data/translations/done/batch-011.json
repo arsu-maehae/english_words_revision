@@ -1,0 +1,612 @@
+{
+  "batch": "011",
+  "entries": {
+    "3000-wednesday-n": {
+      "thai": "วันพุธ",
+      "exampleEn": "The meeting is on Wednesday.",
+      "exampleTh": "การประชุมจัดขึ้นวันพุธ",
+      "verified": false
+    },
+    "3000-week-n": {
+      "thai": "สัปดาห์, อาทิตย์",
+      "exampleEn": "I go to the gym twice a week.",
+      "exampleTh": "ฉันไปยิมสัปดาห์ละสองครั้ง",
+      "verified": false
+    },
+    "3000-weekend-n": {
+      "thai": "วันหยุดสุดสัปดาห์, สุดสัปดาห์",
+      "exampleEn": "What are you doing this weekend?",
+      "exampleTh": "สุดสัปดาห์นี้คุณจะทำอะไร",
+      "verified": false
+    },
+    "3000-welcome-adj": {
+      "thai": "เป็นที่ต้อนรับ, ยินดีต้อนรับ",
+      "exampleEn": "You are always welcome here.",
+      "exampleTh": "ที่นี่ยินดีต้อนรับคุณเสมอ",
+      "verified": false
+    },
+    "3000-welcome-exclam": {
+      "thai": "ยินดีต้อนรับ",
+      "exampleEn": "Welcome to Thailand!",
+      "exampleTh": "ยินดีต้อนรับสู่ประเทศไทย",
+      "verified": false
+    },
+    "3000-welcome-v": {
+      "thai": "ต้อนรับ, ยินดีต้อนรับ",
+      "exampleEn": "They welcomed us with a big smile.",
+      "exampleTh": "พวกเขาต้อนรับเราด้วยรอยยิ้มกว้าง",
+      "verified": false
+    },
+    "3000-well-adj": {
+      "thai": "สบายดี, แข็งแรง",
+      "exampleEn": "I am not feeling well today.",
+      "exampleTh": "วันนี้ฉันรู้สึกไม่ค่อยสบาย",
+      "verified": false
+    },
+    "3000-well-adv": {
+      "thai": "ดี, เก่ง",
+      "exampleEn": "She speaks English very well.",
+      "exampleTh": "เธอพูดภาษาอังกฤษได้ดีมาก",
+      "verified": false
+    },
+    "3000-well-exclam": {
+      "thai": "เอาล่ะ, อืม",
+      "exampleEn": "Well, let's start the lesson.",
+      "exampleTh": "เอาล่ะ เรามาเริ่มบทเรียนกันเถอะ",
+      "verified": false
+    },
+    "3000-west-adj": {
+      "thai": "ตะวันตก, ทางตะวันตก",
+      "exampleEn": "The west door is closed.",
+      "exampleTh": "ประตูฝั่งตะวันตกปิดอยู่",
+      "verified": false
+    },
+    "3000-west-adv": {
+      "thai": "ไปทางตะวันตก, ทางตะวันตก",
+      "exampleEn": "The road goes west.",
+      "exampleTh": "ถนนสายนี้ไปทางตะวันตก",
+      "verified": false
+    },
+    "3000-west-n": {
+      "thai": "ทิศตะวันตก, ตะวันตก",
+      "exampleEn": "The sun sets in the west.",
+      "exampleTh": "ดวงอาทิตย์ตกทางทิศตะวันตก",
+      "verified": false
+    },
+    "3000-what-pron-det": {
+      "thai": "อะไร, สิ่งที่",
+      "exampleEn": "What is your name?",
+      "exampleTh": "คุณชื่ออะไร",
+      "verified": false
+    },
+    "3000-when-adv": {
+      "thai": "เมื่อไร, เมื่อไหร่",
+      "exampleEn": "When does the film start?",
+      "exampleTh": "ภาพยนตร์เริ่มเมื่อไร",
+      "verified": false
+    },
+    "3000-when-conj": {
+      "thai": "เมื่อ, ตอนที่",
+      "exampleEn": "Call me when you arrive.",
+      "exampleTh": "โทรหาฉันเมื่อคุณมาถึง",
+      "verified": false
+    },
+    "3000-when-pron": {
+      "thai": "เมื่อไร, เมื่อไหร่",
+      "exampleEn": "Since when do you live here?",
+      "exampleTh": "คุณอาศัยอยู่ที่นี่ตั้งแต่เมื่อไร",
+      "verified": false
+    },
+    "3000-where-adv": {
+      "thai": "ที่ไหน, ตรงไหน",
+      "exampleEn": "Where do you live?",
+      "exampleTh": "คุณอาศัยอยู่ที่ไหน",
+      "verified": false
+    },
+    "3000-where-conj": {
+      "thai": "ที่ซึ่ง, ที่ไหน",
+      "exampleEn": "This is the town where I was born.",
+      "exampleTh": "นี่คือเมืองที่ฉันเกิด",
+      "verified": false
+    },
+    "3000-which-pron-det": {
+      "thai": "ไหน, อันไหน, ซึ่ง",
+      "exampleEn": "Which bag is yours?",
+      "exampleTh": "กระเป๋าใบไหนเป็นของคุณ",
+      "verified": false
+    },
+    "3000-white-adj": {
+      "thai": "สีขาว",
+      "exampleEn": "She wore a white shirt.",
+      "exampleTh": "เธอสวมเสื้อเชิ้ตสีขาว",
+      "verified": false
+    },
+    "3000-white-n": {
+      "thai": "สีขาว",
+      "exampleEn": "White is the colour of snow.",
+      "exampleTh": "สีขาวเป็นสีของหิมะ",
+      "verified": false
+    },
+    "3000-who-pron": {
+      "thai": "ใคร",
+      "exampleEn": "Who is that man?",
+      "exampleTh": "ผู้ชายคนนั้นเป็นใคร",
+      "verified": false
+    },
+    "3000-why-adv": {
+      "thai": "ทำไม, เพราะอะไร",
+      "exampleEn": "Why are you late?",
+      "exampleTh": "ทำไมคุณถึงมาสาย",
+      "verified": false
+    },
+    "3000-wife-n": {
+      "thai": "ภรรยา",
+      "exampleEn": "His wife is a teacher.",
+      "exampleTh": "ภรรยาของเขาเป็นครู",
+      "verified": false
+    },
+    "3000-will-modal-v": {
+      "thai": "จะ (กริยาช่วยที่ใช้บอกอนาคต)",
+      "exampleEn": "I will call you tomorrow.",
+      "exampleTh": "พรุ่งนี้ฉันจะโทรหาคุณ",
+      "verified": false
+    },
+    "3000-win-v": {
+      "thai": "ชนะ, ได้รับรางวัล",
+      "exampleEn": "I hope our team will win.",
+      "exampleTh": "ฉันหวังว่าทีมของเราจะชนะ",
+      "verified": false
+    },
+    "3000-window-n": {
+      "thai": "หน้าต่าง",
+      "exampleEn": "Please open the window.",
+      "exampleTh": "กรุณาเปิดหน้าต่าง",
+      "verified": false
+    },
+    "3000-wine-n": {
+      "thai": "ไวน์, เหล้าองุ่น",
+      "exampleEn": "They drank a glass of red wine.",
+      "exampleTh": "พวกเขาดื่มไวน์แดงหนึ่งแก้ว",
+      "verified": false
+    },
+    "3000-winter-n": {
+      "thai": "ฤดูหนาว",
+      "exampleEn": "It is very cold in winter.",
+      "exampleTh": "ฤดูหนาวอากาศหนาวมาก",
+      "verified": false
+    },
+    "3000-with-prep": {
+      "thai": "กับ, ด้วย, พร้อมกับ",
+      "exampleEn": "I live with my parents.",
+      "exampleTh": "ฉันอาศัยอยู่กับพ่อแม่",
+      "verified": false
+    },
+    "3000-without-prep": {
+      "thai": "ไม่มี, โดยไม่, ปราศจาก",
+      "exampleEn": "She left without saying goodbye.",
+      "exampleTh": "เธอจากไปโดยไม่ได้บอกลา",
+      "verified": false
+    },
+    "3000-woman-n": {
+      "thai": "ผู้หญิง, สตรี",
+      "exampleEn": "That woman is my teacher.",
+      "exampleTh": "ผู้หญิงคนนั้นเป็นครูของฉัน",
+      "verified": false
+    },
+    "3000-wonderful-adj": {
+      "thai": "วิเศษ, ยอดเยี่ยม, น่าอัศจรรย์",
+      "exampleEn": "We had a wonderful holiday.",
+      "exampleTh": "เรามีวันหยุดที่วิเศษมาก",
+      "verified": false
+    },
+    "3000-word-n": {
+      "thai": "คำ, คำศัพท์",
+      "exampleEn": "I do not know this word.",
+      "exampleTh": "ฉันไม่รู้จักคำนี้",
+      "verified": false
+    },
+    "3000-work-n": {
+      "thai": "งาน, ผลงาน",
+      "exampleEn": "I have a lot of work today.",
+      "exampleTh": "วันนี้ฉันมีงานเยอะ",
+      "verified": false
+    },
+    "3000-work-v": {
+      "thai": "ทำงาน, ใช้ได้, ทำงาน (เกี่ยวกับเครื่อง)",
+      "exampleEn": "She works in a bank.",
+      "exampleTh": "เธอทำงานในธนาคาร",
+      "verified": false
+    },
+    "3000-worker-n": {
+      "thai": "คนงาน, ผู้ทำงาน, พนักงาน",
+      "exampleEn": "The factory has two hundred workers.",
+      "exampleTh": "โรงงานนี้มีคนงานสองร้อยคน",
+      "verified": false
+    },
+    "3000-world-n": {
+      "thai": "โลก, โลกใบนี้",
+      "exampleEn": "She wants to travel around the world.",
+      "exampleTh": "เธออยากเดินทางรอบโลก",
+      "verified": false
+    },
+    "3000-would-modal-v": {
+      "thai": "จะ (กริยาช่วยที่ใช้บอกอนาคตในอดีต และขออย่างสุภาพ)",
+      "exampleEn": "Would you like some tea?",
+      "exampleTh": "คุณอยากดื่มชาไหม",
+      "verified": false
+    },
+    "3000-write-v": {
+      "thai": "เขียน, แต่ง",
+      "exampleEn": "Please write your name here.",
+      "exampleTh": "กรุณาเขียนชื่อของคุณตรงนี้",
+      "verified": false
+    },
+    "3000-writer-n": {
+      "thai": "นักเขียน, ผู้เขียน",
+      "exampleEn": "He is a famous writer.",
+      "exampleTh": "เขาเป็นนักเขียนที่มีชื่อเสียง",
+      "verified": false
+    },
+    "3000-writing-n": {
+      "thai": "การเขียน, งานเขียน",
+      "exampleEn": "Her writing is very clear.",
+      "exampleTh": "งานเขียนของเธอชัดเจนมาก",
+      "verified": false
+    },
+    "3000-wrong-adj": {
+      "thai": "ผิด, ไม่ถูกต้อง",
+      "exampleEn": "You have the wrong number.",
+      "exampleTh": "คุณโทรผิดเบอร์",
+      "verified": false
+    },
+    "3000-yeah-exclam": {
+      "thai": "ใช่, อืม (ใช้ในภาษาพูดแบบไม่เป็นทางการ)",
+      "exampleEn": "Yeah, I know.",
+      "exampleTh": "ใช่ ฉันรู้",
+      "verified": false
+    },
+    "3000-year-n": {
+      "thai": "ปี",
+      "exampleEn": "She lived in Japan for a year.",
+      "exampleTh": "เธออาศัยอยู่ที่ญี่ปุ่นหนึ่งปี",
+      "verified": false
+    },
+    "3000-yellow-adj": {
+      "thai": "สีเหลือง",
+      "exampleEn": "She has a yellow umbrella.",
+      "exampleTh": "เธอมีร่มสีเหลือง",
+      "verified": false
+    },
+    "3000-yellow-n": {
+      "thai": "สีเหลือง",
+      "exampleEn": "Yellow is a bright colour.",
+      "exampleTh": "สีเหลืองเป็นสีที่สดใส",
+      "verified": false
+    },
+    "3000-yes-exclam": {
+      "thai": "ใช่, ได้, ตกลง",
+      "exampleEn": "Yes, I would like some water.",
+      "exampleTh": "ใช่ ฉันอยากได้น้ำหน่อย",
+      "verified": false
+    },
+    "3000-yesterday-adv": {
+      "thai": "เมื่อวาน, เมื่อวานนี้",
+      "exampleEn": "I saw him yesterday.",
+      "exampleTh": "เมื่อวานฉันเจอเขา",
+      "verified": false
+    },
+    "3000-yesterday-n": {
+      "thai": "เมื่อวาน, เมื่อวานนี้",
+      "exampleEn": "Yesterday was a very busy day.",
+      "exampleTh": "เมื่อวานเป็นวันที่ยุ่งมาก",
+      "verified": false
+    },
+    "3000-you-pron": {
+      "thai": "คุณ, เธอ",
+      "exampleEn": "Can you help me?",
+      "exampleTh": "คุณช่วยฉันได้ไหม",
+      "verified": false
+    },
+    "3000-young-adj": {
+      "thai": "อายุน้อย, หนุ่มสาว, ยังเด็ก",
+      "exampleEn": "She is too young to drive.",
+      "exampleTh": "เธออายุน้อยเกินกว่าจะขับรถได้",
+      "verified": false
+    },
+    "3000-your-det": {
+      "thai": "ของคุณ",
+      "exampleEn": "Is this your bag?",
+      "exampleTh": "นี่กระเป๋าของคุณหรือเปล่า",
+      "verified": false
+    },
+    "3000-yourself-pron": {
+      "thai": "ตัวคุณเอง, ตัวเอง",
+      "exampleEn": "Please help yourself to some food.",
+      "exampleTh": "เชิญตักอาหารรับประทานตามสบายเลย",
+      "verified": false
+    },
+    "3000-ability-n": {
+      "thai": "ความสามารถ, ความสามารถพิเศษ",
+      "exampleEn": "She has the ability to learn fast.",
+      "exampleTh": "เธอมีความสามารถในการเรียนรู้ได้เร็ว",
+      "verified": false
+    },
+    "3000-able-adj": {
+      "thai": "สามารถ, สามารถทำได้",
+      "exampleEn": "I am not able to come tomorrow.",
+      "exampleTh": "พรุ่งนี้ฉันไม่สามารถมาได้",
+      "verified": false
+    },
+    "3000-abroad-adv": {
+      "thai": "ต่างประเทศ, ไปต่างประเทศ",
+      "exampleEn": "She studied abroad for two years.",
+      "exampleTh": "เธอไปเรียนต่างประเทศสองปี",
+      "verified": false
+    },
+    "3000-accept-v": {
+      "thai": "ยอมรับ, รับ",
+      "exampleEn": "Please accept my thanks.",
+      "exampleTh": "ขอรับคำขอบคุณจากฉันด้วย",
+      "verified": false
+    },
+    "3000-accident-n": {
+      "thai": "อุบัติเหตุ",
+      "exampleEn": "There was an accident on the main road.",
+      "exampleTh": "เกิดอุบัติเหตุบนถนนสายหลัก",
+      "verified": false
+    },
+    "3000-according-to-prep": {
+      "thai": "ตาม, อ้างอิงจาก",
+      "exampleEn": "According to the news, it will rain.",
+      "exampleTh": "ตามข่าว ฝนจะตก",
+      "verified": false
+    },
+    "3000-achieve-v": {
+      "thai": "บรรลุ, ทำสำเร็จ",
+      "exampleEn": "She worked hard to achieve her goal.",
+      "exampleTh": "เธอทำงานหนักเพื่อให้บรรลุเป้าหมาย",
+      "verified": false
+    },
+    "3000-act-v": {
+      "thai": "แสดง, ลงมือทำ, ทำตัว",
+      "exampleEn": "We must act quickly.",
+      "exampleTh": "เราต้องลงมือทำอย่างรวดเร็ว",
+      "verified": false
+    },
+    "3000-active-adj": {
+      "thai": "กระตือรือร้น, คล่องแคล่ว, ขยัน",
+      "exampleEn": "My grandfather is still very active.",
+      "exampleTh": "คุณตาของฉันยังกระฉับกระเฉงมาก",
+      "verified": false
+    },
+    "3000-actually-adv": {
+      "thai": "จริง ๆ แล้ว, ที่จริง",
+      "exampleEn": "Actually, I prefer tea.",
+      "exampleTh": "จริง ๆ แล้วฉันชอบชามากกว่า",
+      "verified": false
+    },
+    "3000-adult-adj": {
+      "thai": "ผู้ใหญ่, สำหรับผู้ใหญ่",
+      "exampleEn": "Adult tickets cost ten dollars.",
+      "exampleTh": "ตั๋วสำหรับผู้ใหญ่ราคาสิบดอลลาร์",
+      "verified": false
+    },
+    "3000-advantage-n": {
+      "thai": "ข้อได้เปรียบ, ข้อดี",
+      "exampleEn": "Speaking two languages is an advantage.",
+      "exampleTh": "การพูดได้สองภาษาเป็นข้อได้เปรียบ",
+      "verified": false
+    },
+    "3000-adventure-n": {
+      "thai": "การผจญภัย",
+      "exampleEn": "The trip was a big adventure.",
+      "exampleTh": "การเดินทางครั้งนี้เป็นการผจญภัยครั้งใหญ่",
+      "verified": false
+    },
+    "3000-advertise-v": {
+      "thai": "โฆษณา",
+      "exampleEn": "They advertise their products on TV.",
+      "exampleTh": "พวกเขาโฆษณาสินค้าทางโทรทัศน์",
+      "verified": false
+    },
+    "3000-advertisement-n": {
+      "thai": "โฆษณา, ป้ายโฆษณา",
+      "exampleEn": "I saw an advertisement for the new phone.",
+      "exampleTh": "ฉันเห็นโฆษณาโทรศัพท์รุ่นใหม่",
+      "verified": false
+    },
+    "3000-advertising-n": {
+      "thai": "การโฆษณา",
+      "exampleEn": "She works in advertising.",
+      "exampleTh": "เธอทำงานในวงการโฆษณา",
+      "verified": false
+    },
+    "3000-affect-v": {
+      "thai": "ส่งผลต่อ, มีผลกระทบต่อ",
+      "exampleEn": "The weather can affect your mood.",
+      "exampleTh": "สภาพอากาศอาจส่งผลต่ออารมณ์ของคุณ",
+      "verified": false
+    },
+    "3000-after-adv": {
+      "thai": "ภายหลัง, หลังจากนั้น",
+      "exampleEn": "We had lunch and went home soon after.",
+      "exampleTh": "เรากินอาหารกลางวันแล้วกลับบ้านหลังจากนั้นไม่นาน",
+      "verified": false
+    },
+    "3000-after-conj": {
+      "thai": "หลังจาก, เมื่อ...แล้ว",
+      "exampleEn": "Call me after you finish work.",
+      "exampleTh": "โทรหาฉันหลังจากที่คุณเลิกงาน",
+      "verified": false
+    },
+    "3000-against-prep": {
+      "thai": "ต่อต้าน, ขัดกับ, พิง",
+      "exampleEn": "She leaned against the wall.",
+      "exampleTh": "เธอพิงกำแพง",
+      "verified": false
+    },
+    "3000-ah-exclam": {
+      "thai": "อ๋อ, อา",
+      "exampleEn": "Ah, now I understand.",
+      "exampleTh": "อ๋อ ตอนนี้ฉันเข้าใจแล้ว",
+      "verified": false
+    },
+    "3000-airline-n": {
+      "thai": "สายการบิน",
+      "exampleEn": "She works for an airline.",
+      "exampleTh": "เธอทำงานให้สายการบินแห่งหนึ่ง",
+      "verified": false
+    },
+    "3000-alive-adj": {
+      "thai": "มีชีวิตอยู่, ยังมีชีวิต",
+      "exampleEn": "The fish is still alive.",
+      "exampleTh": "ปลาตัวนั้นยังมีชีวิตอยู่",
+      "verified": false
+    },
+    "3000-all-adv": {
+      "thai": "ทั้งหมด, อย่างสิ้นเชิง",
+      "exampleEn": "She was all alone in the house.",
+      "exampleTh": "เธออยู่คนเดียวในบ้านตามลำพัง",
+      "verified": false
+    },
+    "3000-all-right-adj-adv": {
+      "thai": "ไม่เป็นไร, โอเค, พอใช้ได้",
+      "exampleEn": "Are you all right?",
+      "exampleTh": "คุณเป็นอะไรหรือเปล่า",
+      "verified": false
+    },
+    "3000-all-right-exclam": {
+      "thai": "ได้, ตกลง, เอาล่ะ",
+      "exampleEn": "All right, let's go.",
+      "exampleTh": "ได้ ไปกันเลย",
+      "verified": false
+    },
+    "3000-allow-v": {
+      "thai": "อนุญาต, ให้",
+      "exampleEn": "They do not allow pets here.",
+      "exampleTh": "ที่นี่ไม่อนุญาตให้นำสัตว์เลี้ยงเข้ามา",
+      "verified": false
+    },
+    "3000-almost-adv": {
+      "thai": "เกือบ, เกือบจะ",
+      "exampleEn": "It is almost ten o'clock.",
+      "exampleTh": "เกือบสี่ทุ่มแล้ว",
+      "verified": false
+    },
+    "3000-alone-adj-adv": {
+      "thai": "คนเดียว, ตามลำพัง",
+      "exampleEn": "She lives alone in a small flat.",
+      "exampleTh": "เธออาศัยอยู่คนเดียวในแฟลตเล็ก ๆ",
+      "verified": false
+    },
+    "3000-along-adv": {
+      "thai": "ไปด้วยกัน, ต่อไป",
+      "exampleEn": "Bring a friend along.",
+      "exampleTh": "พาเพื่อนไปด้วยสิ",
+      "verified": false
+    },
+    "3000-along-prep": {
+      "thai": "ตาม, เลียบ",
+      "exampleEn": "We walked along the river.",
+      "exampleTh": "เราเดินเลียบแม่น้ำ",
+      "verified": false
+    },
+    "3000-already-adv": {
+      "thai": "แล้ว, เรียบร้อยแล้ว",
+      "exampleEn": "I have already eaten lunch.",
+      "exampleTh": "ฉันกินอาหารกลางวันแล้ว",
+      "verified": false
+    },
+    "3000-alternative-n": {
+      "thai": "ทางเลือก, ทางเลือกอื่น",
+      "exampleEn": "Is there an alternative to this plan?",
+      "exampleTh": "มีทางเลือกอื่นแทนแผนนี้ไหม",
+      "verified": false
+    },
+    "3000-although-conj": {
+      "thai": "แม้ว่า, ถึงแม้ว่า",
+      "exampleEn": "Although it was late, we kept working.",
+      "exampleTh": "แม้ว่าจะดึกแล้ว เราก็ยังทำงานต่อ",
+      "verified": false
+    },
+    "3000-among-prep": {
+      "thai": "ในหมู่, ท่ามกลาง",
+      "exampleEn": "She is the best among my friends.",
+      "exampleTh": "เธอเป็นคนที่เก่งที่สุดในหมู่เพื่อนของฉัน",
+      "verified": false
+    },
+    "3000-amount-n": {
+      "thai": "จำนวน, ปริมาณ",
+      "exampleEn": "A large amount of money was lost.",
+      "exampleTh": "เงินจำนวนมากสูญหายไป",
+      "verified": false
+    },
+    "3000-ancient-adj": {
+      "thai": "โบราณ, เก่าแก่",
+      "exampleEn": "We visited an ancient temple.",
+      "exampleTh": "เราไปเที่ยววัดโบราณ",
+      "verified": false
+    },
+    "3000-ankle-n": {
+      "thai": "ข้อเท้า",
+      "exampleEn": "I hurt my ankle yesterday.",
+      "exampleTh": "เมื่อวานฉันเจ็บข้อเท้า",
+      "verified": false
+    },
+    "3000-any-adv": {
+      "thai": "(ใช้เน้นความหมายในประโยคคำถามและประโยคปฏิเสธ มักไม่ต้องแปลตรง ๆ)",
+      "exampleEn": "Is your cold any better?",
+      "exampleTh": "หวัดของคุณดีขึ้นบ้างหรือยัง",
+      "verified": false
+    },
+    "3000-any-more-adv": {
+      "thai": "อีกต่อไป, ...อีก (ใช้ในประโยคปฏิเสธ)",
+      "exampleEn": "I do not live there any more.",
+      "exampleTh": "ฉันไม่ได้อาศัยอยู่ที่นั่นอีกต่อไปแล้ว",
+      "verified": false
+    },
+    "3000-anybody-pron": {
+      "thai": "ใคร, ใครก็ได้ (ใช้ในประโยคคำถามและประโยคปฏิเสธ)",
+      "exampleEn": "Is anybody at home?",
+      "exampleTh": "มีใครอยู่บ้านไหม",
+      "verified": false
+    },
+    "3000-anyway-adv": {
+      "thai": "อย่างไรก็ตาม, ยังไงก็, ถึงอย่างไร",
+      "exampleEn": "It was raining, but we went anyway.",
+      "exampleTh": "ฝนตก แต่ยังไงเราก็ไป",
+      "verified": false
+    },
+    "3000-anywhere-adv": {
+      "thai": "ที่ไหนก็ได้, ที่ไหน (ใช้ในประโยคคำถามและประโยคปฏิเสธ)",
+      "exampleEn": "I cannot find my keys anywhere.",
+      "exampleTh": "ฉันหากุญแจไม่เจอเลยสักที่",
+      "verified": false
+    },
+    "3000-anywhere-pron": {
+      "thai": "ที่ไหนก็ได้, สถานที่ใดก็ได้",
+      "exampleEn": "Anywhere is fine with me.",
+      "exampleTh": "ที่ไหนก็ได้สำหรับฉัน",
+      "verified": false
+    },
+    "3000-app-n": {
+      "thai": "แอป, แอปพลิเคชัน",
+      "exampleEn": "I use an app to learn English.",
+      "exampleTh": "ฉันใช้แอปเรียนภาษาอังกฤษ",
+      "verified": false
+    },
+    "3000-appear-v": {
+      "thai": "ปรากฏ, ปรากฏตัว, ดูเหมือน",
+      "exampleEn": "A rainbow appeared in the sky.",
+      "exampleTh": "รุ้งกินน้ำปรากฏขึ้นบนท้องฟ้า",
+      "verified": false
+    }
+  },
+  "uncertain": [
+    "3000-all-adv",
+    "3000-along-adv",
+    "3000-any-adv",
+    "3000-any-more-adv",
+    "3000-would-modal-v"
+  ]
+}
