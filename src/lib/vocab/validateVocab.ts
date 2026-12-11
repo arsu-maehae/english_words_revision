@@ -1,7 +1,8 @@
+import { ResourceLoadError } from '../resource/fetchJson.ts'
 import { LEVELS, LISTS, PARTS_OF_SPEECH, type VocabEntry } from '../../types/vocab.ts'
 
-/** The vocabulary file could not be loaded or failed validation. */
-export class VocabLoadError extends Error {
+/** The vocabulary file failed validation. */
+export class VocabLoadError extends ResourceLoadError {
   override name = 'VocabLoadError'
 }
 

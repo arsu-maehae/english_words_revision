@@ -26,3 +26,6 @@ Thumbs.db
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Derived from src/data/vocab.json by `npm run translations:prepare`
+data/translations/todo/

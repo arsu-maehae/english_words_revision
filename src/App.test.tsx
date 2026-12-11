@@ -53,7 +53,7 @@ describe('App', () => {
 
   it.each([
     ['/browse', 'Browse', 'Phase 5'],
-    ['/stats', 'Stats', 'Phase 7'],
+    ['/stats', 'Stats', 'Phase 6'],
     ['/settings', 'Settings', 'Phase 6'],
     ['/review/oxford-3000-a1', 'Review', 'Phase 4'],
   ])('%s is a placeholder naming the phase that builds it', async (path, title, phase) => {

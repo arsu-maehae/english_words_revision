@@ -2,7 +2,7 @@
 
 A local-first, Anki-style flashcard app for learning English vocabulary from the Oxford 3000 and Oxford 5000 word lists, with Thai translations and FSRS spaced repetition.
 
-> **Status:** Phase 2 of 8 — database, vocabulary loading and app shell. Studying is not built yet.
+> **Status:** Phase 3 — Thai translations (pilot batch done). Studying is not built yet.
 
 ## Tech stack
 
@@ -45,3 +45,7 @@ See [CLAUDE.md](CLAUDE.md) for project rules and the folder layout.
 Source word lists live in `data/raw/` and are never edited. `npm run build:vocab` turns them into `src/data/vocab.json` (5,921 entries) and writes `data/reports/vocab-report.md`. Both outputs are committed, so the app build does not depend on running the script.
 
 The pipeline (`scripts/vocab/`) parses and validates the CSVs, normalizes parts of speech, cleans words, applies the manual corrections in `data/overrides.json`, flags questionable rows, resolves overlaps between the two lists (the 3000 entry wins) and assigns stable ids. It fails loudly on unexpected row counts, unknown parts of speech and stale overrides, and the output is deterministic. Read the [data-quality report](data/reports/vocab-report.md) for every flag, overlap and override.
+
+## Thai translations
+
+Translations are written in batches of 100 words (`data/translations/done/`) following [the guidelines](data/translations/GUIDELINES.md), then merged and validated by `npm run translations:build` into `src/data/translations.th.json`. See the [translations report](data/reports/translations-report.md) for coverage and flags. Every translation ships with `verified: false` until a person has checked it.

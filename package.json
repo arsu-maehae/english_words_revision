@@ -12,7 +12,9 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "build:vocab": "tsx scripts/build-vocab.ts"
+    "build:vocab": "tsx scripts/build-vocab.ts",
+    "translations:prepare": "tsx scripts/translations-prepare.ts",
+    "translations:build": "tsx scripts/translations-build.ts"
   },
   "dependencies": {
     "@fontsource/noto-sans-thai": "^5.3.1",
