@@ -1,4 +1,4 @@
-import { act, render, screen } from '@testing-library/react'
+import { act, render, screen, waitFor } from '@testing-library/react'
 import { settingsRepo } from '../db/index.ts'
 import { db } from '../db/db.ts'
 import { resetDatabase } from '../db/test-utils.ts'
@@ -48,7 +48,9 @@ describe('I18nProvider', () => {
       </I18nProvider>,
     )
     expect(await screen.findByText(/^th:/)).toHaveTextContent('th:หน้าหลัก')
-    expect(document.documentElement.lang).toBe('th')
+    await waitFor(() => {
+      expect(document.documentElement.lang).toBe('th')
+    })
   })
 
   it('switches live when the setting changes', async () => {
@@ -59,10 +61,14 @@ describe('I18nProvider', () => {
       </I18nProvider>,
     )
     expect(await screen.findByText('en:Home')).toBeInTheDocument()
-    expect(document.documentElement.lang).toBe('en')
+    await waitFor(() => {
+      expect(document.documentElement.lang).toBe('en')
+    })
     await act(() => settingsRepo.update({ uiLanguage: 'th' }))
     expect(await screen.findByText('th:หน้าหลัก')).toBeInTheDocument()
-    expect(document.documentElement.lang).toBe('th')
+    await waitFor(() => {
+      expect(document.documentElement.lang).toBe('th')
+    })
   })
 
   it('without a provider, falls back to the browser language', () => {

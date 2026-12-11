@@ -174,14 +174,98 @@ describe('buildQueue: order and due', () => {
     expect(result.counts).toMatchObject({ learning: 2, review: 2, new: 6 })
   })
 
-  it('a card due exactly now is due; one due a millisecond later is not', () => {
+  it('a learning card is due at its exact time: due now yes, a millisecond later no', () => {
     const { input, w } = setup(2, { settings: withSettings({ newCardsPerDay: 0 }) })
     const result = buildQueue({
       ...input,
-      cards: [card(w(0), State.Review, NOW), card(w(1), State.Review, NOW + 1)],
+      cards: [card(w(0), State.Learning, NOW), card(w(1), State.Relearning, NOW + 21 * MIN)],
     })
     expect(ids(result)).toEqual([w(0)])
-    expect(result.nextDueAt).toBe(NOW + 1)
+    expect(result.nextDueAt).toBe(NOW + 21 * MIN)
+  })
+
+  describe('review cards are due for the whole study day', () => {
+    const noNew = withSettings({ newCardsPerDay: 0 })
+    const reviewIds = (cards: StoredCard[], now: number) => {
+      const { input } = setup(cards.length, { settings: noNew })
+      return ids(buildQueue({ ...input, cards, now }))
+    }
+
+    it('shows a review card due later today', () => {
+      const { input, w } = setup(1, { settings: noNew })
+      const result = buildQueue({ ...input, cards: [card(w(0), State.Review, NOW + 5 * HOUR)] })
+      expect(kinds(result)).toEqual(['review'])
+    })
+
+    it('due tomorrow 09:30, studied tomorrow 09:00: shown', () => {
+      const { input, w } = setup(1, { settings: noNew })
+      const result = buildQueue({
+        ...input,
+        cards: [card(w(0), State.Review, local(2026, 3, 11, 9, 30))],
+        now: local(2026, 3, 11, 9, 0),
+      })
+      expect(kinds(result)).toEqual(['review'])
+    })
+
+    it('the same card is not shown yet the evening before (still the previous study day)', () => {
+      const { input, w } = setup(1, { settings: noNew })
+      const result = buildQueue({
+        ...input,
+        cards: [card(w(0), State.Review, local(2026, 3, 11, 9, 30))],
+        now: local(2026, 3, 10, 21, 0),
+      })
+      expect(result.items).toEqual([])
+      expect(result.nextDueAt).toBe(local(2026, 3, 11, 9, 30))
+    })
+
+    it('the cutoff is the next 04:00: 03:59 is due today, 04:00 is tomorrow', () => {
+      const { input, w } = setup(2, { settings: noNew })
+      const result = buildQueue({
+        ...input,
+        cards: [
+          card(w(0), State.Review, local(2026, 3, 11, 3, 59)),
+          card(w(1), State.Review, local(2026, 3, 11, 4, 0)),
+        ],
+      })
+      expect(ids(result)).toEqual([w(0)])
+      expect(result.nextDueAt).toBe(local(2026, 3, 11, 4, 0))
+    })
+
+    it('after midnight but before 04:00 it is still the previous study day', () => {
+      const { input, w } = setup(1, { settings: noNew })
+      const cards = [card(w(0), State.Review, local(2026, 3, 10, 9, 0))]
+      // At 01:00 on the 10th the study day is still the 9th: a card due 09:00 on the 10th waits.
+      expect(buildQueue({ ...input, cards, now: local(2026, 3, 10, 1, 0) }).items).toEqual([])
+      expect(buildQueue({ ...input, cards, now: local(2026, 3, 10, 4, 0) }).items).toHaveLength(1)
+    })
+
+    it('overdue cards still come first, then those due later today, by due time', () => {
+      const cards = [
+        card('3000-word00-n', State.Review, NOW + 2 * HOUR),
+        card('3000-word01-n', State.Review, NOW - 3 * DAY),
+        card('3000-word02-n', State.Review, NOW + 1 * HOUR),
+      ]
+      expect(reviewIds(cards, NOW)).toEqual(['3000-word01-n', '3000-word02-n', '3000-word00-n'])
+    })
+
+    it('does not change learning cards: a learning card due later today still waits', () => {
+      const { input, w } = setup(1, { settings: noNew })
+      const result = buildQueue({ ...input, cards: [card(w(0), State.Learning, NOW + 5 * HOUR)] })
+      expect(result.items).toEqual([])
+      expect(result.nextDueAt).toBe(NOW + 5 * HOUR)
+    })
+
+    it('counts toward the review limit like any other due review', () => {
+      const { input, w } = setup(3, {
+        settings: withSettings({ newCardsPerDay: 0, maxReviewsPerDay: 2 }),
+      })
+      const result = buildQueue({
+        ...input,
+        cards: [0, 1, 2].map((i) => card(w(i), State.Review, NOW + (i + 1) * HOUR)),
+      })
+      expect(result.counts.review).toBe(2)
+      expect(result.heldBack.reviews).toBe(1)
+    })
   })
 
   it('cards due at the same moment keep a stable order whatever order they are given in', () => {
@@ -662,17 +746,14 @@ describe('buildQueue: learn-ahead and nextDueAt', () => {
     expect(late.nextDueAt).toBe(NOW + 20 * MIN + 1)
   })
 
-  it('applies to relearning cards but not to review cards', () => {
+  it('applies to relearning cards but not to review cards due on a later day', () => {
     const { input, w } = setup(3, { settings: noNew })
     const result = buildQueue({
       ...input,
-      cards: [
-        card(w(0), State.Relearning, NOW + 10 * MIN),
-        card(w(1), State.Review, NOW + 10 * MIN),
-      ],
+      cards: [card(w(0), State.Relearning, NOW + 10 * MIN), card(w(1), State.Review, NOW + DAY)],
     })
     expect(ids(result)).toEqual([w(0)])
-    expect(result.nextDueAt).toBe(NOW + 10 * MIN) // the review card
+    expect(result.nextDueAt).toBe(NOW + DAY) // the review card
   })
 
   it('is not used when something else is queued (new cards)', () => {

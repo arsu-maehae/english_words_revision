@@ -10,8 +10,12 @@ import { getStudyDayStart } from '../../lib/time/studyDay.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
 import type { Deck } from '../../types/deck.ts'
+import { getTodaySummary } from '../../lib/queue/todaySummary.ts'
 import DeckCard from './DeckCard.tsx'
+import TodaySummary from './TodaySummary.tsx'
 import { useNow } from './useNow.ts'
+
+type TodaySummaryData = ReturnType<typeof getTodaySummary>
 
 interface DeckRow {
   deck: Deck
@@ -34,7 +38,9 @@ export default function HomePage() {
     [dayStart],
   )
 
-  const rows = useMemo<{ builtIn: DeckRow[]; custom: DeckRow[] } | undefined>(() => {
+  const rows = useMemo<
+    { builtIn: DeckRow[]; custom: DeckRow[]; today: TodaySummaryData } | undefined
+  >(() => {
     if (
       vocab.status !== 'ready' ||
       translations.status !== 'ready' ||
@@ -62,7 +68,11 @@ export default function HomePage() {
       })
       return { deck, total: deckWordIds.length, today: counts }
     }
-    return { builtIn: BUILT_IN_DECKS.map(toRow), custom: customDecks.map(toRow) }
+    return {
+      builtIn: BUILT_IN_DECKS.map(toRow),
+      custom: customDecks.map(toRow),
+      today: getTodaySummary({ cards, settings, todayLogs, now }),
+    }
   }, [vocab, translations, settings, cards, customDecks, edits, todayLogs, now])
 
   const failure =
@@ -93,6 +103,7 @@ export default function HomePage() {
 
   return (
     <div className="space-y-8">
+      <TodaySummary summary={rows.today} />
       <section aria-labelledby="builtin-heading">
         <h2 id="builtin-heading" className="mb-3 text-xl font-semibold">
           {t('home.decks')}

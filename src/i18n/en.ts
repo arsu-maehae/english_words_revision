@@ -23,6 +23,12 @@ export const en = {
   'gate.errorHint': 'Try a regular (non-private) window, or another browser.',
   'gate.errorDetails': 'Details: {message}',
 
+  'home.today': 'Today',
+  'home.today.newLeft': 'New cards left',
+  'home.today.reviewsDue': 'Reviews due',
+  'home.today.studied': 'Studied today',
+  'home.today.shared':
+    'These limits are shared by all decks. The numbers on each deck show what it could give you today, so they don’t add up.',
   'home.decks': 'Decks',
   'home.customDecks': 'Your decks',
   'home.loadErrorTitle': 'Couldn’t load the word list',

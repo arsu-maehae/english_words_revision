@@ -1,12 +1,12 @@
 import { State } from 'ts-fsrs'
 import type { Direction, StoredCard } from '../../types/card.ts'
-import type { ReviewLogEntry } from '../../types/review.ts'
 import type { Settings } from '../../types/settings.ts'
 import type { WordEdit } from '../../types/translation.ts'
 import { getDisplayEntry } from '../translations/displayEntry.ts'
 import type { LoadedTranslations } from '../translations/validateTranslations.ts'
-import { getStudyDayStart } from '../time/studyDay.ts'
+import { getNextStudyDayStart } from '../time/studyDay.ts'
 import type { LoadedVocab } from '../vocab/validateVocab.ts'
+import { getDailyUsage, type UsageLog } from './dailyUsage.ts'
 import { compareNewCardOrder } from './newCardOrder.ts'
 
 /** How far ahead (ms) a learning card may be shown when nothing else is due. Anki's default: 20 minutes. */
@@ -31,7 +31,7 @@ export interface QueueInput {
   edits?: ReadonlyMap<string, WordEdit>
   settings: Pick<Settings, 'newCardsPerDay' | 'maxReviewsPerDay' | 'directions'>
   /** Review logs since the study day began. Older ones are ignored. */
-  todayLogs: readonly Pick<ReviewLogEntry, 'cardId' | 'state' | 'reviewedAt'>[]
+  todayLogs: readonly UsageLog[]
   /** Epoch ms. */
   now: number
 }
@@ -75,6 +75,9 @@ const byDueThenId = (a: StoredCard, b: StoredCard) =>
  * - A word with no translation (shipped or user-edited) is left out entirely
  *   and counted in `counts.awaitingTranslation`.
  * - Order: due learning/relearning cards, then due review cards, then new cards.
+ * - Learning and relearning cards are due at their exact time (due <= now).
+ *   Review cards are due for the whole study day: due before the next 04:00.
+ *   (A card due tomorrow 09:30 is shown when you study tomorrow at 09:00.)
  * - Review cards shown <= maxReviewsPerDay minus reviews already done today
  *   (log rows whose state was Review). New cards shown <= newCardsPerDay minus
  *   cards introduced today (log rows whose state was New). Learning cards
@@ -102,14 +105,9 @@ export function buildQueue(input: QueueInput): QueueResult {
   const awaitingTranslation = deckWords.length - translated.size
 
   // --- Today's activity ---------------------------------------------------
-  const dayStart = getStudyDayStart(now)
-  const introducedCards = new Set<string>()
-  let reviewsDone = 0
-  for (const log of input.todayLogs) {
-    if (log.reviewedAt < dayStart) continue
-    if (log.state === State.New) introducedCards.add(log.cardId)
-    else if (log.state === State.Review) reviewsDone += 1
-  }
+  const usage = getDailyUsage(input.todayLogs, now)
+  const introducedCards = usage.introducedCards
+  const reviewsDone = usage.reviewsDone
   const newAllowed = Math.max(0, settings.newCardsPerDay - introducedCards.size)
   const reviewsAllowed = Math.max(0, settings.maxReviewsPerDay - reviewsDone)
 
@@ -126,8 +124,9 @@ export function buildQueue(input: QueueInput): QueueResult {
   }
 
   const learningDue = started.filter((c) => isLearning(c) && c.due <= now).sort(byDueThenId)
+  const nextDayStart = getNextStudyDayStart(now)
   const reviewDueAll = started
-    .filter((c) => c.state === State.Review && c.due <= now)
+    .filter((c) => c.state === State.Review && c.due < nextDayStart)
     .sort(byDueThenId)
   const reviewDue = reviewDueAll.slice(0, reviewsAllowed)
 

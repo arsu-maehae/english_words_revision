@@ -169,6 +169,61 @@ describe('HomePage counts follow the study queue', () => {
   })
 })
 
+describe('HomePage "Today" summary', () => {
+  async function today() {
+    const section = await screen.findByRole('region', { name: 'Today' })
+    const figures: Record<string, string> = {}
+    for (const term of within(section).getAllByRole('term')) {
+      figures[term.textContent] = term.nextElementSibling?.textContent ?? ''
+    }
+    return { section, figures }
+  }
+
+  it('on a fresh install shows the whole budget and nothing studied', async () => {
+    renderHome()
+    expect((await today()).figures).toEqual({
+      'New cards left': '20',
+      'Reviews due': '0',
+      'Studied today': '0',
+    })
+  })
+
+  it('says that the limits are shared by all decks', async () => {
+    renderHome()
+    expect((await today()).section).toHaveTextContent('shared by all decks')
+  })
+
+  it('new left drops and studied rises as cards are introduced today', async () => {
+    await settingsRepo.update({ newCardsPerDay: 3 })
+    const now = new Date()
+    for (const id of ['3000-A1-0', '3000-A1-1']) {
+      const step = fsrs().next(createEmptyCard(now), now, Rating.Good)
+      await reviewLogRepo.add(toStoredReviewLog(`${id}:en-th`, step.log))
+      await cardRepo.putCard(toStoredCard(id, 'en-th', step.card))
+    }
+    renderHome()
+    expect((await today()).figures).toEqual({
+      'New cards left': '1',
+      'Reviews due': '0',
+      'Studied today': '2',
+    })
+  })
+
+  it('counts review cards due today across decks', async () => {
+    const at = new Date('2026-01-01T00:00:00Z')
+    const card = fsrs().next(createEmptyCard(at), at, Rating.Easy).card // Review, long overdue
+    await cardRepo.putCard(toStoredCard('3000-A1-0', 'en-th', card))
+    renderHome()
+    expect((await today()).figures['Reviews due']).toBe('1')
+  })
+
+  it('is in Thai too', async () => {
+    await settingsRepo.update({ uiLanguage: 'th' })
+    renderHome()
+    expect(await screen.findByRole('region', { name: 'วันนี้' })).toBeInTheDocument()
+  })
+})
+
 describe('HomePage custom decks', () => {
   it('lists custom decks under "Your decks"', async () => {
     const deck = await deckRepo.createDeck({
@@ -203,7 +258,7 @@ describe('HomePage in Thai', () => {
     renderHome()
     expect(await screen.findByRole('heading', { name: 'สำรับคำ' })).toBeInTheDocument()
     const stats = await statsFor(A1)
-    expect(Object.keys(stats)).toEqual(['ทั้งหมด', 'คำใหม่', 'กำลังจำ', 'ทบทวน'])
+    expect(Object.keys(stats)).toEqual(['ทั้งหมด', 'คำใหม่', 'กำลังเรียน', 'ทบทวน'])
     expect((await deckCard(A2)).text).toContain('รอแปลอีก 2 คำ')
     expect(screen.getAllByRole('link', { name: /^เริ่มเรียน / })).toHaveLength(6)
   })
