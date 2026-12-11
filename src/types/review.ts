@@ -17,6 +17,13 @@ export type ReviewLogEntry = Omit<ReviewLog, 'due' | 'review'> & {
    * from, i.e. the previous review, or the card's due date for a first review.
    */
   due: number
+  /**
+   * Milliseconds from the card being shown to the rating, capped at
+   * MAX_REVIEW_DURATION_MS (60 s) so a card left open doesn't distort stats.
+   * Optional: older rows, and reviews made without the review screen, have none.
+   * Not indexed (no schema change).
+   */
+  durationMs?: number
 }
 
 /** A review log row before the database assigns its id. */

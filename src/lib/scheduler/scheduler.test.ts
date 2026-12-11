@@ -2,6 +2,7 @@ import { State } from 'ts-fsrs'
 import { fromStoredCard } from '../../db/mappers.ts'
 import type { StoredCard } from '../../types/card.ts'
 import {
+  capReviewDuration,
   GRADES,
   newStoredCard,
   previewIntervals,
@@ -201,5 +202,29 @@ describe('rate', () => {
     const early = rate(first, Rating.Good, NOW + 2 * MIN, CONFIG).card
     expect(early.reps).toBe(2)
     expect(early.last_review).toBe(NOW + 2 * MIN)
+  })
+})
+
+describe('review duration', () => {
+  it('rate() stores the duration on the log', () => {
+    const { log } = rate(fresh(), Rating.Good, NOW, CONFIG, 4321)
+    expect(log.durationMs).toBe(4321)
+  })
+
+  it('omits durationMs when none is given', () => {
+    expect('durationMs' in rate(fresh(), Rating.Good, NOW, CONFIG).log).toBe(false)
+  })
+
+  it('caps at 60 seconds, so a card left open does not distort stats', () => {
+    expect(rate(fresh(), Rating.Good, NOW, CONFIG, 10 * 60_000).log.durationMs).toBe(60_000)
+    expect(capReviewDuration(60_000)).toBe(60_000)
+    expect(capReviewDuration(60_001)).toBe(60_000)
+  })
+
+  it('rounds to whole milliseconds and never goes negative or NaN', () => {
+    expect(capReviewDuration(1234.6)).toBe(1235)
+    expect(capReviewDuration(-5)).toBe(0)
+    expect(capReviewDuration(Number.NaN)).toBe(0)
+    expect(capReviewDuration(Number.POSITIVE_INFINITY)).toBe(0)
   })
 })

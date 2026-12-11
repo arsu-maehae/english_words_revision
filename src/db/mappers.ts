@@ -40,6 +40,6 @@ export function toStoredReviewLog(cardId: string, log: ReviewLog): NewReviewLogE
 
 /** Stored review log -> ts-fsrs ReviewLog. */
 export function fromStoredReviewLog(entry: ReviewLogEntry): ReviewLog {
-  const { id, cardId, reviewedAt, due, ...rest } = entry
+  const { id, cardId, reviewedAt, due, durationMs, ...rest } = entry
   return { ...rest, due: new Date(due), review: new Date(reviewedAt) }
 }

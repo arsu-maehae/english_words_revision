@@ -1,6 +1,8 @@
 export { formatInterval } from './formatInterval.ts'
 export {
+  capReviewDuration,
   GRADES,
+  MAX_REVIEW_DURATION_MS,
   newStoredCard,
   previewIntervals,
   Rating,

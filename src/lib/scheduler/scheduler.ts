@@ -68,6 +68,15 @@ export function previewIntervals(
   }
 }
 
+/** Longest time one review counts for (ms). A card left open for minutes counts as this. */
+export const MAX_REVIEW_DURATION_MS = 60_000
+
+/** A measured duration as stored: whole milliseconds, between 0 and 60 s. */
+export function capReviewDuration(ms: number): number {
+  if (!Number.isFinite(ms)) return 0
+  return Math.min(Math.max(0, Math.round(ms)), MAX_REVIEW_DURATION_MS)
+}
+
 export interface RateResult {
   /** The card after the review, ready to store. */
   card: StoredCard
@@ -75,16 +84,21 @@ export interface RateResult {
   log: NewReviewLogEntry
 }
 
-/** Apply an answer to a card at `now`. Pure: stores nothing. */
+/**
+ * Apply an answer to a card at `now`. Pure: stores nothing. `durationMs` is
+ * the time the card was on screen; it is capped at 60 s and stored on the log.
+ */
 export function rate(
   card: StoredCard,
   rating: Grade,
   now: number,
   config: SchedulerConfig,
+  durationMs?: number,
 ): RateResult {
   const result = createScheduler(config).next(fromStoredCard(card), new Date(now), rating)
+  const log = toStoredReviewLog(card.id, result.log)
   return {
     card: toStoredCard(card.wordId, card.direction, result.card),
-    log: toStoredReviewLog(card.id, result.log),
+    log: durationMs === undefined ? log : { ...log, durationMs: capReviewDuration(durationMs) },
   }
 }

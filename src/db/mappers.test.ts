@@ -91,3 +91,13 @@ describe('review log mapping', () => {
     expect(fromStoredReviewLog(stored)).toStrictEqual(second)
   })
 })
+
+describe('review log duration', () => {
+  it('fromStoredReviewLog drops durationMs, which is not a ts-fsrs field', () => {
+    const { log } = fsrs().next(createEmptyCard(NOW), NOW, Rating.Good)
+    const stored = { ...toStoredReviewLog('w:en-th', log), id: 1, durationMs: 2500 }
+    const back = fromStoredReviewLog(stored)
+    expect('durationMs' in back).toBe(false)
+    expect(back).toStrictEqual(log)
+  })
+})

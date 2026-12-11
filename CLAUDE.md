@@ -47,6 +47,10 @@ database.version(2).stores(SCHEMA_V2) // only the changed table; the other four 
 - A new index needs no `.upgrade()`: Dexie builds it over the existing rows, and no row changes shape. Add `.upgrade()` only when data must be rewritten.
 - `src/db/migration.test.ts` is the pattern for step 4: create a v1 database with its own name, fill every table, `close()`, then open `createDatabase(sameName)` and assert the rows survived, the old indexes still work, and the new index works on rows written before the upgrade.
 
+### Optional fields on stored rows
+
+Adding an optional field to a stored row needs no schema version when the field is not indexed (IndexedDB is schemaless about non-indexed properties) and old rows can simply lack it. Example: `ReviewLogEntry.durationMs` (Phase 4B) is the time from a card being shown to the rating, capped at 60 s by `capReviewDuration` so a card left open doesn't distort stats. Rows written before 4B have none, and consumers must treat it as possibly missing. Only bump the version when an index changes or existing rows must be rewritten.
+
 ## Data
 
 - `data/raw/` is read-only source data. Scripts read from it and write to `src/data/` or `data/reports/`.
