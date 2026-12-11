@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Raw source data must be stored byte-for-byte.
+data/raw/*.csv -text

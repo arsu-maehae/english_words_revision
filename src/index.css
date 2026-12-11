@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+@import '@fontsource/noto-sans-thai/400.css';
+@import '@fontsource/noto-sans-thai/600.css';
+
+@theme {
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-thai: 'Noto Sans Thai', system-ui, sans-serif;
+}
+
+:lang(th) {
+  font-family: var(--font-thai);
+}
