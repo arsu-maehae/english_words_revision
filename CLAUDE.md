@@ -25,13 +25,24 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 
 ### Adding a Dexie schema version
 
-Never edit `version(1)` in `src/db/db.ts` once real users may have data. To change the schema:
+Never edit an existing `version(N)` in `src/db/db.ts` once real users may have data. To change the schema, add the next version:
 
-1. Add a new `version(2)` block in `createDatabase()` after `version(1)`. List only the tables whose indexes change (Dexie carries the others over), e.g.
-   `database.version(2).stores({ cards: 'id, wordId, due, state, [direction+due], lapses' })`.
+1. Add a new `version(N+1)` block in `createDatabase()` after the last one. List only the tables whose indexes change (Dexie carries the others over). Keep the definition as an exported constant next to `SCHEMA_V1`.
 2. If existing rows must change shape, add `.upgrade((tx) => tx.table('cards').toCollection().modify((card) => { ... }))`. Upgrades run once, inside a transaction, when a user opens the app on the new version.
 3. Update the types in `src/types/` and the `VocabSrsDb` table types.
-4. Add a test that creates a database at `version(1)`, writes rows, reopens it with the new schema, and checks the upgraded rows.
+4. Add a test that creates a database at the old version (a plain `new Dexie(name)` with the old `SCHEMA_Vn` constants), writes rows, reopens it with the new schema, and checks the upgraded rows.
+
+**Worked example: version 2 (Phase 4).** `reviewLogs` gained the compound index `[cardId+reviewedAt]` so one card's history can be read in time order:
+
+```ts
+export const SCHEMA_V2 = { reviewLogs: '++id, cardId, reviewedAt, [cardId+reviewedAt]' } as const
+// in createDatabase():
+database.version(1).stores(SCHEMA_V1)
+database.version(2).stores(SCHEMA_V2) // only the changed table; the other four carry over
+```
+
+- A new index needs no `.upgrade()`: Dexie builds it over the existing rows, and no row changes shape. Add `.upgrade()` only when data must be rewritten.
+- `src/db/migration.test.ts` is the pattern for step 4: create a v1 database with its own name, fill every table, `close()`, then open `createDatabase(sameName)` and assert the rows survived, the old indexes still work, and the new index works on rows written before the upgrade.
 
 ## Data
 

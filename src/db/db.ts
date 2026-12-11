@@ -28,10 +28,21 @@ export const SCHEMA_V1 = {
   wordEdits: 'wordId',
 } as const
 
+/**
+ * Schema version 2: reviewLogs gains the compound index [cardId+reviewedAt], so
+ * one card's history can be read in time order (and its latest review found)
+ * without scanning. Only the changed table is listed; Dexie carries the rest
+ * over. No rows change shape, so there is no upgrade function.
+ */
+export const SCHEMA_V2 = {
+  reviewLogs: '++id, cardId, reviewedAt, [cardId+reviewedAt]',
+} as const
+
 /** Build a database instance. Tests and future migrations can use other names. */
 export function createDatabase(name: string = DB_NAME): VocabSrsDb {
   const database = new Dexie(name) as VocabSrsDb
   database.version(1).stores(SCHEMA_V1)
+  database.version(2).stores(SCHEMA_V2)
   return database
 }
 

@@ -47,3 +47,14 @@ describe('reviewLogRepo', () => {
     ).toEqual([])
   })
 })
+
+describe('getByCard', () => {
+  it("returns one card's logs oldest first, and nothing for other cards", async () => {
+    await reviewLogRepo.add(logAt(30, 'x:en-th'))
+    await reviewLogRepo.add(logAt(10, 'y:en-th'))
+    await reviewLogRepo.add(logAt(20, 'x:en-th'))
+    const history = await reviewLogRepo.getByCard('x:en-th')
+    expect(history.map((l) => l.reviewedAt - START.getTime())).toEqual([20, 30])
+    expect(await reviewLogRepo.getByCard('nope')).toEqual([])
+  })
+})
