@@ -1,0 +1,606 @@
+{
+  "batch": "013",
+  "entries": {
+    "3000-charity-n": {
+      "thai": "องค์กรการกุศล, การกุศล",
+      "exampleEn": "She works for a children's charity.",
+      "exampleTh": "เธอทำงานให้องค์กรการกุศลเพื่อเด็ก",
+      "verified": false
+    },
+    "3000-chat-n": {
+      "thai": "การพูดคุย, การสนทนา, แชท",
+      "exampleEn": "We had a long chat after dinner.",
+      "exampleTh": "เราคุยกันนานหลังอาหารเย็น",
+      "verified": false
+    },
+    "3000-chat-v": {
+      "thai": "คุย, พูดคุย, แชท",
+      "exampleEn": "They chat online every night.",
+      "exampleTh": "พวกเขาแชทกันทุกคืน",
+      "verified": false
+    },
+    "3000-check-n": {
+      "thai": "การตรวจสอบ, ใบเสร็จค่าอาหาร, เครื่องหมายถูก",
+      "exampleEn": "The doctor did a quick check.",
+      "exampleTh": "หมอตรวจดูอย่างรวดเร็ว",
+      "verified": false
+    },
+    "3000-chef-n": {
+      "thai": "เชฟ, พ่อครัว",
+      "exampleEn": "The chef cooks in a big restaurant.",
+      "exampleTh": "เชฟทำอาหารในร้านอาหารใหญ่",
+      "verified": false
+    },
+    "3000-chemistry-n": {
+      "thai": "เคมี, วิชาเคมี",
+      "exampleEn": "Chemistry is a difficult subject.",
+      "exampleTh": "เคมีเป็นวิชาที่ยาก",
+      "verified": false
+    },
+    "3000-chip-n": {
+      "thai": "มันฝรั่งทอด, ชิป, รอยบิ่น",
+      "exampleEn": "We had fish and chips for dinner.",
+      "exampleTh": "เรากินปลาทอดกับมันฝรั่งทอดเป็นอาหารเย็น",
+      "verified": false
+    },
+    "3000-choice-n": {
+      "thai": "ตัวเลือก, การเลือก, ทางเลือก",
+      "exampleEn": "You have a choice of two desserts.",
+      "exampleTh": "คุณเลือกของหวานได้สองอย่าง",
+      "verified": false
+    },
+    "3000-church-n": {
+      "thai": "โบสถ์, คริสตจักร",
+      "exampleEn": "They go to church on Sundays.",
+      "exampleTh": "พวกเขาไปโบสถ์ทุกวันอาทิตย์",
+      "verified": false
+    },
+    "3000-cigarette-n": {
+      "thai": "บุหรี่, มวนบุหรี่",
+      "exampleEn": "Cigarettes are not allowed in the building.",
+      "exampleTh": "ไม่อนุญาตให้สูบบุหรี่ในอาคาร",
+      "verified": false
+    },
+    "3000-circle-n": {
+      "thai": "วงกลม, วง, กลุ่ม",
+      "exampleEn": "Draw a circle on the paper.",
+      "exampleTh": "วาดวงกลมบนกระดาษ",
+      "verified": false
+    },
+    "3000-circle-v": {
+      "thai": "วนรอบ, ล้อมรอบ, ขีดวงกลมรอบ",
+      "exampleEn": "Circle the correct answer.",
+      "exampleTh": "ขีดวงกลมรอบคำตอบที่ถูกต้อง",
+      "verified": false
+    },
+    "3000-classical-adj": {
+      "thai": "คลาสสิก, แบบดั้งเดิม",
+      "exampleEn": "She loves classical music.",
+      "exampleTh": "เธอชอบดนตรีคลาสสิก",
+      "verified": false
+    },
+    "3000-clear-adj": {
+      "thai": "ชัดเจน, ใส, แจ่มใส",
+      "exampleEn": "The instructions are clear.",
+      "exampleTh": "คำแนะนำชัดเจน",
+      "verified": false
+    },
+    "3000-clearly-adv": {
+      "thai": "อย่างชัดเจน, ชัดเจน, แน่นอน",
+      "exampleEn": "Please speak clearly.",
+      "exampleTh": "กรุณาพูดให้ชัดเจน",
+      "verified": false
+    },
+    "3000-clever-adj": {
+      "thai": "ฉลาด, เฉลียวฉลาด, ชาญฉลาด",
+      "exampleEn": "She is a clever student.",
+      "exampleTh": "เธอเป็นนักเรียนที่ฉลาด",
+      "verified": false
+    },
+    "3000-climate-n": {
+      "thai": "ภูมิอากาศ, สภาพอากาศ",
+      "exampleEn": "The climate here is hot and wet.",
+      "exampleTh": "ภูมิอากาศที่นี่ร้อนชื้น",
+      "verified": false
+    },
+    "3000-close-adj": {
+      "thai": "ใกล้, สนิท, ใกล้ชิด",
+      "exampleEn": "We are close friends.",
+      "exampleTh": "เราเป็นเพื่อนสนิทกัน",
+      "verified": false
+    },
+    "3000-closed-adj": {
+      "thai": "ปิด, ปิดทำการ",
+      "exampleEn": "The bank is closed on Sundays.",
+      "exampleTh": "ธนาคารปิดทำการวันอาทิตย์",
+      "verified": false
+    },
+    "3000-clothing-n": {
+      "thai": "เสื้อผ้า, เครื่องแต่งกาย",
+      "exampleEn": "The shop sells warm clothing.",
+      "exampleTh": "ร้านนี้ขายเสื้อผ้ากันหนาว",
+      "verified": false
+    },
+    "3000-cloud-n": {
+      "thai": "เมฆ, ก้อนเมฆ",
+      "exampleEn": "There is not a cloud in the sky.",
+      "exampleTh": "บนท้องฟ้าไม่มีเมฆสักก้อน",
+      "verified": false
+    },
+    "3000-coach-n": {
+      "thai": "โค้ช, ผู้ฝึกสอน, รถทัวร์",
+      "exampleEn": "The coach is very strict.",
+      "exampleTh": "โค้ชเข้มงวดมาก",
+      "verified": false
+    },
+    "3000-coach-v": {
+      "thai": "ฝึกสอน, สอน",
+      "exampleEn": "He coaches the school football team.",
+      "exampleTh": "เขาฝึกสอนทีมฟุตบอลของโรงเรียน",
+      "verified": false
+    },
+    "3000-coast-n": {
+      "thai": "ชายฝั่ง, ฝั่งทะเล",
+      "exampleEn": "We drove along the coast.",
+      "exampleTh": "เราขับรถไปตามชายฝั่ง",
+      "verified": false
+    },
+    "3000-code-n": {
+      "thai": "รหัส, โค้ด, กฎ",
+      "exampleEn": "Enter the code on the door.",
+      "exampleTh": "ป้อนรหัสที่ประตู",
+      "verified": false
+    },
+    "3000-colleague-n": {
+      "thai": "เพื่อนร่วมงาน",
+      "exampleEn": "She had lunch with a colleague.",
+      "exampleTh": "เธอกินอาหารกลางวันกับเพื่อนร่วมงาน",
+      "verified": false
+    },
+    "3000-collect-v": {
+      "thai": "สะสม, รวบรวม, ไปรับ",
+      "exampleEn": "He collects old coins.",
+      "exampleTh": "เขาสะสมเหรียญเก่า",
+      "verified": false
+    },
+    "3000-column-n": {
+      "thai": "คอลัมน์, เสา, แถว",
+      "exampleEn": "She writes a column for a magazine.",
+      "exampleTh": "เธอเขียนคอลัมน์ให้นิตยสาร",
+      "verified": false
+    },
+    "3000-comedy-n": {
+      "thai": "ตลก, ละครตลก, ภาพยนตร์ตลก",
+      "exampleEn": "We watched a comedy last night.",
+      "exampleTh": "เมื่อคืนเราดูภาพยนตร์ตลก",
+      "verified": false
+    },
+    "3000-comfortable-adj": {
+      "thai": "สบาย, ผ่อนคลาย, สะดวกสบาย",
+      "exampleEn": "This chair is very comfortable.",
+      "exampleTh": "เก้าอี้ตัวนี้นั่งสบายมาก",
+      "verified": false
+    },
+    "3000-comment-n": {
+      "thai": "ความคิดเห็น, ข้อคิดเห็น, คอมเมนต์",
+      "exampleEn": "Please leave a comment below.",
+      "exampleTh": "กรุณาแสดงความคิดเห็นด้านล่าง",
+      "verified": false
+    },
+    "3000-communicate-v": {
+      "thai": "สื่อสาร, ติดต่อสื่อสาร",
+      "exampleEn": "We communicate by email.",
+      "exampleTh": "เราติดต่อสื่อสารกันทางอีเมล",
+      "verified": false
+    },
+    "3000-community-n": {
+      "thai": "ชุมชน, สังคม",
+      "exampleEn": "The community built a new park.",
+      "exampleTh": "ชุมชนสร้างสวนสาธารณะแห่งใหม่",
+      "verified": false
+    },
+    "3000-compete-v": {
+      "thai": "แข่งขัน, ประกวด, แข่ง",
+      "exampleEn": "Ten teams will compete for the prize.",
+      "exampleTh": "สิบทีมจะแข่งขันชิงรางวัล",
+      "verified": false
+    },
+    "3000-competition-n": {
+      "thai": "การแข่งขัน, การประกวด",
+      "exampleEn": "She won the singing competition.",
+      "exampleTh": "เธอชนะการประกวดร้องเพลง",
+      "verified": false
+    },
+    "3000-complain-v": {
+      "thai": "บ่น, ร้องเรียน, ตำหนิ",
+      "exampleEn": "Customers complained about the noise.",
+      "exampleTh": "ลูกค้าร้องเรียนเรื่องเสียงดัง",
+      "verified": false
+    },
+    "3000-completely-adv": {
+      "thai": "อย่างสมบูรณ์, ทั้งหมด, โดยสิ้นเชิง",
+      "exampleEn": "I completely forgot about the meeting.",
+      "exampleTh": "ฉันลืมเรื่องการประชุมไปโดยสิ้นเชิง",
+      "verified": false
+    },
+    "3000-condition-n": {
+      "thai": "สภาพ, เงื่อนไข, อาการ",
+      "exampleEn": "The car is in good condition.",
+      "exampleTh": "รถคันนี้อยู่ในสภาพดี",
+      "verified": false
+    },
+    "3000-conference-n": {
+      "thai": "การประชุม, การประชุมใหญ่, งานสัมมนา",
+      "exampleEn": "She went to a conference in Singapore.",
+      "exampleTh": "เธอไปประชุมที่สิงคโปร์",
+      "verified": false
+    },
+    "3000-connect-v": {
+      "thai": "เชื่อมต่อ, เชื่อม, ต่อ",
+      "exampleEn": "Connect the phone to the computer.",
+      "exampleTh": "เชื่อมต่อโทรศัพท์เข้ากับคอมพิวเตอร์",
+      "verified": false
+    },
+    "3000-connected-adj": {
+      "thai": "ที่เชื่อมต่อ, เกี่ยวข้อง",
+      "exampleEn": "The two cities are connected by a train.",
+      "exampleTh": "สองเมืองนี้เชื่อมต่อกันด้วยรถไฟ",
+      "verified": false
+    },
+    "3000-consider-v": {
+      "thai": "พิจารณา, คิดถึง, ถือว่า",
+      "exampleEn": "I am considering a new job.",
+      "exampleTh": "ฉันกำลังพิจารณางานใหม่",
+      "verified": false
+    },
+    "3000-contain-v": {
+      "thai": "มี, บรรจุ, ประกอบด้วย",
+      "exampleEn": "This box contains old photos.",
+      "exampleTh": "กล่องนี้บรรจุรูปถ่ายเก่า",
+      "verified": false
+    },
+    "3000-context-n": {
+      "thai": "บริบท, สภาพแวดล้อม, ความเป็นมา",
+      "exampleEn": "You can guess the word from the context.",
+      "exampleTh": "คุณเดาความหมายของคำนี้ได้จากบริบท",
+      "verified": false
+    },
+    "3000-continent-n": {
+      "thai": "ทวีป",
+      "exampleEn": "Asia is the biggest continent.",
+      "exampleTh": "เอเชียเป็นทวีปที่ใหญ่ที่สุด",
+      "verified": false
+    },
+    "3000-continue-v": {
+      "thai": "ต่อไป, ดำเนินต่อ, ทำต่อ",
+      "exampleEn": "Please continue reading.",
+      "exampleTh": "กรุณาอ่านต่อไป",
+      "verified": false
+    },
+    "3000-control-n": {
+      "thai": "การควบคุม, อำนาจควบคุม, ปุ่มควบคุม",
+      "exampleEn": "The driver lost control of the car.",
+      "exampleTh": "คนขับควบคุมรถไม่ได้",
+      "verified": false
+    },
+    "3000-control-v": {
+      "thai": "ควบคุม, ควบคุมดูแล, บังคับ",
+      "exampleEn": "You can control the lights with your phone.",
+      "exampleTh": "คุณควบคุมไฟด้วยโทรศัพท์ได้",
+      "verified": false
+    },
+    "3000-cook-n": {
+      "thai": "พ่อครัว, แม่ครัว, คนทำอาหาร",
+      "exampleEn": "My father is a good cook.",
+      "exampleTh": "พ่อของฉันทำอาหารเก่ง",
+      "verified": false
+    },
+    "3000-cooker-n": {
+      "thai": "เตา, เตาประกอบอาหาร, เครื่องหุงต้ม",
+      "exampleEn": "Turn off the cooker, please.",
+      "exampleTh": "กรุณาปิดเตา",
+      "verified": false
+    },
+    "3000-copy-n": {
+      "thai": "สำเนา, ฉบับ, เล่ม",
+      "exampleEn": "Please make a copy of this page.",
+      "exampleTh": "กรุณาทำสำเนาหน้านี้",
+      "verified": false
+    },
+    "3000-copy-v": {
+      "thai": "ลอกเลียน, คัดลอก, ถ่ายสำเนา",
+      "exampleEn": "Don't copy your friend's answers.",
+      "exampleTh": "อย่าลอกคำตอบของเพื่อน",
+      "verified": false
+    },
+    "3000-corner-n": {
+      "thai": "มุม, หัวมุม, ซอก",
+      "exampleEn": "The shop is on the corner.",
+      "exampleTh": "ร้านอยู่ตรงหัวมุม",
+      "verified": false
+    },
+    "3000-correctly-adv": {
+      "thai": "อย่างถูกต้อง, ถูกต้อง",
+      "exampleEn": "Please spell your name correctly.",
+      "exampleTh": "กรุณาสะกดชื่อของคุณให้ถูกต้อง",
+      "verified": false
+    },
+    "3000-count-v": {
+      "thai": "นับ, คิด, มีความสำคัญ",
+      "exampleEn": "She can count to a hundred.",
+      "exampleTh": "เธอนับถึงหนึ่งร้อยได้",
+      "verified": false
+    },
+    "3000-couple-n": {
+      "thai": "คู่รัก, คู่สามีภรรยา, สอง",
+      "exampleEn": "A young couple lives next door.",
+      "exampleTh": "คู่รักหนุ่มสาวอาศัยอยู่บ้านข้าง ๆ",
+      "verified": false
+    },
+    "3000-cover-v": {
+      "thai": "ปกคลุม, คลุม, ครอบคลุม",
+      "exampleEn": "Snow covered the roads.",
+      "exampleTh": "หิมะปกคลุมถนน",
+      "verified": false
+    },
+    "3000-crazy-adj": {
+      "thai": "ไม่น่าเชื่อ, วุ่นวายมาก, บ้า (ภาษาพูดไม่สุภาพ)",
+      "exampleEn": "The traffic here is crazy at five o'clock.",
+      "exampleTh": "ตอนห้าโมงเย็นการจราจรที่นี่วุ่นวายมาก",
+      "verified": false
+    },
+    "3000-creative-adj": {
+      "thai": "สร้างสรรค์, คิดสร้างสรรค์",
+      "exampleEn": "She has a creative mind.",
+      "exampleTh": "เธอมีความคิดสร้างสรรค์",
+      "verified": false
+    },
+    "3000-credit-n": {
+      "thai": "เครดิต, สินเชื่อ, คำชม",
+      "exampleEn": "You can pay by credit card.",
+      "exampleTh": "คุณจ่ายด้วยบัตรเครดิตได้",
+      "verified": false
+    },
+    "3000-crime-n": {
+      "thai": "อาชญากรรม, ความผิดทางอาญา",
+      "exampleEn": "The police are investigating the crime.",
+      "exampleTh": "ตำรวจกำลังสืบสวนอาชญากรรมนี้",
+      "verified": false
+    },
+    "3000-criminal-n": {
+      "thai": "อาชญากร, ผู้กระทำผิด",
+      "exampleEn": "The police caught the criminal.",
+      "exampleTh": "ตำรวจจับตัวผู้กระทำผิดได้",
+      "verified": false
+    },
+    "3000-cross-n": {
+      "thai": "กากบาท, ไม้กางเขน, เครื่องหมายผิด",
+      "exampleEn": "Mark the box with a cross.",
+      "exampleTh": "ทำเครื่องหมายกากบาทในช่อง",
+      "verified": false
+    },
+    "3000-cross-v": {
+      "thai": "ข้าม, ผ่าน, ไขว้",
+      "exampleEn": "Look both ways before you cross the road.",
+      "exampleTh": "มองซ้ายขวาก่อนข้ามถนน",
+      "verified": false
+    },
+    "3000-crowd-n": {
+      "thai": "ฝูงชน, ผู้คนจำนวนมาก",
+      "exampleEn": "A large crowd gathered in the square.",
+      "exampleTh": "ฝูงชนจำนวนมากมารวมตัวกันที่จัตุรัส",
+      "verified": false
+    },
+    "3000-crowded-adj": {
+      "thai": "แออัด, คนแน่น",
+      "exampleEn": "The bus was crowded this morning.",
+      "exampleTh": "เช้านี้รถเมล์แออัดมาก",
+      "verified": false
+    },
+    "3000-cry-v": {
+      "thai": "ร้องไห้, ร้อง, ตะโกน",
+      "exampleEn": "The baby cried all night.",
+      "exampleTh": "ทารกร้องไห้ทั้งคืน",
+      "verified": false
+    },
+    "3000-cupboard-n": {
+      "thai": "ตู้, ตู้เก็บของ, ตู้ใส่จาน",
+      "exampleEn": "The plates are in the cupboard.",
+      "exampleTh": "จานอยู่ในตู้",
+      "verified": false
+    },
+    "3000-curly-adj": {
+      "thai": "หยิก, ม้วน, ลอน",
+      "exampleEn": "She has long curly hair.",
+      "exampleTh": "เธอมีผมยาวหยิก",
+      "verified": false
+    },
+    "3000-cycle-n": {
+      "thai": "วงจร, จักรยาน, รอบ",
+      "exampleEn": "The water cycle has several stages.",
+      "exampleTh": "วัฏจักรของน้ำมีหลายขั้นตอน",
+      "verified": false
+    },
+    "3000-cycle-v": {
+      "thai": "ปั่นจักรยาน, ขี่จักรยาน",
+      "exampleEn": "I cycle to work every day.",
+      "exampleTh": "ฉันปั่นจักรยานไปทำงานทุกวัน",
+      "verified": false
+    },
+    "3000-daily-adj": {
+      "thai": "ประจำวัน, รายวัน, ทุกวัน",
+      "exampleEn": "Reading is part of her daily routine.",
+      "exampleTh": "การอ่านหนังสือเป็นส่วนหนึ่งของกิจวัตรประจำวันของเธอ",
+      "verified": false
+    },
+    "3000-danger-n": {
+      "thai": "อันตราย, ภัย, ความเสี่ยง",
+      "exampleEn": "The sign warns of danger.",
+      "exampleTh": "ป้ายนี้เตือนว่ามีอันตราย",
+      "verified": false
+    },
+    "3000-dark-n": {
+      "thai": "ความมืด, ความมืดมิด, ตอนมืด",
+      "exampleEn": "She is afraid of the dark.",
+      "exampleTh": "เธอกลัวความมืด",
+      "verified": false
+    },
+    "3000-data-n": {
+      "thai": "ข้อมูล, ข้อมูลดิบ",
+      "exampleEn": "We collect data from the survey.",
+      "exampleTh": "เรารวบรวมข้อมูลจากแบบสำรวจ",
+      "verified": false
+    },
+    "3000-dead-adj": {
+      "thai": "ตาย, เสีย, ไม่ทำงาน",
+      "exampleEn": "The flowers are dead.",
+      "exampleTh": "ดอกไม้เหล่านี้ตายแล้ว",
+      "verified": false
+    },
+    "3000-deal-v": {
+      "thai": "จัดการกับ, ค้าขาย, แจก",
+      "exampleEn": "She knows how to deal with problems.",
+      "exampleTh": "เธอรู้วิธีจัดการกับปัญหา",
+      "verified": false
+    },
+    "3000-dear-exclam": {
+      "thai": "ตายจริง, ตายแล้ว",
+      "exampleEn": "Oh dear, I forgot my keys!",
+      "exampleTh": "ตายจริง ฉันลืมกุญแจ",
+      "verified": false
+    },
+    "3000-death-n": {
+      "thai": "ความตาย, การเสียชีวิต",
+      "exampleEn": "The news of his death made everyone sad.",
+      "exampleTh": "ข่าวการเสียชีวิตของเขาทำให้ทุกคนเศร้า",
+      "verified": false
+    },
+    "3000-decision-n": {
+      "thai": "การตัดสินใจ, การตัดสิน, ข้อสรุป",
+      "exampleEn": "It was a difficult decision.",
+      "exampleTh": "นั่นเป็นการตัดสินใจที่ยาก",
+      "verified": false
+    },
+    "3000-deep-adj": {
+      "thai": "ลึก, ล้ำลึก, เข้มข้น",
+      "exampleEn": "The lake is very deep.",
+      "exampleTh": "ทะเลสาบนี้ลึกมาก",
+      "verified": false
+    },
+    "3000-definitely-adv": {
+      "thai": "แน่นอน, อย่างแน่นอน, ชัดเจน",
+      "exampleEn": "I will definitely come to your party.",
+      "exampleTh": "ฉันจะไปงานเลี้ยงของคุณแน่นอน",
+      "verified": false
+    },
+    "3000-degree-n": {
+      "thai": "ปริญญา, องศา, ระดับ",
+      "exampleEn": "He has a degree in law.",
+      "exampleTh": "เขามีปริญญาทางด้านกฎหมาย",
+      "verified": false
+    },
+    "3000-dentist-n": {
+      "thai": "ทันตแพทย์, หมอฟัน",
+      "exampleEn": "I have an appointment with the dentist.",
+      "exampleTh": "ฉันมีนัดกับหมอฟัน",
+      "verified": false
+    },
+    "3000-department-n": {
+      "thai": "แผนก, ภาควิชา, กรม",
+      "exampleEn": "She works in the sales department.",
+      "exampleTh": "เธอทำงานในแผนกขาย",
+      "verified": false
+    },
+    "3000-depend-v": {
+      "thai": "ขึ้นอยู่กับ, พึ่งพา, ไว้ใจ",
+      "exampleEn": "It depends on the weather.",
+      "exampleTh": "ขึ้นอยู่กับสภาพอากาศ",
+      "verified": false
+    },
+    "3000-desert-n": {
+      "thai": "ทะเลทราย",
+      "exampleEn": "It is very hot in the desert.",
+      "exampleTh": "ในทะเลทรายร้อนมาก",
+      "verified": false
+    },
+    "3000-designer-n": {
+      "thai": "นักออกแบบ, ดีไซเนอร์",
+      "exampleEn": "She is a fashion designer.",
+      "exampleTh": "เธอเป็นนักออกแบบแฟชั่น",
+      "verified": false
+    },
+    "3000-dessert-n": {
+      "thai": "ของหวาน, ขนมหวาน",
+      "exampleEn": "We had ice cream for dessert.",
+      "exampleTh": "เรากินไอศกรีมเป็นของหวาน",
+      "verified": false
+    },
+    "3000-destroy-v": {
+      "thai": "ทำลาย, ทำให้พังทลาย",
+      "exampleEn": "The storm destroyed many houses.",
+      "exampleTh": "พายุทำลายบ้านเรือนหลายหลัง",
+      "verified": false
+    },
+    "3000-detective-n": {
+      "thai": "นักสืบ, ตำรวจสืบสวน",
+      "exampleEn": "The detective found a new clue.",
+      "exampleTh": "นักสืบพบเบาะแสใหม่",
+      "verified": false
+    },
+    "3000-develop-v": {
+      "thai": "พัฒนา, เติบโต, ก่อให้เกิด",
+      "exampleEn": "The company develops new software.",
+      "exampleTh": "บริษัทพัฒนาซอฟต์แวร์ใหม่",
+      "verified": false
+    },
+    "3000-device-n": {
+      "thai": "อุปกรณ์, เครื่องมือ",
+      "exampleEn": "Turn off all electronic devices.",
+      "exampleTh": "ปิดอุปกรณ์อิเล็กทรอนิกส์ทั้งหมด",
+      "verified": false
+    },
+    "3000-diary-n": {
+      "thai": "ไดอารี่, สมุดบันทึกประจำวัน, ปฏิทินนัดหมาย",
+      "exampleEn": "She writes in her diary every night.",
+      "exampleTh": "เธอเขียนไดอารี่ทุกคืน",
+      "verified": false
+    },
+    "3000-differently-adv": {
+      "thai": "แตกต่าง, อย่างแตกต่าง, ต่างกัน",
+      "exampleEn": "They think differently about money.",
+      "exampleTh": "พวกเขาคิดเรื่องเงินต่างกัน",
+      "verified": false
+    },
+    "3000-digital-adj": {
+      "thai": "ดิจิทัล, แบบดิจิทัล",
+      "exampleEn": "I bought a digital camera.",
+      "exampleTh": "ฉันซื้อกล้องดิจิทัล",
+      "verified": false
+    },
+    "3000-direct-adj": {
+      "thai": "โดยตรง, ตรง, ตรงไปตรงมา",
+      "exampleEn": "There is a direct flight to London.",
+      "exampleTh": "มีเที่ยวบินตรงไปลอนดอน",
+      "verified": false
+    },
+    "3000-direction-n": {
+      "thai": "ทิศทาง, การชี้แนะ, การกำกับ",
+      "exampleEn": "We went in the wrong direction.",
+      "exampleTh": "เราไปผิดทิศทาง",
+      "verified": false
+    },
+    "3000-director-n": {
+      "thai": "ผู้อำนวยการ, ผู้กำกับ, กรรมการ",
+      "exampleEn": "The director of the school is very kind.",
+      "exampleTh": "ผู้อำนวยการโรงเรียนใจดีมาก",
+      "verified": false
+    },
+    "3000-disagree-v": {
+      "thai": "ไม่เห็นด้วย, เห็นต่าง, ขัดแย้ง",
+      "exampleEn": "I disagree with you on this point.",
+      "exampleTh": "ฉันไม่เห็นด้วยกับคุณในประเด็นนี้",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
