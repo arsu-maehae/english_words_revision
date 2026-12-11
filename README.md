@@ -2,7 +2,7 @@
 
 A local-first, Anki-style flashcard app for learning English vocabulary from the Oxford 3000 and Oxford 5000 word lists, with Thai translations and FSRS spaced repetition.
 
-> **Status:** Phase 1 of 8 — vocabulary data pipeline. The UI is not built yet.
+> **Status:** Phase 2 of 8 — database, vocabulary loading and app shell. Studying is not built yet.
 
 ## Tech stack
 
@@ -29,6 +29,12 @@ npm run dev
 | `npm run format`     | Format with Prettier                |
 | `npm run test`       | Run the test suite once             |
 | `npm run test:watch` | Run tests in watch mode             |
+
+## How it works
+
+- **Local-first.** Everything you do is stored in your browser's IndexedDB (via Dexie). There is no backend and there are no accounts.
+- **Vocabulary is static.** `src/data/vocab.json` is fetched at runtime and never copied into the database. IndexedDB holds only your data: cards, review logs, custom decks, settings and word edits.
+- **Cards are created lazily.** A word with no card yet counts as new. Progress belongs to a word and direction (English→Thai or Thai→English), so a word in two decks shares one card.
 
 ## Project structure
 

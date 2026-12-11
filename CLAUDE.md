@@ -9,6 +9,26 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 - **Strict TypeScript, no `any`.** Domain types live in `src/types`.
 - **Business logic lives in `src/lib` as pure functions with unit tests.** Components stay thin.
 
+## Data architecture
+
+- **Vocabulary is static reference data. It is NEVER copied into IndexedDB.** The app fetches `src/data/vocab.json` at runtime (`loadVocab()` in `src/lib/vocab/`; imported with Vite's `?url`, never as a JSON module, so TypeScript doesn't type a 5,921-entry literal).
+- **IndexedDB stores only user data:** cards (study progress), review logs, custom decks, settings, and user edits to words.
+- **Cards are created lazily**, the first time a word is studied. A word with no card row in a direction counts as "new".
+- **Progress belongs to a word + direction, not to a deck.** The same word in two decks shares one card. Card id = `${wordId}:${direction}`.
+- Built-in decks (`src/lib/decks/builtInDecks.ts`) are derived from the vocabulary by filter and never stored.
+- Dates in IndexedDB are epoch milliseconds (numbers) so they can be indexed. Map to and from ts-fsrs `Date`s only in `src/db/mappers.ts`.
+- `EXPECTED_VOCAB_COUNT` (`src/lib/vocab/constants.ts`) must match `src/data/vocab.json`. `vocab.integrity.test.ts` fails if it doesn't; update it whenever `npm run build:vocab` changes the entry count.
+
+### Adding a Dexie schema version
+
+Never edit `version(1)` in `src/db/db.ts` once real users may have data. To change the schema:
+
+1. Add a new `version(2)` block in `createDatabase()` after `version(1)`. List only the tables whose indexes change (Dexie carries the others over), e.g.
+   `database.version(2).stores({ cards: 'id, wordId, due, state, [direction+due], lapses' })`.
+2. If existing rows must change shape, add `.upgrade((tx) => tx.table('cards').toCollection().modify((card) => { ... }))`. Upgrades run once, inside a transaction, when a user opens the app on the new version.
+3. Update the types in `src/types/` and the `VocabSrsDb` table types.
+4. Add a test that creates a database at `version(1)`, writes rows, reopens it with the new schema, and checks the upgraded rows.
+
 ## Data
 
 - `data/raw/` is read-only source data. Scripts read from it and write to `src/data/` or `data/reports/`.

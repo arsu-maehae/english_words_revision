@@ -1,0 +1,30 @@
+import type { Level, ListId } from './vocab.ts'
+
+/** A deck the user made. Stored in IndexedDB. */
+export interface CustomDeck {
+  /** crypto.randomUUID(). */
+  id: string
+  name: string
+  description: string
+  wordIds: string[]
+  /** Epoch ms. */
+  createdAt: number
+}
+
+/** A deck derived from the vocabulary by a filter. Never stored. */
+export interface BuiltInDeck {
+  id: string
+  name: string
+  filter: { list: ListId; levels: Level[] }
+}
+
+export type Deck = BuiltInDeck | CustomDeck
+
+/** Card counts for one deck (see getDeckCounts). */
+export interface DeckCounts {
+  total: number
+  new: number
+  learning: number
+  review: number
+  due: number
+}

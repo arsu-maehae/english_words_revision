@@ -1,0 +1,33 @@
+import type { Direction } from './card.ts'
+
+export type UiLanguage = 'en' | 'th'
+export type Theme = 'system' | 'light' | 'dark'
+
+export interface Settings {
+  newCardsPerDay: number
+  maxReviewsPerDay: number
+  /** Target probability of recall for ts-fsrs. */
+  desiredRetention: number
+  /** Directions the user studies. A word has one card per enabled direction. */
+  directions: Direction[]
+  uiLanguage: UiLanguage
+  theme: Theme
+}
+
+/** Fresh copy of the default settings. */
+export function defaultSettings(): Settings {
+  return {
+    newCardsPerDay: 20,
+    maxReviewsPerDay: 200,
+    desiredRetention: 0.9,
+    directions: ['en-th'],
+    uiLanguage: 'en',
+    theme: 'system',
+  }
+}
+
+/** Key of the single settings row. */
+export const SETTINGS_KEY = 'app'
+
+/** The settings row as stored. Missing fields fall back to the defaults. */
+export type StoredSettings = Partial<Settings> & { key: typeof SETTINGS_KEY }

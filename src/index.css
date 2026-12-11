@@ -7,6 +7,10 @@
   --font-thai: 'Noto Sans Thai', system-ui, sans-serif;
 }
 
+:root {
+  color-scheme: light dark;
+}
+
 :lang(th) {
   font-family: var(--font-thai);
 }

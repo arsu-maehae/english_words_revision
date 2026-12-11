@@ -1,0 +1,43 @@
+import {
+  defaultSettings,
+  SETTINGS_KEY,
+  type Settings,
+  type StoredSettings,
+} from '../types/settings.ts'
+import { db } from './db.ts'
+
+/** Defaults, overridden by whatever fields the stored row has. */
+function merge(row: StoredSettings | undefined): Settings {
+  const defaults = defaultSettings()
+  return {
+    newCardsPerDay: row?.newCardsPerDay ?? defaults.newCardsPerDay,
+    maxReviewsPerDay: row?.maxReviewsPerDay ?? defaults.maxReviewsPerDay,
+    desiredRetention: row?.desiredRetention ?? defaults.desiredRetention,
+    directions: row?.directions ?? defaults.directions,
+    uiLanguage: row?.uiLanguage ?? defaults.uiLanguage,
+    theme: row?.theme ?? defaults.theme,
+  }
+}
+
+/** Current settings, with defaults filled in for anything not stored. */
+export async function get(): Promise<Settings> {
+  return merge(await db.settings.get(SETTINGS_KEY))
+}
+
+/** Create the settings row with defaults if it does not exist yet. */
+export function ensure(): Promise<void> {
+  return db.transaction('rw', db.settings, async () => {
+    if ((await db.settings.get(SETTINGS_KEY)) === undefined) {
+      await db.settings.put({ key: SETTINGS_KEY, ...defaultSettings() })
+    }
+  })
+}
+
+/** Change some settings. Returns the full settings after the change. */
+export function update(patch: Partial<Settings>): Promise<Settings> {
+  return db.transaction('rw', db.settings, async () => {
+    const next: Settings = { ...merge(await db.settings.get(SETTINGS_KEY)), ...patch }
+    await db.settings.put({ key: SETTINGS_KEY, ...next })
+    return next
+  })
+}
