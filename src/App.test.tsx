@@ -5,9 +5,12 @@ import App from './App.tsx'
 import { db } from './db/index.ts'
 import { resetDatabase } from './db/test-utils.ts'
 import { makeEntries, makeVocab } from './lib/vocab/testFixtures.ts'
+import { createLoadedTranslations } from './lib/translations/validateTranslations.ts'
+import { useTranslations } from './lib/translations/useTranslations.ts'
 import { useVocab } from './lib/vocab/useVocab.ts'
 
 vi.mock('./lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
+vi.mock('./lib/translations/useTranslations.ts', () => ({ useTranslations: vi.fn() }))
 
 function renderAt(path: string) {
   return render(
@@ -22,6 +25,11 @@ beforeEach(async () => {
   vi.mocked(useVocab).mockReturnValue({
     status: 'ready',
     data: makeVocab(makeEntries('3000', 'A1', 2)),
+    retry: vi.fn(),
+  })
+  vi.mocked(useTranslations).mockReturnValue({
+    status: 'ready',
+    data: createLoadedTranslations({}),
     retry: vi.fn(),
   })
 })

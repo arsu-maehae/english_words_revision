@@ -12,6 +12,9 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 - **Spaced repetition uses `ts-fsrs`.** Never write a custom scheduling algorithm.
 - **Strict TypeScript, no `any`.** Domain types live in `src/types`.
 - **Business logic lives in `src/lib` as pure functions with unit tests.** Components stay thin.
+- **i18n is a plain typed dictionary** (`src/i18n/`): `en.ts` is the source, `th.ts` must satisfy the same type. No hard-coded UI strings in components; use `useT()`. `uiLanguage` is detected from `navigator.language` once, at first launch (`settingsRepo.ensure`).
+- **A study day starts at 04:00 local time** (`src/lib/time/studyDay.ts`). Anything "today" (daily limits, the same-day rules in the queue) is measured from `getStudyDayStart(now)`, never from midnight.
+- **The session queue** (`buildQueue`, `src/lib/queue/`) is the single source for what is studied today. Home counts and the review screen both use it; `getDeckCounts` is for statistics only.
 
 ## Data architecture
 
@@ -84,6 +87,7 @@ database.version(2).stores(SCHEMA_V2) // only the changed table; the other four 
 | ----------------- | ---------------------------------------------------------- |
 | `src/types/`      | Domain types                                               |
 | `src/db/`         | Dexie schema and repositories                              |
+| `src/i18n/`       | UI dictionaries (en, th) and the `useT()` hook             |
 | `src/lib/`        | Pure business logic (scheduling, import, stats) with tests |
 | `src/features/`   | `review/`, `decks/`, `browse/`, `stats/`, `settings/`      |
 | `src/components/` | Shared UI                                                  |

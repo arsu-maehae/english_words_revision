@@ -28,7 +28,11 @@ export const en = {
   'home.loadErrorTitle': 'Couldn’t load the word list',
   'home.stat.total': 'Total',
   'home.stat.new': 'New',
-  'home.stat.due': 'Due',
+  'home.stat.learning': 'Learning',
+  'home.stat.review': 'Review',
+  'home.awaitingOne': '{count} word awaiting translation',
+  'home.awaiting': '{count} words awaiting translation',
+  'home.loadTranslationsErrorTitle': 'Couldn’t load the translations',
   'home.study': 'Study',
   'home.studyDeck': 'Study {deck}',
 

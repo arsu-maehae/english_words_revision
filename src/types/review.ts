@@ -12,7 +12,10 @@ export type ReviewLogEntry = Omit<ReviewLog, 'due' | 'review'> & {
   cardId: string
   /** When the review happened (epoch ms). */
   reviewedAt: number
-  /** The card's due date before this review (epoch ms). */
+  /**
+   * ts-fsrs's `due` for the log (epoch ms): when the card was last scheduled
+   * from, i.e. the previous review, or the card's due date for a first review.
+   */
   due: number
 }
 

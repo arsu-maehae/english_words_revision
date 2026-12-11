@@ -24,7 +24,11 @@ export const th: Dictionary = {
   'home.loadErrorTitle': 'โหลดรายการคำศัพท์ไม่สำเร็จ',
   'home.stat.total': 'ทั้งหมด',
   'home.stat.new': 'คำใหม่',
-  'home.stat.due': 'ถึงกำหนด',
+  'home.stat.learning': 'กำลังจำ',
+  'home.stat.review': 'ทบทวน',
+  'home.awaitingOne': 'รอแปลอีก {count} คำ',
+  'home.awaiting': 'รอแปลอีก {count} คำ',
+  'home.loadTranslationsErrorTitle': 'โหลดคำแปลไม่สำเร็จ',
   'home.study': 'เริ่มเรียน',
   'home.studyDeck': 'เริ่มเรียน {deck}',
 

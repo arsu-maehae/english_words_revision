@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
-import type { Deck, DeckCounts } from '../../types/deck.ts'
+import type { QueueCounts } from '../../lib/queue/buildQueue.ts'
+import type { Deck } from '../../types/deck.ts'
 
 function Stat({
   label,
@@ -29,21 +30,37 @@ function Stat({
 
 interface DeckCardProps {
   deck: Deck
-  counts: DeckCounts
+  /** Words in the deck. */
+  total: number
+  /** What today's session holds (limited), from buildQueue. */
+  today: QueueCounts
 }
 
-/** One deck on the Home page: its name, total / new / due, and a Study link. */
-export default function DeckCard({ deck, counts }: DeckCardProps) {
+/**
+ * One deck on the Home page: today's new / learning / review counts, the
+ * deck's total words, and how many words are still waiting for a translation.
+ */
+export default function DeckCard({ deck, total, today }: DeckCardProps) {
   const t = useT()
+  const language = useUiLanguage()
+  const awaiting = today.awaitingTranslation
   return (
     <li className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <div className="min-w-0">
         <h3 className="font-medium">{deck.name}</h3>
         <dl className="mt-2 flex gap-6">
-          <Stat label={t('home.stat.total')} value={counts.total} />
-          <Stat label={t('home.stat.new')} value={counts.new} />
-          <Stat label={t('home.stat.due')} value={counts.due} highlight />
+          <Stat label={t('home.stat.total')} value={total} />
+          <Stat label={t('home.stat.new')} value={today.new} highlight />
+          <Stat label={t('home.stat.learning')} value={today.learning} highlight />
+          <Stat label={t('home.stat.review')} value={today.review} highlight />
         </dl>
+        {awaiting > 0 && (
+          <p className="mt-2 text-xs text-amber-700 dark:text-amber-400">
+            {t(awaiting === 1 ? 'home.awaitingOne' : 'home.awaiting', {
+              count: formatNumber(awaiting, language),
+            })}
+          </p>
+        )}
       </div>
       <Link
         to={`/review/${deck.id}`}
