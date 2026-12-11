@@ -1,0 +1,606 @@
+{
+  "batch": "019",
+  "entries": {
+    "3000-rubbish-n": {
+      "thai": "ขยะ, เรื่องไร้สาระ",
+      "exampleEn": "Please put the rubbish in the bin.",
+      "exampleTh": "กรุณาทิ้งขยะลงในถังขยะ",
+      "verified": false
+    },
+    "3000-rude-adj": {
+      "thai": "หยาบคาย, ไม่สุภาพ, เสียมารยาท",
+      "exampleEn": "It is rude to interrupt people.",
+      "exampleTh": "การพูดแทรกคนอื่นเป็นการเสียมารยาท",
+      "verified": false
+    },
+    "3000-run-n": {
+      "thai": "การวิ่ง, การวิ่งออกกำลังกาย",
+      "exampleEn": "I go for a run every morning.",
+      "exampleTh": "ฉันไปวิ่งทุกเช้า",
+      "verified": false
+    },
+    "3000-runner-n": {
+      "thai": "นักวิ่ง, ผู้วิ่ง",
+      "exampleEn": "She is a fast runner.",
+      "exampleTh": "เธอเป็นนักวิ่งที่เร็ว",
+      "verified": false
+    },
+    "3000-running-n": {
+      "thai": "การวิ่ง, กีฬาวิ่ง",
+      "exampleEn": "Running is good for your heart.",
+      "exampleTh": "การวิ่งดีต่อหัวใจ",
+      "verified": false
+    },
+    "3000-sadly-adv": {
+      "thai": "น่าเสียดาย, อย่างเศร้า ๆ",
+      "exampleEn": "Sadly, the shop is closed today.",
+      "exampleTh": "น่าเสียดายที่วันนี้ร้านปิด",
+      "verified": false
+    },
+    "3000-safe-adj": {
+      "thai": "ปลอดภัย, ไม่เป็นอันตราย, มั่นคง",
+      "exampleEn": "This area is very safe at night.",
+      "exampleTh": "บริเวณนี้ปลอดภัยมากตอนกลางคืน",
+      "verified": false
+    },
+    "3000-sail-v": {
+      "thai": "แล่นเรือ, ล่องเรือ, ออกเรือ",
+      "exampleEn": "They sailed across the bay.",
+      "exampleTh": "พวกเขาแล่นเรือข้ามอ่าว",
+      "verified": false
+    },
+    "3000-sailing-n": {
+      "thai": "การแล่นเรือ, กีฬาเรือใบ",
+      "exampleEn": "Sailing is a popular summer sport.",
+      "exampleTh": "การแล่นเรือใบเป็นกีฬายอดนิยมในฤดูร้อน",
+      "verified": false
+    },
+    "3000-salary-n": {
+      "thai": "เงินเดือน, ค่าจ้าง",
+      "exampleEn": "She gets her salary on the last day of the month.",
+      "exampleTh": "เธอได้รับเงินเดือนทุกสิ้นเดือน",
+      "verified": false
+    },
+    "3000-sale-n": {
+      "thai": "การขาย, การลดราคา",
+      "exampleEn": "The shoes are in the sale.",
+      "exampleTh": "รองเท้าคู่นี้ลดราคาอยู่",
+      "verified": false
+    },
+    "3000-sauce-n": {
+      "thai": "ซอส, น้ำจิ้ม, น้ำราด",
+      "exampleEn": "I like chilli sauce on my noodles.",
+      "exampleTh": "ฉันชอบราดซอสพริกบนก๋วยเตี๋ยว",
+      "verified": false
+    },
+    "3000-save-v": {
+      "thai": "ประหยัด, ออม, ช่วย",
+      "exampleEn": "I want to save money for a trip.",
+      "exampleTh": "ฉันอยากเก็บเงินไว้ไปเที่ยว",
+      "verified": false
+    },
+    "3000-scared-adj": {
+      "thai": "กลัว, หวาดกลัว, ตกใจ",
+      "exampleEn": "She is scared of dogs.",
+      "exampleTh": "เธอกลัวสุนัข",
+      "verified": false
+    },
+    "3000-scary-adj": {
+      "thai": "น่ากลัว, ชวนขนลุก",
+      "exampleEn": "The film was too scary for me.",
+      "exampleTh": "ภาพยนตร์เรื่องนี้น่ากลัวเกินไปสำหรับฉัน",
+      "verified": false
+    },
+    "3000-scene-n": {
+      "thai": "ฉาก, ที่เกิดเหตุ, เหตุการณ์",
+      "exampleEn": "My favourite scene is at the end.",
+      "exampleTh": "ฉากที่ฉันชอบที่สุดอยู่ตอนท้าย",
+      "verified": false
+    },
+    "3000-schedule-n": {
+      "thai": "ตารางเวลา, กำหนดการ, ตาราง",
+      "exampleEn": "What is your schedule for tomorrow?",
+      "exampleTh": "พรุ่งนี้คุณมีตารางงานอะไรบ้าง",
+      "verified": false
+    },
+    "3000-score-n": {
+      "thai": "คะแนน, ผลคะแนน, สกอร์",
+      "exampleEn": "What was the final score?",
+      "exampleTh": "คะแนนสุดท้ายเท่าไร",
+      "verified": false
+    },
+    "3000-score-v": {
+      "thai": "ทำคะแนน, ยิงประตู",
+      "exampleEn": "He scored two goals in the match.",
+      "exampleTh": "เขายิงได้สองประตูในการแข่งขัน",
+      "verified": false
+    },
+    "3000-screen-n": {
+      "thai": "หน้าจอ, จอ",
+      "exampleEn": "The screen on my phone is broken.",
+      "exampleTh": "หน้าจอโทรศัพท์ของฉันแตก",
+      "verified": false
+    },
+    "3000-search-n": {
+      "thai": "การค้นหา, การสืบค้น",
+      "exampleEn": "The search for the missing dog continues.",
+      "exampleTh": "การตามหาสุนัขที่หายไปยังคงดำเนินต่อไป",
+      "verified": false
+    },
+    "3000-search-v": {
+      "thai": "ค้นหา, สืบค้น, ตรวจค้น",
+      "exampleEn": "I searched the house for my keys.",
+      "exampleTh": "ฉันค้นหากุญแจทั่วบ้าน",
+      "verified": false
+    },
+    "3000-season-n": {
+      "thai": "ฤดู, ฤดูกาล, ซีซัน",
+      "exampleEn": "Summer is my favourite season.",
+      "exampleTh": "ฤดูร้อนเป็นฤดูที่ฉันชอบที่สุด",
+      "verified": false
+    },
+    "3000-seat-n": {
+      "thai": "ที่นั่ง, เก้าอี้",
+      "exampleEn": "Is this seat free?",
+      "exampleTh": "ที่นั่งนี้ว่างไหม",
+      "verified": false
+    },
+    "3000-second-adv-next-after-the-first": {
+      "thai": "เป็นอันดับที่สอง, ประการที่สอง",
+      "exampleEn": "She finished second in the race.",
+      "exampleTh": "เธอเข้าเส้นชัยเป็นอันดับที่สอง",
+      "verified": false
+    },
+    "3000-secondly-adv": {
+      "thai": "ประการที่สอง, ข้อที่สอง",
+      "exampleEn": "Firstly, it is cheap. Secondly, it is close.",
+      "exampleTh": "ประการแรก ราคาถูก ประการที่สอง อยู่ใกล้",
+      "verified": false
+    },
+    "3000-secret-adj": {
+      "thai": "ลับ, เป็นความลับ, ปกปิด",
+      "exampleEn": "They kept the plan secret.",
+      "exampleTh": "พวกเขาเก็บแผนการนี้เป็นความลับ",
+      "verified": false
+    },
+    "3000-secret-n": {
+      "thai": "ความลับ, ปริศนา",
+      "exampleEn": "Can you keep a secret?",
+      "exampleTh": "คุณเก็บความลับได้ไหม",
+      "verified": false
+    },
+    "3000-secretary-n": {
+      "thai": "เลขานุการ, เลขา",
+      "exampleEn": "The secretary answered the phone.",
+      "exampleTh": "เลขานุการรับโทรศัพท์",
+      "verified": false
+    },
+    "3000-seem-v": {
+      "thai": "ดูเหมือน, ดูเหมือนว่า, ดูท่า",
+      "exampleEn": "She seems very happy today.",
+      "exampleTh": "วันนี้เธอดูมีความสุขมาก",
+      "verified": false
+    },
+    "3000-sense-n": {
+      "thai": "ประสาทสัมผัส, ความรู้สึก, ความหมาย",
+      "exampleEn": "Smell is one of the five senses.",
+      "exampleTh": "การรับกลิ่นเป็นหนึ่งในห้าประสาทสัมผัส",
+      "verified": false
+    },
+    "3000-separate-adj": {
+      "thai": "แยก, แยกกัน, ต่างหาก",
+      "exampleEn": "They live in separate houses.",
+      "exampleTh": "พวกเขาอาศัยอยู่คนละบ้าน",
+      "verified": false
+    },
+    "3000-series-n": {
+      "thai": "ซีรีส์, ชุด, ลำดับ",
+      "exampleEn": "We watched a TV series last night.",
+      "exampleTh": "เมื่อคืนเราดูซีรีส์ทางโทรทัศน์",
+      "verified": false
+    },
+    "3000-serious-adj": {
+      "thai": "จริงจัง, ร้ายแรง, สำคัญ",
+      "exampleEn": "This is a serious problem.",
+      "exampleTh": "นี่เป็นปัญหาร้ายแรง",
+      "verified": false
+    },
+    "3000-serve-v": {
+      "thai": "เสิร์ฟ, ให้บริการ, รับใช้",
+      "exampleEn": "The restaurant serves Thai food.",
+      "exampleTh": "ร้านอาหารนี้เสิร์ฟอาหารไทย",
+      "verified": false
+    },
+    "3000-service-n": {
+      "thai": "บริการ, การบริการ",
+      "exampleEn": "The service in this hotel is excellent.",
+      "exampleTh": "บริการของโรงแรมนี้ยอดเยี่ยม",
+      "verified": false
+    },
+    "3000-several-det-pron": {
+      "thai": "หลาย, หลาย ๆ",
+      "exampleEn": "Several people were waiting outside.",
+      "exampleTh": "มีหลายคนรออยู่ข้างนอก",
+      "verified": false
+    },
+    "3000-shake-v": {
+      "thai": "เขย่า, สั่น",
+      "exampleEn": "Shake the bottle before you drink.",
+      "exampleTh": "เขย่าขวดก่อนดื่ม",
+      "verified": false
+    },
+    "3000-shall-modal-v": {
+      "thai": "จะ (กริยาช่วยที่ใช้เสนอความช่วยเหลือหรือชวนทำสิ่งต่าง ๆ)",
+      "exampleEn": "Shall we go now?",
+      "exampleTh": "เราไปกันตอนนี้เลยไหม",
+      "verified": false
+    },
+    "3000-shape-n": {
+      "thai": "รูปร่าง, รูปทรง, สภาพ",
+      "exampleEn": "The cake is in the shape of a heart.",
+      "exampleTh": "เค้กนี้มีรูปทรงเป็นหัวใจ",
+      "verified": false
+    },
+    "3000-sheet-n": {
+      "thai": "แผ่น, ผ้าปูที่นอน",
+      "exampleEn": "I need a sheet of paper.",
+      "exampleTh": "ฉันขอกระดาษหนึ่งแผ่น",
+      "verified": false
+    },
+    "3000-ship-n": {
+      "thai": "เรือ, เรือขนาดใหญ่",
+      "exampleEn": "The ship leaves at noon.",
+      "exampleTh": "เรือออกตอนเที่ยง",
+      "verified": false
+    },
+    "3000-shoulder-n": {
+      "thai": "ไหล่, บ่า",
+      "exampleEn": "My shoulder hurts after the game.",
+      "exampleTh": "หลังเล่นเกมฉันปวดไหล่",
+      "verified": false
+    },
+    "3000-shout-n": {
+      "thai": "เสียงตะโกน, เสียงร้อง",
+      "exampleEn": "I heard a shout from the street.",
+      "exampleTh": "ฉันได้ยินเสียงตะโกนจากถนน",
+      "verified": false
+    },
+    "3000-shout-v": {
+      "thai": "ตะโกน, ร้อง, ตะเบ็งเสียง",
+      "exampleEn": "Please do not shout in the library.",
+      "exampleTh": "กรุณาอย่าตะโกนในห้องสมุด",
+      "verified": false
+    },
+    "3000-shut-adj": {
+      "thai": "ปิด, ปิดอยู่",
+      "exampleEn": "The shop was shut when we arrived.",
+      "exampleTh": "ตอนเรามาถึงร้านปิดอยู่",
+      "verified": false
+    },
+    "3000-shut-v": {
+      "thai": "ปิด, ปิดลง",
+      "exampleEn": "Please shut the window.",
+      "exampleTh": "กรุณาปิดหน้าต่าง",
+      "verified": false
+    },
+    "3000-side-n": {
+      "thai": "ด้าน, ข้าง, ฝั่ง",
+      "exampleEn": "The bank is on the other side of the street.",
+      "exampleTh": "ธนาคารอยู่อีกฝั่งหนึ่งของถนน",
+      "verified": false
+    },
+    "3000-sign-n": {
+      "thai": "ป้าย, เครื่องหมาย, สัญญาณ",
+      "exampleEn": "Read the sign on the door.",
+      "exampleTh": "อ่านป้ายที่ประตู",
+      "verified": false
+    },
+    "3000-sign-v": {
+      "thai": "ลงชื่อ, เซ็นชื่อ",
+      "exampleEn": "Please sign your name here.",
+      "exampleTh": "กรุณาเซ็นชื่อตรงนี้",
+      "verified": false
+    },
+    "3000-silver-adj": {
+      "thai": "สีเงิน, ทำด้วยเงิน",
+      "exampleEn": "She wore a silver necklace.",
+      "exampleTh": "เธอสวมสร้อยคอสีเงิน",
+      "verified": false
+    },
+    "3000-silver-n": {
+      "thai": "เงิน, สีเงิน",
+      "exampleEn": "The ring is made of silver.",
+      "exampleTh": "แหวนวงนี้ทำจากเงิน",
+      "verified": false
+    },
+    "3000-simple-adj": {
+      "thai": "ง่าย, เรียบง่าย, ธรรมดา",
+      "exampleEn": "The instructions are simple.",
+      "exampleTh": "คำแนะนำอ่านง่าย",
+      "verified": false
+    },
+    "3000-since-conj": {
+      "thai": "ตั้งแต่, เนื่องจาก",
+      "exampleEn": "I have lived here since I was a child.",
+      "exampleTh": "ฉันอาศัยอยู่ที่นี่ตั้งแต่ยังเด็ก",
+      "verified": false
+    },
+    "3000-since-prep": {
+      "thai": "ตั้งแต่",
+      "exampleEn": "She has been ill since Monday.",
+      "exampleTh": "เธอป่วยมาตั้งแต่วันจันทร์",
+      "verified": false
+    },
+    "3000-singing-n": {
+      "thai": "การร้องเพลง",
+      "exampleEn": "Her singing is beautiful.",
+      "exampleTh": "เสียงร้องของเธอไพเราะ",
+      "verified": false
+    },
+    "3000-single-adj": {
+      "thai": "เดี่ยว, โสด, เพียงหนึ่งเดียว",
+      "exampleEn": "I need a single room, please.",
+      "exampleTh": "ฉันขอห้องเดี่ยวหนึ่งห้อง",
+      "verified": false
+    },
+    "3000-single-n": {
+      "thai": "ซิงเกิล, ตั๋วเที่ยวเดียว",
+      "exampleEn": "The band released a new single.",
+      "exampleTh": "วงดนตรีปล่อยซิงเกิลใหม่",
+      "verified": false
+    },
+    "3000-sir-n": {
+      "thai": "ท่าน (คำเรียกผู้ชายอย่างสุภาพ)",
+      "exampleEn": "Can I help you, sir?",
+      "exampleTh": "ท่านต้องการให้ช่วยอะไรไหม",
+      "verified": false
+    },
+    "3000-site-n": {
+      "thai": "สถานที่, ไซต์, เว็บไซต์",
+      "exampleEn": "They are building a school on this site.",
+      "exampleTh": "พวกเขากำลังสร้างโรงเรียนในที่ดินแห่งนี้",
+      "verified": false
+    },
+    "3000-size-n": {
+      "thai": "ขนาด, ไซส์",
+      "exampleEn": "What size are your shoes?",
+      "exampleTh": "รองเท้าของคุณไซส์อะไร",
+      "verified": false
+    },
+    "3000-ski-adj": {
+      "thai": "เกี่ยวกับสกี, สำหรับเล่นสกี",
+      "exampleEn": "They bought ski boots.",
+      "exampleTh": "พวกเขาซื้อรองเท้าสกี",
+      "verified": false
+    },
+    "3000-ski-n": {
+      "thai": "สกี, แผ่นสกี",
+      "exampleEn": "He put on his skis.",
+      "exampleTh": "เขาสวมสกีของเขา",
+      "verified": false
+    },
+    "3000-ski-v": {
+      "thai": "เล่นสกี",
+      "exampleEn": "We ski every winter.",
+      "exampleTh": "เราเล่นสกีทุกฤดูหนาว",
+      "verified": false
+    },
+    "3000-skiing-n": {
+      "thai": "การเล่นสกี",
+      "exampleEn": "Skiing is expensive.",
+      "exampleTh": "การเล่นสกีมีค่าใช้จ่ายสูง",
+      "verified": false
+    },
+    "3000-skin-n": {
+      "thai": "ผิวหนัง, ผิว, เปลือก",
+      "exampleEn": "Use cream to protect your skin.",
+      "exampleTh": "ใช้ครีมเพื่อปกป้องผิวของคุณ",
+      "verified": false
+    },
+    "3000-sky-n": {
+      "thai": "ท้องฟ้า, ฟ้า",
+      "exampleEn": "The sky is blue today.",
+      "exampleTh": "วันนี้ท้องฟ้าสีฟ้า",
+      "verified": false
+    },
+    "3000-sleep-n": {
+      "thai": "การนอนหลับ, การนอน",
+      "exampleEn": "I need more sleep.",
+      "exampleTh": "ฉันต้องการนอนให้มากกว่านี้",
+      "verified": false
+    },
+    "3000-slowly-adv": {
+      "thai": "ช้า ๆ, ค่อย ๆ",
+      "exampleEn": "Please speak slowly.",
+      "exampleTh": "กรุณาพูดช้า ๆ",
+      "verified": false
+    },
+    "3000-smartphone-n": {
+      "thai": "สมาร์ตโฟน, โทรศัพท์อัจฉริยะ",
+      "exampleEn": "She bought a new smartphone.",
+      "exampleTh": "เธอซื้อสมาร์ตโฟนเครื่องใหม่",
+      "verified": false
+    },
+    "3000-smell-n": {
+      "thai": "กลิ่น, ประสาทรับกลิ่น",
+      "exampleEn": "I love the smell of coffee.",
+      "exampleTh": "ฉันชอบกลิ่นกาแฟ",
+      "verified": false
+    },
+    "3000-smell-v": {
+      "thai": "ได้กลิ่น, มีกลิ่น, ดมกลิ่น",
+      "exampleEn": "The soup smells delicious.",
+      "exampleTh": "ซุปนี้กลิ่นหอมน่ากิน",
+      "verified": false
+    },
+    "3000-smile-n": {
+      "thai": "รอยยิ้ม, การยิ้ม",
+      "exampleEn": "She greeted us with a smile.",
+      "exampleTh": "เธอทักทายเราด้วยรอยยิ้ม",
+      "verified": false
+    },
+    "3000-smile-v": {
+      "thai": "ยิ้ม, ยิ้มแย้ม",
+      "exampleEn": "He smiled at the baby.",
+      "exampleTh": "เขายิ้มให้เด็กทารก",
+      "verified": false
+    },
+    "3000-smoke-n": {
+      "thai": "ควัน, ควันไฟ",
+      "exampleEn": "There was smoke coming from the kitchen.",
+      "exampleTh": "มีควันออกมาจากห้องครัว",
+      "verified": false
+    },
+    "3000-smoke-v": {
+      "thai": "สูบบุหรี่, มีควัน",
+      "exampleEn": "He does not smoke.",
+      "exampleTh": "เขาไม่สูบบุหรี่",
+      "verified": false
+    },
+    "3000-smoking-n": {
+      "thai": "การสูบบุหรี่",
+      "exampleEn": "Smoking is not allowed in the building.",
+      "exampleTh": "ไม่อนุญาตให้สูบบุหรี่ในอาคาร",
+      "verified": false
+    },
+    "3000-soap-n": {
+      "thai": "สบู่, ละครหลังข่าว",
+      "exampleEn": "Wash your hands with soap.",
+      "exampleTh": "ล้างมือด้วยสบู่",
+      "verified": false
+    },
+    "3000-soccer-n": {
+      "thai": "ฟุตบอล, ซอกเกอร์",
+      "exampleEn": "The boys play soccer after school.",
+      "exampleTh": "เด็กผู้ชายเล่นฟุตบอลหลังเลิกเรียน",
+      "verified": false
+    },
+    "3000-social-adj": {
+      "thai": "ทางสังคม, เกี่ยวกับสังคม",
+      "exampleEn": "Social media is part of daily life.",
+      "exampleTh": "สื่อสังคมออนไลน์เป็นส่วนหนึ่งของชีวิตประจำวัน",
+      "verified": false
+    },
+    "3000-society-n": {
+      "thai": "สังคม, สมาคม",
+      "exampleEn": "Education is important for society.",
+      "exampleTh": "การศึกษามีความสำคัญต่อสังคม",
+      "verified": false
+    },
+    "3000-sock-n": {
+      "thai": "ถุงเท้า",
+      "exampleEn": "I cannot find my other sock.",
+      "exampleTh": "ฉันหาถุงเท้าอีกข้างไม่เจอ",
+      "verified": false
+    },
+    "3000-soft-adj": {
+      "thai": "นุ่ม, อ่อน, เบา",
+      "exampleEn": "The bed is very soft.",
+      "exampleTh": "เตียงนี้นุ่มมาก",
+      "verified": false
+    },
+    "3000-soldier-n": {
+      "thai": "ทหาร, พลทหาร",
+      "exampleEn": "The soldier stood at the gate.",
+      "exampleTh": "ทหารยืนอยู่ที่ประตู",
+      "verified": false
+    },
+    "3000-solution-n": {
+      "thai": "ทางแก้ปัญหา, คำตอบ, สารละลาย",
+      "exampleEn": "We need to find a solution.",
+      "exampleTh": "เราต้องหาทางแก้ปัญหา",
+      "verified": false
+    },
+    "3000-solve-v": {
+      "thai": "แก้ปัญหา, ไข, หาคำตอบ",
+      "exampleEn": "Can you solve this puzzle?",
+      "exampleTh": "คุณไขปริศนานี้ได้ไหม",
+      "verified": false
+    },
+    "3000-somewhere-adv": {
+      "thai": "ที่ไหนสักแห่ง, บางที่",
+      "exampleEn": "I left my bag somewhere.",
+      "exampleTh": "ฉันวางกระเป๋าไว้ที่ไหนสักแห่ง",
+      "verified": false
+    },
+    "3000-somewhere-pron": {
+      "thai": "ที่ไหนสักแห่ง, บางแห่ง",
+      "exampleEn": "Let's go somewhere quiet.",
+      "exampleTh": "ไปที่ไหนสักแห่งที่เงียบ ๆ กันเถอะ",
+      "verified": false
+    },
+    "3000-sort-n": {
+      "thai": "ชนิด, ประเภท, แบบ",
+      "exampleEn": "What sort of food do you like?",
+      "exampleTh": "คุณชอบอาหารประเภทไหน",
+      "verified": false
+    },
+    "3000-source-n": {
+      "thai": "แหล่ง, ที่มา, แหล่งข้อมูล",
+      "exampleEn": "The river is the main source of water.",
+      "exampleTh": "แม่น้ำเป็นแหล่งน้ำหลัก",
+      "verified": false
+    },
+    "3000-speaker-n": {
+      "thai": "ผู้พูด, ลำโพง",
+      "exampleEn": "The speaker was very funny.",
+      "exampleTh": "ผู้พูดตลกมาก",
+      "verified": false
+    },
+    "3000-specific-adj": {
+      "thai": "เฉพาะเจาะจง, เฉพาะ, ชัดเจน",
+      "exampleEn": "Can you give me a specific example?",
+      "exampleTh": "คุณยกตัวอย่างที่เฉพาะเจาะจงให้ฉันหน่อยได้ไหม",
+      "verified": false
+    },
+    "3000-speech-n": {
+      "thai": "สุนทรพจน์, คำพูด",
+      "exampleEn": "The president made a short speech.",
+      "exampleTh": "ประธานาธิบดีกล่าวสุนทรพจน์สั้น ๆ",
+      "verified": false
+    },
+    "3000-speed-n": {
+      "thai": "ความเร็ว, อัตราความเร็ว",
+      "exampleEn": "The car was travelling at high speed.",
+      "exampleTh": "รถคันนั้นวิ่งด้วยความเร็วสูง",
+      "verified": false
+    },
+    "3000-spider-n": {
+      "thai": "แมงมุม",
+      "exampleEn": "There is a spider on the wall.",
+      "exampleTh": "มีแมงมุมอยู่บนผนัง",
+      "verified": false
+    },
+    "3000-spoon-n": {
+      "thai": "ช้อน",
+      "exampleEn": "Please give me a spoon.",
+      "exampleTh": "ขอช้อนหนึ่งคัน",
+      "verified": false
+    },
+    "3000-square-adj": {
+      "thai": "สี่เหลี่ยม, เป็นเหลี่ยม",
+      "exampleEn": "We sat at a square table.",
+      "exampleTh": "เรานั่งที่โต๊ะสี่เหลี่ยม",
+      "verified": false
+    },
+    "3000-square-n": {
+      "thai": "จัตุรัส, สี่เหลี่ยมจัตุรัส",
+      "exampleEn": "We met in the town square.",
+      "exampleTh": "เรานัดพบกันที่จัตุรัสกลางเมือง",
+      "verified": false
+    },
+    "3000-stage-n": {
+      "thai": "เวที, ขั้น, ระยะ",
+      "exampleEn": "The singer walked onto the stage.",
+      "exampleTh": "นักร้องเดินขึ้นเวที",
+      "verified": false
+    },
+    "3000-stair-n": {
+      "thai": "บันได, ขั้นบันได",
+      "exampleEn": "She slowly walked up the stairs.",
+      "exampleTh": "เธอค่อย ๆ เดินขึ้นบันได",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
