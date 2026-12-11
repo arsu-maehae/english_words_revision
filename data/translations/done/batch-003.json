@@ -1,0 +1,608 @@
+{
+  "batch": "003",
+  "entries": {
+    "3000-cream-n": {
+      "thai": "ครีมนม, ครีมทาผิว",
+      "exampleEn": "Would you like cream in your coffee?",
+      "exampleTh": "คุณอยากใส่ครีมในกาแฟไหม",
+      "verified": false
+    },
+    "3000-create-v": {
+      "thai": "สร้าง, สร้างสรรค์",
+      "exampleEn": "She wants to create a website.",
+      "exampleTh": "เธออยากสร้างเว็บไซต์",
+      "verified": false
+    },
+    "3000-culture-n": {
+      "thai": "วัฒนธรรม",
+      "exampleEn": "I love learning about Thai culture.",
+      "exampleTh": "ฉันชอบเรียนรู้เกี่ยวกับวัฒนธรรมไทย",
+      "verified": false
+    },
+    "3000-cup-n": {
+      "thai": "ถ้วย, แก้ว",
+      "exampleEn": "I drink a cup of tea every morning.",
+      "exampleTh": "ฉันดื่มชาวันละหนึ่งถ้วยทุกเช้า",
+      "verified": false
+    },
+    "3000-customer-n": {
+      "thai": "ลูกค้า",
+      "exampleEn": "The customer paid by card.",
+      "exampleTh": "ลูกค้าจ่ายเงินด้วยบัตร",
+      "verified": false
+    },
+    "3000-cut-v": {
+      "thai": "ตัด, หั่น",
+      "exampleEn": "Cut the apple into four pieces.",
+      "exampleTh": "หั่นแอปเปิลเป็นสี่ชิ้น",
+      "verified": false
+    },
+    "3000-dad-n": {
+      "thai": "พ่อ, ป๊า",
+      "exampleEn": "My dad cooks dinner on Sundays.",
+      "exampleTh": "พ่อของฉันทำอาหารเย็นทุกวันอาทิตย์",
+      "verified": false
+    },
+    "3000-dance-n": {
+      "thai": "การเต้นรำ, ท่าเต้น, งานเต้นรำ",
+      "exampleEn": "We learned a new dance today.",
+      "exampleTh": "วันนี้เราได้เรียนท่าเต้นใหม่",
+      "verified": false
+    },
+    "3000-dance-v": {
+      "thai": "เต้น, เต้นรำ",
+      "exampleEn": "They dance every Friday night.",
+      "exampleTh": "พวกเขาเต้นรำกันทุกคืนวันศุกร์",
+      "verified": false
+    },
+    "3000-dancer-n": {
+      "thai": "นักเต้น, นักเต้นรำ",
+      "exampleEn": "She is a very good dancer.",
+      "exampleTh": "เธอเป็นนักเต้นที่เก่งมาก",
+      "verified": false
+    },
+    "3000-dancing-n": {
+      "thai": "การเต้นรำ, การเต้น",
+      "exampleEn": "Dancing is great exercise.",
+      "exampleTh": "การเต้นรำเป็นการออกกำลังกายที่ดีมาก",
+      "verified": false
+    },
+    "3000-dangerous-adj": {
+      "thai": "อันตราย",
+      "exampleEn": "It is dangerous to swim here.",
+      "exampleTh": "การว่ายน้ำที่นี่อันตราย",
+      "verified": false
+    },
+    "3000-dark-adj": {
+      "thai": "มืด, สีเข้ม",
+      "exampleEn": "It gets dark early in winter.",
+      "exampleTh": "ฤดูหนาวฟ้ามืดเร็ว",
+      "verified": false
+    },
+    "3000-date-n": {
+      "thai": "วันที่, การนัดเดท",
+      "exampleEn": "What is the date today?",
+      "exampleTh": "วันนี้วันที่เท่าไร",
+      "verified": false
+    },
+    "3000-daughter-n": {
+      "thai": "ลูกสาว",
+      "exampleEn": "Their daughter is ten years old.",
+      "exampleTh": "ลูกสาวของพวกเขาอายุสิบขวบ",
+      "verified": false
+    },
+    "3000-day-n": {
+      "thai": "วัน, กลางวัน",
+      "exampleEn": "It was a long day at work.",
+      "exampleTh": "เป็นวันที่ยาวนานในที่ทำงาน",
+      "verified": false
+    },
+    "3000-dear-adj": {
+      "thai": "ที่รัก, เรียน (ใช้ขึ้นต้นจดหมายหรืออีเมล)",
+      "exampleEn": "Dear Anna, thank you for your letter.",
+      "exampleTh": "แอนนาที่รัก ขอบคุณสำหรับจดหมายของเธอ",
+      "verified": false
+    },
+    "3000-december-n": {
+      "thai": "ธันวาคม",
+      "exampleEn": "It is often cold in December.",
+      "exampleTh": "เดือนธันวาคมมักจะหนาว",
+      "verified": false
+    },
+    "3000-decide-v": {
+      "thai": "ตัดสินใจ",
+      "exampleEn": "I cannot decide what to eat.",
+      "exampleTh": "ฉันตัดสินใจไม่ได้ว่าจะกินอะไรดี",
+      "verified": false
+    },
+    "3000-delicious-adj": {
+      "thai": "อร่อย",
+      "exampleEn": "This soup is really delicious.",
+      "exampleTh": "ซุปนี้อร่อยมาก",
+      "verified": false
+    },
+    "3000-describe-v": {
+      "thai": "บรรยาย, อธิบาย",
+      "exampleEn": "Can you describe the man?",
+      "exampleTh": "คุณบรรยายลักษณะของผู้ชายคนนั้นได้ไหม",
+      "verified": false
+    },
+    "3000-description-n": {
+      "thai": "คำบรรยาย, คำอธิบาย",
+      "exampleEn": "She gave a short description of her house.",
+      "exampleTh": "เธอเล่าลักษณะบ้านของเธอสั้น ๆ",
+      "verified": false
+    },
+    "3000-design-n": {
+      "thai": "การออกแบบ, ดีไซน์",
+      "exampleEn": "I like the design of this chair.",
+      "exampleTh": "ฉันชอบดีไซน์ของเก้าอี้ตัวนี้",
+      "verified": false
+    },
+    "3000-design-v": {
+      "thai": "ออกแบบ",
+      "exampleEn": "She designs clothes for children.",
+      "exampleTh": "เธอออกแบบเสื้อผ้าเด็ก",
+      "verified": false
+    },
+    "3000-desk-n": {
+      "thai": "โต๊ะทำงาน, โต๊ะเขียนหนังสือ",
+      "exampleEn": "My desk is by the window.",
+      "exampleTh": "โต๊ะทำงานของฉันอยู่ริมหน้าต่าง",
+      "verified": false
+    },
+    "3000-detail-n": {
+      "thai": "รายละเอียด",
+      "exampleEn": "Please give me all the details.",
+      "exampleTh": "กรุณาบอกรายละเอียดทั้งหมดให้ฉันด้วย",
+      "verified": false
+    },
+    "3000-dialogue-n": {
+      "thai": "บทสนทนา, การเจรจา",
+      "exampleEn": "Read the dialogue with your partner.",
+      "exampleTh": "อ่านบทสนทนากับคู่ของคุณ",
+      "verified": false
+    },
+    "3000-dictionary-n": {
+      "thai": "พจนานุกรม",
+      "exampleEn": "Look it up in a dictionary.",
+      "exampleTh": "ลองเปิดหาในพจนานุกรมดู",
+      "verified": false
+    },
+    "3000-die-v": {
+      "thai": "ตาย, เสียชีวิต",
+      "exampleEn": "Plants die without water.",
+      "exampleTh": "พืชจะตายถ้าขาดน้ำ",
+      "verified": false
+    },
+    "3000-diet-n": {
+      "thai": "อาหารที่กินเป็นประจำ, การควบคุมอาหาร",
+      "exampleEn": "A healthy diet includes fruit and vegetables.",
+      "exampleTh": "อาหารเพื่อสุขภาพต้องมีผักและผลไม้",
+      "verified": false
+    },
+    "3000-difference-n": {
+      "thai": "ความแตกต่าง",
+      "exampleEn": "I can see no difference between them.",
+      "exampleTh": "ฉันมองไม่เห็นความแตกต่างระหว่างสองสิ่งนี้",
+      "verified": false
+    },
+    "3000-different-adj": {
+      "thai": "แตกต่าง, ต่างกัน, ไม่เหมือนกัน",
+      "exampleEn": "The two cities are very different.",
+      "exampleTh": "สองเมืองนี้แตกต่างกันมาก",
+      "verified": false
+    },
+    "3000-difficult-adj": {
+      "thai": "ยาก, ลำบาก",
+      "exampleEn": "This question is too difficult.",
+      "exampleTh": "คำถามข้อนี้ยากเกินไป",
+      "verified": false
+    },
+    "3000-dinner-n": {
+      "thai": "อาหารเย็น, มื้อเย็น",
+      "exampleEn": "We have dinner at seven.",
+      "exampleTh": "เรากินอาหารเย็นตอนหนึ่งทุ่ม",
+      "verified": false
+    },
+    "3000-dirty-adj": {
+      "thai": "สกปรก",
+      "exampleEn": "Your shoes are very dirty.",
+      "exampleTh": "รองเท้าของคุณสกปรกมาก",
+      "verified": false
+    },
+    "3000-discuss-v": {
+      "thai": "พูดคุย, หารือ, อภิปราย",
+      "exampleEn": "We need to discuss the plan.",
+      "exampleTh": "เราต้องหารือเรื่องแผนนี้กัน",
+      "verified": false
+    },
+    "3000-dish-n": {
+      "thai": "จาน, อาหารจานหนึ่ง",
+      "exampleEn": "This is my favourite dish.",
+      "exampleTh": "นี่คืออาหารจานโปรดของฉัน",
+      "verified": false
+    },
+    "3000-do-auxiliary-v": {
+      "thai": "(กริยาช่วยที่ใช้สร้างประโยคคำถามและประโยคปฏิเสธ ไม่มีคำแปลโดยตรง)",
+      "exampleEn": "Do you like coffee?",
+      "exampleTh": "คุณชอบกาแฟไหม",
+      "verified": false
+    },
+    "3000-do-v": {
+      "thai": "ทำ, กระทำ",
+      "exampleEn": "I do my homework after dinner.",
+      "exampleTh": "ฉันทำการบ้านหลังอาหารเย็น",
+      "verified": false
+    },
+    "3000-doctor-n": {
+      "thai": "แพทย์, หมอ",
+      "exampleEn": "You should see a doctor.",
+      "exampleTh": "คุณควรไปหาหมอ",
+      "verified": false
+    },
+    "3000-dog-n": {
+      "thai": "สุนัข, หมา",
+      "exampleEn": "The dog barks at strangers.",
+      "exampleTh": "สุนัขเห่าใส่คนแปลกหน้า",
+      "verified": false
+    },
+    "3000-dollar-n": {
+      "thai": "ดอลลาร์",
+      "exampleEn": "This book costs ten dollars.",
+      "exampleTh": "หนังสือเล่มนี้ราคาสิบดอลลาร์",
+      "verified": false
+    },
+    "3000-door-n": {
+      "thai": "ประตู",
+      "exampleEn": "Please knock on the door.",
+      "exampleTh": "กรุณาเคาะประตู",
+      "verified": false
+    },
+    "3000-down-adv": {
+      "thai": "ลง, ลงมา, ข้างล่าง",
+      "exampleEn": "Please sit down.",
+      "exampleTh": "เชิญนั่งลง",
+      "verified": false
+    },
+    "3000-down-prep": {
+      "thai": "ลง, ไปตาม",
+      "exampleEn": "She walked down the stairs.",
+      "exampleTh": "เธอเดินลงบันได",
+      "verified": false
+    },
+    "3000-downstairs-adv": {
+      "thai": "ชั้นล่าง, ลงไปชั้นล่าง",
+      "exampleEn": "She went downstairs to cook.",
+      "exampleTh": "เธอลงไปทำอาหารที่ชั้นล่าง",
+      "verified": false
+    },
+    "3000-draw-v": {
+      "thai": "วาด, เขียนภาพ",
+      "exampleEn": "Can you draw a cat?",
+      "exampleTh": "คุณวาดแมวได้ไหม",
+      "verified": false
+    },
+    "3000-dress-n": {
+      "thai": "เดรส, ชุดกระโปรง",
+      "exampleEn": "She wore a long blue dress.",
+      "exampleTh": "เธอสวมชุดเดรสยาวสีฟ้า",
+      "verified": false
+    },
+    "3000-dress-v": {
+      "thai": "แต่งตัว, สวมเสื้อผ้า",
+      "exampleEn": "He dressed quickly and left.",
+      "exampleTh": "เขาแต่งตัวอย่างรวดเร็วแล้วออกไป",
+      "verified": false
+    },
+    "3000-drink-n": {
+      "thai": "เครื่องดื่ม",
+      "exampleEn": "Would you like a cold drink?",
+      "exampleTh": "คุณอยากดื่มเครื่องดื่มเย็น ๆ ไหม",
+      "verified": false
+    },
+    "3000-drink-v": {
+      "thai": "ดื่ม",
+      "exampleEn": "I drink water every day.",
+      "exampleTh": "ฉันดื่มน้ำทุกวัน",
+      "verified": false
+    },
+    "3000-drive-v": {
+      "thai": "ขับ, ขับรถ",
+      "exampleEn": "He drives to work every day.",
+      "exampleTh": "เขาขับรถไปทำงานทุกวัน",
+      "verified": false
+    },
+    "3000-driver-n": {
+      "thai": "คนขับรถ, ผู้ขับขี่",
+      "exampleEn": "The bus driver was very kind.",
+      "exampleTh": "คนขับรถเมล์ใจดีมาก",
+      "verified": false
+    },
+    "3000-during-prep": {
+      "thai": "ระหว่าง, ในช่วง",
+      "exampleEn": "Please be quiet during the film.",
+      "exampleTh": "กรุณาเงียบในระหว่างที่ฉายภาพยนตร์",
+      "verified": false
+    },
+    "3000-each-det-pron-adv": {
+      "thai": "แต่ละ, แต่ละคน, แต่ละอัน (เมื่อเป็นคำวิเศษณ์ ใช้บอกจำนวนต่อหน่วย เช่น ชิ้นละ)",
+      "exampleEn": "Each student has a different book.",
+      "exampleTh": "นักเรียนแต่ละคนมีหนังสือต่างกัน",
+      "verified": false
+    },
+    "3000-ear-n": {
+      "thai": "หู",
+      "exampleEn": "My left ear hurts.",
+      "exampleTh": "หูซ้ายของฉันเจ็บ",
+      "verified": false
+    },
+    "3000-early-adj": {
+      "thai": "ต้น, เช้า, เร็วกว่ากำหนด",
+      "exampleEn": "I take an early train to work.",
+      "exampleTh": "ฉันนั่งรถไฟรอบเช้าไปทำงาน",
+      "verified": false
+    },
+    "3000-early-adv": {
+      "thai": "แต่เช้า, เร็ว, ก่อนเวลา",
+      "exampleEn": "I get up early every day.",
+      "exampleTh": "ฉันตื่นแต่เช้าทุกวัน",
+      "verified": false
+    },
+    "3000-east-adj": {
+      "thai": "ตะวันออก, ทางตะวันออก",
+      "exampleEn": "The east coast has beautiful beaches.",
+      "exampleTh": "ชายฝั่งตะวันออกมีชายหาดสวย ๆ",
+      "verified": false
+    },
+    "3000-east-adv": {
+      "thai": "ไปทางตะวันออก",
+      "exampleEn": "We drove east for two hours.",
+      "exampleTh": "เราขับรถไปทางตะวันออกเป็นเวลาสองชั่วโมง",
+      "verified": false
+    },
+    "3000-east-n": {
+      "thai": "ทิศตะวันออก, ตะวันออก",
+      "exampleEn": "The sun rises in the east.",
+      "exampleTh": "ดวงอาทิตย์ขึ้นทางทิศตะวันออก",
+      "verified": false
+    },
+    "3000-easy-adj": {
+      "thai": "ง่าย",
+      "exampleEn": "The test was very easy.",
+      "exampleTh": "ข้อสอบง่ายมาก",
+      "verified": false
+    },
+    "3000-eat-v": {
+      "thai": "กิน, รับประทาน",
+      "exampleEn": "We eat rice every day.",
+      "exampleTh": "เรากินข้าวทุกวัน",
+      "verified": false
+    },
+    "3000-egg-n": {
+      "thai": "ไข่",
+      "exampleEn": "I had an egg for breakfast.",
+      "exampleTh": "ฉันกินไข่เป็นอาหารเช้า",
+      "verified": false
+    },
+    "3000-eight-number": {
+      "thai": "แปด",
+      "exampleEn": "The class starts at eight.",
+      "exampleTh": "คาบเรียนเริ่มตอนแปดโมง",
+      "verified": false
+    },
+    "3000-eighteen-number": {
+      "thai": "สิบแปด",
+      "exampleEn": "She is eighteen years old.",
+      "exampleTh": "เธออายุสิบแปดปี",
+      "verified": false
+    },
+    "3000-eighty-number": {
+      "thai": "แปดสิบ",
+      "exampleEn": "The shoes cost eighty dollars.",
+      "exampleTh": "รองเท้าคู่นี้ราคาแปดสิบดอลลาร์",
+      "verified": false
+    },
+    "3000-elephant-n": {
+      "thai": "ช้าง",
+      "exampleEn": "The elephant is a very big animal.",
+      "exampleTh": "ช้างเป็นสัตว์ที่ตัวใหญ่มาก",
+      "verified": false
+    },
+    "3000-eleven-number": {
+      "thai": "สิบเอ็ด",
+      "exampleEn": "There are eleven players in a team.",
+      "exampleTh": "ในหนึ่งทีมมีผู้เล่นสิบเอ็ดคน",
+      "verified": false
+    },
+    "3000-else-adv": {
+      "thai": "อื่น, อีก (ใช้ตามหลังคำเช่น anything, someone)",
+      "exampleEn": "Would you like anything else?",
+      "exampleTh": "คุณต้องการอะไรอีกไหม",
+      "verified": false
+    },
+    "3000-email-n": {
+      "thai": "อีเมล",
+      "exampleEn": "I sent you an email yesterday.",
+      "exampleTh": "เมื่อวานฉันส่งอีเมลไปหาคุณ",
+      "verified": false
+    },
+    "3000-email-v": {
+      "thai": "ส่งอีเมล",
+      "exampleEn": "Please email me the photos.",
+      "exampleTh": "กรุณาส่งรูปถ่ายให้ฉันทางอีเมล",
+      "verified": false
+    },
+    "3000-end-n": {
+      "thai": "ตอนจบ, จุดสิ้นสุด, ปลาย",
+      "exampleEn": "I cried at the end of the film.",
+      "exampleTh": "ฉันร้องไห้ตอนจบของภาพยนตร์",
+      "verified": false
+    },
+    "3000-end-v": {
+      "thai": "จบ, สิ้นสุด, ยุติ",
+      "exampleEn": "The lesson will end at four o'clock.",
+      "exampleTh": "บทเรียนจะจบตอนสี่โมงเย็น",
+      "verified": false
+    },
+    "3000-enjoy-v": {
+      "thai": "สนุกกับ, เพลิดเพลินกับ",
+      "exampleEn": "I enjoy reading in the evening.",
+      "exampleTh": "ฉันชอบอ่านหนังสือตอนเย็น",
+      "verified": false
+    },
+    "3000-enough-adv": {
+      "thai": "พอ, เพียงพอ (วางหลังคำคุณศัพท์ เช่น ใหญ่พอ)",
+      "exampleEn": "The box is big enough.",
+      "exampleTh": "กล่องนี้ใหญ่พอ",
+      "verified": false
+    },
+    "3000-enough-det": {
+      "thai": "พอ, เพียงพอ",
+      "exampleEn": "We have enough food for everyone.",
+      "exampleTh": "เรามีอาหารพอสำหรับทุกคน",
+      "verified": false
+    },
+    "3000-enough-pron": {
+      "thai": "พอ, เพียงพอ",
+      "exampleEn": "Two hours is enough.",
+      "exampleTh": "สองชั่วโมงก็พอแล้ว",
+      "verified": false
+    },
+    "3000-euro-n": {
+      "thai": "ยูโร",
+      "exampleEn": "The ticket costs five euros.",
+      "exampleTh": "ตั๋วราคาห้ายูโร",
+      "verified": false
+    },
+    "3000-even-adv": {
+      "thai": "แม้แต่, แม้กระทั่ง",
+      "exampleEn": "Even a child can do it.",
+      "exampleTh": "แม้แต่เด็กก็ทำได้",
+      "verified": false
+    },
+    "3000-evening-n": {
+      "thai": "ตอนเย็น, ช่วงเย็น",
+      "exampleEn": "We watch TV in the evening.",
+      "exampleTh": "เราดูโทรทัศน์ตอนเย็น",
+      "verified": false
+    },
+    "3000-event-n": {
+      "thai": "เหตุการณ์, งาน, กิจกรรม",
+      "exampleEn": "The school is planning a big event.",
+      "exampleTh": "โรงเรียนกำลังวางแผนจัดงานใหญ่",
+      "verified": false
+    },
+    "3000-ever-adv": {
+      "thai": "เคย (ใช้ในประโยคคำถามและประโยคปฏิเสธ)",
+      "exampleEn": "Have you ever been to Japan?",
+      "exampleTh": "คุณเคยไปญี่ปุ่นไหม",
+      "verified": false
+    },
+    "3000-every-det": {
+      "thai": "ทุก, ทุก ๆ",
+      "exampleEn": "I walk to school every day.",
+      "exampleTh": "ฉันเดินไปโรงเรียนทุกวัน",
+      "verified": false
+    },
+    "3000-everybody-pron": {
+      "thai": "ทุกคน, ทุก ๆ คน",
+      "exampleEn": "Everybody likes her cooking.",
+      "exampleTh": "ทุกคนชอบฝีมือการทำอาหารของเธอ",
+      "verified": false
+    },
+    "3000-everyone-pron": {
+      "thai": "ทุกคน",
+      "exampleEn": "Everyone is waiting for you.",
+      "exampleTh": "ทุกคนกำลังรอคุณอยู่",
+      "verified": false
+    },
+    "3000-everything-pron": {
+      "thai": "ทุกอย่าง, ทุกสิ่ง",
+      "exampleEn": "She knows everything about cars.",
+      "exampleTh": "เธอรู้ทุกอย่างเกี่ยวกับรถยนต์",
+      "verified": false
+    },
+    "3000-exam-n": {
+      "thai": "การสอบ, ข้อสอบ",
+      "exampleEn": "I have an exam on Friday.",
+      "exampleTh": "ฉันมีสอบวันศุกร์",
+      "verified": false
+    },
+    "3000-example-n": {
+      "thai": "ตัวอย่าง",
+      "exampleEn": "Can you give me an example?",
+      "exampleTh": "คุณช่วยยกตัวอย่างให้ฉันหน่อยได้ไหม",
+      "verified": false
+    },
+    "3000-excited-adj": {
+      "thai": "ตื่นเต้น",
+      "exampleEn": "The children are excited about the trip.",
+      "exampleTh": "เด็ก ๆ ตื่นเต้นกับการไปเที่ยว",
+      "verified": false
+    },
+    "3000-exciting-adj": {
+      "thai": "น่าตื่นเต้น",
+      "exampleEn": "It was an exciting football match.",
+      "exampleTh": "นั่นเป็นการแข่งขันฟุตบอลที่น่าตื่นเต้น",
+      "verified": false
+    },
+    "3000-exercise-n": {
+      "thai": "การออกกำลังกาย, แบบฝึกหัด",
+      "exampleEn": "Walking is good exercise.",
+      "exampleTh": "การเดินเป็นการออกกำลังกายที่ดี",
+      "verified": false
+    },
+    "3000-exercise-v": {
+      "thai": "ออกกำลังกาย",
+      "exampleEn": "I exercise three times a week.",
+      "exampleTh": "ฉันออกกำลังกายสัปดาห์ละสามครั้ง",
+      "verified": false
+    },
+    "3000-expensive-adj": {
+      "thai": "แพง, ราคาแพง",
+      "exampleEn": "That watch is too expensive.",
+      "exampleTh": "นาฬิกาเรือนนั้นแพงเกินไป",
+      "verified": false
+    },
+    "3000-explain-v": {
+      "thai": "อธิบาย, ชี้แจง",
+      "exampleEn": "Can you explain this word to me?",
+      "exampleTh": "คุณช่วยอธิบายคำนี้ให้ฉันฟังหน่อยได้ไหม",
+      "verified": false
+    },
+    "3000-extra-adj": {
+      "thai": "เพิ่มเติม, พิเศษ",
+      "exampleEn": "I need an extra blanket.",
+      "exampleTh": "ฉันขอผ้าห่มเพิ่มอีกผืน",
+      "verified": false
+    },
+    "3000-eye-n": {
+      "thai": "ตา, ดวงตา",
+      "exampleEn": "I have something in my eye.",
+      "exampleTh": "มีอะไรเข้าตาฉัน",
+      "verified": false
+    },
+    "3000-face-n": {
+      "thai": "ใบหน้า, หน้า",
+      "exampleEn": "She has a kind face.",
+      "exampleTh": "เธอมีใบหน้าใจดี",
+      "verified": false
+    },
+    "3000-fact-n": {
+      "thai": "ข้อเท็จจริง, ความจริง",
+      "exampleEn": "Here is an interesting fact about cats.",
+      "exampleTh": "นี่คือข้อเท็จจริงที่น่าสนใจเกี่ยวกับแมว",
+      "verified": false
+    },
+    "3000-fall-v": {
+      "thai": "ตก, ล้ม, ร่วง",
+      "exampleEn": "Be careful not to fall.",
+      "exampleTh": "ระวังอย่าล้มนะ",
+      "verified": false
+    }
+  },
+  "uncertain": [
+    "3000-draw-v"
+  ]
+}
