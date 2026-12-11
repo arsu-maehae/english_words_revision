@@ -74,3 +74,15 @@ If unsure of a sense, still translate, and add the id to the batch's `"uncertain
 | fail   | `exampleEn` longer than 15 words                                           |
 | flag   | `exampleEn` does not contain the word (first 4+ letters, case-insensitive) |
 | flag   | id is in `uncertain`; missing example; incomplete batch                    |
+
+## Revision 2
+
+These rules refine the `thai` field. They apply to every batch from 001 on.
+
+**a) Only real equivalent meanings.** The `thai` field lists meanings that genuinely translate the English word. Do not list particles (เลย, บ้าง, นะ, หรอก) as meanings unless they truly translate the word. Particles may appear in `exampleTh`.
+
+**b) At most one usage note per entry.** A note goes in a single pair of parentheses at the END of the `thai` field, never in the middle and never more than once.
+
+**c) Kinship words and other concepts where Thai is more specific than English.** List each Thai term with who it refers to, e.g. _aunt_ → `ป้า (พี่สาวของพ่อหรือแม่), น้า (น้องสาวของแม่), อา (น้องสาวของพ่อ)`. These per-term parentheses are the one allowed exception to (b).
+
+**d) "..." marks word position only when necessary** (e.g. `...ที่แล้ว`, `อีก...หนึ่ง`). Always write it as three ASCII full stops, never the single character `…`.
