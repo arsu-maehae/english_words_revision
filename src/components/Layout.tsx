@@ -1,12 +1,13 @@
 import type { ReactNode } from 'react'
 import { Link, NavLink, Outlet } from 'react-router-dom'
+import { useT, type TranslationKey } from '../i18n/index.ts'
 import { BrowseIcon, HomeIcon, SettingsIcon, StatsIcon } from './icons.tsx'
 
-const NAV_ITEMS: { to: string; label: string; icon: ReactNode; end?: boolean }[] = [
-  { to: '/', label: 'Home', icon: <HomeIcon />, end: true },
-  { to: '/browse', label: 'Browse', icon: <BrowseIcon /> },
-  { to: '/stats', label: 'Stats', icon: <StatsIcon /> },
-  { to: '/settings', label: 'Settings', icon: <SettingsIcon /> },
+const NAV_ITEMS: { to: string; label: TranslationKey; icon: ReactNode; end?: boolean }[] = [
+  { to: '/', label: 'nav.home', icon: <HomeIcon />, end: true },
+  { to: '/browse', label: 'nav.browse', icon: <BrowseIcon /> },
+  { to: '/stats', label: 'nav.stats', icon: <StatsIcon /> },
+  { to: '/settings', label: 'nav.settings', icon: <SettingsIcon /> },
 ]
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
@@ -23,21 +24,22 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
  * mobile and sits in the header from the `md` breakpoint up.
  */
 export default function Layout() {
+  const t = useT()
   return (
     <div className="flex min-h-dvh flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
         <div className="mx-auto flex w-full max-w-3xl items-center justify-between px-4 py-3">
           <Link to="/" className="text-lg font-semibold tracking-tight">
-            Vocab SRS
+            {t('app.name')}
           </Link>
           <nav
-            aria-label="Main"
+            aria-label={t('nav.main')}
             className="fixed inset-x-0 bottom-0 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:static md:inset-auto md:border-0 md:bg-transparent md:p-0 dark:border-slate-800 dark:bg-slate-900"
           >
             {NAV_ITEMS.map((item) => (
               <NavLink key={item.to} to={item.to} end={item.end} className={linkClass}>
                 {item.icon}
-                {item.label}
+                {t(item.label)}
               </NavLink>
             ))}
           </nav>

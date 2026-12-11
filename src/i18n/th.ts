@@ -1,0 +1,40 @@
+import type { Dictionary } from './en.ts'
+
+/** Thai UI text. App-style Thai: short, friendly, no formal-document phrasing. */
+export const th: Dictionary = {
+  'app.name': 'Vocab SRS',
+
+  'common.loading': 'กำลังโหลด…',
+  'common.retry': 'ลองอีกครั้ง',
+
+  'nav.main': 'เมนูหลัก',
+  'nav.home': 'หน้าหลัก',
+  'nav.browse': 'คลังคำ',
+  'nav.stats': 'สถิติ',
+  'nav.settings': 'ตั้งค่า',
+
+  'gate.errorTitle': 'บันทึกความคืบหน้าที่นี่ไม่ได้',
+  'gate.errorBody':
+    'Vocab SRS เก็บความคืบหน้าการเรียนไว้ในที่เก็บข้อมูลของเบราว์เซอร์ (IndexedDB) แต่ตอนนี้ใช้งานไม่ได้ ซึ่งอาจเกิดขึ้นในโหมดส่วนตัวของบางเบราว์เซอร์',
+  'gate.errorHint': 'ลองเปิดในหน้าต่างปกติ (ไม่ใช่โหมดส่วนตัว) หรือเปลี่ยนไปใช้เบราว์เซอร์อื่นดูนะ',
+  'gate.errorDetails': 'รายละเอียด: {message}',
+
+  'home.decks': 'สำรับคำ',
+  'home.customDecks': 'สำรับของฉัน',
+  'home.loadErrorTitle': 'โหลดรายการคำศัพท์ไม่สำเร็จ',
+  'home.stat.total': 'ทั้งหมด',
+  'home.stat.new': 'คำใหม่',
+  'home.stat.due': 'ถึงกำหนด',
+  'home.study': 'เริ่มเรียน',
+  'home.studyDeck': 'เริ่มเรียน {deck}',
+
+  'notFound.title': 'ไม่พบหน้านี้',
+  'notFound.back': 'กลับหน้าหลัก',
+
+  'placeholder.comingSoon': 'เร็ว ๆ นี้ใน Phase {phase} ตอนนี้เป็นหน้าชั่วคราวไปก่อน',
+  'review.title': 'ทบทวน',
+  'review.deck': 'สำรับ:',
+  'browse.title': 'คลังคำ',
+  'stats.title': 'สถิติ',
+  'settings.title': 'ตั้งค่า',
+}

@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
 import { cardRepo, deckRepo, settingsRepo } from '../../db/index.ts'
+import { useT } from '../../i18n/index.ts'
 import { BUILT_IN_DECKS } from '../../lib/decks/builtInDecks.ts'
 import { getDeckCounts, sumDeckCounts } from '../../lib/decks/deckCounts.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
@@ -17,6 +18,7 @@ interface DeckRow {
 
 export default function HomePage() {
   const vocab = useVocab()
+  const t = useT()
   const settings = useLiveQuery(() => settingsRepo.get(), [])
   const cards = useLiveQuery(() => cardRepo.getAllCards(), [])
   const customDecks = useLiveQuery(() => deckRepo.getAllDecks(), [])
@@ -39,25 +41,25 @@ export default function HomePage() {
 
   if (vocab.status === 'error') {
     return (
-      <StatusMessage role="alert" title="Couldn’t load the word list">
+      <StatusMessage role="alert" title={t('home.loadErrorTitle')}>
         <p>{vocab.error.message}</p>
         <button
           type="button"
           onClick={vocab.retry}
           className="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700"
         >
-          Try again
+          {t('common.retry')}
         </button>
       </StatusMessage>
     )
   }
-  if (!rows) return <StatusMessage title="Loading…" />
+  if (!rows) return <StatusMessage title={t('common.loading')} />
 
   return (
     <div className="space-y-8">
       <section aria-labelledby="builtin-heading">
         <h2 id="builtin-heading" className="mb-3 text-xl font-semibold">
-          Decks
+          {t('home.decks')}
         </h2>
         <ul className="space-y-3">
           {rows.builtIn.map(({ deck, counts }) => (
@@ -68,7 +70,7 @@ export default function HomePage() {
       {rows.custom.length > 0 && (
         <section aria-labelledby="custom-heading">
           <h2 id="custom-heading" className="mb-3 text-xl font-semibold">
-            Your decks
+            {t('home.customDecks')}
           </h2>
           <ul className="space-y-3">
             {rows.custom.map(({ deck, counts }) => (

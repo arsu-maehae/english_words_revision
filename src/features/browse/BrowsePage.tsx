@@ -1,6 +1,8 @@
+import { useT } from '../../i18n/index.ts'
 import PlaceholderPage from '../../components/PlaceholderPage.tsx'
 import { PAGE_PHASE } from '../phases.ts'
 
 export default function BrowsePage() {
-  return <PlaceholderPage title="Browse" phase={PAGE_PHASE.browse} />
+  const t = useT()
+  return <PlaceholderPage title={t('browse.title')} phase={PAGE_PHASE.browse} />
 }

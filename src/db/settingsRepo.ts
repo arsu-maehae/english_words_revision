@@ -1,3 +1,4 @@
+import { detectUiLanguage } from '../i18n/translate.ts'
 import {
   defaultSettings,
   SETTINGS_KEY,
@@ -24,11 +25,19 @@ export async function get(): Promise<Settings> {
   return merge(await db.settings.get(SETTINGS_KEY))
 }
 
-/** Create the settings row with defaults if it does not exist yet. */
+/**
+ * Create the settings row if it does not exist yet: the defaults, with the UI
+ * language taken from the browser (Thai if it starts with "th"). This is the
+ * only place the language is detected, so a saved choice is never overridden.
+ */
 export function ensure(): Promise<void> {
   return db.transaction('rw', db.settings, async () => {
     if ((await db.settings.get(SETTINGS_KEY)) === undefined) {
-      await db.settings.put({ key: SETTINGS_KEY, ...defaultSettings() })
+      await db.settings.put({
+        key: SETTINGS_KEY,
+        ...defaultSettings(),
+        uiLanguage: detectUiLanguage(navigator.language),
+      })
     }
   })
 }

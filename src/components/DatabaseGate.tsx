@@ -1,5 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { initDatabase } from '../db/index.ts'
+import { I18nProvider, useDocumentLanguage, useT, useUiLanguage } from '../i18n/index.ts'
 import StatusMessage from './StatusMessage.tsx'
 
 type GateState = { status: 'loading' } | { status: 'ready' } | { status: 'error'; message: string }
@@ -11,6 +12,10 @@ type GateState = { status: 'loading' } | { status: 'ready' } | { status: 'error'
  */
 export default function DatabaseGate({ children }: { children: ReactNode }) {
   const [state, setState] = useState<GateState>({ status: 'loading' })
+  // Settings aren't readable yet, so until the database is ready the browser's language is used.
+  const t = useT()
+  const browserLanguage = useUiLanguage()
+  useDocumentLanguage(state.status === 'ready' ? undefined : browserLanguage)
 
   useEffect(() => {
     let cancelled = false
@@ -33,19 +38,18 @@ export default function DatabaseGate({ children }: { children: ReactNode }) {
   }, [])
 
   if (state.status === 'loading') {
-    return <StatusMessage fullPage title="Loading…" />
+    return <StatusMessage fullPage title={t('common.loading')} />
   }
   if (state.status === 'error') {
     return (
-      <StatusMessage fullPage role="alert" title="Can’t save your progress here">
-        <p>
-          Vocab SRS keeps your study progress in your browser’s own storage (IndexedDB), and it
-          isn’t available right now. This can happen in some private-browsing modes.
+      <StatusMessage fullPage role="alert" title={t('gate.errorTitle')}>
+        <p>{t('gate.errorBody')}</p>
+        <p className="mt-2">{t('gate.errorHint')}</p>
+        <p className="mt-4 text-xs text-slate-500">
+          {t('gate.errorDetails', { message: state.message })}
         </p>
-        <p className="mt-2">Try a regular (non-private) window, or another browser.</p>
-        <p className="mt-4 text-xs text-slate-500">Details: {state.message}</p>
       </StatusMessage>
     )
   }
-  return <>{children}</>
+  return <I18nProvider>{children}</I18nProvider>
 }

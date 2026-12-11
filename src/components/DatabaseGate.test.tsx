@@ -29,4 +29,16 @@ describe('DatabaseGate', () => {
     expect(alert).toHaveTextContent('IndexedDB API missing')
     expect(screen.queryByText('the app')).not.toBeInTheDocument()
   })
+  it('shows the error in Thai when the browser language is Thai', async () => {
+    vi.stubGlobal('navigator', { language: 'th-TH' })
+    vi.mocked(initDatabase).mockRejectedValue(new Error('nope'))
+    render(
+      <DatabaseGate>
+        <p>the app</p>
+      </DatabaseGate>,
+    )
+    expect(await screen.findByRole('alert')).toHaveTextContent('บันทึกความคืบหน้าที่นี่ไม่ได้')
+    expect(document.documentElement.lang).toBe('th')
+    vi.unstubAllGlobals()
+  })
 })
