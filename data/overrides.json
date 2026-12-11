@@ -1,0 +1,12 @@
+[
+  {
+    "match": { "list": "5000", "word": "Abolish", "pos": "v." },
+    "set": { "word": "abolish" },
+    "reason": "stray capital in source"
+  },
+  {
+    "match": { "list": "5000", "word": "diplomatic", "pos": "n." },
+    "set": { "pos": "adj." },
+    "reason": "Oxford lists diplomatic as an adjective; source typo"
+  }
+]
