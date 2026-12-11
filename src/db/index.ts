@@ -1,6 +1,7 @@
 export * as cardRepo from './cardRepo.ts'
 export * as deckRepo from './deckRepo.ts'
 export * as reviewLogRepo from './reviewLogRepo.ts'
+export * as reviewRepo from './reviewRepo.ts'
 export * as settingsRepo from './settingsRepo.ts'
 export * as wordEditRepo from './wordEditRepo.ts'
 export { db, createDatabase, DB_NAME, type VocabSrsDb } from './db.ts'

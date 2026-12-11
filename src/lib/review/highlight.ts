@@ -1,0 +1,42 @@
+export interface TextPart {
+  text: string
+  /** True for the headword (or an inflection of it) inside an example. */
+  highlight: boolean
+}
+
+const escapeRegExp = (text: string) => text.replaceAll(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+/**
+ * Split an example sentence into plain and highlighted parts, highlighting the
+ * headword or an inflection of it. Same idea as the translation checker:
+ * - a headword of 4+ letters matches any word that starts with its first four
+ *   letters ("abandon" -> "abandoned", "cry" is short, see below);
+ * - a shorter headword matches as a whole word, with a common ending allowed
+ *   ("kid" -> "kids", "use" -> "uses"/"used"/"using", "ski" -> "skis").
+ * A headword with several words ("look after") or variants ("a, an") uses the
+ * first word of each. Irregular forms (go/went) are not understood, so such a
+ * sentence is simply not highlighted. Matching is case-insensitive.
+ */
+export function splitByHeadword(text: string, headword: string): TextPart[] {
+  const patterns = headword
+    .split(',')
+    .map((variant) => variant.trim().toLowerCase().split(/\s+/)[0] ?? '')
+    .filter((base) => base !== '')
+    .map((base) =>
+      base.length >= 4
+        ? `${escapeRegExp(base.slice(0, 4))}[\\p{L}\\p{M}'’-]*`
+        : `(?:${escapeRegExp(base)}(?:s|es|ed|d|ing)?${base.endsWith('e') ? `|${escapeRegExp(base.slice(0, -1))}ing` : ''})`,
+    )
+  if (patterns.length === 0) return text === '' ? [] : [{ text, highlight: false }]
+
+  const regex = new RegExp(`(?<![\\p{L}\\p{N}])(?:${patterns.join('|')})(?![\\p{L}\\p{N}])`, 'giu')
+  const parts: TextPart[] = []
+  let last = 0
+  for (const match of text.matchAll(regex)) {
+    if (match.index > last) parts.push({ text: text.slice(last, match.index), highlight: false })
+    parts.push({ text: match[0], highlight: true })
+    last = match.index + match[0].length
+  }
+  if (last < text.length) parts.push({ text: text.slice(last), highlight: false })
+  return parts
+}

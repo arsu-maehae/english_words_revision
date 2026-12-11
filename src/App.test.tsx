@@ -63,16 +63,37 @@ describe('App', () => {
     ['/browse', 'Browse', 'Phase 5'],
     ['/stats', 'Stats', 'Phase 6'],
     ['/settings', 'Settings', 'Phase 6'],
-    ['/review/oxford-3000-a1', 'Review', 'Phase 4'],
   ])('%s is a placeholder naming the phase that builds it', async (path, title, phase) => {
     renderAt(path)
     expect(await screen.findByRole('heading', { name: title })).toBeInTheDocument()
     expect(screen.getByText(new RegExp(`Coming in ${phase}`))).toBeInTheDocument()
   })
 
-  it('the review placeholder shows which deck was requested', async () => {
+  it('the settings placeholder says translations are AI-assisted and being reviewed', async () => {
+    renderAt('/settings')
+    expect(await screen.findByText(/AI-assisted and are still being reviewed/)).toBeInTheDocument()
+  })
+
+  it('the review route opens the review screen for that deck', async () => {
     renderAt('/review/oxford-3000-a1')
-    expect(await screen.findByText('oxford-3000-a1')).toBeInTheDocument()
+    expect(await screen.findByRole('heading', { name: 'Oxford 3000 · A1' })).toBeInTheDocument()
+    expect(screen.queryByText(/Coming in/)).not.toBeInTheDocument()
+  })
+
+  it('on the review screen the mobile tab bar steps aside, and keeps its other classes', async () => {
+    renderAt('/review/oxford-3000-a1')
+    await screen.findByRole('link', { name: 'Leave session' })
+    const classes = screen.getByRole('navigation', { name: 'Main' }).classList
+    expect(classes.contains('max-md:hidden')).toBe(true)
+    expect(classes.contains('fixed')).toBe(true) // not glued to the previous class
+  })
+
+  it('elsewhere the tab bar is not hidden', async () => {
+    renderAt('/')
+    await screen.findByRole('heading', { name: 'Decks' })
+    expect(
+      screen.getByRole('navigation', { name: 'Main' }).classList.contains('max-md:hidden'),
+    ).toBe(false)
   })
 
   it('navigates between pages with the nav links', async () => {
@@ -89,7 +110,7 @@ describe('App', () => {
     const user = userEvent.setup()
     renderAt('/')
     await user.click(await screen.findByRole('link', { name: 'Study Oxford 3000 · A1' }))
-    expect(await screen.findByText('oxford-3000-a1')).toBeInTheDocument()
+    expect(await screen.findByRole('link', { name: 'Leave session' })).toBeInTheDocument()
   })
 
   it('shows a not-found page for unknown routes', async () => {

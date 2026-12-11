@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { Link, NavLink, Outlet } from 'react-router-dom'
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useT, type TranslationKey } from '../i18n/index.ts'
 import { BrowseIcon, HomeIcon, SettingsIcon, StatsIcon } from './icons.tsx'
 
@@ -25,6 +25,8 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
  */
 export default function Layout() {
   const t = useT()
+  // The review screen has its own fixed bottom bar, so the mobile tab bar steps aside.
+  const inReview = useLocation().pathname.startsWith('/review/')
   return (
     <div className="flex min-h-dvh flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
@@ -34,7 +36,10 @@ export default function Layout() {
           </Link>
           <nav
             aria-label={t('nav.main')}
-            className="fixed inset-x-0 bottom-0 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:static md:inset-auto md:border-0 md:bg-transparent md:p-0 dark:border-slate-800 dark:bg-slate-900"
+            className={[
+              inReview ? 'max-md:hidden' : '',
+              'fixed inset-x-0 bottom-0 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:static md:inset-auto md:border-0 md:bg-transparent md:p-0 dark:border-slate-800 dark:bg-slate-900',
+            ].join(' ')}
           >
             {NAV_ITEMS.map((item) => (
               <NavLink key={item.to} to={item.to} end={item.end} className={linkClass}>
