@@ -42,6 +42,7 @@ export default function HomePage() {
   const customDecks = useLiveQuery(() => deckRepo.getAllDecks(), [])
   const edits = useLiveQuery(() => wordEditRepo.getAll(), [])
   const ignoredRows = useLiveQuery(() => ignoredRepo.getAll(), [])
+  const reviewCount = useLiveQuery(() => reviewLogRepo.count(), [])
   const now = useNow()
   /** The open deck dialog: a new deck, or the one being renamed. */
   const [dialog, setDialog] = useState<'new' | CustomDeck>()
@@ -115,7 +116,10 @@ export default function HomePage() {
       </StatusMessage>
     )
   }
-  if (!rows) return <StatusMessage title={t('common.loading')} />
+  // Wait for everything above the decks too: nothing may appear later and push them down.
+  if (!rows || !settings || reviewCount === undefined) {
+    return <StatusMessage title={t('common.loading')} />
+  }
 
   const allDecks: Deck[] = [...BUILT_IN_DECKS, ...(customDecks ?? [])]
   const remove = (deck: CustomDeck) => {
@@ -177,8 +181,9 @@ export default function HomePage() {
 
   return (
     <div className="space-y-8">
-      <WelcomeCard />
-      <BackupReminder />
+      <h1 className="sr-only">{t('nav.home')}</h1>
+      <WelcomeCard reviews={reviewCount} settings={settings} />
+      <BackupReminder reviews={reviewCount} settings={settings} />
       <TodaySummary summary={rows.today} />
       {/* Your own decks come first once you have one. */}
       {rows.custom.length > 0 ? customSection : builtInSection}

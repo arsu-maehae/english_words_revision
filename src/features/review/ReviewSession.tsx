@@ -96,7 +96,7 @@ export default function ReviewSession({ data }: { data: ReviewData }) {
               className="w-full rounded-xl bg-indigo-600 px-6 py-4 text-lg font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
             >
               {t('review.showAnswer')}
-              <kbd className="ml-3 hidden rounded bg-white/20 px-2 py-0.5 text-xs md:inline">
+              <kbd className="ml-3 hidden rounded bg-black/20 px-2 py-0.5 text-xs md:inline">
                 Space
               </kbd>
             </button>

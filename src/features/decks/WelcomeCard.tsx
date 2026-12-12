@@ -1,14 +1,22 @@
-import { useLiveQuery } from 'dexie-react-hooks'
-import { reviewLogRepo, settingsRepo } from '../../db/index.ts'
+import { settingsRepo } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
+import type { Settings } from '../../types/settings.ts'
 
-/** Three sentences for a first visit: until dismissed, or the first review. */
-export default function WelcomeCard() {
+/**
+ * Three sentences for a first visit: until dismissed, or the first review.
+ * Takes the data as props, so it is there from Home's first paint and doesn't
+ * push the decks down a moment later.
+ */
+export default function WelcomeCard({
+  reviews,
+  settings,
+}: {
+  reviews: number
+  settings: Settings
+}) {
   const t = useT()
-  const reviews = useLiveQuery(() => reviewLogRepo.count(), [])
-  const settings = useLiveQuery(() => settingsRepo.get(), [])
 
-  if (reviews !== 0 || !settings || settings.welcomeDismissedAt !== undefined) return null
+  if (reviews !== 0 || settings.welcomeDismissedAt !== undefined) return null
 
   return (
     <section

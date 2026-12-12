@@ -5,7 +5,7 @@ function Figure({ label, value, accent }: { label: string; value: number; accent
   const language = useUiLanguage()
   return (
     <div className="flex flex-col">
-      <dt className="text-xs text-slate-500 dark:text-slate-400">{label}</dt>
+      <dt className="text-xs text-slate-600 dark:text-slate-400">{label}</dt>
       <dd className={`text-2xl font-semibold tabular-nums ${accent}`}>
         {formatNumber(value, language)}
       </dd>

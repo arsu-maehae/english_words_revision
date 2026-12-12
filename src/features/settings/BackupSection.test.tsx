@@ -1,6 +1,7 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { db, settingsRepo } from '../../db/index.ts'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db, reviewLogRepo, settingsRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
 import { makeBackup, type BackupData } from '../../lib/backup/format.ts'
@@ -62,6 +63,15 @@ function renderSection() {
 }
 const preview = () => screen.findByRole('group', { name: 'What the backup holds' })
 const button = (name: string) => screen.getByRole('button', { name })
+
+/** Feeds the reminder from the database, as Home does. */
+function LiveReminder() {
+  const reviews = useLiveQuery(() => reviewLogRepo.count(), [])
+  const settings = useLiveQuery(() => settingsRepo.get(), [])
+  return reviews === undefined || !settings ? null : (
+    <BackupReminder reviews={reviews} settings={settings} />
+  )
+}
 
 describe('export', () => {
   it('downloads a dated file holding the data', async () => {
@@ -144,7 +154,7 @@ describe('the reminder on Home', () => {
     render(
       <I18nProvider>
         <TestRouter initialEntries={['/']}>
-          <BackupReminder />
+          <LiveReminder />
         </TestRouter>
       </I18nProvider>,
     )

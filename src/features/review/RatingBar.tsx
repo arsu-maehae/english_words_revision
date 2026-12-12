@@ -52,10 +52,10 @@ export default function RatingBar({ intervals, enabled, onRate }: RatingBarProps
             ].join(' ')}
           >
             <span className="text-base font-semibold">{t(label)}</span>
-            <span className="text-xs tabular-nums opacity-90">
+            <span className="text-xs tabular-nums">
               {intervals === undefined ? ' ' : formatInterval(intervals[grade], language)}
             </span>
-            <kbd className="mt-0.5 hidden rounded bg-white/20 px-1.5 text-[10px] md:inline">
+            <kbd className="mt-0.5 hidden rounded bg-black/20 px-1.5 text-[10px] md:inline">
               {key}
             </kbd>
           </button>

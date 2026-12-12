@@ -31,20 +31,20 @@ export default function CurrentSections({
         <dl>
           <Figure label={t('stats.states.new')} value={format.number(states.new)} />
         </dl>
-        <dl className="space-y-3">
+        <div className="space-y-3">
           {STARTED.map((state) => (
             <div key={state} className="space-y-1">
-              <div className="flex justify-between gap-3 text-sm">
+              <dl className="flex justify-between gap-3 text-sm">
                 <dt>{t(`stats.states.${state}`)}</dt>
                 <dd className="font-semibold tabular-nums">{format.number(states[state])}</dd>
-              </div>
+              </dl>
               <ProportionBar
                 total={started}
                 parts={[{ value: states[state], color: 'var(--chart-single)' }]}
               />
             </div>
           ))}
-        </dl>
+        </div>
         <Note>{t('stats.states.note')}</Note>
         {directions > 1 && <Note>{t('stats.states.directions')}</Note>}
       </Section>

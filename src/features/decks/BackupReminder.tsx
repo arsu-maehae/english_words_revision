@@ -1,19 +1,21 @@
-import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router-dom'
 import { CloseIcon } from '../../components/icons.tsx'
-import { reviewLogRepo, settingsRepo } from '../../db/index.ts'
+import { settingsRepo } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
 import { shouldRemindBackup } from '../../lib/backup/reminder.ts'
+import type { Settings } from '../../types/settings.ts'
 import { useNow } from './useNow.ts'
 
 /** Suggests a backup once there is real history and no recent export. */
-export default function BackupReminder() {
+export default function BackupReminder({
+  reviews,
+  settings,
+}: {
+  reviews: number
+  settings: Settings
+}) {
   const t = useT()
   const now = useNow()
-  const reviews = useLiveQuery(() => reviewLogRepo.count(), [])
-  const settings = useLiveQuery(() => settingsRepo.get(), [])
-
-  if (reviews === undefined || !settings) return null
   const show = shouldRemindBackup({
     reviews,
     lastBackupAt: settings.lastBackupAt,

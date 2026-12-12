@@ -77,6 +77,14 @@ async function createDeck(user: User, name: string) {
 }
 
 describe('decks on Home', () => {
+  it('has the welcome card in place as soon as the decks show, so nothing jumps', async () => {
+    renderAt('/')
+    await screen.findByRole('heading', { name: 'Decks' })
+    // No waiting here: a card that arrived later would push the decks down.
+    expect(screen.getByRole('region', { name: 'Welcome' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Home' })).toBeInTheDocument()
+  })
+
   it('creates a deck with a name and an optional description', async () => {
     const user = userEvent.setup()
     renderAt('/')

@@ -1,6 +1,7 @@
 import { render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { db, settingsRepo } from '../../db/index.ts'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db, reviewLogRepo, settingsRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
 import WelcomeCard from './WelcomeCard.tsx'
@@ -10,10 +11,19 @@ beforeEach(async () => {
   await settingsRepo.ensure()
 })
 
+/** Feeds the component from the database, as Home does. */
+function LiveCard() {
+  const reviews = useLiveQuery(() => reviewLogRepo.count(), [])
+  const settings = useLiveQuery(() => settingsRepo.get(), [])
+  return reviews === undefined || !settings ? null : (
+    <WelcomeCard reviews={reviews} settings={settings} />
+  )
+}
+
 const renderCard = () =>
   render(
     <I18nProvider>
-      <WelcomeCard />
+      <LiveCard />
     </I18nProvider>,
   )
 const card = () => screen.queryByRole('region', { name: 'Welcome' })
