@@ -1,0 +1,67 @@
+# Decisions
+
+Short records of the choices that shape this app: what we faced, what we chose, and what it costs.
+
+## 1. Vocabulary is a static file, not database rows
+
+**Context.** The app ships 5,921 entries that change only when we release. User data changes all the time.
+
+**Decision.** We fetch `vocab.json` and the translations as static files and never copy them into IndexedDB. The database holds only what the user creates.
+
+**Trade-off.** A release can fix words and translations with no data migration, and backups stay small. In exchange we search and filter in memory, and ids in the file must never change, because stored progress points at them.
+
+## 2. Cards are created on first study, one per word and direction
+
+**Context.** Two directions over the whole vocabulary would be nearly 12,000 cards, almost all untouched, and the same word can sit in a built-in deck and several custom ones.
+
+**Decision.** We write a card only when a word is first answered, with an id made of the word id and the direction. Decks are only lists of words.
+
+**Trade-off.** The database stays as small as what has been studied, learning a word once counts in every deck, and deleting a deck loses nothing. We have to derive every count of new words from the vocabulary minus the cards (that logic lives in `buildQueue`), and we cannot schedule one word differently in different decks.
+
+## 3. FSRS for scheduling
+
+**Context.** Spaced repetition needs a rule for when to show a card again.
+
+**Decision.** We use FSRS through `ts-fsrs` and write no scheduling of our own. We chose it over SM-2 because it models the chance of recall and lets the user set a target.
+
+**Trade-off.** We get a well-studied algorithm and a meaningful "desired retention" setting. Its behaviour is harder to predict by hand than SM-2's, and we use the default parameters rather than fitting them to each user.
+
+## 4. A study day starts at 04:00
+
+**Context.** Daily limits and streaks need a definition of "today", and people study past midnight.
+
+**Decision.** The day runs from 04:00 to 04:00 local time, and everything "today" is measured from there.
+
+**Trade-off.** A late session counts for the evening it belongs to. The rule is not configurable, and travelling across time zones can shift which day a review falls in.
+
+## 5. Hash routing
+
+**Context.** GitHub Pages serves files only: a deep link such as `/stats` would be a 404 without workarounds.
+
+**Decision.** We keep routes after `#` with React Router's hash data router, which still supports blocking navigation when an edit is unsaved.
+
+**Trade-off.** Every link and reload works on any static host. URLs look less clean, and the `#` cannot be used for plain in-page anchors.
+
+## 6. Charts are our own SVG components
+
+**Context.** The statistics page needs bars, a calendar heatmap and progress bars.
+
+**Decision.** We draw them as small React components, each readable by keyboard and with a text or table equivalent.
+
+**Trade-off.** No dependency, a small bundle and full control of accessibility and dark mode. A new kind of chart is work we have to do ourselves.
+
+## 7. Source data is corrected through an overrides file
+
+**Context.** The word-list CSVs contain duplicates, ambiguous senses and typos.
+
+**Decision.** We never edit the raw files. Corrections go in `data/overrides.json`, each with a reason, and one that matches nothing fails the build.
+
+**Trade-off.** Every change to the source is visible and survives replacing a CSV. It is more ceremony than fixing a cell, and an update to a CSV can require updating overrides.
+
+## 8. Daily limits are global
+
+**Context.** With many decks, limits per deck would add up to far more work than intended.
+
+**Decision.** New-card and review limits apply to the whole day across all decks.
+
+**Trade-off.** The setting means what it says. The numbers shown on each deck can't be added together, which Home has to explain.

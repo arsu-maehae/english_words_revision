@@ -4,7 +4,7 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 
 ## Roadmap (source of truth for phase numbers)
 
-0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations | 4 Review screen (+ i18n, day boundary, schema v2) | 5 Decks, browse, word editing | 6 Stats + settings + backup | 7 Deploy, PWA, README
+0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅
 
 ## Architecture
 
@@ -104,14 +104,6 @@ Adding an optional field to a stored row needs no schema version when the field 
 - **The theme is a class on `<html>`** (`@custom-variant dark` in `index.css`), so the setting can override the system. `ThemeSync` applies it; an inline script in `index.html` applies it before first paint from a localStorage copy. `theme.test.ts` runs that script, so change the two together.
 - The UI supports English and Thai. Use the "Noto Sans Thai" font for Thai text.
 - Mobile-first responsive design.
-
-### Thai translations
-
-- **Claude Code writes the translations** directly into `data/translations/done/batch-NNN.json`, following `data/translations/GUIDELINES.md` exactly. No external APIs, no API keys. Scripts only prepare input, validate and merge.
-- `npm run translations:prepare` writes the (derived, git-ignored) `data/translations/todo/batch-NNN.json`, 100 words each. It never overwrites a batch that already has output in `done/`.
-- `npm run translations:build` validates every done batch and merges them into `src/data/translations.th.json` (a `TranslationMap`, committed like `vocab.json`) plus `data/reports/translations-report.md`. It fails on bad data; flags are advice.
-- `verified` is always `false` in generated translations. Only a human sets it, via word edits.
-- Missing translations are normal until every batch is done: `getTranslation(wordId)` returns `undefined`.
 
 ## Workflow
 

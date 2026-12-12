@@ -1,53 +1,194 @@
 # Vocab SRS
 
+A flashcard app for learning English vocabulary with Thai meanings. It runs entirely in your browser, works offline, and uses spaced repetition to bring each word back just before you would forget it.
+
 [![CI](https://github.com/arsu-maehae/english_words_revision/actions/workflows/ci.yml/badge.svg)](https://github.com/arsu-maehae/english_words_revision/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-A local-first, Anki-style flashcard app for learning English vocabulary from the Oxford 3000 and Oxford 5000 word lists, with Thai translations and FSRS spaced repetition.
+**Live demo:** <https://arsu-maehae.github.io/english_words_revision/> (available after the first deploy)
 
-> **Status:** Phase 3 — Thai translations (pilot batch done). Studying is not built yet.
+![The back of a flashcard: the word, its Thai meaning, an example in both languages, and four rating buttons](docs/screenshots/review-card-back.png)
 
-## Tech stack
+![The word panel in Browse: translation, editing, and study progress for both directions](docs/screenshots/browse-word-panel.png)
 
-- [Vite](https://vite.dev) + [React](https://react.dev) + TypeScript (strict)
-- [Tailwind CSS](https://tailwindcss.com)
-- [Dexie](https://dexie.org) (IndexedDB) for local storage
-- [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) for scheduling
-- [React Router](https://reactrouter.com), [PapaParse](https://www.papaparse.com)
-- ESLint + Prettier, [Vitest](https://vitest.dev) + React Testing Library
+![The statistics page: today's answers, streaks, reviews per day and an activity calendar](docs/screenshots/stats.png)
 
-## Getting started
+_The statistics screenshot uses generated sample data, not anyone's real history._
 
-```bash
-npm install
-npm run dev
-```
+## Features
 
-| Script               | Description                         |
-| -------------------- | ----------------------------------- |
-| `npm run dev`        | Start the dev server                |
-| `npm run build`      | Type-check and build for production |
-| `npm run preview`    | Preview the production build        |
-| `npm run lint`       | Lint with ESLint                    |
-| `npm run format`     | Format with Prettier                |
-| `npm run test`       | Run the test suite once             |
-| `npm run test:watch` | Run tests in watch mode             |
+**Study**
+
+- Flashcards English → Thai, Thai → English, or both
+- Four ratings (Again, Hard, Good, Easy), each showing when the card would come back
+- Keyboard shortcuts (Space, 1–4, Ctrl/Cmd+Z), with multi-level undo
+- Daily limits for new cards and reviews, and pronunciation through the browser's speech voices
+
+**Vocabulary**
+
+- Decks for every level of the Oxford 3000 and Oxford 5000, plus your own decks
+- Search and filter all 5,921 entries by list, level, part of speech and status
+- Correct a translation or an example, and export your corrections
+- Ignore words you don't want to study, without losing their history
+
+**Progress**
+
+- Today's answers, streaks, reviews per day, an activity calendar and retention
+- Cards by state, a forecast of upcoming reviews and progress per deck
+
+**Your data**
+
+- Everything stays in this browser: no account, no server, no tracking
+- Full backup to a JSON file, and restore that checks every row before replacing anything
+- English and Thai interface, light and dark theme
+
+**Offline**
+
+- Installable as an app
+- Works with no connection after the first visit
+- A new version waits for you to press Reload, so it never interrupts a review
 
 ## How it works
 
-- **Local-first.** Everything you do is stored in your browser's IndexedDB (via Dexie). There is no backend and there are no accounts.
-- **Vocabulary is static.** `src/data/vocab.json` is fetched at runtime and never copied into the database. IndexedDB holds only your data: cards, review logs, custom decks, settings and word edits.
-- **Cards are created lazily.** A word with no card yet counts as new. Progress belongs to a word and direction (English→Thai or Thai→English), so a word in two decks shares one card.
+**Spaced repetition.** Reviewing a word the day after you learn it helps; reviewing it again an hour later hardly does. After each card you say how well you remembered it, and the app chooses the next time to show it: minutes away for a word you missed, days or months away for one you know. A word you keep remembering comes back less and less often, so your time goes to the words you are about to lose.
 
-## Project structure
+**FSRS.** The timing comes from [FSRS](https://github.com/open-spaced-repetition/ts-fsrs), a modern scheduling algorithm that estimates, for each card, how likely you are to remember it on any given day. You choose the target (90% by default) and it schedules the review for when your chance drops to that. The app never invents its own intervals.
 
-See [CLAUDE.md](CLAUDE.md) for project rules and the folder layout.
+**A day starts at 04:00.** "Today" runs from 4 a.m. to 4 a.m. local time, so studying at 1 a.m. still counts for the evening before.
 
-## Data
+**Cards appear when you need them.** The word lists are fixed reference data that the app downloads. A card is only written to your browser the first time you study a word; until then the word simply counts as new. Progress belongs to the word and direction, not to a deck, so a word in two decks is learned once.
 
-Source word lists live in `data/raw/` and are never edited. `npm run build:vocab` turns them into `src/data/vocab.json` (5,921 entries) and writes `data/reports/vocab-report.md`. Both outputs are committed, so the app build does not depend on running the script.
+**Daily limits are shared.** New cards (20 by default) and reviews (200) are limits for the whole day, not for each deck.
 
-The pipeline (`scripts/vocab/`) parses and validates the CSVs, normalizes parts of speech, cleans words, applies the manual corrections in `data/overrides.json`, flags questionable rows, resolves overlaps between the two lists (the 3000 entry wins) and assigns stable ids. It fails loudly on unexpected row counts, unknown parts of speech and stale overrides, and the output is deterministic. Read the [data-quality report](data/reports/vocab-report.md) for every flag, overlap and override.
+## Architecture
 
-## Thai translations
+```mermaid
+flowchart LR
+  csv["data/raw/*.csv<br/>Oxford word lists"] --> build["npm run build:vocab<br/>+ data/overrides.json"]
+  build --> vocab["vocab.json<br/>(static)"]
+  batches["data/translations/done/<br/>translation batches"] --> tbuild["npm run translations:build"]
+  tbuild --> th["translations.th.json<br/>(static)"]
+  vocab --> app["React app"]
+  th --> app
+  app <--> idb[("IndexedDB<br/>your data only")]
+```
 
-Translations are written in batches of 100 words (`data/translations/done/`) following [the guidelines](data/translations/GUIDELINES.md), then merged and validated by `npm run translations:build` into `src/data/translations.th.json`. See the [translations report](data/reports/translations-report.md) for coverage and flags. Every translation ships with `verified: false` until a person has checked it.
+The static files are built ahead of time, committed, and fetched by the app. IndexedDB holds only what belongs to you: cards, review logs, custom decks, settings, your word edits and ignored words. The reasons behind the main choices are in [docs/decisions.md](docs/decisions.md).
+
+| Folder               | What is in it                                                           |
+| -------------------- | ----------------------------------------------------------------------- |
+| `src/types/`         | Domain types                                                            |
+| `src/db/`            | Dexie schema, migrations and repositories                               |
+| `src/lib/`           | Pure business logic (queue, scheduling, statistics, backup), with tests |
+| `src/features/`      | The pages: review, decks, browse, stats, settings                       |
+| `src/components/`    | Shared UI, including the SVG charts                                     |
+| `src/i18n/`          | English and Thai dictionaries                                           |
+| `src/data/`          | Generated JSON that the app loads                                       |
+| `scripts/`           | Data-processing scripts                                                 |
+| `data/raw/`          | The original CSV files, never edited                                    |
+| `data/translations/` | Translation guidelines and batches                                      |
+| `data/reports/`      | Generated data-quality reports                                          |
+
+## Tech stack
+
+| Choice                                          | Why                                                                                                                                            |
+| ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| React 19, Vite 8, TypeScript (strict, no `any`) | A small static app with fast builds, and types that catch data mistakes                                                                        |
+| Dexie over IndexedDB                            | Local-first: it works offline and needs no accounts or server. Dexie adds indexes, transactions and schema versions                            |
+| ts-fsrs                                         | FSRS adapts to each card's difficulty and aims for a chosen recall rate. The older SM-2 grows intervals by a fixed rule and has no such target |
+| Tailwind CSS 4                                  | Consistent spacing and dark mode without a separate stylesheet per component                                                                   |
+| Hand-built SVG charts                           | A few simple charts don't justify a charting library, and these can be keyboard and screen-reader friendly                                     |
+| React Router with hash routing                  | GitHub Pages serves every page without redirect tricks                                                                                         |
+| vite-plugin-pwa (Workbox)                       | Offline support and installation from a few lines of configuration                                                                             |
+| Vitest, React Testing Library, fake-indexeddb   | Fast tests that use the real database code, in memory                                                                                          |
+
+## Data pipeline
+
+The two CSV files have 5,934 rows and could not be used as they were:
+
+- **Cross-list overlaps:** 12 words appear with the same part of speech in both lists. The Oxford 3000 entry is kept.
+- **Duplicate rows:** an extra "an" beside "a, an" is dropped.
+- **Two senses under one spelling:** _ring_, _tear_ and _lie_ needed a sense note to tell their cards apart.
+- **Source typos:** a stray capital ("Abolish"), and wrong parts of speech (_diplomatic_ as a noun, _produce_ "food grown" as a verb).
+
+The fixes live in [`data/overrides.json`](data/overrides.json), each with a reason, so the raw files stay untouched and every change is visible. An override that matches no row fails the build. The result is **5,921 entries** (3,777 from the Oxford 3000, 2,144 from the Oxford 5000), listed with every flag in the [data-quality report](data/reports/vocab-report.md).
+
+Every entry has a readable, stable id such as `3000-cat-n`. Your progress is stored against it, so ids never change once released.
+
+## Translations
+
+The Thai meanings and example sentences were written with AI assistance (Claude), in batches of 100 words, following [written guidelines](data/translations/GUIDELINES.md). A script validates each batch and reports entries worth a second look.
+
+**Coverage as of 12 December 2026:** 2,100 of 5,921 entries (35.5%), from 21 of 60 batches: all of Oxford 3000 A1 and A2, and the first 60 words of B1. Words without a translation are not offered for study yet. See the [translations report](data/reports/translations-report.md).
+
+Each translation has a `verified` flag, and every generated one is `false`. To review them:
+
+1. In the app, open **Browse**, pick a word and choose **Edit translation**. Tick **I have checked this translation** when you are satisfied.
+2. Press **Export my edits**.
+3. Run `npm run translations:apply-edits -- path/to/edits.json`, which writes your corrections back into the batches.
+
+## Testing
+
+```bash
+npm test
+```
+
+988 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+
+## Getting started
+
+You need Node.js 20.19 or newer, or 22.12 or newer (CI uses the version in `.nvmrc`).
+
+```bash
+git clone https://github.com/arsu-maehae/english_words_revision.git
+cd english_words_revision
+npm ci
+npm run dev
+```
+
+The dev server prints its address, normally <http://localhost:5173/>.
+
+To try the production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+Then open <http://localhost:4173/english_words_revision/>. The build is served under the repository's name, as on GitHub Pages; set `VITE_BASE` to host it somewhere else.
+
+| Script                                       | What it does                                                 |
+| -------------------------------------------- | ------------------------------------------------------------ |
+| `npm run dev`                                | Start the dev server                                         |
+| `npm run build`                              | Type-check and build for production into `dist/`             |
+| `npm run preview`                            | Serve the production build locally                           |
+| `npm test`                                   | Run the tests once                                           |
+| `npm run test:watch`                         | Run the tests on every change                                |
+| `npm run lint`                               | Lint with ESLint                                             |
+| `npm run format`                             | Format with Prettier                                         |
+| `npm run icons`                              | Regenerate the app icons in `public/` from `public/icon.svg` |
+| `npm run build:vocab`                        | Rebuild `src/data/vocab.json` and its report from the CSVs   |
+| `npm run translations:prepare`               | Write the next translation batches to fill in                |
+| `npm run translations:build`                 | Validate the finished batches and merge them                 |
+| `npm run translations:apply-edits -- <file>` | Put corrections exported from the app into the batches       |
+
+Deployment is automatic: when CI passes on `main`, the [deploy workflow](.github/workflows/deploy.yml) publishes to GitHub Pages.
+
+## Data and licensing
+
+The **code** is under the [MIT license](LICENSE).
+
+The **Oxford 3000 and Oxford 5000 word lists and their CEFR levels are © Oxford University Press**. They are included for educational use. This project is not affiliated with or endorsed by Oxford University Press, and the lists (the files in `data/raw/`, and the words and levels derived from them) are **not** covered by the MIT license. If you hold rights in this data and object to its use here, please open an issue and it will be removed.
+
+The **Thai translations and example sentences** are AI-assisted original content, included under this repository's MIT license. They may contain errors.
+
+## Known limitations and future improvements
+
+- **No sync between devices.** A backup file is the only way to move your progress.
+- **Your browser holds the only copy.** The app asks the browser to keep its storage, but clearing site data erases it. Export a backup now and then.
+- **Translations are unfinished and unverified.** No B2 or C1 words can be studied yet.
+- **The Thai interface text has been reviewed by one person at most** and may read unnaturally in places.
+- **You cannot add your own words**, only group and edit the listed ones.
+- **Pronunciation depends on the voices your device has**, and some need a connection.
+- **The first load downloads the whole vocabulary** (about 150 kB of compressed data besides the code). Splitting it by level, or showing the page before it arrives, would make a first visit on a slow phone faster.
+- **After some actions keyboard focus returns to the top of the page** (dismissing the welcome card, finishing a session). Moving it to the next useful control would help keyboard and screen-reader users.
