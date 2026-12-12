@@ -1,12 +1,12 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useCallback, useMemo, useRef } from 'react'
+import { useCallback, useMemo, useRef, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
 import { deckRepo, wordEditRepo } from '../../db/index.ts'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { matchesFilters, type BrowseFilters } from '../../lib/browse/filters.ts'
 import { paginate } from '../../lib/browse/paginate.ts'
 import { buildSearchIndex, searchWords } from '../../lib/browse/search.ts'
-import { BUILT_IN_DECKS, findDeck } from '../../lib/decks/builtInDecks.ts'
+import { BUILT_IN_DECKS, findDeck, isBuiltInDeck } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
 import { downloadJson } from '../../lib/download.ts'
 import { buildDisplayMap } from '../../lib/translations/displayEntry.ts'
@@ -17,10 +17,12 @@ import { useVocab } from '../../lib/vocab/useVocab.ts'
 import type { LoadedVocab } from '../../lib/vocab/validateVocab.ts'
 import type { CustomDeck } from '../../types/deck.ts'
 import type { WordEdit } from '../../types/translation.ts'
+import AddToDeckDialog from './AddToDeckDialog.tsx'
 import FilterPanel from './FilterPanel.tsx'
 import Pagination from './Pagination.tsx'
 import ResultRow from './ResultRow.tsx'
 import SearchBox from './SearchBox.tsx'
+import SelectionBar from './SelectionBar.tsx'
 import { useBrowseQuery } from './useBrowseQuery.ts'
 import WordPanel from './WordPanel.tsx'
 
@@ -80,6 +82,48 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
     top.current?.scrollIntoView({ block: 'start' })
   }
 
+  // --- Selection: kept across pages, dropped when the results change ---------
+  const [selection, setSelection] = useState<ReadonlySet<string>>(() => new Set())
+  const [notice, setNotice] = useState('')
+  const [adding, setAdding] = useState(false)
+  const resultKey = JSON.stringify([query.q, query.filters])
+  const [selectionFor, setSelectionFor] = useState(resultKey)
+  if (selectionFor !== resultKey) {
+    setSelectionFor(resultKey)
+    setSelection(new Set())
+    setNotice('')
+  }
+
+  const select = (ids: readonly string[], on: boolean) => {
+    setNotice('')
+    setSelection((current) => {
+      const next = new Set(current)
+      for (const id of ids) {
+        if (on) next.add(id)
+        else next.delete(id)
+      }
+      return next
+    })
+  }
+  const pageIds = page.items.map((word) => word.id)
+
+  const filteredDeck =
+    query.filters.deck === undefined ? undefined : findDeck(query.filters.deck, customDecks)
+  const removeFromDeck =
+    filteredDeck === undefined || isBuiltInDeck(filteredDeck)
+      ? undefined
+      : () => {
+          void deckRepo.removeWords(filteredDeck.id, [...selection]).then((count) => {
+            setSelection(new Set())
+            setNotice(
+              t('deck.removed', {
+                count: formatNumber(count, language),
+                deck: filteredDeck.name,
+              }),
+            )
+          })
+        }
+
   const open = query.word === undefined ? undefined : vocab.byId.get(query.word)
 
   return (
@@ -102,6 +146,33 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
           count: formatNumber(results.length, language),
         })}
       </p>
+      <p aria-live="polite" className="text-sm font-medium text-green-700 dark:text-green-400">
+        {notice}
+      </p>
+      {results.length > 0 && (
+        <SelectionBar
+          selectedCount={selection.size}
+          matchCount={results.length}
+          pageSelected={pageIds.filter((id) => selection.has(id)).length}
+          pageSize={pageIds.length}
+          onTogglePage={(on) => {
+            select(pageIds, on)
+          }}
+          onSelectAll={() => {
+            select(
+              results.map((word) => word.id),
+              true,
+            )
+          }}
+          onClear={() => {
+            setSelection(new Set())
+          }}
+          onAddToDeck={() => {
+            setAdding(true)
+          }}
+          onRemoveFromDeck={removeFromDeck}
+        />
+      )}
       {results.length === 0 ? (
         <p className="py-8 text-center text-slate-600 dark:text-slate-400">
           {t('browse.noMatches')}
@@ -117,12 +188,31 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
               word={word}
               entry={display.get(word.id)}
               edited={editsById.has(word.id)}
+              selected={selection.has(word.id)}
+              onSelect={(id, on) => {
+                select([id], on)
+              }}
               onOpen={openWord}
             />
           ))}
         </ul>
       )}
       <Pagination page={page.page} pageCount={page.pageCount} onPage={goToPage} />
+      {adding && (
+        <AddToDeckDialog
+          wordIds={[...selection]}
+          customDecks={customDecks}
+          decks={decks}
+          onAdded={(deck, added) => {
+            setAdding(false)
+            setSelection(new Set())
+            setNotice(t('deck.added', { count: formatNumber(added, language), deck }))
+          }}
+          onClose={() => {
+            setAdding(false)
+          }}
+        />
+      )}
       {open && (
         <WordPanel
           key={open.id}

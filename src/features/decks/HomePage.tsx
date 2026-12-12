@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
 import { cardRepo, deckRepo, reviewLogRepo, settingsRepo, wordEditRepo } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
@@ -9,16 +9,17 @@ import { buildQueue, type QueueCounts } from '../../lib/queue/buildQueue.ts'
 import { getStudyDayStart } from '../../lib/time/studyDay.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
-import type { Deck } from '../../types/deck.ts'
+import type { CustomDeck, Deck } from '../../types/deck.ts'
 import { getTodaySummary } from '../../lib/queue/todaySummary.ts'
 import DeckCard from './DeckCard.tsx'
+import DeckFormDialog from './DeckFormDialog.tsx'
 import TodaySummary from './TodaySummary.tsx'
 import { useNow } from './useNow.ts'
 
 type TodaySummaryData = ReturnType<typeof getTodaySummary>
 
-interface DeckRow {
-  deck: Deck
+interface DeckRow<D extends Deck = Deck> {
+  deck: D
   total: number
   today: QueueCounts
 }
@@ -32,6 +33,8 @@ export default function HomePage() {
   const customDecks = useLiveQuery(() => deckRepo.getAllDecks(), [])
   const edits = useLiveQuery(() => wordEditRepo.getAll(), [])
   const now = useNow()
+  /** The open deck dialog: a new deck, or the one being renamed. */
+  const [dialog, setDialog] = useState<'new' | CustomDeck>()
   const dayStart = getStudyDayStart(now)
   const todayLogs = useLiveQuery(
     () => reviewLogRepo.getByDateRange(dayStart, Number.MAX_SAFE_INTEGER),
@@ -39,7 +42,7 @@ export default function HomePage() {
   )
 
   const rows = useMemo<
-    { builtIn: DeckRow[]; custom: DeckRow[]; today: TodaySummaryData } | undefined
+    { builtIn: DeckRow[]; custom: DeckRow<CustomDeck>[]; today: TodaySummaryData } | undefined
   >(() => {
     if (
       vocab.status !== 'ready' ||
@@ -54,7 +57,7 @@ export default function HomePage() {
     }
     const editsById = new Map(edits.map((edit) => [edit.wordId, edit]))
     // What you will actually study today: limited, and without untranslated words.
-    const toRow = (deck: Deck): DeckRow => {
+    const toRow = <D extends Deck>(deck: D): DeckRow<D> => {
       const deckWordIds = getDeckWordIds(deck, vocab.data)
       const { counts } = buildQueue({
         deckWordIds,
@@ -101,6 +104,13 @@ export default function HomePage() {
   }
   if (!rows) return <StatusMessage title={t('common.loading')} />
 
+  const allDecks: Deck[] = [...BUILT_IN_DECKS, ...(customDecks ?? [])]
+  const remove = (deck: CustomDeck) => {
+    if (window.confirm(t('deck.deleteConfirm', { deck: deck.name }))) {
+      void deckRepo.deleteDeck(deck.id)
+    }
+  }
+
   return (
     <div className="space-y-8">
       <TodaySummary summary={rows.today} />
@@ -114,17 +124,56 @@ export default function HomePage() {
           ))}
         </ul>
       </section>
-      {rows.custom.length > 0 && (
-        <section aria-labelledby="custom-heading">
-          <h2 id="custom-heading" className="mb-3 text-xl font-semibold">
+      <section aria-labelledby="custom-heading">
+        <div className="mb-3 flex items-center justify-between gap-3">
+          <h2 id="custom-heading" className="text-xl font-semibold">
             {t('home.customDecks')}
           </h2>
+          <button
+            type="button"
+            onClick={() => {
+              setDialog('new')
+            }}
+            className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+          >
+            {t('deck.new')}
+          </button>
+        </div>
+        {rows.custom.length === 0 ? (
+          <p className="text-sm text-slate-600 dark:text-slate-400">{t('deck.none')}</p>
+        ) : (
           <ul className="space-y-3">
             {rows.custom.map(({ deck, total, today }) => (
-              <DeckCard key={deck.id} deck={deck} total={total} today={today} />
+              <DeckCard
+                key={deck.id}
+                deck={deck}
+                total={total}
+                today={today}
+                onRename={() => {
+                  setDialog(deck)
+                }}
+                onDelete={() => {
+                  remove(deck)
+                }}
+              />
             ))}
           </ul>
-        </section>
+        )}
+      </section>
+      {dialog !== undefined && (
+        <DeckFormDialog
+          title={t(dialog === 'new' ? 'deck.new' : 'deck.renameTitle')}
+          submitLabel={t(dialog === 'new' ? 'deck.create' : 'edit.save')}
+          decks={allDecks}
+          {...(dialog === 'new' ? {} : { editing: dialog })}
+          onSubmit={async (fields) => {
+            if (dialog === 'new') await deckRepo.createDeck(fields)
+            else await deckRepo.updateDeck(dialog.id, fields)
+          }}
+          onClose={() => {
+            setDialog(undefined)
+          }}
+        />
       )}
     </div>
   )

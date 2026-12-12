@@ -8,11 +8,20 @@ interface ResultRowProps {
   word: VocabEntry
   entry: DisplayEntry | undefined
   edited: boolean
+  selected: boolean
+  onSelect: (wordId: string, selected: boolean) => void
   onOpen: (wordId: string) => void
 }
 
 /** One word in the results: a table-like row on desktop, a stacked card on mobile. */
-export default function ResultRow({ word, entry, edited, onOpen }: ResultRowProps) {
+export default function ResultRow({
+  word,
+  entry,
+  edited,
+  selected,
+  onSelect,
+  onOpen,
+}: ResultRowProps) {
   const t = useT()
   const posNames = word.pos.map((pos) => {
     const key: TranslationKey = `pos.${pos}`
@@ -20,6 +29,17 @@ export default function ResultRow({ word, entry, edited, onOpen }: ResultRowProp
   })
   return (
     <li className="flex items-stretch rounded-xl border border-slate-200 bg-white md:rounded-none md:border-0 md:border-b dark:border-slate-800 dark:bg-slate-900">
+      <label className="flex w-11 shrink-0 cursor-pointer items-center justify-center">
+        <input
+          type="checkbox"
+          aria-label={t('select.word', { word: word.word })}
+          checked={selected}
+          onChange={(event) => {
+            onSelect(word.id, event.target.checked)
+          }}
+          className="size-5 accent-indigo-600"
+        />
+      </label>
       <button
         type="button"
         onClick={() => {

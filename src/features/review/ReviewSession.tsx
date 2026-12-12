@@ -116,6 +116,7 @@ export default function ReviewSession({ data }: { data: ReviewData }) {
           sessionCards={session.stats.cards}
           waitMs={session.waitMs}
           awaitingTranslation={session.awaitingTranslation}
+          noWords={session.totalWords === 0}
           allUntranslated={
             session.totalWords > 0 && session.awaitingTranslation === session.totalWords
           }

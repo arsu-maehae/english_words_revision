@@ -319,6 +319,8 @@ describe('rating', () => {
       await waitFor(async () => {
         expect(await logs()).toHaveLength(rated.length)
       })
+      // Saved is not yet shown: a key pressed before the next card is on screen is ignored.
+      await ready()
     }
     const byWord = new Map((await logs()).map((l) => [l.cardId, l.rating]))
     expect(rated.map((w) => byWord.get(`3000-${w.replace('word', '')}-n:en-th`))).toEqual([

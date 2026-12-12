@@ -14,6 +14,8 @@ interface SessionEndProps {
   /** Time until the next learning card is due. Only for `wait`. */
   waitMs: number
   awaitingTranslation: number
+  /** The deck has no words at all (a new custom deck). */
+  noWords: boolean
   /** Every word of the deck is still awaiting translation. */
   allUntranslated: boolean
   onStudyNow: () => void
@@ -38,6 +40,7 @@ export default function SessionEnd({
   sessionCards,
   waitMs,
   awaitingTranslation,
+  noWords,
   allUntranslated,
   onStudyNow,
 }: SessionEndProps) {
@@ -103,10 +106,18 @@ export default function SessionEnd({
     body = (
       <>
         <h2 className="text-2xl font-semibold">
-          {allUntranslated ? t('review.empty.untranslatedTitle') : t('review.empty.title')}
+          {noWords
+            ? t('review.empty.noWordsTitle')
+            : allUntranslated
+              ? t('review.empty.untranslatedTitle')
+              : t('review.empty.title')}
         </h2>
         <p className="max-w-md text-slate-600 dark:text-slate-400">
-          {allUntranslated ? t('review.empty.untranslatedBody') : t('review.empty.body')}
+          {noWords
+            ? t('review.empty.noWordsBody')
+            : allUntranslated
+              ? t('review.empty.untranslatedBody')
+              : t('review.empty.body')}
         </p>
         {awaiting}
       </>

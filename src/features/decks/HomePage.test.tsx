@@ -245,10 +245,12 @@ describe('HomePage custom decks', () => {
     )
   })
 
-  it('does not show "Your decks" when there are none', async () => {
+  it('offers a new deck when there are none', async () => {
     renderHome()
     await statsFor(A1)
-    expect(screen.queryByRole('region', { name: 'Your decks' })).not.toBeInTheDocument()
+    const region = screen.getByRole('region', { name: 'Your decks' })
+    expect(region).toHaveTextContent('No decks of your own yet.')
+    expect(screen.getByRole('button', { name: 'New deck' })).toBeInTheDocument()
   })
 })
 

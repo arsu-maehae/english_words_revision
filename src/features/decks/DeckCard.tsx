@@ -34,20 +34,30 @@ interface DeckCardProps {
   total: number
   /** What today's session holds (limited), from buildQueue. */
   today: QueueCounts
+  /** Given for the user's own decks only. */
+  onRename?: () => void
+  onDelete?: () => void
 }
+
+const small = 'min-h-11 text-sm font-medium text-slate-600 underline dark:text-slate-400'
 
 /**
  * One deck on the Home page: today's new / learning / review counts, the
  * deck's total words, and how many words are still waiting for a translation.
  */
-export default function DeckCard({ deck, total, today }: DeckCardProps) {
+export default function DeckCard({ deck, total, today, onRename, onDelete }: DeckCardProps) {
   const t = useT()
   const language = useUiLanguage()
   const awaiting = today.awaitingTranslation
   return (
     <li className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <div className="min-w-0">
-        <h3 className="font-medium">{deck.name}</h3>
+        <h3 className="font-medium break-words">{deck.name}</h3>
+        {'description' in deck && deck.description !== '' && (
+          <p className="text-sm break-words text-slate-600 dark:text-slate-400">
+            {deck.description}
+          </p>
+        )}
         <dl className="mt-2 flex gap-6">
           <Stat label={t('home.stat.total')} value={total} />
           <Stat label={t('home.stat.new')} value={today.new} highlight />
@@ -60,6 +70,33 @@ export default function DeckCard({ deck, total, today }: DeckCardProps) {
               count: formatNumber(awaiting, language),
             })}
           </p>
+        )}
+        {onRename && onDelete && (
+          <div className="mt-1 flex gap-4">
+            <Link
+              to={`/browse?deck=${deck.id}`}
+              aria-label={t('deck.wordsOf', { deck: deck.name })}
+              className={[small, 'inline-flex items-center'].join(' ')}
+            >
+              {t('deck.words')}
+            </Link>
+            <button
+              type="button"
+              aria-label={t('deck.renameDeck', { deck: deck.name })}
+              onClick={onRename}
+              className={small}
+            >
+              {t('deck.rename')}
+            </button>
+            <button
+              type="button"
+              aria-label={t('deck.deleteDeck', { deck: deck.name })}
+              onClick={onDelete}
+              className={small}
+            >
+              {t('deck.delete')}
+            </button>
+          </div>
         )}
       </div>
       <Link
