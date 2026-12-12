@@ -105,6 +105,7 @@ export default function DeckCard({ deck, total, today, onRename, onDelete }: Dec
         )}
       </div>
       <Link
+        data-study
         to={`/review/${deck.id}`}
         aria-label={t('home.studyDeck', { deck: deck.name })}
         className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"

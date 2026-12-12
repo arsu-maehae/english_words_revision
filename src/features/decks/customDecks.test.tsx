@@ -77,6 +77,18 @@ async function createDeck(user: User, name: string) {
 }
 
 describe('decks on Home', () => {
+  it('moves focus to the first deck when the welcome card is dismissed', async () => {
+    const user = userEvent.setup()
+    renderAt('/')
+    const gotIt = await screen.findByRole('button', { name: 'Got it' })
+    gotIt.focus()
+    await user.keyboard('{Enter}')
+    await waitFor(() => {
+      expect(screen.queryByRole('region', { name: 'Welcome' })).not.toBeInTheDocument()
+    })
+    expect(screen.getAllByRole('link', { name: /^Study / })[0]).toHaveFocus()
+  })
+
   it('has the welcome card in place as soon as the decks show, so nothing jumps', async () => {
     renderAt('/')
     await screen.findByRole('heading', { name: 'Decks' })

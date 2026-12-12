@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { formatDuration } from '../../lib/time/formatDuration.ts'
@@ -49,6 +49,13 @@ export default function SessionEnd({
 }: SessionEndProps) {
   const t = useT()
   const language = useUiLanguage()
+  // The card and its buttons are gone once the session is over: put focus on what
+  // replaced them. Not when the screen is what the deck opened with.
+  const heading = useRef<HTMLHeadingElement>(null)
+  const finished = sessionCards > 0
+  useEffect(() => {
+    if (finished) heading.current?.focus()
+  }, [phase, finished])
   const emptyReason = noWords
     ? 'noWords'
     : allIgnored
@@ -90,7 +97,7 @@ export default function SessionEnd({
     const next = timeUntil(waitMs)
     body = (
       <>
-        <h2 className="text-2xl font-semibold">
+        <h2 ref={heading} tabIndex={-1} className="text-2xl font-semibold">
           {t(next.unit === 'h' ? 'review.wait.hours' : 'review.wait.minutes', {
             count: formatNumber(next.count, language),
           })}
@@ -106,7 +113,9 @@ export default function SessionEnd({
   } else if (phase === 'done') {
     body = (
       <>
-        <h2 className="text-2xl font-semibold">{t('review.done.title')}</h2>
+        <h2 ref={heading} tabIndex={-1} className="text-2xl font-semibold">
+          {t('review.done.title')}
+        </h2>
         {summary}
         <p className="text-slate-600 dark:text-slate-400">{t('review.done.finished')}</p>
         {awaiting}
@@ -115,7 +124,9 @@ export default function SessionEnd({
   } else {
     body = (
       <>
-        <h2 className="text-2xl font-semibold">{t(`review.empty.${emptyReason}Title`)}</h2>
+        <h2 ref={heading} tabIndex={-1} className="text-2xl font-semibold">
+          {t(`review.empty.${emptyReason}Title`)}
+        </h2>
         <p className="max-w-md text-slate-600 dark:text-slate-400">
           {t(`review.empty.${emptyReason}Body`)}
         </p>

@@ -10,9 +10,12 @@ import type { Settings } from '../../types/settings.ts'
 export default function WelcomeCard({
   reviews,
   settings,
+  onDismiss,
 }: {
   reviews: number
   settings: Settings
+  /** The card and its button are about to go: move focus on. */
+  onDismiss: () => void
 }) {
   const t = useT()
 
@@ -32,6 +35,7 @@ export default function WelcomeCard({
       <button
         type="button"
         onClick={() => {
+          onDismiss()
           void settingsRepo.update({ welcomeDismissedAt: Date.now() })
         }}
         className="mt-3 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"

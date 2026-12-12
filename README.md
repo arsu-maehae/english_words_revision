@@ -133,11 +133,11 @@ Each translation has a `verified` flag, and every generated one is `false`. To r
 npm test
 ```
 
-988 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+990 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
-You need Node.js 20.19 or newer, or 22.12 or newer (CI uses the version in `.nvmrc`).
+You need Node.js 24 or newer. `.nvmrc` holds the version CI uses, so `nvm use` picks it up.
 
 ```bash
 git clone https://github.com/arsu-maehae/english_words_revision.git

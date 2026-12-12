@@ -576,6 +576,24 @@ describe('undo', () => {
     expect(button).toHaveAttribute('title', 'Undo (Ctrl/Cmd+Z)')
   })
 
+  it('moves focus to the done heading when the session is finished, not on arrival', async () => {
+    const user = userEvent.setup()
+    const first = renderReview()
+    await ready()
+    await answerShown(user, 'Easy')
+    const done = await screen.findByRole('heading', { name: 'Session complete' })
+    await waitFor(() => {
+      expect(done).toHaveFocus()
+    })
+
+    // The same screen opened again, with nothing answered: focus is left alone.
+    first.unmount()
+    renderReview()
+    const again = await screen.findByRole('heading', { name: 'Session complete' })
+    expect(again).not.toHaveFocus()
+    expect(document.body).toHaveFocus()
+  })
+
   it('can undo from the done screen', async () => {
     const user = userEvent.setup()
     renderReview()

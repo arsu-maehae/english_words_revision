@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
 import {
   cardRepo,
@@ -44,6 +44,7 @@ export default function HomePage() {
   const ignoredRows = useLiveQuery(() => ignoredRepo.getAll(), [])
   const reviewCount = useLiveQuery(() => reviewLogRepo.count(), [])
   const now = useNow()
+  const page = useRef<HTMLDivElement>(null)
   /** The open deck dialog: a new deck, or the one being renamed. */
   const [dialog, setDialog] = useState<'new' | CustomDeck>()
   const dayStart = getStudyDayStart(now)
@@ -122,6 +123,11 @@ export default function HomePage() {
   }
 
   const allDecks: Deck[] = [...BUILT_IN_DECKS, ...(customDecks ?? [])]
+  // Where focus goes when the welcome card is dismissed. No scrolling: the card
+  // is about to disappear, which brings the deck up.
+  const focusFirstDeck = () => {
+    page.current?.querySelector<HTMLElement>('[data-study]')?.focus({ preventScroll: true })
+  }
   const remove = (deck: CustomDeck) => {
     if (window.confirm(t('deck.deleteConfirm', { deck: deck.name }))) {
       void deckRepo.deleteDeck(deck.id)
@@ -180,9 +186,9 @@ export default function HomePage() {
   )
 
   return (
-    <div className="space-y-8">
+    <div ref={page} className="space-y-8">
       <h1 className="sr-only">{t('nav.home')}</h1>
-      <WelcomeCard reviews={reviewCount} settings={settings} />
+      <WelcomeCard reviews={reviewCount} settings={settings} onDismiss={focusFirstDeck} />
       <BackupReminder reviews={reviewCount} settings={settings} />
       <TodaySummary summary={rows.today} />
       {/* Your own decks come first once you have one. */}

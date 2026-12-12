@@ -16,7 +16,7 @@ function LiveCard() {
   const reviews = useLiveQuery(() => reviewLogRepo.count(), [])
   const settings = useLiveQuery(() => settingsRepo.get(), [])
   return reviews === undefined || !settings ? null : (
-    <WelcomeCard reviews={reviews} settings={settings} />
+    <WelcomeCard reviews={reviews} settings={settings} onDismiss={() => undefined} />
   )
 }
 
