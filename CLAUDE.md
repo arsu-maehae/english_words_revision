@@ -18,6 +18,9 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 - **A study day starts at 04:00 local time** (`src/lib/time/studyDay.ts`). Anything "today" (daily limits, the same-day rules in the queue) is measured from `getStudyDayStart(now)`, never from midnight.
 - **The session queue** (`buildQueue`, `src/lib/queue/`) is the single source for what is studied today. Home counts and the review screen both use it; `getDeckCounts` is for statistics only.
 
+- **Statistics** are pure functions in `src/lib/stats/` (`buildStats` assembles the page). Days are whole study-day numbers. History (today, streak, per day, calendar, retention) includes ignored words; current state (cards by state, forecast, deck progress) counts only translated, non-ignored words in the enabled directions.
+- **No charting library.** Charts are small SVG components in `src/components/charts/`, coloured by the `--chart-*` variables in `index.css`, each with a text or hidden-table equivalent.
+
 ## Data architecture
 
 - **Vocabulary is static reference data. It is NEVER copied into IndexedDB.** The app fetches `src/data/vocab.json` at runtime (`loadVocab()` in `src/lib/vocab/`; imported with Vite's `?url`, never as a JSON module, so TypeScript doesn't type a 5,921-entry literal).

@@ -177,7 +177,9 @@ describe('Save and next', () => {
     await waitFor(() => {
       expect(title()).toBe('word01')
     })
-    expect(thaiField()).toHaveFocus()
+    await waitFor(() => {
+      expect(thaiField()).toHaveFocus()
+    })
     expect(dialog()).toHaveTextContent('Saved the previous word.')
     expect((await db.wordEdits.get('3000-word00'))?.verified).toBe(true)
 

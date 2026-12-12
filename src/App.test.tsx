@@ -59,13 +59,10 @@ describe('App', () => {
     expect(within(nav).getByRole('link', { name: 'Home' })).toHaveAttribute('aria-current', 'page')
   })
 
-  it.each([
-    ['/stats', 'Stats', 'Phase 6'],
-    ['/settings', 'Settings', 'Phase 6'],
-  ])('%s is a placeholder naming the phase that builds it', async (path, title, phase) => {
-    renderAt(path)
-    expect(await screen.findByRole('heading', { name: title })).toBeInTheDocument()
-    expect(screen.getByText(new RegExp(`Coming in ${phase}`))).toBeInTheDocument()
+  it('/settings is a placeholder naming the phase that builds it', async () => {
+    renderAt('/settings')
+    expect(await screen.findByRole('heading', { name: 'Settings' })).toBeInTheDocument()
+    expect(screen.getByText(/Coming in Phase 6/)).toBeInTheDocument()
   })
 
   it('the settings placeholder says translations are AI-assisted and being reviewed', async () => {

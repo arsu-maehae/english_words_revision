@@ -9,6 +9,37 @@
 
 :root {
   color-scheme: light dark;
+
+  /* Chart colours. Each set was checked for contrast and colour-vision safety
+     against its surface (white / slate-900). */
+  --chart-new: #155dfc;
+  --chart-learning: #e7000b;
+  --chart-review: #008236;
+  --chart-single: #4f39f6;
+  --chart-cal-0: #f1f5f9;
+  --chart-cal-1: #a3b3ff;
+  --chart-cal-2: #615fff;
+  --chart-cal-3: #4f39f6;
+  --chart-cal-4: #372aac;
+  --chart-seen: #7c86ff;
+  --chart-mature: #372aac;
+  --chart-track: #e2e8f0;
+  --chart-grid: #e2e8f0;
+
+  @variant dark {
+    --chart-new: #2b7fff;
+    --chart-review: #00bb7c;
+    --chart-single: #7c86ff;
+    --chart-cal-0: #1d293d;
+    --chart-cal-1: #432dd7;
+    --chart-cal-2: #615fff;
+    --chart-cal-3: #7c86ff;
+    --chart-cal-4: #c6d2ff;
+    --chart-seen: #4f39f6;
+    --chart-mature: #a3b3ff;
+    --chart-track: #1d293d;
+    --chart-grid: #1d293d;
+  }
 }
 
 .reveal {
