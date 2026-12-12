@@ -10,6 +10,11 @@ export async function put(edit: WordEdit): Promise<void> {
   await db.wordEdits.put(edit)
 }
 
+/** Forget the edit for a word, going back to the shipped translation. */
+export function remove(wordId: string): Promise<void> {
+  return db.wordEdits.delete(wordId)
+}
+
 export function getAll(): Promise<WordEdit[]> {
   return db.wordEdits.toArray()
 }

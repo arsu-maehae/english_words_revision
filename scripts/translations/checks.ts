@@ -1,7 +1,6 @@
-/** Any Thai-block character (U+0E00 - U+0E7F). */
-export const hasThaiCharacters = (text: string): boolean => /[\u0E00-\u0E7F]/.test(text)
+import { countWords, hasThaiCharacters } from '../../src/lib/translations/textRules.ts'
 
-export const countWords = (text: string): number => text.split(/\s+/).filter(Boolean).length
+export { countWords, hasThaiCharacters }
 
 const escapeRegExp = (text: string) => text.replaceAll(/[.*+?^${}()|[\]\\]/g, '\\$&')
 

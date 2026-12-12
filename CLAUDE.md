@@ -67,6 +67,8 @@ Adding an optional field to a stored row needs no schema version when the field 
 - `verified` is always `false` in generated translations. Only a human sets it, via word edits.
 - Missing translations are normal until every batch is done: `getTranslation(wordId)` returns `undefined`.
 
+- Human corrections come back with `npm run translations:apply-edits -- <edits.json>` (the file Browse exports). Text rules live in `src/lib/translations/textRules.ts`, shared by the editor and both scripts.
+
 ## UI
 
 - The UI supports English and Thai. Use the "Noto Sans Thai" font for Thai text.
@@ -102,4 +104,4 @@ Adding an optional field to a stored row needs no schema version when the field 
 
 ## Commands
 
-`npm run dev` · `build` · `preview` · `lint` · `format` · `test` · `test:watch` · `build:vocab` · `translations:prepare` · `translations:build`
+`npm run dev` · `build` · `preview` · `lint` · `format` · `test` · `test:watch` · `build:vocab` · `translations:prepare` · `translations:build` · `translations:apply-edits`

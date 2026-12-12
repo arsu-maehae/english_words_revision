@@ -88,9 +88,9 @@ describe('buildTranslations: failures', () => {
       { exampleTh: 'I like it' },
       'example-th-no-thai-characters',
     ],
-    ['verified true', { verified: true }, 'verified-not-false'],
-    ['verified missing', { verified: undefined }, 'verified-not-false'],
-    ['verified as a string', { verified: 'false' }, 'verified-not-false'],
+    ['verified missing', { verified: undefined }, 'verified-not-boolean'],
+    ['verified as a string', { verified: 'false' }, 'verified-not-boolean'],
+    ['verified as a number', { verified: 1 }, 'verified-not-boolean'],
     [
       'exampleEn over 15 words',
       { exampleEn: 'apple ' + 'word '.repeat(15) },
@@ -102,6 +102,12 @@ describe('buildTranslations: failures', () => {
     const out = run(files)
     expect(out.errors.map((e) => e.code)).toContain(code)
     expect(out.translations).toEqual({})
+  })
+
+  it('accepts verified: true and keeps it in the output', () => {
+    const out = run([batch('001', { '3000-apple-n': good('apple', { verified: true }) })])
+    expect(out.errors).toEqual([])
+    expect(out.translations['3000-apple-n']?.verified).toBe(true)
   })
 
   it('allows an exampleEn of exactly 15 words', () => {
@@ -131,14 +137,14 @@ describe('buildTranslations: failures', () => {
     const out = run([
       batch('001', {
         '3000-apple-n': good('apple', { thai: '' }),
-        '3000-bank-n': good('bank', { verified: true }),
+        '3000-bank-n': good('bank', { verified: 'yes' }),
         '3000-zzz-n': good('zzz'),
       }),
     ])
     expect(out.errors.map((e) => e.code).sort()).toEqual([
       'empty-thai',
       'unknown-word-id',
-      'verified-not-false',
+      'verified-not-boolean',
     ])
   })
 

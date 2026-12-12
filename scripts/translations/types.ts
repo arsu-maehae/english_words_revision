@@ -35,7 +35,7 @@ export type ErrorCode =
   | 'empty-thai'
   | 'thai-no-thai-characters'
   | 'example-th-no-thai-characters'
-  | 'verified-not-false'
+  | 'verified-not-boolean'
   | 'example-en-too-long'
 
 export type FlagCode =

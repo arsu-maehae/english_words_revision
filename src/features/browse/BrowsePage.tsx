@@ -8,7 +8,9 @@ import { paginate } from '../../lib/browse/paginate.ts'
 import { buildSearchIndex, searchWords } from '../../lib/browse/search.ts'
 import { BUILT_IN_DECKS, findDeck } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
+import { downloadJson } from '../../lib/download.ts'
 import { buildDisplayMap } from '../../lib/translations/displayEntry.ts'
+import { buildEditsExport } from '../../lib/translations/wordEdit.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import type { LoadedTranslations } from '../../lib/translations/validateTranslations.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
@@ -58,6 +60,11 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
 
   const page = paginate(results, query.page)
 
+  const exportable = Object.keys(buildEditsExport(edits, vocab, new Date()).edits).length
+  const exportEdits = () => {
+    downloadJson('edits.json', buildEditsExport(edits, vocab, new Date()))
+  }
+
   const search = useCallback(
     (q: string) => {
       // Typing on refines one history entry; starting a search adds one, so Back undoes it.
@@ -77,7 +84,17 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
 
   return (
     <div ref={top} className="scroll-mt-20 space-y-4">
-      <h1 className="text-2xl font-semibold">{t('browse.title')}</h1>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h1 className="text-2xl font-semibold">{t('browse.title')}</h1>
+        <button
+          type="button"
+          disabled={exportable === 0}
+          onClick={exportEdits}
+          className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-100 disabled:opacity-40 disabled:hover:bg-transparent dark:border-slate-700 dark:hover:bg-slate-800"
+        >
+          {t('browse.export', { count: formatNumber(exportable, language) })}
+        </button>
+      </div>
       <SearchBox value={query.q} onSearch={search} />
       <FilterPanel filters={query.filters} decks={decks} onChange={filter} />
       <p role="status" className="text-sm text-slate-600 dark:text-slate-400">
@@ -111,7 +128,8 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
           key={open.id}
           word={open}
           entry={display.get(open.id)}
-          edited={editsById.has(open.id)}
+          shipped={translations.getTranslation(open.id)}
+          edit={editsById.get(open.id)}
           onClose={closeWord}
         />
       )}

@@ -10,6 +10,10 @@ Thai translations are written by Claude Code directly into batch files. There ar
 
 Translate **every** word in the batch, even if unsure. Never skip an entry.
 
+## Applying human corrections
+
+Corrections made in the app (Browse → Export my edits) go back into the batches with `npm run translations:apply-edits -- path/to/edits.json`. It updates each edited word in the batch that holds it, lists the words no batch holds yet as skipped, and then runs `translations:build`. If anything in the file is invalid, nothing is changed.
+
 ## Batch output format
 
 ```json
@@ -54,7 +58,8 @@ Translate **every** word in the batch, even if unsure. Never skip an entry.
 
 ### `verified`
 
-- Always `false`. A human sets it later.
+- AI translation sessions must always write `verified: false`. Only human-reviewed edits applied through `translations:apply-edits` may set `true`.
+- The build accepts either boolean: it cannot tell who wrote the value, so this rule is not checked.
 
 ## Sensitive words
 
@@ -70,7 +75,7 @@ If unsure of a sense, still translate, and add the id to the batch's `"uncertain
 | ------ | -------------------------------------------------------------------------- |
 | fail   | unknown word id, or an id that appears in two batches                      |
 | fail   | empty `thai`, or `thai` / `exampleTh` with no Thai characters (U+0E00–0E7F) |
-| fail   | `verified` is not `false`                                                  |
+| fail   | `verified` is not `true` or `false`                                        |
 | fail   | `exampleEn` longer than 15 words                                           |
 | flag   | `exampleEn` does not contain the word (first 4+ letters, case-insensitive) |
 | flag   | id is in `uncertain`; missing example; incomplete batch                    |

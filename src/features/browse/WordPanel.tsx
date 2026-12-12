@@ -1,4 +1,4 @@
-import { useId } from 'react'
+import { useCallback, useId, useRef } from 'react'
 import { CloseIcon } from '../../components/icons.tsx'
 import LevelBadge from '../../components/LevelBadge.tsx'
 import Modal from '../../components/Modal.tsx'
@@ -6,15 +6,19 @@ import SpeakerButton from '../../components/SpeakerButton.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import { useSpeech } from '../../lib/speech/useSpeech.ts'
 import type { DisplayEntry } from '../../lib/translations/displayEntry.ts'
+import type { TranslationEntry, WordEdit } from '../../types/translation.ts'
 import type { VocabEntry } from '../../types/vocab.ts'
 import StatusIcons from './StatusIcons.tsx'
 import StudyInfo from './StudyInfo.tsx'
+import TranslationSection from './TranslationSection.tsx'
 
 interface WordPanelProps {
   word: VocabEntry
   /** What is shown for the word; undefined while it awaits translation. */
   entry: DisplayEntry | undefined
-  edited: boolean
+  /** The shipped translation, and the user's edit on top of it. */
+  shipped: TranslationEntry | undefined
+  edit: WordEdit | undefined
   onClose: () => void
 }
 
@@ -30,8 +34,15 @@ function Field({ label, value, lang }: { label: string; value: string; lang?: 'e
 }
 
 /** Everything about one word. Full screen on mobile, a side panel on desktop. */
-export default function WordPanel({ word, entry, edited, onClose }: WordPanelProps) {
+export default function WordPanel({ word, entry, shipped, edit, onClose }: WordPanelProps) {
   const t = useT()
+  const dirty = useRef(false)
+  const setDirty = useCallback((value: boolean) => {
+    dirty.current = value
+  }, [])
+  const close = () => {
+    if (!dirty.current || window.confirm(t('edit.discardConfirm'))) onClose()
+  }
   const titleId = useId()
   const speech = useSpeech()
   const posNames = word.pos.map((pos) => {
@@ -40,7 +51,7 @@ export default function WordPanel({ word, entry, edited, onClose }: WordPanelPro
   })
 
   return (
-    <Modal labelledBy={titleId} onClose={onClose} variant="panel">
+    <Modal labelledBy={titleId} onClose={close} variant="panel">
       <div className="space-y-5 pb-8">
         <header className="flex items-start gap-2">
           <div className="min-w-0 flex-1">
@@ -55,7 +66,7 @@ export default function WordPanel({ word, entry, edited, onClose }: WordPanelPro
               <LevelBadge level={word.level} />
               <StatusIcons
                 verified={entry?.verified === true}
-                edited={edited}
+                edited={edit !== undefined}
                 awaiting={entry === undefined}
               />
             </div>
@@ -63,7 +74,7 @@ export default function WordPanel({ word, entry, edited, onClose }: WordPanelPro
           <button
             type="button"
             data-autofocus
-            onClick={onClose}
+            onClick={close}
             aria-label={t('word.close')}
             className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-slate-600 hover:bg-slate-200 focus-visible:outline-2 focus-visible:outline-indigo-600 dark:text-slate-300 dark:hover:bg-slate-800"
           >
@@ -71,18 +82,12 @@ export default function WordPanel({ word, entry, edited, onClose }: WordPanelPro
           </button>
         </header>
 
-        <section className="space-y-2">
-          <h3 className="font-semibold">{t('word.translation')}</h3>
-          {entry === undefined ? (
-            <p className="text-sm text-amber-700 dark:text-amber-400">{t('word.awaiting')}</p>
-          ) : (
-            <dl className="space-y-2">
-              <Field label={t('word.thai')} value={entry.thai} lang="th" />
-              <Field label={t('word.exampleEn')} value={entry.exampleEn ?? '—'} lang="en" />
-              <Field label={t('word.exampleTh')} value={entry.exampleTh ?? '—'} lang="th" />
-            </dl>
-          )}
-        </section>
+        <TranslationSection
+          wordId={word.id}
+          shipped={shipped}
+          edit={edit}
+          onDirtyChange={setDirty}
+        />
 
         <section className="space-y-2">
           <h3 className="font-semibold">{t('word.study')}</h3>

@@ -1,7 +1,12 @@
 import { LEVELS, LISTS, type VocabEntry } from '../../src/types/vocab.ts'
 import type { TranslationEntry } from '../../src/types/translation.ts'
 import { prepareBatches } from './prepareBatches.ts'
-import { countWords, exampleMentionsWord, hasThaiCharacters, styleIssues } from './checks.ts'
+import {
+  countWords,
+  hasThaiCharacters,
+  MAX_EXAMPLE_WORDS,
+} from '../../src/lib/translations/textRules.ts'
+import { exampleMentionsWord, styleIssues } from './checks.ts'
 import type {
   BuildError,
   BuildFlag,
@@ -10,8 +15,6 @@ import type {
   DoneBatch,
   RawBatchFile,
 } from './types.ts'
-
-export const MAX_EXAMPLE_WORDS = 15
 
 const compareText = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
 
@@ -113,10 +116,12 @@ export function buildTranslations(
           wordId,
         )
       }
-      if (verified !== false) {
+      // true is legitimate only via translations:apply-edits (see GUIDELINES.md); the
+      // build cannot tell who wrote it.
+      if (typeof verified !== 'boolean') {
         fail(
-          'verified-not-false',
-          `${wordId}: "verified" must be false, got ${JSON.stringify(verified)}`,
+          'verified-not-boolean',
+          `${wordId}: "verified" must be true or false, got ${JSON.stringify(verified)}`,
           wordId,
         )
       }
@@ -148,7 +153,7 @@ export function buildTranslations(
         thai: thai as string,
         ...(typeof exampleEn === 'string' ? { exampleEn } : {}),
         ...(typeof exampleTh === 'string' ? { exampleTh } : {}),
-        verified: false,
+        verified: verified as boolean,
       }
     }
 
