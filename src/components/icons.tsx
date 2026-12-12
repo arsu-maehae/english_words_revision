@@ -100,6 +100,12 @@ export const EyeIcon = ({ size = 16 }: { size?: number }) => (
   </Icon>
 )
 
+export const MinusIcon = () => (
+  <Icon width="20" height="20">
+    <path d="M5 12h14" />
+  </Icon>
+)
+
 export const ClockIcon = () => (
   <Icon width="16" height="16">
     <circle cx="12" cy="12" r="8" />

@@ -1,9 +1,7 @@
 import { useCallback, useMemo } from 'react'
 import { useLocation, useNavigate, useSearchParams } from 'react-router-dom'
+import { OPENED_PANEL, openedPanel } from '../../lib/browse/panelState.ts'
 import { parseBrowseQuery, toSearchParams, type BrowseQuery } from '../../lib/browse/query.ts'
-
-/** History state of an entry pushed by opening the detail panel. */
-const OPENED_PANEL = { openedPanel: true }
 
 /** The Browse query as held in the URL, and the ways of changing it. */
 export function useBrowseQuery() {
@@ -26,9 +24,20 @@ export function useBrowseQuery() {
     [query, setParams],
   )
 
+  /** Another word in the open panel: the same history entry, so Back still closes it. */
+  const showWord = useCallback(
+    (wordId: string, page: number) => {
+      setParams(toSearchParams({ ...query, page, word: wordId }), {
+        replace: true,
+        state: location.state as unknown,
+      })
+    },
+    [location.state, query, setParams],
+  )
+
   /** Close the panel: go back if opening it added a history entry, else (a shared link) drop it. */
   const closeWord = useCallback(() => {
-    if ((location.state as Partial<typeof OPENED_PANEL> | null)?.openedPanel === true) {
+    if (openedPanel(location.state)) {
       void navigate(-1)
       return
     }
@@ -36,5 +45,5 @@ export function useBrowseQuery() {
     update(rest, { replace: true })
   }, [location.state, navigate, query, update])
 
-  return { query, update, openWord, closeWord }
+  return { query, update, openWord, showWord, closeWord }
 }

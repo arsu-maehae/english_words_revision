@@ -48,6 +48,7 @@ export default function ResultRow({
       </label>
       <button
         type="button"
+        data-row={word.id}
         onClick={() => {
           onOpen(word.id)
         }}

@@ -1,6 +1,6 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { MemoryRouter, Route, Routes } from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 import { cardRepo, db, ignoredRepo, settingsRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
@@ -12,6 +12,7 @@ import { useVocab } from '../../lib/vocab/useVocab.ts'
 import HomePage from '../decks/HomePage.tsx'
 import ReviewPage from '../review/ReviewPage.tsx'
 import BrowsePage from './BrowsePage.tsx'
+import { TestRouter } from '../../test-router.tsx'
 
 vi.mock('../../lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
 vi.mock('../../lib/translations/useTranslations.ts', () => ({ useTranslations: vi.fn() }))
@@ -36,13 +37,13 @@ beforeEach(async () => {
 function renderAt(path: string) {
   return render(
     <I18nProvider>
-      <MemoryRouter initialEntries={[path]}>
+      <TestRouter initialEntries={[path]}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="browse" element={<BrowsePage />} />
           <Route path="review/:deckId" element={<ReviewPage />} />
         </Routes>
-      </MemoryRouter>
+      </TestRouter>
     </I18nProvider>,
   )
 }

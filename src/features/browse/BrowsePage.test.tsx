@@ -1,6 +1,6 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { MemoryRouter, useLocation, useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { Rating } from 'ts-fsrs'
 import { cardRepo, deckRepo, reviewRepo, settingsRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
@@ -12,6 +12,7 @@ import { makeEntry, makeVocab } from '../../lib/vocab/testFixtures.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
 import type { VocabEntry } from '../../types/vocab.ts'
 import BrowsePage from './BrowsePage.tsx'
+import { TestRouter } from '../../test-router.tsx'
 
 vi.mock('../../lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
 vi.mock('../../lib/translations/useTranslations.ts', () => ({ useTranslations: vi.fn() }))
@@ -69,10 +70,10 @@ function Probe() {
 function renderBrowse(search = '') {
   return render(
     <I18nProvider>
-      <MemoryRouter initialEntries={[`/browse${search}`]}>
+      <TestRouter initialEntries={[`/browse${search}`]}>
         <BrowsePage />
         <Probe />
-      </MemoryRouter>
+      </TestRouter>
     </I18nProvider>,
   )
 }

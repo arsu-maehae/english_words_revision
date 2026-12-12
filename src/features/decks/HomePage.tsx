@@ -122,55 +122,63 @@ export default function HomePage() {
     }
   }
 
+  const builtInSection = (
+    <section aria-labelledby="builtin-heading">
+      <h2 id="builtin-heading" className="mb-3 text-xl font-semibold">
+        {t('home.decks')}
+      </h2>
+      <ul className="space-y-3">
+        {rows.builtIn.map(({ deck, total, today }) => (
+          <DeckCard key={deck.id} deck={deck} total={total} today={today} />
+        ))}
+      </ul>
+    </section>
+  )
+  const customSection = (
+    <section aria-labelledby="custom-heading">
+      <div className="mb-3 flex items-center justify-between gap-3">
+        <h2 id="custom-heading" className="text-xl font-semibold">
+          {t('home.customDecks')}
+        </h2>
+        <button
+          type="button"
+          onClick={() => {
+            setDialog('new')
+          }}
+          className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
+        >
+          {t('deck.new')}
+        </button>
+      </div>
+      {rows.custom.length === 0 ? (
+        <p className="text-sm text-slate-600 dark:text-slate-400">{t('deck.none')}</p>
+      ) : (
+        <ul className="space-y-3">
+          {rows.custom.map(({ deck, total, today }) => (
+            <DeckCard
+              key={deck.id}
+              deck={deck}
+              total={total}
+              today={today}
+              onRename={() => {
+                setDialog(deck)
+              }}
+              onDelete={() => {
+                remove(deck)
+              }}
+            />
+          ))}
+        </ul>
+      )}
+    </section>
+  )
+
   return (
     <div className="space-y-8">
       <TodaySummary summary={rows.today} />
-      <section aria-labelledby="builtin-heading">
-        <h2 id="builtin-heading" className="mb-3 text-xl font-semibold">
-          {t('home.decks')}
-        </h2>
-        <ul className="space-y-3">
-          {rows.builtIn.map(({ deck, total, today }) => (
-            <DeckCard key={deck.id} deck={deck} total={total} today={today} />
-          ))}
-        </ul>
-      </section>
-      <section aria-labelledby="custom-heading">
-        <div className="mb-3 flex items-center justify-between gap-3">
-          <h2 id="custom-heading" className="text-xl font-semibold">
-            {t('home.customDecks')}
-          </h2>
-          <button
-            type="button"
-            onClick={() => {
-              setDialog('new')
-            }}
-            className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-          >
-            {t('deck.new')}
-          </button>
-        </div>
-        {rows.custom.length === 0 ? (
-          <p className="text-sm text-slate-600 dark:text-slate-400">{t('deck.none')}</p>
-        ) : (
-          <ul className="space-y-3">
-            {rows.custom.map(({ deck, total, today }) => (
-              <DeckCard
-                key={deck.id}
-                deck={deck}
-                total={total}
-                today={today}
-                onRename={() => {
-                  setDialog(deck)
-                }}
-                onDelete={() => {
-                  remove(deck)
-                }}
-              />
-            ))}
-          </ul>
-        )}
-      </section>
+      {/* Your own decks come first once you have one. */}
+      {rows.custom.length > 0 ? customSection : builtInSection}
+      {rows.custom.length > 0 ? builtInSection : customSection}
       {dialog !== undefined && (
         <DeckFormDialog
           title={t(dialog === 'new' ? 'deck.new' : 'deck.renameTitle')}

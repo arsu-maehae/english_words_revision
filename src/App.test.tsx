@@ -1,6 +1,5 @@
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { MemoryRouter } from 'react-router-dom'
 import App from './App.tsx'
 import { db } from './db/index.ts'
 import { resetDatabase } from './db/test-utils.ts'
@@ -8,15 +7,16 @@ import { makeEntries, makeVocab } from './lib/vocab/testFixtures.ts'
 import { createLoadedTranslations } from './lib/translations/validateTranslations.ts'
 import { useTranslations } from './lib/translations/useTranslations.ts'
 import { useVocab } from './lib/vocab/useVocab.ts'
+import { TestRouter } from './test-router.tsx'
 
 vi.mock('./lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
 vi.mock('./lib/translations/useTranslations.ts', () => ({ useTranslations: vi.fn() }))
 
 function renderAt(path: string) {
   return render(
-    <MemoryRouter initialEntries={[path]}>
+    <TestRouter initialEntries={[path]}>
       <App />
-    </MemoryRouter>,
+    </TestRouter>,
   )
 }
 

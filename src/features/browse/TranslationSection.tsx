@@ -94,6 +94,10 @@ interface TranslationSectionProps {
   wordId: string
   shipped: TranslationEntry | undefined
   edit: WordEdit | undefined
+  /** Open with the form showing (arrived by "Save and next"). */
+  startEditing: boolean
+  /** Offered in the form while there is a next word. */
+  onSaveAndNext: (() => void) | undefined
   /** Told whether there are unsaved changes, so closing the panel can ask first. */
   onDirtyChange: (dirty: boolean) => void
 }
@@ -103,14 +107,20 @@ export default function TranslationSection({
   wordId,
   shipped,
   edit,
+  startEditing,
+  onSaveAndNext,
   onDirtyChange,
 }: TranslationSectionProps) {
   const t = useT()
   const entry = mergeDisplayEntry(shipped, edit)
   /** The form's contents while editing, else null. */
-  const [form, setForm] = useState<EditForm | null>(null)
+  const [form, setForm] = useState<EditForm | null>(() =>
+    startEditing ? formFromSources(shipped, edit) : null,
+  )
   const [errors, setErrors] = useState<EditErrors>({})
-  const [message, setMessage] = useState<TranslationKey>()
+  const [message, setMessage] = useState<TranslationKey | undefined>(
+    startEditing ? 'edit.savedPrevious' : undefined,
+  )
   const editButton = useRef<HTMLButtonElement>(null)
   const wasEditing = useRef(false)
   const editing = form !== null
@@ -121,14 +131,16 @@ export default function TranslationSection({
     wasEditing.current = editing
   }, [editing])
 
+  const changed = (current: EditForm) =>
+    JSON.stringify(current) !== JSON.stringify(formFromSources(shipped, edit))
+
   function change(patch: Partial<EditForm>) {
     if (form === null) return
     const next = { ...form, ...patch }
     setForm(next)
     // Once a problem has been shown, keep it up to date while typing.
     if (Object.keys(errors).length > 0) setErrors(validateEditForm(next, shipped))
-    const start = formFromSources(shipped, edit)
-    onDirtyChange(JSON.stringify(next) !== JSON.stringify(start))
+    onDirtyChange(changed(next))
   }
 
   function stopEditing() {
@@ -137,7 +149,7 @@ export default function TranslationSection({
     onDirtyChange(false)
   }
 
-  async function save(current: EditForm) {
+  async function save(current: EditForm, then?: () => void) {
     const problems = validateEditForm(current, shipped)
     setErrors(problems)
     if (Object.keys(problems).length > 0) return
@@ -147,6 +159,7 @@ export default function TranslationSection({
       else await wordEditRepo.put(next)
       stopEditing()
       setMessage('edit.saved')
+      then?.()
     } catch {
       setMessage('edit.saveError')
     }
@@ -217,7 +230,7 @@ export default function TranslationSection({
             // Escape leaves the form first; a second one closes the panel.
             if (event.key === 'Escape') {
               event.preventDefault()
-              stopEditing()
+              if (!changed(form) || window.confirm(t('edit.discardConfirm'))) stopEditing()
             }
           }}
         >
@@ -269,10 +282,21 @@ export default function TranslationSection({
               </p>
             )}
           </div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             <button type="submit" className={primary}>
               {t('edit.save')}
             </button>
+            {onSaveAndNext && (
+              <button
+                type="button"
+                className={secondary}
+                onClick={() => {
+                  void save(form, onSaveAndNext)
+                }}
+              >
+                {t('edit.saveNext')}
+              </button>
+            )}
             <button type="button" className={secondary} onClick={stopEditing}>
               {t('common.cancel')}
             </button>

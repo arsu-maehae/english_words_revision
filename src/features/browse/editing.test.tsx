@@ -1,6 +1,6 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { MemoryRouter, Route, Routes } from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 import { db, settingsRepo, wordEditRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
@@ -11,6 +11,7 @@ import { useVocab } from '../../lib/vocab/useVocab.ts'
 import HomePage from '../decks/HomePage.tsx'
 import ReviewPage from '../review/ReviewPage.tsx'
 import BrowsePage from './BrowsePage.tsx'
+import { TestRouter } from '../../test-router.tsx'
 
 vi.mock('../../lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
 vi.mock('../../lib/translations/useTranslations.ts', () => ({ useTranslations: vi.fn() }))
@@ -39,13 +40,13 @@ afterEach(() => {
 function renderAt(path: string) {
   return render(
     <I18nProvider>
-      <MemoryRouter initialEntries={[path]}>
+      <TestRouter initialEntries={[path]}>
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="browse" element={<BrowsePage />} />
           <Route path="review/:deckId" element={<ReviewPage />} />
         </Routes>
-      </MemoryRouter>
+      </TestRouter>
     </I18nProvider>,
   )
 }
@@ -131,13 +132,17 @@ describe('editing a translation', () => {
     })
   })
 
-  it('Escape leaves the form, and asks nothing when the form is gone', async () => {
+  it('Escape in the form asks before dropping changes, then leaves only the form', async () => {
+    const confirm = vi.spyOn(window, 'confirm').mockReturnValueOnce(false).mockReturnValue(true)
     const user = userEvent.setup()
     await openWord('cat')
     await user.click(button('Edit translation'))
     await user.type(field('Thai meaning'), 'ๆ')
     await user.keyboard('{Escape}')
-    expect(screen.queryByRole('textbox')).not.toBeInTheDocument()
+    expect(field('Thai meaning')).toHaveValue('แมวๆ') // kept
+    await user.keyboard('{Escape}')
+    expect(confirm).toHaveBeenCalledTimes(2)
+    expect(screen.queryByRole('textbox', { name: 'Thai meaning' })).not.toBeInTheDocument()
     expect(screen.getByRole('dialog')).toBeInTheDocument()
     await user.keyboard('{Escape}')
     await waitFor(() => {

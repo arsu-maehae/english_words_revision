@@ -24,6 +24,9 @@ export const loadTranslations = (
   options: LoadTranslationsOptions = {},
 ): Promise<LoadedTranslations> => loader.load(options)
 
+/** Be told each time the translations are loaded. */
+export const onTranslationsLoaded = loader.subscribe
+
 /** The translations if already loaded, otherwise undefined. */
 export const peekTranslations = loader.peek
 

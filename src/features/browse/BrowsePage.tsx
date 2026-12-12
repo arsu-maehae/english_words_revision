@@ -1,10 +1,10 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useCallback, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
 import { deckRepo, ignoredRepo, wordEditRepo } from '../../db/index.ts'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { matchesFilters, type BrowseFilters } from '../../lib/browse/filters.ts'
-import { paginate } from '../../lib/browse/paginate.ts'
+import { PAGE_SIZE, paginate } from '../../lib/browse/paginate.ts'
 import { buildSearchIndex, searchWords } from '../../lib/browse/search.ts'
 import { BUILT_IN_DECKS, findDeck, isBuiltInDeck } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
@@ -37,7 +37,7 @@ interface BrowserProps {
 function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserProps) {
   const t = useT()
   const language = useUiLanguage()
-  const { query, update, openWord, closeWord } = useBrowseQuery()
+  const { query, update, openWord, showWord, closeWord } = useBrowseQuery()
   const top = useRef<HTMLDivElement>(null)
 
   const index = useMemo(() => buildSearchIndex(vocab.entries), [vocab])
@@ -150,6 +150,40 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
 
   const open = query.word === undefined ? undefined : vocab.byId.get(query.word)
 
+  // --- Stepping through the list from the panel ------------------------------
+  // The list is taken as it was when the panel opened: saving an edit can move a
+  // word out of the filtered results, and the positions must not shift under you.
+  const [order, setOrder] = useState<{ key: string; ids: readonly string[] }>()
+  if (open !== undefined && order?.key !== resultKey) {
+    setOrder({ key: resultKey, ids: results.map((word) => word.id) })
+  } else if (open === undefined && order !== undefined) {
+    setOrder(undefined)
+  }
+  const position = open === undefined || order === undefined ? -1 : order.ids.indexOf(open.id)
+  const pageOf = (at: number) => Math.floor(at / PAGE_SIZE) + 1
+  const step = (delta: -1 | 1) => {
+    const next = order?.ids[position + delta]
+    if (position >= 0 && next !== undefined) showWord(next, pageOf(position + delta))
+  }
+
+  // Once the panel closes, show the page and row of the last word looked at.
+  const lastSeen = useRef<{ key: string; id: string; page: number }>(undefined)
+  useEffect(() => {
+    if (open !== undefined) {
+      if (position >= 0) lastSeen.current = { key: resultKey, id: open.id, page: pageOf(position) }
+      return
+    }
+    const seen = lastSeen.current
+    if (seen?.key !== resultKey) return
+    if (query.page !== seen.page) {
+      update({ ...query, page: seen.page }, { replace: true })
+      return
+    }
+    lastSeen.current = undefined
+    const rows = document.querySelectorAll<HTMLElement>('[data-row]')
+    ;[...rows].find((row) => row.dataset.row === seen.id)?.focus()
+  })
+
   return (
     <div ref={top} className="scroll-mt-20 space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
@@ -226,6 +260,8 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
         </ul>
       )}
       <Pagination page={page.page} pageCount={page.pageCount} onPage={goToPage} />
+      {/* Room for the selection bar that phones have fixed at the bottom. */}
+      {selection.size > 0 && <div aria-hidden="true" className="h-14 md:hidden" />}
       {adding && (
         <AddToDeckDialog
           wordIds={[...selection]}
@@ -243,8 +279,9 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
       )}
       {open && (
         <WordPanel
-          key={open.id}
           word={open}
+          position={position < 0 ? undefined : { index: position, total: order?.ids.length ?? 0 }}
+          onStep={step}
           entry={display.get(open.id)}
           shipped={translations.getTranslation(open.id)}
           edit={editsById.get(open.id)}

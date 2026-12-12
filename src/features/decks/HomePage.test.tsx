@@ -225,13 +225,13 @@ describe('HomePage "Today" summary', () => {
 })
 
 describe('HomePage custom decks', () => {
-  it('lists custom decks under "Your decks"', async () => {
+  it('lists custom decks under "My decks"', async () => {
     const deck = await deckRepo.createDeck({
       name: 'My travel words',
       wordIds: ['3000-A1-0', '3000-A1-1', 'not-in-vocab'],
     })
     renderHome()
-    const section = await screen.findByRole('region', { name: 'Your decks' })
+    const section = await screen.findByRole('region', { name: 'My decks' })
     expect(within(section).getByRole('heading', { name: 'My travel words' })).toBeInTheDocument()
     expect(await statsFor('My travel words')).toEqual({
       Total: '2',
@@ -248,7 +248,7 @@ describe('HomePage custom decks', () => {
   it('offers a new deck when there are none', async () => {
     renderHome()
     await statsFor(A1)
-    const region = screen.getByRole('region', { name: 'Your decks' })
+    const region = screen.getByRole('region', { name: 'My decks' })
     expect(region).toHaveTextContent('No decks of your own yet.')
     expect(screen.getByRole('button', { name: 'New deck' })).toBeInTheDocument()
   })

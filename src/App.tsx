@@ -2,6 +2,7 @@ import { Route, Routes } from 'react-router-dom'
 import DatabaseGate from './components/DatabaseGate.tsx'
 import Layout from './components/Layout.tsx'
 import NotFoundPage from './components/NotFoundPage.tsx'
+import RedundantEditCleanup from './components/RedundantEditCleanup.tsx'
 import HomePage from './features/decks/HomePage.tsx'
 import BrowsePage from './features/browse/BrowsePage.tsx'
 import ReviewPage from './features/review/ReviewPage.tsx'
@@ -12,6 +13,7 @@ import StatsPage from './features/stats/StatsPage.tsx'
 export default function App() {
   return (
     <DatabaseGate>
+      <RedundantEditCleanup />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />

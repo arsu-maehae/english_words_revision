@@ -5,6 +5,11 @@ export interface MemoizedLoader<T, Options> {
   peek: () => T | undefined
   /** Forget everything. For tests. */
   reset: () => void
+  /**
+   * Call `listener` with the value now if it is loaded, and after every later
+   * successful load. Returns a function that stops listening.
+   */
+  subscribe: (listener: (value: T) => void) => () => void
 }
 
 /**
@@ -17,12 +22,14 @@ export function createMemoizedLoader<T, Options = undefined>(
 ): MemoizedLoader<T, Options> {
   let pending: Promise<T> | undefined
   let loaded: T | undefined
+  const listeners = new Set<(value: T) => void>()
 
   return {
     load(options) {
       pending ??= fetcher(options).then(
         (value) => {
           loaded = value
+          for (const listener of listeners) listener(value)
           return value
         },
         (error: unknown) => {
@@ -33,6 +40,13 @@ export function createMemoizedLoader<T, Options = undefined>(
       return pending
     },
     peek: () => loaded,
+    subscribe(listener) {
+      listeners.add(listener)
+      if (loaded !== undefined) listener(loaded)
+      return () => {
+        listeners.delete(listener)
+      }
+    },
     reset() {
       pending = undefined
       loaded = undefined

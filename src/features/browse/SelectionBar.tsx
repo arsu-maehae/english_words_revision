@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { CloseIcon, EyeIcon, MinusIcon } from '../../components/icons.tsx'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 
 interface SelectionBarProps {
@@ -19,9 +20,15 @@ interface SelectionBarProps {
 }
 
 const button =
-  'rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800'
+  'inline-flex min-h-10 shrink-0 items-center justify-center rounded-lg border border-slate-300 bg-white px-2 text-sm font-medium hover:bg-slate-100 md:px-3 dark:border-slate-700 dark:bg-slate-900 dark:hover:bg-slate-800'
+/** An icon on phones, words from the md breakpoint up. */
+const compact = 'max-md:size-10 max-md:px-0'
 
-/** "Select all on this page / all N matches", and what to do with the selection. */
+/**
+ * "Select all on this page / all N matches", and what to do with the selection.
+ * The actions sit in one line fixed above the tab bar on phones, and in a bar
+ * that sticks to the top on wider screens.
+ */
 export default function SelectionBar({
   selectedCount,
   matchCount,
@@ -42,13 +49,16 @@ export default function SelectionBar({
   useEffect(() => {
     if (pageBox.current) pageBox.current.indeterminate = partial
   }, [partial])
+  const count = formatNumber(selectedCount, language)
+  /** Phones have room for only one of Ignore / Stop ignoring as words. */
+  const restoreIsSecond = onIgnore !== undefined
 
   return (
     <div
       className={[
         'flex flex-wrap items-center gap-x-4 gap-y-2 rounded-xl px-3 py-1',
         selectedCount > 0
-          ? 'sticky top-14 z-[5] border border-indigo-300 bg-indigo-50 py-2 dark:border-indigo-800 dark:bg-indigo-950'
+          ? 'md:sticky md:top-14 md:z-[5] md:border md:border-indigo-300 md:bg-indigo-50 md:py-2 md:dark:border-indigo-800 md:dark:bg-indigo-950'
           : '',
       ].join(' ')}
     >
@@ -74,16 +84,42 @@ export default function SelectionBar({
         </button>
       )}
       {selectedCount > 0 && (
-        <div className="flex w-full flex-wrap items-center gap-2">
-          <span aria-live="polite" className="mr-auto text-sm font-semibold">
-            {t('select.count', { count: formatNumber(selectedCount, language) })}
+        <div
+          role="group"
+          aria-label={t('select.actions')}
+          className="flex items-center gap-1 max-md:fixed max-md:inset-x-0 max-md:bottom-[calc(3.5rem+env(safe-area-inset-bottom))] max-md:z-20 max-md:border-t max-md:border-indigo-300 max-md:bg-indigo-50 max-md:px-2 max-md:py-2 md:w-full md:flex-wrap md:gap-2 max-md:dark:border-indigo-800 max-md:dark:bg-indigo-950"
+        >
+          <span aria-live="polite" className="mr-auto min-w-0 px-1 text-sm font-semibold">
+            <span aria-hidden="true" className="md:hidden">
+              {count}
+            </span>
+            <span className="max-md:sr-only">{t('select.count', { count })}</span>
           </span>
-          <button type="button" className={button} onClick={onAddToDeck}>
-            {t('deck.addTo')}
+          <button
+            type="button"
+            className={button}
+            onClick={onAddToDeck}
+            aria-label={t('deck.addTo')}
+          >
+            <span aria-hidden="true" className="md:hidden">
+              {t('select.shortAdd')}
+            </span>
+            <span aria-hidden="true" className="max-md:hidden">
+              {t('deck.addTo')}
+            </span>
           </button>
           {onRemoveFromDeck && (
-            <button type="button" className={button} onClick={onRemoveFromDeck}>
-              {t('deck.removeFrom')}
+            <button
+              type="button"
+              className={`${button} ${compact}`}
+              onClick={onRemoveFromDeck}
+              aria-label={t('deck.removeFrom')}
+              title={t('deck.removeFrom')}
+            >
+              <span className="md:hidden">
+                <MinusIcon />
+              </span>
+              <span className="max-md:hidden">{t('deck.removeFrom')}</span>
             </button>
           )}
           {onIgnore && (
@@ -92,12 +128,32 @@ export default function SelectionBar({
             </button>
           )}
           {onUnignore && (
-            <button type="button" className={button} onClick={onUnignore}>
-              {t('ignore.undo')}
+            <button
+              type="button"
+              className={restoreIsSecond ? `${button} ${compact}` : button}
+              onClick={onUnignore}
+              aria-label={t('ignore.undo')}
+              title={t('ignore.undo')}
+            >
+              {restoreIsSecond && (
+                <span className="md:hidden">
+                  <EyeIcon size={20} />
+                </span>
+              )}
+              <span className={restoreIsSecond ? 'max-md:hidden' : ''}>{t('ignore.undo')}</span>
             </button>
           )}
-          <button type="button" className={button} onClick={onClear}>
-            {t('select.clear')}
+          <button
+            type="button"
+            className={`${button} ${compact}`}
+            onClick={onClear}
+            aria-label={t('select.clear')}
+            title={t('select.clear')}
+          >
+            <span className="md:hidden">
+              <CloseIcon />
+            </span>
+            <span className="max-md:hidden">{t('select.clear')}</span>
           </button>
         </div>
       )}
