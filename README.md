@@ -1,5 +1,7 @@
 # Vocab SRS
 
+[![CI](https://github.com/arsu-maehae/english_words_revision/actions/workflows/ci.yml/badge.svg)](https://github.com/arsu-maehae/english_words_revision/actions/workflows/ci.yml)
+
 A local-first, Anki-style flashcard app for learning English vocabulary from the Oxford 3000 and Oxford 5000 word lists, with Thai translations and FSRS spaced repetition.
 
 > **Status:** Phase 3 — Thai translations (pilot batch done). Studying is not built yet.

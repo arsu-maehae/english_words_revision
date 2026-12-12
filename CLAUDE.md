@@ -92,6 +92,7 @@ Adding an optional field to a stored row needs no schema version when the field 
 - The production base path is `/english_words_revision/` (`vite.config.ts`; `VITE_BASE` overrides). Dev and tests use `/`. Never write root-absolute asset URLs in code.
 - The service worker precaches the app, `vocab.json`, the translations and the Thai fonts. It updates only when the user accepts (`UpdateBanner`); keep it that way, so a review is never interrupted.
 - `npm run icons` regenerates the PNG/ICO files in `public/` from `public/icon.svg`.
+- CI (`.github/workflows/ci.yml`) fails if the committed files in `src/data/` or `data/reports/` differ from what the scripts produce. Deploy runs only after CI passes on `main`.
 
 ## Backup
 
