@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useT, type TranslationKey } from '../i18n/index.ts'
 import { BrowseIcon, HomeIcon, SettingsIcon, StatsIcon } from './icons.tsx'
 import PageBoundary from './PageBoundary.tsx'
+import UpdateBanner from './UpdateBanner.tsx'
 
 const NAV_ITEMS: { to: string; label: TranslationKey; icon: ReactNode; end?: boolean }[] = [
   { to: '/', label: 'nav.home', icon: <HomeIcon />, end: true },
@@ -53,6 +54,7 @@ export default function Layout() {
         </div>
       </header>
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 pb-24 md:pb-8">
+        <UpdateBanner quiet={inReview} />
         <PageBoundary key={pathname.split('/')[1]}>
           <Outlet />
         </PageBoundary>

@@ -350,6 +350,7 @@ export const en = {
   'welcome.dismiss': 'Got it',
   'app.pageError': 'This page could not be loaded. Check your connection, then reload.',
   'app.reload': 'Reload',
+  'update.ready': 'New version available.',
   'settings.title': 'Settings',
   'settings.translationNote': 'Thai translations are AI-assisted and are still being reviewed.',
   'review.title': 'Review',

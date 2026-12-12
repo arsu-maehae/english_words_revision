@@ -464,6 +464,8 @@ describe('interval labels', () => {
 
 describe('undo', () => {
   async function answerShown(user: ReturnType<typeof userEvent.setup>, rating: string) {
+    // The log is saved before the screen moves on: wait for the next question.
+    await screen.findByRole('button', { name: /^Show answer/ })
     await user.keyboard(' ')
     await user.click(ratingButton(rating))
   }
@@ -559,9 +561,9 @@ describe('undo', () => {
       await user.click(screen.getByRole('button', { name: 'Undo' }))
       await waitFor(async () => {
         expect(await logs()).toHaveLength(i - 1)
+        expect(shownWord()).toBe(order[i - 1])
       })
       expect(await stored()).toHaveLength(i - 1)
-      expect(shownWord()).toBe(order[i - 1])
     }
     expect(screen.getByRole('button', { name: 'Undo' })).toBeDisabled()
   })

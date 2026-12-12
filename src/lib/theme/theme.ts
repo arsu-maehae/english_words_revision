@@ -14,8 +14,15 @@ export function isDark(theme: Theme, systemDark: boolean): boolean {
   return theme === 'dark' || (theme === 'system' && systemDark)
 }
 
+/** The header's colour, for the title bar around the page. */
+const TITLE_BAR = { light: '#ffffff', dark: '#0f172b' }
+
 export function applyTheme(theme: Theme, systemDark: boolean): void {
-  document.documentElement.classList.toggle('dark', isDark(theme, systemDark))
+  const dark = isDark(theme, systemDark)
+  document.documentElement.classList.toggle('dark', dark)
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute('content', TITLE_BAR[dark ? 'dark' : 'light'])
 }
 
 /** Keep a copy of the setting where the page can read it before the database opens. */

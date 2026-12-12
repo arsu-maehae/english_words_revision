@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#4f39f6"/>
+  <!-- Two flashcards: the one behind, and the one being read. -->
+  <rect x="152" y="98" width="228" height="294" rx="30" fill="#a3b3ff" transform="rotate(10 266 245)"/>
+  <g transform="rotate(-5 238 264)">
+    <rect x="124" y="117" width="228" height="294" rx="30" fill="#fff"/>
+    <path d="M188 312 238 188l50 124M208 270h60" fill="none" stroke="#4f39f6" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M190 362h96" stroke="#a3b3ff" stroke-width="22" stroke-linecap="round"/>
+  </g>
+</svg>

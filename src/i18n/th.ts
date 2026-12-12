@@ -336,6 +336,7 @@ export const th: Dictionary = {
   'welcome.dismiss': 'เข้าใจแล้ว',
   'app.pageError': 'โหลดหน้านี้ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วโหลดใหม่อีกครั้ง',
   'app.reload': 'โหลดใหม่',
+  'update.ready': 'มีเวอร์ชันใหม่',
   'settings.title': 'ตั้งค่า',
   'settings.translationNote': 'คำแปลภาษาไทยสร้างโดยใช้ AI ช่วย และกำลังอยู่ระหว่างตรวจทาน',
   'review.title': 'ทบทวน',

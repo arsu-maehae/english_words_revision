@@ -87,6 +87,12 @@ Adding an optional field to a stored row needs no schema version when the field 
 
 - Human corrections come back with `npm run translations:apply-edits -- <edits.json>` (the file Browse exports). Text rules live in `src/lib/translations/textRules.ts`, shared by the editor and both scripts.
 
+## PWA and deployment
+
+- The production base path is `/english_words_revision/` (`vite.config.ts`; `VITE_BASE` overrides). Dev and tests use `/`. Never write root-absolute asset URLs in code.
+- The service worker precaches the app, `vocab.json`, the translations and the Thai fonts. It updates only when the user accepts (`UpdateBanner`); keep it that way, so a review is never interrupted.
+- `npm run icons` regenerates the PNG/ICO files in `public/` from `public/icon.svg`.
+
 ## Backup
 
 - A backup file (`src/lib/backup/format.ts`) holds every row of every table. Restore replaces everything in one transaction after `parseBackup` has checked every row; review log ids are kept.
