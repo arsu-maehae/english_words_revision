@@ -41,6 +41,7 @@ export interface ReviewData {
   vocab: LoadedVocab
   translations: LoadedTranslations
   edits: readonly WordEdit[]
+  ignored: ReadonlySet<string>
   settings: Settings
   cards: readonly StoredCard[]
   /** Review logs of the current study day. */
@@ -85,7 +86,7 @@ const TICK_MS = 5000
  * IndexedDB before the screen moves on, so leaving mid-session loses nothing.
  */
 export function useReviewSession(data: ReviewData) {
-  const { deck, deckWordIds, vocab, translations, edits, settings } = data
+  const { deck, deckWordIds, vocab, translations, edits, ignored, settings } = data
   const config = useMemo(() => schedulerConfig(settings), [settings])
   const editsById = useMemo(() => new Map(edits.map((edit) => [edit.wordId, edit])), [edits])
 
@@ -97,11 +98,12 @@ export function useReviewSession(data: ReviewData) {
         cards: state.cards,
         translations,
         edits: editsById,
+        ignored,
         settings,
         todayLogs: state.logs,
         now: at,
       }),
-    [deckWordIds, vocab, translations, editsById, settings],
+    [deckWordIds, vocab, translations, editsById, ignored, settings],
   )
 
   /** The first card of the queue, or null when there is nothing to show. */
@@ -288,6 +290,7 @@ export function useReviewSession(data: ReviewData) {
     saveFailed,
     awaitingTranslation: queue.counts.awaitingTranslation,
     totalWords: deckWordIds.length,
+    ignoredWords: queue.counts.ignored,
     waitMs,
     reveal,
     answer,

@@ -1,5 +1,5 @@
 import { useCallback, useId, useRef } from 'react'
-import { CloseIcon } from '../../components/icons.tsx'
+import { CloseIcon, EyeIcon, EyeOffIcon } from '../../components/icons.tsx'
 import LevelBadge from '../../components/LevelBadge.tsx'
 import Modal from '../../components/Modal.tsx'
 import SpeakerButton from '../../components/SpeakerButton.tsx'
@@ -19,6 +19,8 @@ interface WordPanelProps {
   /** The shipped translation, and the user's edit on top of it. */
   shipped: TranslationEntry | undefined
   edit: WordEdit | undefined
+  ignored: boolean
+  onToggleIgnore: (wordId: string, ignore: boolean) => void
   onClose: () => void
 }
 
@@ -34,7 +36,15 @@ function Field({ label, value, lang }: { label: string; value: string; lang?: 'e
 }
 
 /** Everything about one word. Full screen on mobile, a side panel on desktop. */
-export default function WordPanel({ word, entry, shipped, edit, onClose }: WordPanelProps) {
+export default function WordPanel({
+  word,
+  entry,
+  shipped,
+  edit,
+  ignored,
+  onToggleIgnore,
+  onClose,
+}: WordPanelProps) {
   const t = useT()
   const dirty = useRef(false)
   const setDirty = useCallback((value: boolean) => {
@@ -68,6 +78,7 @@ export default function WordPanel({ word, entry, shipped, edit, onClose }: WordP
                 verified={entry?.verified === true}
                 edited={edit !== undefined}
                 awaiting={entry === undefined}
+                ignored={ignored}
               />
             </div>
           </div>
@@ -88,6 +99,20 @@ export default function WordPanel({ word, entry, shipped, edit, onClose }: WordP
           edit={edit}
           onDirtyChange={setDirty}
         />
+
+        <div className="space-y-1">
+          <button
+            type="button"
+            onClick={() => {
+              onToggleIgnore(word.id, !ignored)
+            }}
+            className="inline-flex items-center gap-2 rounded-lg border border-slate-300 px-4 py-2 text-sm font-medium hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:hover:bg-slate-800"
+          >
+            {ignored ? <EyeIcon /> : <EyeOffIcon />}
+            {t(ignored ? 'ignore.undo' : 'ignore.action')}
+          </button>
+          <p className="text-xs text-slate-500 dark:text-slate-400">{t('ignore.hint')}</p>
+        </div>
 
         <section className="space-y-2">
           <h3 className="font-semibold">{t('word.study')}</h3>

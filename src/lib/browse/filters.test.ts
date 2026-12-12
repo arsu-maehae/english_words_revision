@@ -10,6 +10,7 @@ const context: FilterContext = {
     ['run', { thai: 'วิ่ง', verified: false, edited: true }],
   ]),
   edited: new Set(['run', 'bare']),
+  ignored: new Set(['cat']),
   deckWords: new Set(['bare']),
 }
 const matching = (filters: BrowseFilters, ctx = context) =>
@@ -32,6 +33,7 @@ describe('matchesFilters', () => {
     ['awaiting', ['bare']],
     ['verified', ['cat']],
     ['edited', ['run', 'bare']],
+    ['ignored', ['cat']],
   ] as const)('filters by status %s', (status, expected) => {
     expect(matching({ status })).toEqual(expected)
   })

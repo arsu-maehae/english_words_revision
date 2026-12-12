@@ -86,7 +86,13 @@ describe('buildQueue: translations', () => {
     const translated = all.slice(0, 4)
     const result = buildQueue({ ...input, translations: translate(translated) })
     expect(new Set(ids(result))).toEqual(new Set(translated))
-    expect(result.counts).toEqual({ new: 4, learning: 0, review: 0, awaitingTranslation: 6 })
+    expect(result.counts).toEqual({
+      new: 4,
+      learning: 0,
+      review: 0,
+      awaitingTranslation: 6,
+      ignored: 0,
+    })
   })
 
   it('leaves out due cards of untranslated words too', () => {
@@ -128,7 +134,13 @@ describe('buildQueue: translations', () => {
     const { input } = setup(5)
     const result = buildQueue({ ...input, translations: translate([]) })
     expect(result.items).toEqual([])
-    expect(result.counts).toEqual({ new: 0, learning: 0, review: 0, awaitingTranslation: 5 })
+    expect(result.counts).toEqual({
+      new: 0,
+      learning: 0,
+      review: 0,
+      awaitingTranslation: 5,
+      ignored: 0,
+    })
     expect(result.nextDueAt).toBeUndefined()
   })
 

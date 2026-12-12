@@ -1,5 +1,6 @@
 export * as cardRepo from './cardRepo.ts'
 export * as deckRepo from './deckRepo.ts'
+export * as ignoredRepo from './ignoredRepo.ts'
 export * as reviewLogRepo from './reviewLogRepo.ts'
 export * as reviewRepo from './reviewRepo.ts'
 export * as settingsRepo from './settingsRepo.ts'

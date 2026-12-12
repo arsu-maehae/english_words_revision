@@ -72,6 +72,7 @@ export default function ReviewPage() {
       vocab: vocabData,
       translations: translationsData,
       edits: state.edits,
+      ignored: state.ignored,
       settings: state.settings,
       cards: state.cards,
       todayLogs: state.todayLogs,

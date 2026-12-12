@@ -117,8 +117,10 @@ export default function ReviewSession({ data }: { data: ReviewData }) {
           waitMs={session.waitMs}
           awaitingTranslation={session.awaitingTranslation}
           noWords={session.totalWords === 0}
+          allIgnored={session.totalWords > 0 && session.ignoredWords === session.totalWords}
           allUntranslated={
-            session.totalWords > 0 && session.awaitingTranslation === session.totalWords
+            session.awaitingTranslation > 0 &&
+            session.awaitingTranslation === session.totalWords - session.ignoredWords
           }
           onStudyNow={session.studyAhead}
         />

@@ -1,4 +1,5 @@
 import LevelBadge from '../../components/LevelBadge.tsx'
+import { EyeIcon, EyeOffIcon } from '../../components/icons.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import type { DisplayEntry } from '../../lib/translations/displayEntry.ts'
 import type { VocabEntry } from '../../types/vocab.ts'
@@ -9,6 +10,8 @@ interface ResultRowProps {
   entry: DisplayEntry | undefined
   edited: boolean
   selected: boolean
+  ignored: boolean
+  onToggleIgnore: (wordId: string, ignore: boolean) => void
   onSelect: (wordId: string, selected: boolean) => void
   onOpen: (wordId: string) => void
 }
@@ -19,6 +22,8 @@ export default function ResultRow({
   entry,
   edited,
   selected,
+  ignored,
+  onToggleIgnore,
   onSelect,
   onOpen,
 }: ResultRowProps) {
@@ -27,6 +32,7 @@ export default function ResultRow({
     const key: TranslationKey = `pos.${pos}`
     return t(key)
   })
+  const ignoreLabel = t(ignored ? 'ignore.undoWord' : 'ignore.word', { word: word.word })
   return (
     <li className="flex items-stretch rounded-xl border border-slate-200 bg-white md:rounded-none md:border-0 md:border-b dark:border-slate-800 dark:bg-slate-900">
       <label className="flex w-11 shrink-0 cursor-pointer items-center justify-center">
@@ -68,8 +74,20 @@ export default function ResultRow({
         <StatusIcons
           verified={entry?.verified === true}
           edited={edited}
+          ignored={ignored}
           awaiting={entry === undefined}
         />
+      </button>
+      <button
+        type="button"
+        aria-label={ignoreLabel}
+        title={ignoreLabel}
+        onClick={() => {
+          onToggleIgnore(word.id, !ignored)
+        }}
+        className="flex w-11 shrink-0 items-center justify-center text-slate-400 hover:bg-slate-100 hover:text-slate-700 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-indigo-600 dark:text-slate-500 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+      >
+        {ignored ? <EyeIcon size={20} /> : <EyeOffIcon size={20} />}
       </button>
     </li>
   )

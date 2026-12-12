@@ -24,6 +24,8 @@ export function getTodaySummary(input: {
   cards: readonly StoredCard[]
   settings: Pick<Settings, 'newCardsPerDay' | 'maxReviewsPerDay' | 'directions'>
   todayLogs: readonly UsageLog[]
+  /** Ignored words: not waiting for review. What was studied today still counts. */
+  ignored?: ReadonlySet<string>
   now: number
 }): TodaySummary {
   const { cards, settings, todayLogs, now } = input
@@ -34,6 +36,7 @@ export function getTodaySummary(input: {
   let reviewDue = 0
   for (const card of cards) {
     if (!settings.directions.includes(card.direction)) continue
+    if (input.ignored?.has(card.wordId) === true) continue
     if (card.state === State.Learning || card.state === State.Relearning) {
       if (card.due <= now) learningDue += 1
     } else if (card.state === State.Review && card.due < nextDayStart) {

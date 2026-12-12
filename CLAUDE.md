@@ -19,7 +19,7 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 ## Data architecture
 
 - **Vocabulary is static reference data. It is NEVER copied into IndexedDB.** The app fetches `src/data/vocab.json` at runtime (`loadVocab()` in `src/lib/vocab/`; imported with Vite's `?url`, never as a JSON module, so TypeScript doesn't type a 5,921-entry literal).
-- **IndexedDB stores only user data:** cards (study progress), review logs, custom decks, settings, and user edits to words.
+- **IndexedDB stores only user data:** cards (study progress), review logs, custom decks, settings, user edits to words, and ignored words.
 - **Cards are created lazily**, the first time a word is studied. A word with no card row in a direction counts as "new".
 - **Progress belongs to a word + direction, not to a deck.** The same word in two decks shares one card. Card id = `${wordId}:${direction}`.
 - Built-in decks (`src/lib/decks/builtInDecks.ts`) are derived from the vocabulary by filter and never stored.
@@ -43,6 +43,18 @@ export const SCHEMA_V2 = { reviewLogs: '++id, cardId, reviewedAt, [cardId+review
 database.version(1).stores(SCHEMA_V1)
 database.version(2).stores(SCHEMA_V2) // only the changed table; the other four carry over
 ```
+
+**Worked example: version 3 (Phase 5).** A new table, `ignoredWords`, for words the user doesn't want to study:
+
+```ts
+export const SCHEMA_V3 = { ignoredWords: 'wordId' } as const
+// in createDatabase(), after version 2:
+database.version(3).stores(SCHEMA_V3)
+```
+
+- A new table needs no `.upgrade()` either: it starts empty and no existing row is touched.
+- The upgrade test builds a database from `SCHEMA_V1` + `SCHEMA_V2`, fills all five tables, snapshots them, reopens with `createDatabase()` and asserts every table is unchanged.
+- Ignored words are left out by `buildQueue` (and `getTodaySummary`); their cards and review logs stay, so un-ignoring restores progress and statistics keep their history.
 
 - A new index needs no `.upgrade()`: Dexie builds it over the existing rows, and no row changes shape. Add `.upgrade()` only when data must be rewritten.
 - `src/db/migration.test.ts` is the pattern for step 4: create a v1 database with its own name, fill every table, `close()`, then open `createDatabase(sameName)` and assert the rows survived, the old indexes still work, and the new index works on rows written before the upgrade.

@@ -84,6 +84,22 @@ export const PencilIcon = () => (
   </Icon>
 )
 
+/** A crossed-out eye: hidden from study. */
+export const EyeOffIcon = ({ size = 16 }: { size?: number }) => (
+  <Icon width={size} height={size}>
+    <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+    <circle cx="12" cy="12" r="2.5" />
+    <path d="M4 4l16 16" />
+  </Icon>
+)
+
+export const EyeIcon = ({ size = 16 }: { size?: number }) => (
+  <Icon width={size} height={size}>
+    <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+    <circle cx="12" cy="12" r="2.5" />
+  </Icon>
+)
+
 export const ClockIcon = () => (
   <Icon width="16" height="16">
     <circle cx="12" cy="12" r="8" />

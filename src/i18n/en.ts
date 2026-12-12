@@ -73,8 +73,8 @@ export const en = {
   'review.wait.hours': 'Next card in {count} h',
   'review.wait.body': 'A card you’re still learning comes round again later today.',
   'review.wait.studyNow': 'Study now',
-  'review.empty.title': 'Nothing to study today',
-  'review.empty.body':
+  'review.empty.nothingTitle': 'Nothing to study today',
+  'review.empty.nothingBody':
     'Every card in this deck is scheduled for later, or today’s limit is used up. New and due cards return at 04:00.',
   'review.empty.untranslatedTitle': 'No translated words yet',
   'review.empty.untranslatedBody':
@@ -197,6 +197,19 @@ export const en = {
   'select.clear': 'Clear selection',
   'review.empty.noWordsTitle': 'This deck has no words yet',
   'review.empty.noWordsBody': 'Add words to it from Browse, then come back to study.',
+  'status.ignored': 'Ignored',
+  'browse.status.ignored': 'Ignored',
+  'ignore.action': 'Ignore',
+  'ignore.undo': 'Stop ignoring',
+  'ignore.word': 'Ignore {word}',
+  'ignore.undoWord': 'Stop ignoring {word}',
+  'ignore.hint': 'Ignored words are left out of study. Your progress on them is kept.',
+  'ignore.done': 'Ignored {count}. Progress is kept.',
+  'ignore.restored': 'Stopped ignoring {count}.',
+  'home.ignored': '{count} ignored',
+  'review.empty.allIgnoredTitle': 'Every word here is ignored',
+  'review.empty.allIgnoredBody':
+    'In Browse, choose “Stop ignoring” on the words you want to study again.',
   'settings.title': 'Settings',
   'settings.translationNote': 'Thai translations are AI-assisted and are still being reviewed.',
   'review.title': 'Review',

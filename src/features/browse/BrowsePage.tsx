@@ -1,7 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useCallback, useMemo, useRef, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
-import { deckRepo, wordEditRepo } from '../../db/index.ts'
+import { deckRepo, ignoredRepo, wordEditRepo } from '../../db/index.ts'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { matchesFilters, type BrowseFilters } from '../../lib/browse/filters.ts'
 import { paginate } from '../../lib/browse/paginate.ts'
@@ -31,9 +31,10 @@ interface BrowserProps {
   translations: LoadedTranslations
   edits: readonly WordEdit[]
   customDecks: readonly CustomDeck[]
+  ignored: ReadonlySet<string>
 }
 
-function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
+function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserProps) {
   const t = useT()
   const language = useUiLanguage()
   const { query, update, openWord, closeWord } = useBrowseQuery()
@@ -53,12 +54,13 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
     const context = {
       display,
       edited: new Set(editsById.keys()),
+      ignored,
       deckWords: deck === undefined ? undefined : new Set(getDeckWordIds(deck, vocab)),
     }
     return searchWords(index, query.q, (id) => display.get(id)?.thai).filter((entry) =>
       matchesFilters(entry, filters, context),
     )
-  }, [index, query, display, editsById, customDecks, vocab])
+  }, [index, query, display, editsById, ignored, customDecks, vocab])
 
   const page = paginate(results, query.page)
 
@@ -124,6 +126,28 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
           })
         }
 
+  const setIgnored = (ids: readonly string[], ignore: boolean) => {
+    const save = ignore ? ignoredRepo.ignore(ids) : ignoredRepo.unignore(ids)
+    return save.then((count) => {
+      setNotice(
+        t(ignore ? 'ignore.done' : 'ignore.restored', { count: formatNumber(count, language) }),
+      )
+    })
+  }
+  const selectedIds = [...selection]
+  /** Bulk ignore / restore, offered when it would change something. */
+  const bulkIgnore = (ignore: boolean) =>
+    selectedIds.some((id) => ignored.has(id) !== ignore)
+      ? () => {
+          void setIgnored(selectedIds, ignore).then(() => {
+            setSelection(new Set())
+          })
+        }
+      : undefined
+  const toggleIgnore = (id: string, ignore: boolean) => {
+    void setIgnored([id], ignore)
+  }
+
   const open = query.word === undefined ? undefined : vocab.byId.get(query.word)
 
   return (
@@ -171,6 +195,8 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
             setAdding(true)
           }}
           onRemoveFromDeck={removeFromDeck}
+          onIgnore={bulkIgnore(true)}
+          onUnignore={bulkIgnore(false)}
         />
       )}
       {results.length === 0 ? (
@@ -189,6 +215,8 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
               entry={display.get(word.id)}
               edited={editsById.has(word.id)}
               selected={selection.has(word.id)}
+              ignored={ignored.has(word.id)}
+              onToggleIgnore={toggleIgnore}
               onSelect={(id, on) => {
                 select([id], on)
               }}
@@ -220,6 +248,8 @@ function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
           entry={display.get(open.id)}
           shipped={translations.getTranslation(open.id)}
           edit={editsById.get(open.id)}
+          ignored={ignored.has(open.id)}
+          onToggleIgnore={toggleIgnore}
           onClose={closeWord}
         />
       )}
@@ -233,6 +263,11 @@ export default function BrowsePage() {
   const translations = useTranslations()
   const edits = useLiveQuery(() => wordEditRepo.getAll(), [])
   const customDecks = useLiveQuery(() => deckRepo.getAllDecks(), [])
+  const ignoredRows = useLiveQuery(() => ignoredRepo.getAll(), [])
+  const ignored = useMemo(
+    () => (ignoredRows ? new Set(ignoredRows.map((row) => row.wordId)) : undefined),
+    [ignoredRows],
+  )
 
   const failure =
     vocab.status === 'error'
@@ -258,7 +293,13 @@ export default function BrowsePage() {
       </StatusMessage>
     )
   }
-  if (vocab.status !== 'ready' || translations.status !== 'ready' || !edits || !customDecks) {
+  if (
+    vocab.status !== 'ready' ||
+    translations.status !== 'ready' ||
+    !edits ||
+    !customDecks ||
+    !ignored
+  ) {
     return <StatusMessage title={t('common.loading')} />
   }
   return (
@@ -267,6 +308,7 @@ export default function BrowsePage() {
       translations={translations.data}
       edits={edits}
       customDecks={customDecks}
+      ignored={ignored}
     />
   )
 }

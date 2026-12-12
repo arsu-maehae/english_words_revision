@@ -16,6 +16,8 @@ interface SessionEndProps {
   awaitingTranslation: number
   /** The deck has no words at all (a new custom deck). */
   noWords: boolean
+  /** Every word of the deck is ignored. */
+  allIgnored: boolean
   /** Every word of the deck is still awaiting translation. */
   allUntranslated: boolean
   onStudyNow: () => void
@@ -41,11 +43,19 @@ export default function SessionEnd({
   waitMs,
   awaitingTranslation,
   noWords,
+  allIgnored,
   allUntranslated,
   onStudyNow,
 }: SessionEndProps) {
   const t = useT()
   const language = useUiLanguage()
+  const emptyReason = noWords
+    ? 'noWords'
+    : allIgnored
+      ? 'allIgnored'
+      : allUntranslated
+        ? 'untranslated'
+        : 'nothing'
 
   const cardCount = (count: number) =>
     t(count === 1 ? 'review.cardCountOne' : 'review.cardCount', {
@@ -105,19 +115,9 @@ export default function SessionEnd({
   } else {
     body = (
       <>
-        <h2 className="text-2xl font-semibold">
-          {noWords
-            ? t('review.empty.noWordsTitle')
-            : allUntranslated
-              ? t('review.empty.untranslatedTitle')
-              : t('review.empty.title')}
-        </h2>
+        <h2 className="text-2xl font-semibold">{t(`review.empty.${emptyReason}Title`)}</h2>
         <p className="max-w-md text-slate-600 dark:text-slate-400">
-          {noWords
-            ? t('review.empty.noWordsBody')
-            : allUntranslated
-              ? t('review.empty.untranslatedBody')
-              : t('review.empty.body')}
+          {t(`review.empty.${emptyReason}Body`)}
         </p>
         {awaiting}
       </>

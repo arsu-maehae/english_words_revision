@@ -29,6 +29,8 @@ export interface QueueInput {
   translations: Pick<LoadedTranslations, 'getTranslation'>
   /** The user's word edits, which count as a translation too. */
   edits?: ReadonlyMap<string, WordEdit>
+  /** Words the user doesn't want to study. Their cards are left untouched. */
+  ignored?: ReadonlySet<string>
   settings: Pick<Settings, 'newCardsPerDay' | 'maxReviewsPerDay' | 'directions'>
   /** Review logs since the study day began. Older ones are ignored. */
   todayLogs: readonly UsageLog[]
@@ -42,6 +44,8 @@ export interface QueueCounts {
   review: number
   /** Deck words (not cards) that have no translation yet, so they are left out. */
   awaitingTranslation: number
+  /** Deck words the user ignores, translated or not. */
+  ignored: number
 }
 
 export interface QueueResult {
@@ -77,6 +81,8 @@ const byDueThenId = (a: StoredCard, b: StoredCard) =>
  * Build the study queue for one deck. Pure: everything it needs is passed in.
  *
  * Rules:
+ * - An ignored word is left out of every list (new, learning, review) and
+ *   counted in `counts.ignored` only.
  * - A word with no translation (shipped or user-edited) is left out entirely
  *   and counted in `counts.awaitingTranslation`.
  * - Order: due learning/relearning cards, then due review cards, then new cards.
@@ -101,8 +107,9 @@ export function buildQueue(input: QueueInput): QueueResult {
   const edits = input.edits ?? new Map<string, WordEdit>()
   const directionOrder = new Set(settings.directions)
 
-  // --- Words: unique, translated or not -----------------------------------
-  const deckWords = [...new Set(input.deckWordIds)]
+  // --- Words: unique, not ignored, translated or not ----------------------
+  const allWords = [...new Set(input.deckWordIds)]
+  const deckWords = allWords.filter((wordId) => input.ignored?.has(wordId) !== true)
   const translated = new Set<string>()
   for (const wordId of deckWords) {
     if (getDisplayEntry(wordId, { translations: input.translations, edits }) !== undefined) {
@@ -224,6 +231,7 @@ export function buildQueue(input: QueueInput): QueueResult {
       learning: items.filter((i) => i.kind === 'learning').length,
       review: items.filter((i) => i.kind === 'review').length,
       awaitingTranslation,
+      ignored: allWords.length - deckWords.length,
     },
     learnAhead,
     nextDueAt,

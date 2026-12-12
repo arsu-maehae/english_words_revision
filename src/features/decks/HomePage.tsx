@@ -1,7 +1,14 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
-import { cardRepo, deckRepo, reviewLogRepo, settingsRepo, wordEditRepo } from '../../db/index.ts'
+import {
+  cardRepo,
+  deckRepo,
+  ignoredRepo,
+  reviewLogRepo,
+  settingsRepo,
+  wordEditRepo,
+} from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
 import { BUILT_IN_DECKS } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
@@ -32,6 +39,7 @@ export default function HomePage() {
   const cards = useLiveQuery(() => cardRepo.getAllCards(), [])
   const customDecks = useLiveQuery(() => deckRepo.getAllDecks(), [])
   const edits = useLiveQuery(() => wordEditRepo.getAll(), [])
+  const ignoredRows = useLiveQuery(() => ignoredRepo.getAll(), [])
   const now = useNow()
   /** The open deck dialog: a new deck, or the one being renamed. */
   const [dialog, setDialog] = useState<'new' | CustomDeck>()
@@ -51,11 +59,13 @@ export default function HomePage() {
       !cards ||
       !customDecks ||
       !edits ||
+      !ignoredRows ||
       !todayLogs
     ) {
       return undefined
     }
     const editsById = new Map(edits.map((edit) => [edit.wordId, edit]))
+    const ignored = new Set(ignoredRows.map((row) => row.wordId))
     // What you will actually study today: limited, and without untranslated words.
     const toRow = <D extends Deck>(deck: D): DeckRow<D> => {
       const deckWordIds = getDeckWordIds(deck, vocab.data)
@@ -65,18 +75,19 @@ export default function HomePage() {
         cards,
         translations: translations.data,
         edits: editsById,
+        ignored,
         settings,
         todayLogs,
         now,
       })
-      return { deck, total: deckWordIds.length, today: counts }
+      return { deck, total: deckWordIds.length - counts.ignored, today: counts }
     }
     return {
       builtIn: BUILT_IN_DECKS.map(toRow),
       custom: customDecks.map(toRow),
-      today: getTodaySummary({ cards, settings, todayLogs, now }),
+      today: getTodaySummary({ cards, settings, todayLogs, ignored, now }),
     }
-  }, [vocab, translations, settings, cards, customDecks, edits, todayLogs, now])
+  }, [vocab, translations, settings, cards, customDecks, edits, ignoredRows, todayLogs, now])
 
   const failure =
     vocab.status === 'error'

@@ -11,6 +11,9 @@ interface SelectionBarProps {
   onSelectAll: () => void
   onClear: () => void
   onAddToDeck: () => void
+  /** Each is set when some selected word can be ignored / restored. */
+  onIgnore: (() => void) | undefined
+  onUnignore: (() => void) | undefined
   /** Set when the results are filtered to a custom deck. */
   onRemoveFromDeck: (() => void) | undefined
 }
@@ -28,6 +31,8 @@ export default function SelectionBar({
   onSelectAll,
   onClear,
   onAddToDeck,
+  onIgnore,
+  onUnignore,
   onRemoveFromDeck,
 }: SelectionBarProps) {
   const t = useT()
@@ -79,6 +84,16 @@ export default function SelectionBar({
           {onRemoveFromDeck && (
             <button type="button" className={button} onClick={onRemoveFromDeck}>
               {t('deck.removeFrom')}
+            </button>
+          )}
+          {onIgnore && (
+            <button type="button" className={button} onClick={onIgnore}>
+              {t('ignore.action')}
+            </button>
+          )}
+          {onUnignore && (
+            <button type="button" className={button} onClick={onUnignore}>
+              {t('ignore.undo')}
             </button>
           )}
           <button type="button" className={button} onClick={onClear}>

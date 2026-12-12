@@ -30,7 +30,7 @@ function Stat({
 
 interface DeckCardProps {
   deck: Deck
-  /** Words in the deck. */
+  /** Words in the deck, not counting ignored ones. */
   total: number
   /** What today's session holds (limited), from buildQueue. */
   today: QueueCounts
@@ -69,6 +69,11 @@ export default function DeckCard({ deck, total, today, onRename, onDelete }: Dec
             {t(awaiting === 1 ? 'home.awaitingOne' : 'home.awaiting', {
               count: formatNumber(awaiting, language),
             })}
+          </p>
+        )}
+        {today.ignored > 0 && (
+          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+            {t('home.ignored', { count: formatNumber(today.ignored, language) })}
           </p>
         )}
         {onRename && onDelete && (

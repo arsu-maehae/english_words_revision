@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react'
-import { CheckIcon, ClockIcon, PencilIcon } from '../../components/icons.tsx'
+import { CheckIcon, ClockIcon, EyeOffIcon, PencilIcon } from '../../components/icons.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 
 interface StatusIconsProps {
   verified: boolean
   edited: boolean
   awaiting: boolean
+  ignored: boolean
 }
 
 function Status({ label, color, icon }: { label: TranslationKey; color: string; icon: ReactNode }) {
@@ -19,9 +20,16 @@ function Status({ label, color, icon }: { label: TranslationKey; color: string; 
 }
 
 /** Small icons for what is special about a word, each with a text alternative. */
-export default function StatusIcons({ verified, edited, awaiting }: StatusIconsProps) {
+export default function StatusIcons({ verified, edited, awaiting, ignored }: StatusIconsProps) {
   return (
     <span className="flex items-center gap-1.5">
+      {ignored && (
+        <Status
+          label="status.ignored"
+          color="text-slate-500 dark:text-slate-400"
+          icon={<EyeOffIcon />}
+        />
+      )}
       {verified && (
         <Status
           label="status.verified"

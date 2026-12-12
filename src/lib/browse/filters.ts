@@ -2,7 +2,7 @@ import type { Level, ListId, PartOfSpeech, VocabEntry } from '../../types/vocab.
 import type { DisplayEntry } from '../translations/displayEntry.ts'
 
 /** The "translation status" filter values. */
-export const STATUSES = ['translated', 'awaiting', 'verified', 'edited'] as const
+export const STATUSES = ['translated', 'awaiting', 'verified', 'edited', 'ignored'] as const
 export type WordStatus = (typeof STATUSES)[number]
 
 /** An absent field means "any". */
@@ -21,6 +21,8 @@ export interface FilterContext {
   display: ReadonlyMap<string, DisplayEntry>
   /** Words the user has edited. */
   edited: ReadonlySet<string>
+  /** Words the user doesn't want to study. */
+  ignored: ReadonlySet<string>
   /** Words of the deck in `filters.deck`; undefined if that deck does not exist. */
   deckWords: ReadonlySet<string> | undefined
 }
@@ -35,6 +37,8 @@ function hasStatus(wordId: string, status: WordStatus, context: FilterContext): 
       return context.display.get(wordId)?.verified === true
     case 'edited':
       return context.edited.has(wordId)
+    case 'ignored':
+      return context.ignored.has(wordId)
   }
 }
 
