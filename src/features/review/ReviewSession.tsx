@@ -65,7 +65,7 @@ export default function ReviewSession({ data }: { data: ReviewData }) {
       <SessionHeader
         deckName={session.deck.name}
         remaining={session.remaining}
-        studied={session.stats.studied}
+        answers={session.stats.answers}
         currentKind={view?.kind}
         canUndo={session.canUndo}
         onUndo={() => {
@@ -112,15 +112,13 @@ export default function ReviewSession({ data }: { data: ReviewData }) {
       ) : (
         <SessionEnd
           phase={phase === 'card' ? 'empty' : phase}
-          studied={session.stats.studied}
-          timeMs={session.stats.timeMs}
-          waitMinutes={session.waitMinutes}
-          waitReady={session.waitReady}
+          today={session.today}
+          sessionCards={session.stats.cards}
+          waitMs={session.waitMs}
           awaitingTranslation={session.awaitingTranslation}
           allUntranslated={
             session.totalWords > 0 && session.awaitingTranslation === session.totalWords
           }
-          onContinue={session.continueSession}
           onStudyNow={session.studyAhead}
         />
       )}

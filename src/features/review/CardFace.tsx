@@ -81,9 +81,12 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
       ({word.note})
     </p>
   )
+  // The spacer balances the speaker button, so the word itself is centred. It
+  // gives way first when a long word needs the room.
   const englishWord = (
     <div className="flex items-center justify-center gap-1">
-      <p lang="en" className="text-4xl font-semibold break-words">
+      {onSpeak && <span aria-hidden="true" className="w-11 shrink-[999]" />}
+      <p lang="en" className="min-w-0 text-4xl font-semibold break-words">
         {word.word}
       </p>
       {onSpeak && <SpeakerButton word={word.word} onSpeak={onSpeak} />}

@@ -26,7 +26,6 @@ function answer(state: SessionState, wordId: string, at: number, rating: Grade =
     kind: previousCard === undefined ? 'new' : 'learning',
     previousCard,
     logId: logRow.id,
-    durationMs: 2000,
   }
   return recordAnswer(state, { card, log: logRow, entry })
 }
@@ -103,12 +102,13 @@ describe('popAnswer', () => {
 })
 
 describe('sessionStats', () => {
-  it('counts answers and adds up their time; undo takes them back out', () => {
+  it('counts answers and the different cards among them; undo takes them back out', () => {
     let state = createSession([], [])
-    expect(sessionStats(state)).toEqual({ studied: 0, timeMs: 0 })
+    expect(sessionStats(state)).toEqual({ answers: 0, cards: 0 })
     state = answer(answer(state, 'a', NOW), 'b', NOW + 1000)
-    expect(sessionStats(state)).toEqual({ studied: 2, timeMs: 4000 })
+    state = answer(state, 'a', NOW + 600_000)
+    expect(sessionStats(state)).toEqual({ answers: 3, cards: 2 })
     state = popAnswer(state)?.state ?? state
-    expect(sessionStats(state)).toEqual({ studied: 1, timeMs: 2000 })
+    expect(sessionStats(state)).toEqual({ answers: 2, cards: 2 })
   })
 })

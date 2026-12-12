@@ -826,6 +826,65 @@ describe('buildQueue: learn-ahead and nextDueAt', () => {
   })
 })
 
+describe('buildQueue: nextLearning (the card to wait for)', () => {
+  const noNew = withSettings({ newCardsPerDay: 0 })
+  const run = (cards: StoredCard[], now = NOW) => {
+    const { input } = setup(5, { settings: noNew })
+    return buildQueue({ ...input, cards, now })
+  }
+  const W0 = '3000-word00-n'
+  const W1 = '3000-word01-n'
+
+  it.each([1, 19])('%i minutes ahead: queued now, nothing to wait for', (minutes) => {
+    const result = run([card(W0, State.Learning, NOW + minutes * MIN)])
+    expect(ids(result)).toEqual([W0])
+    expect(result.nextLearning).toBeUndefined()
+  })
+
+  it.each([
+    ['25 minutes', 25 * MIN],
+    ['5 hours', 5 * HOUR],
+  ])('%s ahead: not queued, but the day is not over', (_name, ahead) => {
+    const result = run([card(W0, State.Learning, NOW + ahead)])
+    expect(result.items).toEqual([])
+    expect(result.nextLearning).toEqual({
+      item: { wordId: W0, direction: 'en-th', kind: 'learning' },
+      dueAt: NOW + ahead,
+    })
+  })
+
+  it('nothing pending: undefined', () => {
+    expect(run([]).nextLearning).toBeUndefined()
+  })
+
+  it('is the soonest of them', () => {
+    const result = run([
+      card(W0, State.Learning, NOW + 3 * HOUR),
+      card(W1, State.Relearning, NOW + HOUR),
+    ])
+    expect(result.nextLearning?.item.wordId).toBe(W1)
+  })
+
+  it('ignores a learning card due after the next 04:00', () => {
+    const at = local(2026, 3, 11, 1, 0) // study day of the 10th, until 04:00
+    expect(
+      run([card(W0, State.Learning, local(2026, 3, 11, 3, 59))], at).nextLearning,
+    ).toBeDefined()
+    expect(
+      run([card(W0, State.Learning, local(2026, 3, 11, 4, 0))], at).nextLearning,
+    ).toBeUndefined()
+  })
+
+  it('ignores review cards, even ones held back by the limit and due later today', () => {
+    const { input, w } = setup(3, {
+      settings: withSettings({ newCardsPerDay: 0, maxReviewsPerDay: 0 }),
+    })
+    const result = buildQueue({ ...input, cards: [card(w(0), State.Review, NOW + 2 * HOUR)] })
+    expect(result.items).toEqual([])
+    expect(result.nextLearning).toBeUndefined()
+  })
+})
+
 describe('buildQueue: purity', () => {
   it('does not change its inputs', () => {
     const { input, w } = setup(10)

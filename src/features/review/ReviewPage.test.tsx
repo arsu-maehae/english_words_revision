@@ -293,7 +293,6 @@ describe('rating', () => {
     await ready()
     await user.click(showAnswer())
     await user.click(ratingButton('Good'))
-    await screen.findByText('Session complete').catch(() => undefined)
     await waitFor(async () => {
       expect(await stored()).toHaveLength(1)
     })
@@ -362,6 +361,30 @@ describe('rating', () => {
       expect(await logs()).toHaveLength(1)
     })
     expect(await logs()).toHaveLength(1)
+  })
+
+  it('a press that lands after the save but before the re-render is ignored', async () => {
+    const user = userEvent.setup()
+    renderReview()
+    await ready()
+    await user.click(showAnswer())
+    const good = ratingButton('Good')
+    const transaction = db.transaction.bind(db) as (...args: unknown[]) => Promise<unknown>
+    const spy = vi.spyOn(db, 'transaction').mockImplementationOnce(((...args: unknown[]) =>
+      transaction(...args).then((result) => {
+        // A few microtasks later: the answer has been handled, React has not re-rendered.
+        let later = Promise.resolve()
+        for (let i = 0; i < 5; i++) later = later.then()
+        void later.then(() => {
+          good.click()
+        })
+        return result
+      })) as unknown as typeof db.transaction)
+    await user.click(good)
+    await ready() // the same card again, unrevealed
+    await new Promise((resolve) => setTimeout(resolve, 100))
+    expect(await logs()).toHaveLength(1)
+    spy.mockRestore()
   })
 
   it('shows the next card after an answer, and the counts go down', async () => {
@@ -541,6 +564,14 @@ describe('undo', () => {
     expect(screen.getByRole('button', { name: 'Undo' })).toBeDisabled()
   })
 
+  it('has a visible label and a tooltip with the shortcut', async () => {
+    renderReview()
+    await ready()
+    const button = screen.getByRole('button', { name: 'Undo' })
+    expect(button).toHaveTextContent('Undo')
+    expect(button).toHaveAttribute('title', 'Undo (Ctrl/Cmd+Z)')
+  })
+
   it('can undo from the done screen', async () => {
     const user = userEvent.setup()
     renderReview()
@@ -554,18 +585,16 @@ describe('undo', () => {
 })
 
 describe('queue rebuild and end screens', () => {
-  it('a learning card that is due again is surfaced by the rebuild (Study now)', async () => {
+  it('a learning card due again shortly is shown at once when nothing else is due', async () => {
     const user = userEvent.setup()
     renderReview()
     await ready()
     await user.keyboard(' ')
     await user.click(ratingButton('Again')) // learning, due in 1 minute
-    expect(await screen.findByText('Come back in 1 minute')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Continue' })).toBeDisabled()
-    await user.click(screen.getByRole('button', { name: 'Study now' }))
-    expect(await screen.findByRole('button', { name: /^Show answer/ })).toBeInTheDocument()
+    await ready() // no wait screen: the card is back, unrevealed
     expect(shownWord()).toBe('cat')
     expect(screen.getByText('Learning').nextElementSibling).toHaveTextContent('1')
+    expect(screen.queryByText(/Next card in/)).not.toBeInTheDocument()
   })
 
   it('a learning card comes before new cards once it is due', async () => {
@@ -584,47 +613,98 @@ describe('queue rebuild and end screens', () => {
     expect(screen.getByText('Learning').nextElementSibling).toHaveTextContent('1')
   })
 
-  it('"Come back in N minutes" for a learning card due soon, with Continue disabled', async () => {
-    const entries = [A1('a-n', 'worda')]
-    setData(entries, { '3000-a-n': th('ก') })
-    const learning = rate(
-      newStoredCard('3000-a-n', 'en-th', Date.now()),
-      Rating.Good,
-      Date.now(),
-      schedulerConfig({ desiredRetention: 0.9 }, false),
-    ).card
-    await cardRepo.putCard({ ...learning, due: Date.now() + 7 * 60_000 - 5000 })
-    renderReview()
-    expect(await screen.findByText('Come back in 7 minutes')).toBeInTheDocument()
-    expect(screen.getByRole('button', { name: 'Continue' })).toBeDisabled()
-    expect(screen.getByRole('link', { name: 'Back to Home' })).toHaveAttribute('href', '/')
-  })
+  describe('a learning card ahead of time', () => {
+    const MIN = 60_000
+    /** 09:00 local, so "5 hours ahead" is still the same study day in every timezone. */
+    const NOW = new Date(2026, 2, 10, 9, 0).getTime()
 
-  it('Continue works once the waiting card is due', async () => {
-    const entries = [A1('a-n', 'worda')]
-    setData(entries, { '3000-a-n': th('ก') })
-    const learning = rate(
-      newStoredCard('3000-a-n', 'en-th', Date.now()),
-      Rating.Good,
-      Date.now(),
-      schedulerConfig({ desiredRetention: 0.9 }, false),
-    ).card
-    await cardRepo.putCard({ ...learning, due: Date.now() + 5000 })
-    vi.useFakeTimers({ shouldAdvanceTime: true })
-    try {
-      const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime.bind(vi) })
-      renderReview()
-      expect(await screen.findByText('Come back in 1 minute')).toBeInTheDocument()
-      await vi.advanceTimersByTimeAsync(10_000) // the clock ticks; the card is now due
-      expect(await screen.findByText('A card is ready')).toBeInTheDocument()
-      await user.click(screen.getByRole('button', { name: 'Continue' }))
-      expect(await screen.findByRole('button', { name: /^Show answer/ })).toBeInTheDocument()
-    } finally {
+    afterEach(() => {
       vi.useRealTimers()
+    })
+
+    /** "worda" is the only word, in Learning, due `aheadMs` from now. */
+    async function pending(aheadMs: number, now = NOW) {
+      vi.setSystemTime(now)
+      setData([A1('a-n', 'worda')], { '3000-a-n': th('ก') })
+      await cardRepo.putCard({
+        ...newStoredCard('3000-a-n', 'en-th', now - MIN),
+        state: State.Learning,
+        stability: 2,
+        difficulty: 5,
+        reps: 1,
+        learning_steps: 1,
+        last_review: now - MIN,
+        due: now + aheadMs,
+      })
     }
+
+    /** Only the clock is faked: nothing advances it by itself. */
+    const freezeClock = () => vi.useFakeTimers({ toFake: ['Date'] })
+
+    it.each([1, 19])('%i minutes ahead: shown immediately', async (minutes) => {
+      freezeClock()
+      await pending(minutes * MIN)
+      renderReview()
+      await ready()
+      expect(shownWord()).toBe('worda')
+      expect(screen.getByText('Learning').nextElementSibling).toHaveTextContent('1')
+    })
+
+    it.each([
+      ['25 minutes', 25 * MIN, 'Next card in 25 min'],
+      ['5 hours', 5 * 60 * MIN, 'Next card in 5 h'],
+    ])('%s ahead: "next card in", not "done for today"', async (_name, ahead, title) => {
+      freezeClock()
+      await pending(ahead)
+      renderReview()
+      expect(await screen.findByText(title)).toBeInTheDocument()
+      expect(screen.queryByText(/done for today/)).not.toBeInTheDocument()
+      expect(screen.queryByText('Nothing to study today')).not.toBeInTheDocument()
+      expect(screen.getByRole('link', { name: 'Back to Home' })).toHaveAttribute('href', '/')
+    })
+
+    it('"Study now" shows the waiting card early', async () => {
+      freezeClock()
+      await pending(5 * 60 * MIN)
+      const user = userEvent.setup()
+      renderReview()
+      await user.click(await screen.findByRole('button', { name: 'Study now' }))
+      await ready()
+      expect(shownWord()).toBe('worda')
+      expect(screen.getByText('Learning').nextElementSibling).toHaveTextContent('1')
+    })
+
+    it('appears by itself once it is within 20 minutes', async () => {
+      vi.useFakeTimers({ shouldAdvanceTime: true })
+      await pending(25 * MIN)
+      renderReview()
+      expect(await screen.findByText('Next card in 25 min')).toBeInTheDocument()
+      await vi.advanceTimersByTimeAsync(6 * MIN)
+      await ready()
+      expect(shownWord()).toBe('worda')
+    })
+
+    it('due after the next 04:00: nothing left for this study day', async () => {
+      freezeClock()
+      await pending(5 * 60 * MIN, new Date(2026, 2, 10, 1, 0).getTime()) // due 06:00
+      renderReview()
+      expect(await screen.findByText('Nothing to study today')).toBeInTheDocument()
+      expect(screen.queryByText(/Next card in/)).not.toBeInTheDocument()
+    })
+
+    it('nothing pending: no wait screen', async () => {
+      freezeClock()
+      vi.setSystemTime(NOW)
+      await settingsRepo.update({ newCardsPerDay: 0 })
+      renderReview()
+      expect(await screen.findByText('Nothing to study today')).toBeInTheDocument()
+      expect(screen.queryByRole('button', { name: 'Study now' })).not.toBeInTheDocument()
+    })
   })
 
-  it('done screen: cards studied, time spent, and "done for today"', async () => {
+  const figure = (label: string) => screen.getByText(label).nextElementSibling
+
+  it('done screen: today’s totals, this session, and "done for today"', async () => {
     const entries = ['a', 'b'].map((x) => A1(`${x}-n`, `word${x}`))
     setData(entries, Object.fromEntries(entries.map((e) => [e.id, th('ก')])))
     const user = userEvent.setup()
@@ -638,10 +718,61 @@ describe('queue rebuild and end screens', () => {
       })
     }
     expect(await screen.findByText('Session complete')).toBeInTheDocument()
-    expect(screen.getByText('Cards studied').nextElementSibling).toHaveTextContent('2')
-    expect(screen.getByText('Time spent').nextElementSibling).toHaveTextContent(/\d+ s|min/)
+    expect(figure('Studied today')).toHaveTextContent('2 cards')
+    expect(figure('Time studied today')).toHaveTextContent(/\d+ s|min/)
+    expect(screen.getByText('This session: 2 cards')).toBeInTheDocument()
     expect(screen.getByText(/done for today/)).toHaveTextContent('04:00')
     expect(screen.getByRole('link', { name: 'Back to Home' })).toHaveAttribute('href', '/')
+  })
+
+  it('done screen totals survive a reload (fresh mount over the same database)', async () => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    try {
+      let now = new Date(2026, 2, 10, 9, 0).getTime()
+      vi.setSystemTime(now)
+      const entries = ['a', 'b'].map((x) => A1(`${x}-n`, `word${x}`))
+      setData(entries, Object.fromEntries(entries.map((e) => [e.id, th('ก')])))
+      const user = userEvent.setup()
+      const first = renderReview()
+      await ready()
+      // worda or wordb after 7 s, the other after 5 s; both Easy.
+      for (const [i, seconds] of [7, 5].entries()) {
+        now += seconds * 1000
+        vi.setSystemTime(now)
+        await user.keyboard(' ')
+        await user.keyboard('4')
+        await waitFor(async () => {
+          expect(await logs()).toHaveLength(i + 1)
+        })
+      }
+      await screen.findByText('Session complete')
+      expect(figure('Time studied today')).toHaveTextContent('12 s')
+
+      first.unmount()
+      renderReview()
+
+      expect(await screen.findByText('Session complete')).toBeInTheDocument()
+      expect(figure('Studied today')).toHaveTextContent('2 cards')
+      expect(figure('Time studied today')).toHaveTextContent('12 s')
+      expect(screen.getByText('This session: 0 cards')).toBeInTheDocument()
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('a card that came round twice counts once in today’s totals', async () => {
+    const user = userEvent.setup()
+    renderReview()
+    await ready()
+    await user.keyboard(' ')
+    await user.keyboard('1') // Again: the same card comes straight back
+    await ready()
+    await user.keyboard(' ')
+    await user.keyboard('4')
+    expect(await screen.findByText('Session complete')).toBeInTheDocument()
+    expect(await logs()).toHaveLength(2)
+    expect(figure('Studied today')).toHaveTextContent('1 card')
+    expect(screen.getByText('This session: 1 card')).toBeInTheDocument()
   })
 
   it('done screen mentions words that are still awaiting translation', async () => {
@@ -718,6 +849,9 @@ describe('other states', () => {
     const user = userEvent.setup()
     renderReview()
     expect(await screen.findByRole('button', { name: /^ดูคำตอบ/ })).toBeInTheDocument()
+    const undo = screen.getByRole('button', { name: 'ย้อนกลับ' })
+    expect(undo).toHaveTextContent('ย้อนกลับ')
+    expect(undo).toHaveAttribute('title', 'ย้อนกลับ (Ctrl/Cmd+Z)')
     expect(screen.getByText('คำนาม')).toBeInTheDocument()
     expect(screen.getByLabelText('ระดับ A1')).toBeInTheDocument()
     await user.keyboard(' ')

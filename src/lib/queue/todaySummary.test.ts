@@ -43,7 +43,20 @@ describe('getDailyUsage', () => {
     )
     expect([...usage.introducedCards]).toEqual(['a:en-th'])
     expect(usage.reviewsDone).toBe(2)
-    expect(usage.answered).toBe(5)
+    expect([...usage.studiedCards]).toEqual(['a:en-th', 'b:en-th', 'c:en-th', 'd:en-th'])
+  })
+
+  it('sums today’s durations, treating a row without one as 0', () => {
+    const usage = getDailyUsage(
+      [
+        { ...log('old', State.New, DAY_START - 1), durationMs: 9000 },
+        { ...log('a', State.New, DAY_START), durationMs: 4000 },
+        log('b', State.Review, DAY_START + HOUR),
+        { ...log('a', State.Learning, DAY_START + 2 * HOUR), durationMs: 2500 },
+      ],
+      NOW,
+    )
+    expect(usage.timeMs).toBe(6500)
   })
 })
 
@@ -88,10 +101,11 @@ describe('getTodaySummary', () => {
     expect(getTodaySummary({ cards, settings, todayLogs, now: NOW }).reviewsDue).toBe(1 + 2)
   })
 
-  it('studied counts every answer today, and ignores yesterday’s study day', () => {
+  it('studied counts each card once, and ignores yesterday’s study day', () => {
     const todayLogs = [
       log('a', State.New, DAY_START - HOUR),
-      log('a', State.Learning, DAY_START + HOUR),
+      log('a', State.New, DAY_START + HOUR),
+      log('a', State.Learning, DAY_START + HOUR + MIN),
       log('b', State.Review, DAY_START + 2 * HOUR),
     ]
     expect(getTodaySummary({ cards: [], settings: SETTINGS, todayLogs, now: NOW }).studied).toBe(2)

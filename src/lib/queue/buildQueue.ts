@@ -55,6 +55,11 @@ export interface QueueResult {
    * later" screen. undefined if no started card is waiting for a due date.
    */
   nextDueAt: number | undefined
+  /**
+   * The learning card to wait for: the soonest one not in `items` that falls
+   * due before the next study day. While there is one, the day isn't done.
+   */
+  nextLearning: { item: QueueItem; dueAt: number } | undefined
   /** Cards that were due or available but held back by today's limits. */
   heldBack: { reviews: number; newCards: number }
 }
@@ -63,7 +68,7 @@ const isLearning = (card: StoredCard) =>
   card.state === State.Learning || card.state === State.Relearning
 
 /** wordId of a card id (`${wordId}:${direction}`). */
-const wordIdOfCard = (cardId: string) => cardId.slice(0, cardId.lastIndexOf(':'))
+export const wordIdOfCard = (cardId: string) => cardId.slice(0, cardId.lastIndexOf(':'))
 
 const byDueThenId = (a: StoredCard, b: StoredCard) =>
   a.due - b.due || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0)
@@ -88,6 +93,8 @@ const byDueThenId = (a: StoredCard, b: StoredCard) =>
  *   waits for another day.
  * - Learn-ahead: if nothing else is queued, a learning card due within
  *   20 minutes is shown early.
+ * - A learning card due later than that, but before the next 04:00, is not
+ *   queued; it is reported as `nextLearning`.
  */
 export function buildQueue(input: QueueInput): QueueResult {
   const { vocab, cards, settings, now } = input
@@ -206,6 +213,10 @@ export function buildQueue(input: QueueInput): QueueResult {
     }
   }
 
+  const waiting = started
+    .filter((c) => isLearning(c) && c.due > now && c.due < nextDayStart && !queued.has(c.id))
+    .sort(byDueThenId)[0]
+
   return {
     items,
     counts: {
@@ -216,6 +227,8 @@ export function buildQueue(input: QueueInput): QueueResult {
     },
     learnAhead,
     nextDueAt,
+    nextLearning:
+      waiting === undefined ? undefined : { item: toItem('learning')(waiting), dueAt: waiting.due },
     heldBack: { reviews: reviewDueAll.length - reviewDue.length, newCards: newHeldBack },
   }
 }

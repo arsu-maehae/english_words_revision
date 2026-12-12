@@ -12,7 +12,7 @@ export interface TodaySummary {
    * learning cards due now plus review cards due before the next 04:00.
    */
   reviewsDue: number
-  /** Answers given today. */
+  /** Cards answered today, each counted once. */
   studied: number
 }
 
@@ -44,6 +44,6 @@ export function getTodaySummary(input: {
   return {
     newLeft: Math.max(0, settings.newCardsPerDay - usage.introducedCards.size),
     reviewsDue: learningDue + Math.min(reviewDue, reviewsAllowed),
-    studied: usage.answered,
+    studied: usage.studiedCards.size,
   }
 }

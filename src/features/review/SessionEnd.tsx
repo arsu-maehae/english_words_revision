@@ -2,25 +2,25 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { formatDuration } from '../../lib/time/formatDuration.ts'
+import { timeUntil } from '../../lib/time/timeUntil.ts'
 import type { SessionPhase } from './useReviewSession.ts'
 
 interface SessionEndProps {
   phase: Exclude<SessionPhase, 'card'>
-  studied: number
-  timeMs: number
-  /** Minutes until the learning card is due (at least 1). Only for `wait`. */
-  waitMinutes: number
-  /** A card is due now: the Continue button is enabled. */
-  waitReady: boolean
+  /** Today's totals from the saved review logs, so they survive a reload. */
+  today: { cards: number; timeMs: number }
+  /** Cards answered since this screen was opened. */
+  sessionCards: number
+  /** Time until the next learning card is due. Only for `wait`. */
+  waitMs: number
   awaitingTranslation: number
   /** Every word of the deck is still awaiting translation. */
   allUntranslated: boolean
-  onContinue: () => void
   onStudyNow: () => void
 }
 
 const primaryButton =
-  'rounded-xl bg-indigo-600 px-6 py-3 text-base font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-indigo-600'
+  'rounded-xl bg-indigo-600 px-6 py-3 text-base font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600'
 
 function Figure({ label, value }: { label: string; value: string | number }) {
   return (
@@ -34,23 +34,30 @@ function Figure({ label, value }: { label: string; value: string | number }) {
 /** The screens that replace the card: come back later, session complete, and empty. */
 export default function SessionEnd({
   phase,
-  studied,
-  timeMs,
-  waitMinutes,
-  waitReady,
+  today,
+  sessionCards,
+  waitMs,
   awaitingTranslation,
   allUntranslated,
-  onContinue,
   onStudyNow,
 }: SessionEndProps) {
   const t = useT()
   const language = useUiLanguage()
 
-  const summary = studied > 0 && (
-    <dl className="flex justify-center gap-10">
-      <Figure label={t('review.done.cards')} value={formatNumber(studied, language)} />
-      <Figure label={t('review.done.time')} value={formatDuration(timeMs, language)} />
-    </dl>
+  const cardCount = (count: number) =>
+    t(count === 1 ? 'review.cardCountOne' : 'review.cardCount', {
+      count: formatNumber(count, language),
+    })
+  const summary = today.cards > 0 && (
+    <div className="space-y-2">
+      <dl className="flex flex-wrap justify-center gap-x-10 gap-y-3">
+        <Figure label={t('review.done.today')} value={cardCount(today.cards)} />
+        <Figure label={t('review.done.time')} value={formatDuration(today.timeMs, language)} />
+      </dl>
+      <p className="text-sm text-slate-500 dark:text-slate-400">
+        {t('review.done.session', { cards: cardCount(sessionCards) })}
+      </p>
+    </div>
   )
   const awaiting = awaitingTranslation > 0 && (
     <p className="text-sm text-amber-700 dark:text-amber-400">
@@ -67,36 +74,19 @@ export default function SessionEnd({
 
   let body: ReactNode
   if (phase === 'wait') {
+    const next = timeUntil(waitMs)
     body = (
       <>
         <h2 className="text-2xl font-semibold">
-          {waitReady
-            ? t('review.wait.ready')
-            : waitMinutes === 1
-              ? t('review.wait.titleOne')
-              : t('review.wait.title', { minutes: waitMinutes })}
+          {t(next.unit === 'h' ? 'review.wait.hours' : 'review.wait.minutes', {
+            count: formatNumber(next.count, language),
+          })}
         </h2>
         <p className="text-slate-600 dark:text-slate-400">{t('review.wait.body')}</p>
+        <button type="button" className={primaryButton} onClick={onStudyNow}>
+          {t('review.wait.studyNow')}
+        </button>
         {summary}
-        <div className="flex flex-wrap justify-center gap-3">
-          <button
-            type="button"
-            className={primaryButton}
-            disabled={!waitReady}
-            onClick={onContinue}
-          >
-            {t('review.wait.continue')}
-          </button>
-          {!waitReady && (
-            <button
-              type="button"
-              onClick={onStudyNow}
-              className="rounded-xl border border-slate-300 px-6 py-3 text-base font-medium hover:bg-slate-100 dark:border-slate-700 dark:hover:bg-slate-800"
-            >
-              {t('review.wait.studyNow')}
-            </button>
-          )}
-        </div>
         {awaiting}
       </>
     )

@@ -13,8 +13,6 @@ export interface AnsweredEntry {
   previousCard: StoredCard | undefined
   /** Id of the review log row the answer added. */
   logId: number
-  /** Time the card was on screen (ms, capped), for "time spent". */
-  durationMs: number
 }
 
 /**
@@ -74,14 +72,14 @@ export function popAnswer(
 
 export interface SessionStats {
   /** Answers given and not undone. */
-  studied: number
-  /** Sum of the capped on-screen times, in ms. */
-  timeMs: number
+  answers: number
+  /** Different cards among them. */
+  cards: number
 }
 
 export function sessionStats(state: SessionState): SessionStats {
   return {
-    studied: state.answered.length,
-    timeMs: state.answered.reduce((sum, entry) => sum + entry.durationMs, 0),
+    answers: state.answered.length,
+    cards: new Set(state.answered.map((entry) => entry.cardId)).size,
   }
 }

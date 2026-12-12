@@ -1,7 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { reviewRepo } from '../../db/index.ts'
 import { cardKey } from '../../db/mappers.ts'
-import { buildQueue, type QueueItem, type QueueKind } from '../../lib/queue/buildQueue.ts'
+import {
+  buildQueue,
+  wordIdOfCard,
+  type QueueItem,
+  type QueueKind,
+} from '../../lib/queue/buildQueue.ts'
+import { getDailyUsage } from '../../lib/queue/dailyUsage.ts'
 import {
   createSession,
   popAnswer,
@@ -52,9 +58,9 @@ interface Current {
 export type SessionPhase =
   /** A card is on screen. */
   | 'card'
-  /** Nothing is due right now, but a learning card is (or is about to be). */
+  /** A learning card comes due later today, too far off to show yet. */
   | 'wait'
-  /** The session is over: something was studied and nothing more is due. */
+  /** Done for today: this deck was studied and no learning card is left. */
   | 'done'
   /** Nothing to study here today, and nothing was studied. */
   | 'empty'
@@ -98,12 +104,10 @@ export function useReviewSession(data: ReviewData) {
     [deckWordIds, vocab, translations, editsById, settings],
   )
 
-  /** The first card to show, or null. Learn-ahead cards wait for "Study now". */
+  /** The first card of the queue, or null when there is nothing to show. */
   const pickNext = useCallback(
-    (state: SessionState, at: number, aheadAllowed: boolean): Current | null => {
-      const queue = makeQueue(state, at)
-      if (queue.learnAhead && !aheadAllowed) return null
-      const item = queue.items[0]
+    (state: SessionState, at: number): Current | null => {
+      const item = makeQueue(state, at).items[0]
       return item === undefined ? null : { item, shownAt: at, revealed: false }
     },
     [makeQueue],
@@ -111,13 +115,18 @@ export function useReviewSession(data: ReviewData) {
 
   const [session, setSession] = useState(() => createSession(data.cards, data.todayLogs))
   const [now, setNow] = useState(() => Date.now())
-  const [aheadAllowed, setAheadAllowed] = useState(false)
   const [current, setCurrent] = useState<Current | null>(() =>
-    pickNext(createSession(data.cards, data.todayLogs), Date.now(), false),
+    pickNext(createSession(data.cards, data.todayLogs), Date.now()),
   )
   const [saveFailed, setSaveFailed] = useState(false)
-  /** True while an answer or undo is being saved, so a double key press can't answer twice. */
+  /**
+   * Set while an answer or undo is being saved AND until the screen shows the
+   * result. A press in between would still see the old card and answer it twice.
+   */
   const busy = useRef(false)
+  useEffect(() => {
+    busy.current = false
+  }, [session])
 
   useEffect(() => {
     const id = setInterval(() => {
@@ -129,19 +138,35 @@ export function useReviewSession(data: ReviewData) {
   }, [])
 
   const queue = useMemo(() => makeQueue(session, now), [makeQueue, session, now])
-  const available = useMemo(
-    () => (queue.learnAhead && !aheadAllowed ? [] : queue.items),
-    [queue, aheadAllowed],
-  )
-  const remaining = useMemo(
-    () => ({
-      new: available.filter((i) => i.kind === 'new').length,
-      learning: available.filter((i) => i.kind === 'learning').length,
-      review: available.filter((i) => i.kind === 'review').length,
-    }),
-    [available],
-  )
+  // A learning card can reach the learn-ahead window while nothing is on screen: show it.
+  const firstQueued = queue.items[0]
+  if (current === null && firstQueued !== undefined) {
+    setCurrent({ item: firstQueued, shownAt: now, revealed: false })
+  }
+
+  const remaining = useMemo(() => {
+    const items = [...queue.items]
+    // A card studied early (or brought back by undo) may not be in the queue; it still counts.
+    const onScreen = current?.item
+    if (
+      onScreen !== undefined &&
+      !items.some((i) => i.wordId === onScreen.wordId && i.direction === onScreen.direction)
+    ) {
+      items.push(onScreen)
+    }
+    return {
+      new: items.filter((i) => i.kind === 'new').length,
+      learning: items.filter((i) => i.kind === 'learning').length,
+      review: items.filter((i) => i.kind === 'review').length,
+    }
+  }, [queue, current])
   const stats = sessionStats(session)
+
+  const usage = useMemo(() => getDailyUsage(session.logs, now), [session.logs, now])
+  const studiedThisDeck = useMemo(() => {
+    const inDeck = new Set(deckWordIds)
+    return [...usage.studiedCards].some((id) => inDeck.has(wordIdOfCard(id)))
+  }, [usage, deckWordIds])
 
   // --- What is on screen ---------------------------------------------------
   const view = useMemo<CardView | null>(() => {
@@ -172,25 +197,12 @@ export function useReviewSession(data: ReviewData) {
   }, [current, now, vocab, translations, editsById, session.cards, config])
 
   // --- Phase ---------------------------------------------------------------
-  /** When the earliest learn-ahead card falls due. */
-  const waitUntil = useMemo(() => {
-    if (!queue.learnAhead) return undefined
-    const dues = queue.items
-      .map((item) => session.cards.find((c) => c.id === cardKey(item.wordId, item.direction))?.due)
-      .filter((due): due is number => due !== undefined)
-    return dues.length === 0 ? undefined : Math.min(...dues)
-  }, [queue, session.cards])
-
   let phase: SessionPhase
   if (current !== null && view !== null) phase = 'card'
-  else if (queue.learnAhead && !aheadAllowed) phase = 'wait'
-  else if (available.length > 0)
-    phase = 'wait' // a card came due while waiting
-  else phase = stats.studied > 0 ? 'done' : 'empty'
+  else if (queue.nextLearning !== undefined) phase = 'wait'
+  else phase = studiedThisDeck ? 'done' : 'empty'
 
-  const waitMinutes =
-    waitUntil === undefined ? 0 : Math.max(1, Math.ceil((waitUntil - now) / 60_000))
-  const waitReady = phase === 'wait' && available.length > 0
+  const waitMs = queue.nextLearning === undefined ? 0 : queue.nextLearning.dueAt - now
 
   // --- Actions -------------------------------------------------------------
   const reveal = useCallback(() => {
@@ -213,19 +225,18 @@ export function useReviewSession(data: ReviewData) {
         const next = recordAnswer(session, {
           card: result.card,
           log: { ...result.log, id: logId },
-          entry: { cardId, wordId, direction, kind, previousCard, logId, durationMs },
+          entry: { cardId, wordId, direction, kind, previousCard, logId },
         })
         setSession(next)
         setNow(at)
-        setCurrent(pickNext(next, at, aheadAllowed))
+        setCurrent(pickNext(next, at))
         setSaveFailed(false)
       } catch {
         setSaveFailed(true)
-      } finally {
-        busy.current = false
+        busy.current = false // nothing changed, so a retry is safe
       }
     },
-    [current, session, config, pickNext, aheadAllowed],
+    [current, session, config, pickNext],
   )
 
   const undo = useCallback(async () => {
@@ -252,21 +263,18 @@ export function useReviewSession(data: ReviewData) {
       setSaveFailed(false)
     } catch {
       setSaveFailed(true)
-    } finally {
       busy.current = false
     }
   }, [session])
 
-  /** From the "come back" screen: take the next card, which is due now. */
-  const continueSession = useCallback(() => {
-    setCurrent(pickNext(session, Date.now(), aheadAllowed))
-  }, [session, pickNext, aheadAllowed])
-
-  /** From the "come back" screen: study the waiting learning card early. */
+  /** From the "next card in …" screen: study the waiting learning card early. */
   const studyAhead = useCallback(() => {
-    setAheadAllowed(true)
-    setCurrent(pickNext(session, Date.now(), true))
-  }, [session, pickNext])
+    const item = queue.nextLearning?.item
+    if (item === undefined) return
+    const at = Date.now()
+    setNow(at)
+    setCurrent({ item, shownAt: at, revealed: false })
+  }, [queue])
 
   return {
     deck,
@@ -274,17 +282,16 @@ export function useReviewSession(data: ReviewData) {
     view,
     remaining,
     stats,
+    today: { cards: usage.studiedCards.size, timeMs: usage.timeMs },
     now,
     canUndo: session.answered.length > 0,
     saveFailed,
     awaitingTranslation: queue.counts.awaitingTranslation,
     totalWords: deckWordIds.length,
-    waitMinutes,
-    waitReady,
+    waitMs,
     reveal,
     answer,
     undo,
-    continueSession,
     studyAhead,
   }
 }
