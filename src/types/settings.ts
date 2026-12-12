@@ -12,9 +12,13 @@ export interface Settings {
   directions: Direction[]
   uiLanguage: UiLanguage
   theme: Theme
+  /** When all data was last exported (epoch ms). Absent: never. */
+  lastBackupAt?: number
+  /** When Home's backup reminder was last dismissed (epoch ms). */
+  backupReminderDismissedAt?: number
 }
 
-/** Fresh copy of the default settings. */
+/** Fresh copy of the default settings. The two backup times start absent: never. */
 export function defaultSettings(): Settings {
   return {
     newCardsPerDay: 20,

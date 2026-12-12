@@ -18,6 +18,7 @@ import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
 import type { CustomDeck, Deck } from '../../types/deck.ts'
 import { getTodaySummary } from '../../lib/queue/todaySummary.ts'
+import BackupReminder from './BackupReminder.tsx'
 import DeckCard from './DeckCard.tsx'
 import DeckFormDialog from './DeckFormDialog.tsx'
 import TodaySummary from './TodaySummary.tsx'
@@ -175,6 +176,7 @@ export default function HomePage() {
 
   return (
     <div className="space-y-8">
+      <BackupReminder />
       <TodaySummary summary={rows.today} />
       {/* Your own decks come first once you have one. */}
       {rows.custom.length > 0 ? customSection : builtInSection}

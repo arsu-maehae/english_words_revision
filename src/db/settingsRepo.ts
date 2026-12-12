@@ -17,6 +17,11 @@ function merge(row: StoredSettings | undefined): Settings {
     directions: row?.directions ?? defaults.directions,
     uiLanguage: row?.uiLanguage ?? defaults.uiLanguage,
     theme: row?.theme ?? defaults.theme,
+    // Optional: kept absent, not undefined, until they happen.
+    ...(row?.lastBackupAt === undefined ? {} : { lastBackupAt: row.lastBackupAt }),
+    ...(row?.backupReminderDismissedAt === undefined
+      ? {}
+      : { backupReminderDismissedAt: row.backupReminderDismissedAt }),
   }
 }
 

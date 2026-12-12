@@ -12,6 +12,11 @@ export function getByDateRange(from: number, to: number): Promise<ReviewLogEntry
   return db.reviewLogs.where('reviewedAt').between(from, to, true, false).toArray()
 }
 
+/** How many reviews there are in all. */
+export function count(): Promise<number> {
+  return db.reviewLogs.count()
+}
+
 /** How many reviews one card has in its history. */
 export function countByCard(cardId: string): Promise<number> {
   return db.reviewLogs.where('cardId').equals(cardId).count()

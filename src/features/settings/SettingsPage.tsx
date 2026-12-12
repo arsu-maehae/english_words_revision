@@ -14,6 +14,7 @@ import {
 import type { Settings, Theme, UiLanguage } from '../../types/settings.ts'
 import { Note, Section } from '../stats/Section.tsx'
 import AboutSection from './AboutSection.tsx'
+import BackupSection from './BackupSection.tsx'
 import ChoiceGroup from './ChoiceGroup.tsx'
 import DangerZone from './DangerZone.tsx'
 import NumberSetting from './NumberSetting.tsx'
@@ -162,6 +163,7 @@ export default function SettingsPage() {
         />
       </Section>
 
+      <BackupSection lastBackupAt={settings.lastBackupAt} />
       <AboutSection />
       <DangerZone />
 
