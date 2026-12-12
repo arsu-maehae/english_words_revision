@@ -334,6 +334,8 @@ export const th: Dictionary = {
   'welcome.start': 'แนะนำให้เริ่มจากสำรับ Oxford 3000 · A1',
   'welcome.backup': 'ความคืบหน้าจะเก็บอยู่ในเบราว์เซอร์นี้ อย่าลืมสำรองข้อมูลในหน้าตั้งค่า',
   'welcome.dismiss': 'เข้าใจแล้ว',
+  'app.pageError': 'โหลดหน้านี้ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วโหลดใหม่อีกครั้ง',
+  'app.reload': 'โหลดใหม่',
   'settings.title': 'ตั้งค่า',
   'settings.translationNote': 'คำแปลภาษาไทยสร้างโดยใช้ AI ช่วย และกำลังอยู่ระหว่างตรวจทาน',
   'review.title': 'ทบทวน',

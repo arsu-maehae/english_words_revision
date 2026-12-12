@@ -53,7 +53,9 @@ const incoming = () =>
 function renderSection() {
   render(
     <I18nProvider>
-      <BackupSection lastBackupAt={undefined} />
+      <TestRouter initialEntries={['/settings']}>
+        <BackupSection lastBackupAt={undefined} />
+      </TestRouter>
     </I18nProvider>,
   )
   return screen.getByLabelText('Restore from backup…')

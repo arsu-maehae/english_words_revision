@@ -10,6 +10,7 @@ import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { createLoadedTranslations } from '../../lib/translations/validateTranslations.ts'
 import { makeEntry, makeVocab } from '../../lib/vocab/testFixtures.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
+import { TestRouter } from '../../test-router.tsx'
 import SettingsPage from './SettingsPage.tsx'
 
 vi.mock('../../lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
@@ -56,7 +57,9 @@ async function renderSettings() {
   const view = render(
     <I18nProvider>
       <ThemeSync />
-      <SettingsPage />
+      <TestRouter initialEntries={['/settings']}>
+        <SettingsPage />
+      </TestRouter>
     </I18nProvider>,
   )
   await screen.findByRole('heading', { name: 'Settings' })

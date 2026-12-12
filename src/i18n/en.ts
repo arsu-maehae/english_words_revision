@@ -348,6 +348,8 @@ export const en = {
   'welcome.start': 'Start with Oxford 3000 · A1.',
   'welcome.backup': 'Your progress stays in this browser, so back it up in Settings.',
   'welcome.dismiss': 'Got it',
+  'app.pageError': 'This page could not be loaded. Check your connection, then reload.',
+  'app.reload': 'Reload',
   'settings.title': 'Settings',
   'settings.translationNote': 'Thai translations are AI-assisted and are still being reviewed.',
   'review.title': 'Review',

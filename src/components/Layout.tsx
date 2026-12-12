@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useT, type TranslationKey } from '../i18n/index.ts'
 import { BrowseIcon, HomeIcon, SettingsIcon, StatsIcon } from './icons.tsx'
+import PageBoundary from './PageBoundary.tsx'
 
 const NAV_ITEMS: { to: string; label: TranslationKey; icon: ReactNode; end?: boolean }[] = [
   { to: '/', label: 'nav.home', icon: <HomeIcon />, end: true },
@@ -26,7 +27,8 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
 export default function Layout() {
   const t = useT()
   // The review screen has its own fixed bottom bar, so the mobile tab bar steps aside.
-  const inReview = useLocation().pathname.startsWith('/review/')
+  const { pathname } = useLocation()
+  const inReview = pathname.startsWith('/review/')
   return (
     <div className="flex min-h-dvh flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <header className="sticky top-0 z-10 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
@@ -51,7 +53,9 @@ export default function Layout() {
         </div>
       </header>
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 pb-24 md:pb-8">
-        <Outlet />
+        <PageBoundary key={pathname.split('/')[1]}>
+          <Outlet />
+        </PageBoundary>
       </main>
     </div>
   )

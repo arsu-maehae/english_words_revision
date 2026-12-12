@@ -1,3 +1,4 @@
+import { lazy } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import DatabaseGate from './components/DatabaseGate.tsx'
 import Layout from './components/Layout.tsx'
@@ -5,10 +6,12 @@ import NotFoundPage from './components/NotFoundPage.tsx'
 import RedundantEditCleanup from './components/RedundantEditCleanup.tsx'
 import ThemeSync from './components/ThemeSync.tsx'
 import HomePage from './features/decks/HomePage.tsx'
-import BrowsePage from './features/browse/BrowsePage.tsx'
-import ReviewPage from './features/review/ReviewPage.tsx'
-import SettingsPage from './features/settings/SettingsPage.tsx'
-import StatsPage from './features/stats/StatsPage.tsx'
+
+// Home ships with the app shell. The other pages are fetched when first opened.
+const BrowsePage = lazy(() => import('./features/browse/BrowsePage.tsx'))
+const ReviewPage = lazy(() => import('./features/review/ReviewPage.tsx'))
+const SettingsPage = lazy(() => import('./features/settings/SettingsPage.tsx'))
+const StatsPage = lazy(() => import('./features/stats/StatsPage.tsx'))
 
 /** Routes inside the app shell. The router itself is provided by main.tsx. */
 export default function App() {

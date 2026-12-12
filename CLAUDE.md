@@ -10,7 +10,8 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 
 - **Local-first.** All user data lives in IndexedDB via Dexie. No backend, no accounts.
 - **Spaced repetition uses `ts-fsrs`.** Never write a custom scheduling algorithm.
-- **The app runs on a data router** (`createBrowserRouter` in `main.tsx`), because the word panel uses `useBlocker` to guard unsaved edits. Tests that render such pages use `TestRouter` (`src/test-router.tsx`), not `MemoryRouter`.
+- **Pages other than Home are lazy-loaded** (`App.tsx`), each behind `PageBoundary`. Keep heavy code out of what Home imports.
+- **The app runs on a hash data router** (`createAppRouter` in `src/router.tsx`), because the word panel uses `useBlocker` to guard unsaved edits. Tests that render such pages use `TestRouter` (`src/test-router.tsx`), not `MemoryRouter`.
 - **Redundant word edits are deleted on load** (`isRedundantEdit`): once an edit matches the shipped translation in every field it sets, it goes.
 - **Strict TypeScript, no `any`.** Domain types live in `src/types`.
 - **Business logic lives in `src/lib` as pure functions with unit tests.** Components stay thin.

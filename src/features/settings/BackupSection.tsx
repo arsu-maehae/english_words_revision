@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { restoreBackup, schemaVersion } from '../../db/backupRepo.ts'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { BACKUP_TABLES, countUnknownCards, type Backup } from '../../lib/backup/format.ts'
@@ -40,11 +41,11 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
     })
 
   // Home's reminder links straight here.
+  const linkedHere = useLocation().hash === '#backup'
   useEffect(() => {
-    if (window.location.hash !== '#backup') return
     const element = anchor.current
-    if (typeof element?.scrollIntoView === 'function') element.scrollIntoView()
-  }, [])
+    if (linkedHere && typeof element?.scrollIntoView === 'function') element.scrollIntoView()
+  }, [linkedHere])
 
   async function choose(file: File) {
     const parsed = parseBackup(await file.text(), schemaVersion())
