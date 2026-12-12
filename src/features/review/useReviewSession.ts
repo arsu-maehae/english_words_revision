@@ -151,13 +151,15 @@ export function useReviewSession(data: ReviewData) {
     if (word === undefined || entry === undefined) return null
     const { wordId, direction } = current.item
     const stored = session.cards.find((c) => c.id === cardKey(wordId, direction))
-    const base = stored ?? newStoredCard(wordId, direction, current.shownAt)
-    const due = previewIntervals(base, current.shownAt, config)
+    // The ticking clock, not just shownAt: elapsed days change while a card waits on screen.
+    const previewAt = Math.max(now, current.shownAt)
+    const base = stored ?? newStoredCard(wordId, direction, previewAt)
+    const due = previewIntervals(base, previewAt, config)
     const intervals: IntervalPreview = {
-      1: due[1] - current.shownAt,
-      2: due[2] - current.shownAt,
-      3: due[3] - current.shownAt,
-      4: due[4] - current.shownAt,
+      1: due[1] - previewAt,
+      2: due[2] - previewAt,
+      3: due[3] - previewAt,
+      4: due[4] - previewAt,
     }
     return {
       word,
@@ -167,7 +169,7 @@ export function useReviewSession(data: ReviewData) {
       revealed: current.revealed,
       intervals,
     }
-  }, [current, vocab, translations, editsById, session.cards, config])
+  }, [current, now, vocab, translations, editsById, session.cards, config])
 
   // --- Phase ---------------------------------------------------------------
   /** When the earliest learn-ahead card falls due. */

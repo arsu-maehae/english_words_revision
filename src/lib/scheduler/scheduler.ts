@@ -1,4 +1,12 @@
-import { createEmptyCard, fsrs, generatorParameters, Rating, type FSRS, type Grade } from 'ts-fsrs'
+import {
+  createEmptyCard,
+  fsrs,
+  generatorParameters,
+  Rating,
+  StrategyMode,
+  type FSRS,
+  type Grade,
+} from 'ts-fsrs'
 import { fromStoredCard, toStoredCard, toStoredReviewLog } from '../../db/mappers.ts'
 import type { Direction, StoredCard } from '../../types/card.ts'
 import type { NewReviewLogEntry } from '../../types/review.ts'
@@ -33,13 +41,21 @@ export function schedulerConfig(
   return { desiredRetention: settings.desiredRetention, enableFuzz }
 }
 
-function createScheduler(config: SchedulerConfig): FSRS {
+/**
+ * The fuzz seed for one review of one card: card id plus review count. It must
+ * not depend on the time of the answer (ts-fsrs's default does), or the
+ * interval on a button could differ from the one stored a few seconds later.
+ */
+const fuzzSeed = (card: StoredCard) => `${card.id}_${String(card.reps)}`
+
+/** A scheduler for one review of `card`. */
+function createScheduler(card: StoredCard, config: SchedulerConfig): FSRS {
   return fsrs(
     generatorParameters({
       request_retention: config.desiredRetention,
       enable_fuzz: config.enableFuzz,
     }),
-  )
+  ).useStrategy(StrategyMode.SEED, () => fuzzSeed(card))
 }
 
 /** A brand-new card for a word + direction, as it would be stored on its first review. */
@@ -59,7 +75,7 @@ export function previewIntervals(
   now: number,
   config: SchedulerConfig,
 ): IntervalPreview {
-  const options = createScheduler(config).repeat(fromStoredCard(card), new Date(now))
+  const options = createScheduler(card, config).repeat(fromStoredCard(card), new Date(now))
   return {
     [Rating.Again]: options[Rating.Again].card.due.getTime(),
     [Rating.Hard]: options[Rating.Hard].card.due.getTime(),
@@ -95,7 +111,7 @@ export function rate(
   config: SchedulerConfig,
   durationMs?: number,
 ): RateResult {
-  const result = createScheduler(config).next(fromStoredCard(card), new Date(now), rating)
+  const result = createScheduler(card, config).next(fromStoredCard(card), new Date(now), rating)
   const log = toStoredReviewLog(card.id, result.log)
   return {
     card: toStoredCard(card.wordId, card.direction, result.card),

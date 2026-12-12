@@ -228,3 +228,76 @@ describe('review duration', () => {
     expect(capReviewDuration(Number.POSITIVE_INFINITY)).toBe(0)
   })
 })
+
+describe('interval labels match what is stored', () => {
+  // Fuzz ON, as in the app: without it these tests could not see a seeding bug.
+  const fuzzed: SchedulerConfig = { desiredRetention: 0.9, enableFuzz: true }
+
+  /** New, learning and review cards, many of each, with different word ids. */
+  const cards = Array.from({ length: 60 }, (_, i) => {
+    const base = newStoredCard(`3000-word${String(i)}-n`, i % 2 === 0 ? 'en-th' : 'th-en', NOW)
+    const past = NOW - (3 + (i % 40)) * DAY
+    switch (i % 3) {
+      case 0:
+        return base
+      case 1:
+        return rate(base, Rating.Good, NOW - 10 * MIN, fuzzed).card // Learning
+      default:
+        return {
+          ...base,
+          state: State.Review,
+          stability: 4 + i,
+          difficulty: 5,
+          scheduled_days: 3 + (i % 40),
+          reps: 2 + (i % 5),
+          due: NOW,
+          last_review: past,
+        }
+    }
+  })
+
+  it('covers new, learning and review cards', () => {
+    expect(new Set(cards.map((c) => c.state))).toEqual(
+      new Set([State.New, State.Learning, State.Review]),
+    )
+  })
+
+  it('previewIntervals(...) equals rate(...).card.due at the same moment', () => {
+    for (const card of cards) {
+      const preview = previewIntervals(card, NOW, fuzzed)
+      for (const grade of GRADES) {
+        expect(rate(card, grade, NOW, fuzzed).card.due).toBe(preview[grade])
+      }
+    }
+  })
+
+  it('the interval is the same when the answer comes later than the label was drawn', () => {
+    const later = NOW + 37_123
+    for (const card of cards) {
+      const preview = previewIntervals(card, NOW, fuzzed)
+      for (const grade of GRADES) {
+        expect(rate(card, grade, later, fuzzed).card.due - later, card.id).toBe(
+          preview[grade] - NOW,
+        )
+      }
+    }
+  })
+
+  it('still fuzzes: cards with the same memory state get different intervals', () => {
+    const dues = new Set(
+      Array.from({ length: 40 }, (_, i) => {
+        const card = {
+          ...newStoredCard(`3000-same${String(i)}-n`, 'en-th', NOW),
+          state: State.Review,
+          stability: 30,
+          difficulty: 5,
+          scheduled_days: 30,
+          reps: 3,
+          last_review: NOW - 30 * DAY,
+        }
+        return previewIntervals(card, NOW, fuzzed)[Rating.Good]
+      }),
+    )
+    expect(dues.size).toBeGreaterThan(3)
+  })
+})

@@ -5,7 +5,8 @@ import { Rating, State } from 'ts-fsrs'
 import { cardRepo, db, settingsRepo, wordEditRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
-import { newStoredCard, rate, schedulerConfig } from '../../lib/scheduler/scheduler.ts'
+import { formatInterval } from '../../lib/scheduler/formatInterval.ts'
+import { GRADES, newStoredCard, rate, schedulerConfig } from '../../lib/scheduler/scheduler.ts'
 import { createLoadedTranslations } from '../../lib/translations/validateTranslations.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { makeEntry, makeVocab } from '../../lib/vocab/testFixtures.ts'
@@ -401,6 +402,39 @@ describe('rating', () => {
       expect(await logs()).toHaveLength(1)
     })
   })
+})
+
+describe('interval labels', () => {
+  const DAY = 86_400_000
+
+  it.each(GRADES.map((grade) => [Rating[grade], grade] as const))(
+    'the %s label equals the due date that gets stored (fuzz on)',
+    async (name, grade) => {
+      // A long-interval review card, so that fuzz has days of room to move in.
+      await cardRepo.putCard({
+        ...newStoredCard(CAT.id, 'en-th', Date.now()),
+        state: State.Review,
+        stability: 25,
+        difficulty: 5,
+        scheduled_days: 25,
+        reps: 4,
+        last_review: Date.now() - 25 * DAY,
+      })
+      const user = userEvent.setup()
+      renderReview()
+      await ready()
+      await user.click(showAnswer())
+      const label = ratingButton(name).querySelector('span:nth-child(2)')?.textContent
+      await user.click(ratingButton(name))
+      await waitFor(async () => {
+        expect(await logs()).toHaveLength(1)
+      })
+      const [card] = await stored()
+      const [log] = await logs()
+      expect(log?.rating).toBe(grade)
+      expect(formatInterval((card?.due ?? 0) - (log?.reviewedAt ?? 0), 'en')).toBe(label)
+    },
+  )
 })
 
 describe('undo', () => {
