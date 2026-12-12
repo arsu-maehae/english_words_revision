@@ -59,21 +59,9 @@ describe('App', () => {
     expect(within(nav).getByRole('link', { name: 'Home' })).toHaveAttribute('aria-current', 'page')
   })
 
-  it('/settings is a placeholder naming the phase that builds it', async () => {
-    renderAt('/settings')
-    expect(await screen.findByRole('heading', { name: 'Settings' })).toBeInTheDocument()
-    expect(screen.getByText(/Coming in Phase 6/)).toBeInTheDocument()
-  })
-
-  it('the settings placeholder says translations are AI-assisted and being reviewed', async () => {
-    renderAt('/settings')
-    expect(await screen.findByText(/AI-assisted and are still being reviewed/)).toBeInTheDocument()
-  })
-
   it('the review route opens the review screen for that deck', async () => {
     renderAt('/review/oxford-3000-a1')
     expect(await screen.findByRole('heading', { name: 'Oxford 3000 · A1' })).toBeInTheDocument()
-    expect(screen.queryByText(/Coming in/)).not.toBeInTheDocument()
   })
 
   it('on the review screen the mobile tab bar steps aside, and keeps its other classes', async () => {

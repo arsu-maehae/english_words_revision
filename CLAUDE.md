@@ -88,6 +88,7 @@ Adding an optional field to a stored row needs no schema version when the field 
 
 ## UI
 
+- **The theme is a class on `<html>`** (`@custom-variant dark` in `index.css`), so the setting can override the system. `ThemeSync` applies it; an inline script in `index.html` applies it before first paint from a localStorage copy. `theme.test.ts` runs that script, so change the two together.
 - The UI supports English and Thai. Use the "Noto Sans Thai" font for Thai text.
 - Mobile-first responsive design.
 

@@ -1,7 +1,0 @@
-/**
- * Which project phase builds each placeholder page. Follows the roadmap in
- * CLAUDE.md, which is the source of truth for phase numbers.
- */
-export const PAGE_PHASE = {
-  settings: 6,
-} as const

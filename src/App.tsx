@@ -3,6 +3,7 @@ import DatabaseGate from './components/DatabaseGate.tsx'
 import Layout from './components/Layout.tsx'
 import NotFoundPage from './components/NotFoundPage.tsx'
 import RedundantEditCleanup from './components/RedundantEditCleanup.tsx'
+import ThemeSync from './components/ThemeSync.tsx'
 import HomePage from './features/decks/HomePage.tsx'
 import BrowsePage from './features/browse/BrowsePage.tsx'
 import ReviewPage from './features/review/ReviewPage.tsx'
@@ -14,6 +15,7 @@ export default function App() {
   return (
     <DatabaseGate>
       <RedundantEditCleanup />
+      <ThemeSync />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />

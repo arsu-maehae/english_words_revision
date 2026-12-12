@@ -9,6 +9,22 @@
       content="Local-first spaced-repetition flashcards for Oxford 3000/5000 vocabulary with Thai translations."
     />
     <title>Vocab SRS</title>
+    <script>
+      // Before the first paint, so the page never flashes in the wrong theme.
+      // Mirrors src/lib/theme/theme.ts; its test runs this very script.
+      ;(function () {
+        var theme = null
+        try {
+          theme = localStorage.getItem('vocab-srs:theme')
+        } catch {
+          // Storage is unavailable: follow the system.
+        }
+        var dark =
+          theme === 'dark' ||
+          (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.classList.toggle('dark', dark)
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>

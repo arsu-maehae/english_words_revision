@@ -2,13 +2,17 @@
 @import '@fontsource/noto-sans-thai/400.css';
 @import '@fontsource/noto-sans-thai/600.css';
 
+/* `dark:` follows the "dark" class on <html>, so that the theme setting can
+   override the system (see lib/theme/theme.ts). */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-thai: 'Noto Sans Thai', system-ui, sans-serif;
 }
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   /* Chart colours. Each set was checked for contrast and colour-vision safety
      against its surface (white / slate-900). */
@@ -27,6 +31,7 @@
   --chart-grid: #e2e8f0;
 
   @variant dark {
+    color-scheme: dark;
     --chart-new: #2b7fff;
     --chart-review: #00bb7c;
     --chart-single: #7c86ff;
