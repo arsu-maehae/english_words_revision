@@ -41,6 +41,9 @@ export const en = {
   'home.loadTranslationsErrorTitle': 'Couldn’t load the translations',
   'home.study': 'Study',
   'home.studyDeck': 'Study {deck}',
+  'home.translating': 'Translations in progress',
+  'home.translatingDeck': 'Translations in progress: {deck}',
+  'home.translatingWhy': 'No word in this deck has a Thai translation yet, so it can’t be studied.',
 
   'notFound.title': 'Page not found',
   'notFound.back': 'Back to Home',

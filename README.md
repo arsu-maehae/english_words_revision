@@ -133,7 +133,7 @@ Each translation has a `verified` flag, and every generated one is `false`. To r
 npm test
 ```
 
-990 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+994 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 

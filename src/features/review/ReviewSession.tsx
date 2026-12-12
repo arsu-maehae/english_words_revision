@@ -68,6 +68,7 @@ export default function ReviewSession({ data }: { data: ReviewData }) {
         answers={session.stats.answers}
         currentKind={view?.kind}
         canUndo={session.canUndo}
+        showUndo={session.phase !== 'empty'}
         onUndo={() => {
           void undo()
         }}

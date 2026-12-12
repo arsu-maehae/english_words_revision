@@ -11,6 +11,8 @@ interface SessionHeaderProps {
   /** Which count the card on screen belongs to; it is underlined, as in Anki. */
   currentKind: QueueKind | undefined
   canUndo: boolean
+  /** False when there is nothing to study, so there could never be anything to undo. */
+  showUndo: boolean
   onUndo: () => void
 }
 
@@ -49,6 +51,7 @@ export default function SessionHeader({
   answers,
   currentKind,
   canUndo,
+  showUndo,
   onUndo,
 }: SessionHeaderProps) {
   const t = useT()
@@ -66,17 +69,19 @@ export default function SessionHeader({
           <CloseIcon />
         </Link>
         <h1 className="min-w-0 truncate text-center text-base font-medium">{deckName}</h1>
-        <button
-          type="button"
-          onClick={onUndo}
-          disabled={!canUndo}
-          aria-label={t('review.undo')}
-          title={t('review.undoTooltip')}
-          className="inline-flex h-12 min-w-12 items-center justify-center gap-1.5 justify-self-end rounded-full text-slate-600 hover:bg-slate-200 disabled:opacity-30 sm:h-11 sm:px-4 dark:text-slate-300 dark:hover:bg-slate-800"
-        >
-          <UndoIcon />
-          <span className="hidden text-sm font-medium sm:inline">{t('review.undo')}</span>
-        </button>
+        {showUndo && (
+          <button
+            type="button"
+            onClick={onUndo}
+            disabled={!canUndo}
+            aria-label={t('review.undo')}
+            title={t('review.undoTooltip')}
+            className="inline-flex h-12 min-w-12 items-center justify-center gap-1.5 justify-self-end rounded-full text-slate-600 hover:bg-slate-200 disabled:opacity-30 sm:h-11 sm:px-4 dark:text-slate-300 dark:hover:bg-slate-800"
+          >
+            <UndoIcon />
+            <span className="hidden text-sm font-medium sm:inline">{t('review.undo')}</span>
+          </button>
+        )}
       </div>
       <div className="flex justify-center gap-8">
         <Count

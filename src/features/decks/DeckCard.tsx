@@ -1,3 +1,4 @@
+import { useId } from 'react'
 import { Link } from 'react-router-dom'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import type { QueueCounts } from '../../lib/queue/buildQueue.ts'
@@ -49,6 +50,10 @@ export default function DeckCard({ deck, total, today, onRename, onDelete }: Dec
   const t = useT()
   const language = useUiLanguage()
   const awaiting = today.awaitingTranslation
+  // Nothing to study only because nothing is translated yet. An empty deck, or one
+  // whose words are all ignored, keeps Study: the review screen says why.
+  const untranslated = total > 0 && awaiting === total
+  const whyId = useId()
   return (
     <li className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
       <div className="min-w-0">
@@ -104,14 +109,33 @@ export default function DeckCard({ deck, total, today, onRename, onDelete }: Dec
           </div>
         )}
       </div>
-      <Link
-        data-study
-        to={`/review/${deck.id}`}
-        aria-label={t('home.studyDeck', { deck: deck.name })}
-        className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
-      >
-        {t('home.study')}
-      </Link>
+      {untranslated ? (
+        // Looks and reads as unavailable, but can still be reached with Tab to hear why.
+        <>
+          <button
+            type="button"
+            aria-disabled="true"
+            aria-label={t('home.translatingDeck', { deck: deck.name })}
+            aria-describedby={whyId}
+            title={t('home.translatingWhy')}
+            className="cursor-default rounded-lg border border-slate-200 bg-slate-100 px-4 py-2 text-sm font-medium text-slate-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-400"
+          >
+            {t('home.translating')}
+          </button>
+          <span id={whyId} className="sr-only">
+            {t('home.translatingWhy')}
+          </span>
+        </>
+      ) : (
+        <Link
+          data-study
+          to={`/review/${deck.id}`}
+          aria-label={t('home.studyDeck', { deck: deck.name })}
+          className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
+        >
+          {t('home.study')}
+        </Link>
+      )}
     </li>
   )
 }

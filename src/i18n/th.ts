@@ -37,6 +37,9 @@ export const th: Dictionary = {
   'home.loadTranslationsErrorTitle': 'โหลดคำแปลไม่สำเร็จ',
   'home.study': 'เริ่มเรียน',
   'home.studyDeck': 'เริ่มเรียน {deck}',
+  'home.translating': 'กำลังแปลคำศัพท์',
+  'home.translatingDeck': 'กำลังแปลคำศัพท์ สำรับ {deck}',
+  'home.translatingWhy': 'คำในสำรับนี้ยังไม่มีคำแปลภาษาไทย จึงยังเรียนไม่ได้',
 
   'notFound.title': 'ไม่พบหน้านี้',
   'notFound.back': 'กลับหน้าหลัก',

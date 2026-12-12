@@ -92,6 +92,12 @@ describe('App', () => {
 
   it('Study on Home opens the review route for that deck', async () => {
     const user = userEvent.setup()
+    // A deck offers Study once it has a translated word.
+    vi.mocked(useTranslations).mockReturnValue({
+      status: 'ready',
+      data: createLoadedTranslations({ '3000-A1-0': { thai: 'ก', verified: false } }),
+      retry: vi.fn(),
+    })
     renderAt('/')
     await user.click(await screen.findByRole('link', { name: 'Study Oxford 3000 · A1' }))
     expect(await screen.findByRole('link', { name: 'Leave session' })).toBeInTheDocument()

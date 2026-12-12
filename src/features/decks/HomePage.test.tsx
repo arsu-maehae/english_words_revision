@@ -111,11 +111,68 @@ describe('HomePage on a fresh install', () => {
     expect(await statsFor(A2)).toMatchObject({ Total: '2', New: '1' })
   })
 
-  it('has a Study link to /review/:deckId for each deck', async () => {
+  it('has a Study link to /review/:deckId for each deck with translated words', async () => {
+    const ids = [...vocab.byId.keys()]
+    vi.mocked(useTranslations).mockReturnValue({
+      status: 'ready',
+      data: translated(ids),
+      retry: vi.fn(),
+    })
     renderHome()
     const link = await screen.findByRole('link', { name: 'Study Oxford 5000 · C1' })
     expect(link).toHaveAttribute('href', '/review/oxford-5000-c1')
     expect(screen.getAllByRole('link', { name: /^Study / })).toHaveLength(6)
+  })
+})
+
+describe('HomePage decks with nothing translated', () => {
+  const inProgress = (deck: string) => `Translations in progress: ${deck}`
+
+  it('says translations are in progress instead of offering Study', async () => {
+    const user = userEvent.setup()
+    renderHome()
+    const card = await deckCard(A2)
+    expect(card.stats.Total).toBe('2')
+    expect(card.text).toContain('2 words awaiting translation')
+    const label = screen.getByRole('button', { name: inProgress(A2) })
+    expect(label).toHaveTextContent('Translations in progress')
+    expect(label).toHaveAttribute('aria-disabled', 'true')
+    expect(label).toHaveAccessibleDescription(/No word in this deck has a Thai translation yet/)
+    expect(screen.queryByRole('link', { name: `Study ${A2}` })).not.toBeInTheDocument()
+    // Still reachable from the keyboard, and pressing it does nothing.
+    label.focus()
+    expect(label).toHaveFocus()
+    await user.keyboard('{Enter}')
+    expect(label).toBeInTheDocument()
+  })
+
+  it('keeps Study for a deck that is only partly translated', async () => {
+    vi.mocked(useTranslations).mockReturnValue({
+      status: 'ready',
+      data: translated(['3000-A2-0']),
+      retry: vi.fn(),
+    })
+    renderHome()
+    expect(await screen.findByRole('link', { name: `Study ${A2}` })).toHaveAttribute(
+      'href',
+      '/review/oxford-3000-a2',
+    )
+    expect((await deckCard(A2)).text).toContain('1 word awaiting translation')
+    expect(screen.queryByRole('button', { name: inProgress(A2) })).not.toBeInTheDocument()
+  })
+
+  it('keeps Study for an empty deck of your own: translations are not what is missing', async () => {
+    await deckRepo.createDeck({ name: 'Mine', description: '' })
+    renderHome()
+    expect(await screen.findByRole('link', { name: 'Study Mine' })).toBeInTheDocument()
+  })
+
+  it('is in Thai too', async () => {
+    await settingsRepo.update({ uiLanguage: 'th' })
+    renderHome()
+    const label = await screen.findByRole('button', { name: `กำลังแปลคำศัพท์ สำรับ ${A2}` })
+    expect(label).toHaveTextContent('กำลังแปลคำศัพท์')
+    expect(label).toHaveAccessibleDescription('คำในสำรับนี้ยังไม่มีคำแปลภาษาไทย จึงยังเรียนไม่ได้')
   })
 })
 
@@ -262,7 +319,8 @@ describe('HomePage in Thai', () => {
     const stats = await statsFor(A1)
     expect(Object.keys(stats)).toEqual(['ทั้งหมด', 'คำใหม่', 'กำลังเรียน', 'ทบทวน'])
     expect((await deckCard(A2)).text).toContain('รอแปลอีก 2 คำ')
-    expect(screen.getAllByRole('link', { name: /^เริ่มเรียน / })).toHaveLength(6)
+    // Only the A1 deck has translations to study.
+    expect(screen.getAllByRole('link', { name: /^เริ่มเรียน / })).toHaveLength(1)
   })
 })
 

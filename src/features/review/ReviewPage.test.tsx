@@ -815,6 +815,7 @@ describe('queue rebuild and end screens', () => {
     expect(await screen.findByText('Nothing to study today')).toBeInTheDocument()
     expect(screen.queryByText('Session complete')).not.toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Back to Home' })).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Undo' })).not.toBeInTheDocument()
   })
 
   it('empty: every word awaits translation', async () => {
@@ -822,6 +823,8 @@ describe('queue rebuild and end screens', () => {
     renderReview()
     expect(await screen.findByText('No translated words yet')).toBeInTheDocument()
     expect(screen.getByText('2 words awaiting translation')).toBeInTheDocument()
+    // Nothing was ever there to answer, so there is no Undo at all.
+    expect(screen.queryByRole('button', { name: 'Undo' })).not.toBeInTheDocument()
   })
 })
 

@@ -161,7 +161,10 @@ describe('language and theme', () => {
     await renderSettings()
     await user.click(radio('ไทย'))
     expect(await screen.findByRole('heading', { name: 'ตั้งค่า' })).toBeInTheDocument()
-    expect(document.documentElement.lang).toBe('th')
+    // Set by an effect, which can run a moment after the heading appears.
+    await waitFor(() => {
+      expect(document.documentElement.lang).toBe('th')
+    })
     expect((await stored()).uiLanguage).toBe('th')
   })
 
