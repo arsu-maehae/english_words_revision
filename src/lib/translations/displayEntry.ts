@@ -50,3 +50,16 @@ export interface DisplaySources {
 export function getDisplayEntry(wordId: string, sources: DisplaySources): DisplayEntry | undefined {
   return mergeDisplayEntry(sources.translations.getTranslation(wordId), sources.edits.get(wordId))
 }
+
+/** The display entry of every word that has one, keyed by word id. */
+export function buildDisplayMap(
+  words: readonly { id: string }[],
+  sources: DisplaySources,
+): Map<string, DisplayEntry> {
+  const map = new Map<string, DisplayEntry>()
+  for (const { id } of words) {
+    const entry = getDisplayEntry(id, sources)
+    if (entry !== undefined) map.set(id, entry)
+  }
+  return map
+}

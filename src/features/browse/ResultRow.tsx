@@ -1,0 +1,56 @@
+import LevelBadge from '../../components/LevelBadge.tsx'
+import { useT, type TranslationKey } from '../../i18n/index.ts'
+import type { DisplayEntry } from '../../lib/translations/displayEntry.ts'
+import type { VocabEntry } from '../../types/vocab.ts'
+import StatusIcons from './StatusIcons.tsx'
+
+interface ResultRowProps {
+  word: VocabEntry
+  entry: DisplayEntry | undefined
+  edited: boolean
+  onOpen: (wordId: string) => void
+}
+
+/** One word in the results: a table-like row on desktop, a stacked card on mobile. */
+export default function ResultRow({ word, entry, edited, onOpen }: ResultRowProps) {
+  const t = useT()
+  const posNames = word.pos.map((pos) => {
+    const key: TranslationKey = `pos.${pos}`
+    return t(key)
+  })
+  return (
+    <li className="flex items-stretch rounded-xl border border-slate-200 bg-white md:rounded-none md:border-0 md:border-b dark:border-slate-800 dark:bg-slate-900">
+      <button
+        type="button"
+        onClick={() => {
+          onOpen(word.id)
+        }}
+        className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 gap-y-1 p-3 text-left hover:bg-slate-50 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-indigo-600 md:grid md:grid-cols-[minmax(0,1fr)_3rem_minmax(0,1.2fr)_4rem] dark:hover:bg-slate-800"
+      >
+        <span className="min-w-0 basis-full md:basis-auto">
+          <span lang="en" className="block font-medium break-words">
+            {word.word}
+          </span>
+          <span className="block text-xs text-slate-500 dark:text-slate-400">
+            {posNames.join(' · ')}
+            {word.note !== undefined && <span lang="en"> ({word.note})</span>}
+          </span>
+        </span>
+        <span>
+          <LevelBadge level={word.level} />
+        </span>
+        <span
+          lang="th"
+          className="min-w-0 flex-1 text-sm break-words text-slate-700 dark:text-slate-300"
+        >
+          {entry?.thai ?? '—'}
+        </span>
+        <StatusIcons
+          verified={entry?.verified === true}
+          edited={edited}
+          awaiting={entry === undefined}
+        />
+      </button>
+    </li>
+  )
+}

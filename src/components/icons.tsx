@@ -70,3 +70,23 @@ export const CloseIcon = () => (
     <path d="M18 6 6 18" />
   </Icon>
 )
+
+export const CheckIcon = () => (
+  <Icon width="16" height="16">
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </Icon>
+)
+
+export const PencilIcon = () => (
+  <Icon width="16" height="16">
+    <path d="M4 20h4l11-11-4-4L4 16v4Z" />
+    <path d="m13.5 6.5 4 4" />
+  </Icon>
+)
+
+export const ClockIcon = () => (
+  <Icon width="16" height="16">
+    <circle cx="12" cy="12" r="8" />
+    <path d="M12 8v4.5l3 2" />
+  </Icon>
+)

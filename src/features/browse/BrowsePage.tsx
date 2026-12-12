@@ -1,8 +1,164 @@
-import { useT } from '../../i18n/index.ts'
-import PlaceholderPage from '../../components/PlaceholderPage.tsx'
-import { PAGE_PHASE } from '../phases.ts'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { useCallback, useMemo, useRef } from 'react'
+import StatusMessage from '../../components/StatusMessage.tsx'
+import { deckRepo, wordEditRepo } from '../../db/index.ts'
+import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
+import { matchesFilters, type BrowseFilters } from '../../lib/browse/filters.ts'
+import { paginate } from '../../lib/browse/paginate.ts'
+import { buildSearchIndex, searchWords } from '../../lib/browse/search.ts'
+import { BUILT_IN_DECKS, findDeck } from '../../lib/decks/builtInDecks.ts'
+import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
+import { buildDisplayMap } from '../../lib/translations/displayEntry.ts'
+import { useTranslations } from '../../lib/translations/useTranslations.ts'
+import type { LoadedTranslations } from '../../lib/translations/validateTranslations.ts'
+import { useVocab } from '../../lib/vocab/useVocab.ts'
+import type { LoadedVocab } from '../../lib/vocab/validateVocab.ts'
+import type { CustomDeck } from '../../types/deck.ts'
+import type { WordEdit } from '../../types/translation.ts'
+import FilterPanel from './FilterPanel.tsx'
+import Pagination from './Pagination.tsx'
+import ResultRow from './ResultRow.tsx'
+import SearchBox from './SearchBox.tsx'
+import { useBrowseQuery } from './useBrowseQuery.ts'
+import WordPanel from './WordPanel.tsx'
+
+interface BrowserProps {
+  vocab: LoadedVocab
+  translations: LoadedTranslations
+  edits: readonly WordEdit[]
+  customDecks: readonly CustomDeck[]
+}
+
+function Browser({ vocab, translations, edits, customDecks }: BrowserProps) {
+  const t = useT()
+  const language = useUiLanguage()
+  const { query, update, openWord, closeWord } = useBrowseQuery()
+  const top = useRef<HTMLDivElement>(null)
+
+  const index = useMemo(() => buildSearchIndex(vocab.entries), [vocab])
+  const editsById = useMemo(() => new Map(edits.map((edit) => [edit.wordId, edit])), [edits])
+  const display = useMemo(
+    () => buildDisplayMap(vocab.entries, { translations, edits: editsById }),
+    [vocab, translations, editsById],
+  )
+  const decks = useMemo(() => [...BUILT_IN_DECKS, ...customDecks], [customDecks])
+
+  const results = useMemo(() => {
+    const { filters } = query
+    const deck = filters.deck === undefined ? undefined : findDeck(filters.deck, customDecks)
+    const context = {
+      display,
+      edited: new Set(editsById.keys()),
+      deckWords: deck === undefined ? undefined : new Set(getDeckWordIds(deck, vocab)),
+    }
+    return searchWords(index, query.q, (id) => display.get(id)?.thai).filter((entry) =>
+      matchesFilters(entry, filters, context),
+    )
+  }, [index, query, display, editsById, customDecks, vocab])
+
+  const page = paginate(results, query.page)
+
+  const search = useCallback(
+    (q: string) => {
+      // Typing on refines one history entry; starting a search adds one, so Back undoes it.
+      update({ ...query, q, page: 1 }, { replace: query.q !== '' })
+    },
+    [query, update],
+  )
+  const filter = (filters: BrowseFilters) => {
+    update({ ...query, filters, page: 1 })
+  }
+  const goToPage = (next: number) => {
+    update({ ...query, page: next })
+    top.current?.scrollIntoView({ block: 'start' })
+  }
+
+  const open = query.word === undefined ? undefined : vocab.byId.get(query.word)
+
+  return (
+    <div ref={top} className="scroll-mt-20 space-y-4">
+      <h1 className="text-2xl font-semibold">{t('browse.title')}</h1>
+      <SearchBox value={query.q} onSearch={search} />
+      <FilterPanel filters={query.filters} decks={decks} onChange={filter} />
+      <p role="status" className="text-sm text-slate-600 dark:text-slate-400">
+        {t(results.length === 1 ? 'browse.matchesOne' : 'browse.matches', {
+          count: formatNumber(results.length, language),
+        })}
+      </p>
+      {results.length === 0 ? (
+        <p className="py-8 text-center text-slate-600 dark:text-slate-400">
+          {t('browse.noMatches')}
+        </p>
+      ) : (
+        <ul
+          aria-label={t('browse.results')}
+          className="space-y-2 md:space-y-0 md:overflow-hidden md:rounded-xl md:border md:border-slate-200 md:dark:border-slate-800"
+        >
+          {page.items.map((word) => (
+            <ResultRow
+              key={word.id}
+              word={word}
+              entry={display.get(word.id)}
+              edited={editsById.has(word.id)}
+              onOpen={openWord}
+            />
+          ))}
+        </ul>
+      )}
+      <Pagination page={page.page} pageCount={page.pageCount} onPage={goToPage} />
+      {open && (
+        <WordPanel
+          key={open.id}
+          word={open}
+          entry={display.get(open.id)}
+          edited={editsById.has(open.id)}
+          onClose={closeWord}
+        />
+      )}
+    </div>
+  )
+}
 
 export default function BrowsePage() {
   const t = useT()
-  return <PlaceholderPage title={t('browse.title')} phase={PAGE_PHASE.browse} />
+  const vocab = useVocab()
+  const translations = useTranslations()
+  const edits = useLiveQuery(() => wordEditRepo.getAll(), [])
+  const customDecks = useLiveQuery(() => deckRepo.getAllDecks(), [])
+
+  const failure =
+    vocab.status === 'error'
+      ? { title: t('home.loadErrorTitle'), error: vocab.error, retry: vocab.retry }
+      : translations.status === 'error'
+        ? {
+            title: t('home.loadTranslationsErrorTitle'),
+            error: translations.error,
+            retry: translations.retry,
+          }
+        : undefined
+  if (failure) {
+    return (
+      <StatusMessage role="alert" title={failure.title}>
+        <p>{failure.error.message}</p>
+        <button
+          type="button"
+          onClick={failure.retry}
+          className="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700"
+        >
+          {t('common.retry')}
+        </button>
+      </StatusMessage>
+    )
+  }
+  if (vocab.status !== 'ready' || translations.status !== 'ready' || !edits || !customDecks) {
+    return <StatusMessage title={t('common.loading')} />
+  }
+  return (
+    <Browser
+      vocab={vocab.data}
+      translations={translations.data}
+      edits={edits}
+      customDecks={customDecks}
+    />
+  )
 }

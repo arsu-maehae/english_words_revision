@@ -1,5 +1,5 @@
-import type { MouseEvent } from 'react'
-import { SpeakerIcon } from '../../components/icons.tsx'
+import LevelBadge from '../../components/LevelBadge.tsx'
+import SpeakerButton from '../../components/SpeakerButton.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import { splitByHeadword } from '../../lib/review/highlight.ts'
 import type { PartOfSpeech } from '../../types/vocab.ts'
@@ -26,28 +26,6 @@ function HighlightedExample({ text, headword }: { text: string; headword: string
   )
 }
 
-interface SpeakerProps {
-  word: string
-  onSpeak: (text: string) => void
-}
-
-function SpeakerButton({ word, onSpeak }: SpeakerProps) {
-  const t = useT()
-  return (
-    <button
-      type="button"
-      aria-label={t('review.speak', { word })}
-      onClick={(event: MouseEvent) => {
-        event.stopPropagation() // don't also "tap the card" to reveal
-        onSpeak(word)
-      }}
-      className="inline-flex size-11 shrink-0 items-center justify-center rounded-full text-indigo-600 hover:bg-indigo-50 focus-visible:outline-2 focus-visible:outline-indigo-600 dark:text-indigo-400 dark:hover:bg-slate-800"
-    >
-      <SpeakerIcon />
-    </button>
-  )
-}
-
 interface CardFaceProps {
   view: CardView
   /** Undefined when speech is unsupported: the speaker button is then hidden. */
@@ -68,12 +46,7 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
   const meta = (
     <p className="flex flex-wrap items-center justify-center gap-2 text-sm text-slate-500 dark:text-slate-400">
       <span>{word.pos.map((pos) => t(posKey(pos))).join(' · ')}</span>
-      <span
-        aria-label={t('review.level', { level: word.level })}
-        className="rounded-full bg-slate-200 px-2 py-0.5 text-xs font-semibold text-slate-700 dark:bg-slate-700 dark:text-slate-200"
-      >
-        {word.level}
-      </span>
+      <LevelBadge level={word.level} />
     </p>
   )
   const note = word.note !== undefined && (
