@@ -20,6 +20,7 @@ async function seed() {
     uiLanguage: 'th',
     theme: 'dark',
     backupReminderDismissedAt: 123,
+    welcomeDismissedAt: 456,
   })
   let card = createEmptyCard(new Date(NOW))
   for (const [i, rating] of ([Rating.Good, Rating.Again, Rating.Easy] as const).entries()) {

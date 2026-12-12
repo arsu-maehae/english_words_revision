@@ -148,6 +148,57 @@ describe('StatsPage', () => {
     expect(within(calendar).getByText(/: 0 reviews$/, { selector: 'p' })).toBeInTheDocument()
   })
 
+  it('selects a bar or a day by clicking, and keeps it selected', async () => {
+    const user = userEvent.setup()
+    await db.reviewLogs.bulkAdd([log({}), log({})])
+    const { container } = renderStats()
+    const readout = async (title: string) => {
+      const section = await region(title)
+      const line = section.querySelector('[data-readout]')
+      if (!line) throw new Error('no readout')
+      return { section, line }
+    }
+
+    const bars = await readout('Reviews per day')
+    expect(bars.line).toHaveTextContent('Tap a day, or use the arrow keys')
+    const hit = bars.section.querySelector('rect[data-bar="29"]')
+    if (!hit) throw new Error('no bar')
+    await user.click(hit)
+    expect(bars.line).toHaveTextContent(': 2 reviews')
+    await user.unhover(within(bars.section).getByRole('group'))
+    await user.tab() // focus moves away
+    expect(bars.line).toHaveTextContent(': 2 reviews')
+
+    const calendar = await readout('Activity calendar')
+    const days = calendar.section.querySelectorAll('rect[data-hit]')
+    const today = days[days.length - 1]
+    if (!today) throw new Error('no day')
+    await user.click(today)
+    expect(calendar.line).toHaveTextContent(': 2 reviews')
+    within(calendar.section).getByRole('group').focus()
+    await user.keyboard('{Escape}')
+    await user.unhover(today)
+    await user.unhover(within(calendar.section).getByRole('group'))
+    expect(calendar.line).toHaveTextContent('Tap a day')
+    expect(container.querySelectorAll('[data-readout]')).toHaveLength(3)
+  })
+
+  it('shows New as a number, and compares only started cards', async () => {
+    await db.reviewLogs.add(log({}))
+    await db.cards.add({
+      ...newStoredCard('3000-cat', 'en-th', 0),
+      state: State.Review,
+      scheduled_days: 40,
+    })
+    renderStats()
+    const states = await region('Cards by state')
+    expect(figure(states, 'New')).toBe('2')
+    const widths = [...states.querySelectorAll('svg')].map((svg) =>
+      svg.querySelector('rect:last-child')?.getAttribute('width'),
+    )
+    expect(widths).toEqual(['0%', '0%', '100%'])
+  })
+
   it('is in Thai when the interface is', async () => {
     await settingsRepo.update({ uiLanguage: 'th' })
     await db.reviewLogs.add(log({}))

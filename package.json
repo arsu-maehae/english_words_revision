@@ -1,8 +1,14 @@
 {
   "name": "vocab-srs",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Local-first spaced-repetition flashcards for Oxford 3000/5000 vocabulary with Thai translations.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arsu-maehae/english_words_revision"
+  },
+  "homepage": "https://arsu-maehae.github.io/english_words_revision/",
   "type": "module",
   "scripts": {
     "dev": "vite",

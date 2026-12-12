@@ -1,6 +1,6 @@
-import { useState } from 'react'
 import { axisTicks } from '../../lib/stats/ticks.ts'
 import DataTable from './DataTable.tsx'
+import { useChartSelection } from './useChartSelection.ts'
 import { useWidth } from './useWidth.ts'
 
 export interface Series {
@@ -22,8 +22,10 @@ export interface Bar {
 interface BarChartProps {
   /** Names the chart for screen readers. */
   label: string
-  /** Shown above the chart while no bar is picked out. */
+  /** The total, shown above the chart. */
   caption: string
+  /** Shown below the chart until a bar is picked out. */
+  hint: string
   series: readonly Series[]
   bars: readonly Bar[]
   /** Label every nth bar, counted from the end (`fromEnd`) or the start. */
@@ -62,6 +64,7 @@ function roundedTop(x: number, y: number, width: number, height: number): string
 export default function BarChart({
   label,
   caption,
+  hint,
   series,
   bars,
   labelEvery = 7,
@@ -70,7 +73,7 @@ export default function BarChart({
   formatValue,
 }: BarChartProps) {
   const [width, ref] = useWidth()
-  const [active, setActive] = useState<number>()
+  const { active, select, hover, leave } = useChartSelection<number>()
   const totals = bars.map((bar) => bar.values.reduce((sum, value) => sum + value, 0))
   const ticks = axisTicks(Math.max(0, ...totals))
   const top = ticks.at(-1) ?? 1
@@ -79,6 +82,7 @@ export default function BarChart({
   const y = (value: number) => TOP + PLOT - (value / top) * PLOT
 
   const move = (event: React.KeyboardEvent) => {
+    if (event.key === 'Escape') select(undefined)
     const last = bars.length - 1
     const from = active ?? (fromEnd ? last : 0)
     const to =
@@ -93,26 +97,20 @@ export default function BarChart({
               : undefined
     if (to === undefined) return
     event.preventDefault()
-    setActive(Math.min(last, Math.max(0, to)))
+    leave()
+    select(Math.min(last, Math.max(0, to)))
   }
 
   return (
     <div className="space-y-2">
-      <p aria-live="polite" className="min-h-10 text-sm text-slate-600 dark:text-slate-400">
-        {active === undefined ? caption : bars[active]?.summary}
-      </p>
+      <p className="text-sm text-slate-600 dark:text-slate-400">{caption}</p>
       <div
         ref={ref}
         role="group"
         aria-label={label}
         tabIndex={0}
         onKeyDown={move}
-        onPointerLeave={() => {
-          setActive(undefined)
-        }}
-        onBlur={() => {
-          setActive(undefined)
-        }}
+        onPointerLeave={leave}
         className="rounded focus-visible:outline-2 focus-visible:outline-indigo-600"
       >
         <svg width={width} height={HEIGHT} aria-hidden="true" className="block max-w-full">
@@ -192,8 +190,12 @@ export default function BarChart({
                   width={band}
                   height={PLOT}
                   fill="transparent"
-                  onPointerEnter={() => {
-                    setActive(index)
+                  className="cursor-pointer"
+                  onPointerEnter={(event) => {
+                    hover(index, event.pointerType)
+                  }}
+                  onClick={() => {
+                    select(index)
                   }}
                 >
                   <title>{bar.summary}</title>
@@ -203,6 +205,13 @@ export default function BarChart({
           })}
         </svg>
       </div>
+      <p aria-live="polite" data-readout className="min-h-10 text-sm">
+        {active === undefined ? (
+          <span className="text-slate-500 dark:text-slate-400">{hint}</span>
+        ) : (
+          bars[active]?.summary
+        )}
+      </p>
       {series.length > 1 && (
         <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
           {series.map(({ name, color }) => (

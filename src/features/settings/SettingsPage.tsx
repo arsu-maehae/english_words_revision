@@ -27,6 +27,26 @@ const LANGUAGES: readonly { value: UiLanguage; label: string; lang: UiLanguage }
 ]
 const SAVED_FOR_MS = 2000
 
+type Part = 'study' | 'appearance'
+
+/**
+ * The "Saved" confirmation beside a section's heading. It takes its own place
+ * in the line, so it never covers a control, and is always there for screen
+ * readers to hear it being filled.
+ */
+function SavedNote({ show }: { show: boolean }) {
+  const t = useT()
+  return (
+    <span
+      role="status"
+      aria-live="polite"
+      className="text-sm font-medium text-green-700 dark:text-green-400"
+    >
+      {show && t('settings.saved')}
+    </span>
+  )
+}
+
 function RetentionSetting({
   value,
   onSave,
@@ -80,24 +100,22 @@ function RetentionSetting({
 export default function SettingsPage() {
   const t = useT()
   const settings = useLiveQuery(() => settingsRepo.get(), [])
-  /** Counts saves, so that each one shows the confirmation afresh. */
-  const [saves, setSaves] = useState(0)
-  const [showSaved, setShowSaved] = useState(false)
+  /** The last save: where, and a count so that each one shows afresh. */
+  const [saved, setSaved] = useState<{ part: Part; n: number }>()
 
   useEffect(() => {
-    if (saves === 0) return undefined
+    if (saved === undefined) return undefined
     const timer = setTimeout(() => {
-      setShowSaved(false)
+      setSaved(undefined)
     }, SAVED_FOR_MS)
     return () => {
       clearTimeout(timer)
     }
-  }, [saves])
+  }, [saved])
 
-  const save = (patch: Partial<Settings>) => {
+  const save = (part: Part, patch: Partial<Settings>) => {
     void settingsRepo.update(patch).then(() => {
-      setShowSaved(true)
-      setSaves((n) => n + 1)
+      setSaved((last) => ({ part, n: (last?.n ?? 0) + 1 }))
     })
   }
 
@@ -107,13 +125,13 @@ export default function SettingsPage() {
     <div className="space-y-4">
       <h1 className="text-2xl font-semibold">{t('settings.title')}</h1>
 
-      <Section title={t('settings.study')}>
+      <Section title={t('settings.study')} aside={<SavedNote show={saved?.part === 'study'} />}>
         <NumberSetting
           label={t('settings.newCards')}
           value={settings.newCardsPerDay}
           range={NEW_CARDS_RANGE}
           onSave={(newCardsPerDay) => {
-            save({ newCardsPerDay })
+            save('study', { newCardsPerDay })
           }}
         />
         <NumberSetting
@@ -121,13 +139,13 @@ export default function SettingsPage() {
           value={settings.maxReviewsPerDay}
           range={MAX_REVIEWS_RANGE}
           onSave={(maxReviewsPerDay) => {
-            save({ maxReviewsPerDay })
+            save('study', { maxReviewsPerDay })
           }}
         />
         <RetentionSetting
           value={settings.desiredRetention}
           onSave={(desiredRetention) => {
-            save({ desiredRetention })
+            save('study', { desiredRetention })
           }}
         />
         <ChoiceGroup
@@ -138,19 +156,22 @@ export default function SettingsPage() {
             label: t(`settings.directions.${value}`),
           }))}
           onChange={(choice) => {
-            save({ directions: chosenDirections(choice) })
+            save('study', { directions: chosenDirections(choice) })
           }}
         />
         <Note>{t('settings.directions.note')}</Note>
       </Section>
 
-      <Section title={t('settings.appearance')}>
+      <Section
+        title={t('settings.appearance')}
+        aside={<SavedNote show={saved?.part === 'appearance'} />}
+      >
         <ChoiceGroup
           legend={t('settings.language')}
           value={settings.uiLanguage}
           options={LANGUAGES}
           onChange={(uiLanguage) => {
-            save({ uiLanguage })
+            save('appearance', { uiLanguage })
           }}
         />
         <ChoiceGroup
@@ -158,7 +179,7 @@ export default function SettingsPage() {
           value={settings.theme}
           options={THEMES.map((value) => ({ value, label: t(`settings.theme.${value}`) }))}
           onChange={(theme) => {
-            save({ theme })
+            save('appearance', { theme })
           }}
         />
       </Section>
@@ -166,18 +187,6 @@ export default function SettingsPage() {
       <BackupSection lastBackupAt={settings.lastBackupAt} />
       <AboutSection />
       <DangerZone />
-
-      {/* Always in the page, so that screen readers hear it being filled. */}
-      <p
-        role="status"
-        className="pointer-events-none fixed inset-x-0 bottom-20 z-30 flex justify-center md:bottom-6"
-      >
-        {showSaved && (
-          <span className="rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white shadow-lg dark:bg-slate-100 dark:text-slate-900">
-            {t('settings.saved')}
-          </span>
-        )}
-      </p>
     </div>
   )
 }

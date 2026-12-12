@@ -111,6 +111,7 @@ const SHAPES: Record<BackupTable, { key: string; shape: Shape }> = {
       theme: optional(isOneOf('system', 'light', 'dark')),
       lastBackupAt: optional(isNumber),
       backupReminderDismissedAt: optional(isNumber),
+      welcomeDismissedAt: optional(isNumber),
     },
   },
   wordEdits: {

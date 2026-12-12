@@ -2,10 +2,11 @@ import BarChart from '../../components/charts/BarChart.tsx'
 import ProportionBar from '../../components/charts/ProportionBar.tsx'
 import { useT } from '../../i18n/index.ts'
 import type { Stats } from '../../lib/stats/overview.ts'
-import { Note, Section } from './Section.tsx'
+import { Figure, Note, Section } from './Section.tsx'
 import { useFormat } from './useFormat.ts'
 
-const STATES = ['new', 'learning', 'young', 'mature'] as const
+/** The states of started cards. New ones are far more numerous: just a number. */
+const STARTED = ['learning', 'young', 'mature'] as const
 
 /** Cards by state, forecast and deck progress: how things stand now. */
 export default function CurrentSections({
@@ -19,7 +20,7 @@ export default function CurrentSections({
   const t = useT()
   const format = useFormat()
   const { states, forecast, decks, awaiting } = stats
-  const allCards = STATES.reduce((sum, state) => sum + states[state], 0)
+  const started = STARTED.reduce((sum, state) => sum + states[state], 0)
   const due = forecast.reduce((sum, count) => sum + count, 0)
   // The forecast starts today; today's number is perDay's last day.
   const today = stats.perDay.at(-1)?.day ?? 0
@@ -27,15 +28,18 @@ export default function CurrentSections({
   return (
     <>
       <Section title={t('stats.states')}>
+        <dl>
+          <Figure label={t('stats.states.new')} value={format.number(states.new)} />
+        </dl>
         <dl className="space-y-3">
-          {STATES.map((state) => (
+          {STARTED.map((state) => (
             <div key={state} className="space-y-1">
               <div className="flex justify-between gap-3 text-sm">
                 <dt>{t(`stats.states.${state}`)}</dt>
                 <dd className="font-semibold tabular-nums">{format.number(states[state])}</dd>
               </div>
               <ProportionBar
-                total={allCards}
+                total={started}
                 parts={[{ value: states[state], color: 'var(--chart-single)' }]}
               />
             </div>
@@ -49,6 +53,7 @@ export default function CurrentSections({
         <BarChart
           label={t('stats.forecast')}
           caption={t('stats.forecast.total', { count: format.number(due) })}
+          hint={t('stats.chart.hint')}
           series={[{ name: t('stats.table.reviews'), color: 'var(--chart-single)' }]}
           bars={forecast.map((count, offset) => ({
             key: today + offset,

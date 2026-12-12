@@ -80,6 +80,20 @@ describe('study settings', () => {
     expect(await screen.findByText('Saved')).toBeInTheDocument()
   })
 
+  it('confirms beside the section that was changed, in the page itself', async () => {
+    const user = userEvent.setup()
+    await renderSettings()
+    await user.click(radio('Dark'))
+    const note = await screen.findByText('Saved')
+    expect(screen.getByRole('region', { name: 'Language and theme' })).toContainElement(note)
+    expect(note).toHaveAttribute('aria-live', 'polite')
+    expect(note).not.toHaveClass('fixed')
+    await user.click(radio('Both'))
+    await waitFor(() => {
+      expect(screen.getByRole('region', { name: 'Study' })).toHaveTextContent('Saved')
+    })
+  })
+
   it.each(['201', '-1', '1.5', ''])('never saves "%s" as new cards', async (text) => {
     const user = userEvent.setup()
     await renderSettings()

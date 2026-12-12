@@ -98,6 +98,7 @@ describe('decks on Home', () => {
     const headings = () =>
       screen.getAllByRole('heading', { level: 2 }).map((heading) => heading.textContent)
     const user = userEvent.setup()
+    await settingsRepo.update({ welcomeDismissedAt: 1 }) // only the deck lists matter here
     renderAt('/')
     await screen.findByRole('button', { name: 'New deck' })
     expect(headings()).toEqual(['Today', 'Decks', 'My decks'])

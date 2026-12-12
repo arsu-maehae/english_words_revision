@@ -22,6 +22,9 @@ function merge(row: StoredSettings | undefined): Settings {
     ...(row?.backupReminderDismissedAt === undefined
       ? {}
       : { backupReminderDismissedAt: row.backupReminderDismissedAt }),
+    ...(row?.welcomeDismissedAt === undefined
+      ? {}
+      : { welcomeDismissedAt: row.welcomeDismissedAt }),
   }
 }
 

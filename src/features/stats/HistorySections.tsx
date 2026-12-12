@@ -85,6 +85,7 @@ export default function HistorySections({ stats }: { stats: Stats }) {
         <BarChart
           label={t('stats.reviews')}
           caption={t('stats.reviews.total', { count: format.number(monthTotal) })}
+          hint={t('stats.chart.hint')}
           series={series}
           fromEnd
           bars={perDay.map((d) => ({
@@ -109,6 +110,7 @@ export default function HistorySections({ stats }: { stats: Stats }) {
           calendar={calendar}
           label={t('stats.calendar')}
           caption={t('stats.calendar.total', { count: format.number(calendarTotal) })}
+          hint={t('stats.chart.hint')}
           less={t('stats.calendar.less')}
           more={t('stats.calendar.more')}
           columns={[t('stats.table.date'), t('stats.table.reviews')]}

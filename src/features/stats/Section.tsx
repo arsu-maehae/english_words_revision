@@ -1,15 +1,27 @@
 import { useId } from 'react'
 
-export function Section({ title, children }: { title: string; children: React.ReactNode }) {
+export function Section({
+  title,
+  aside,
+  children,
+}: {
+  title: string
+  /** Shown at the end of the heading's line. */
+  aside?: React.ReactNode
+  children: React.ReactNode
+}) {
   const id = useId()
   return (
     <section
       aria-labelledby={id}
       className="space-y-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900"
     >
-      <h2 id={id} className="text-lg font-semibold">
-        {title}
-      </h2>
+      <div className="flex items-baseline justify-between gap-3">
+        <h2 id={id} className="text-lg font-semibold">
+          {title}
+        </h2>
+        {aside}
+      </div>
       {children}
     </section>
   )

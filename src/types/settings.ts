@@ -16,9 +16,11 @@ export interface Settings {
   lastBackupAt?: number
   /** When Home's backup reminder was last dismissed (epoch ms). */
   backupReminderDismissedAt?: number
+  /** When the first-run welcome on Home was dismissed (epoch ms). */
+  welcomeDismissedAt?: number
 }
 
-/** Fresh copy of the default settings. The two backup times start absent: never. */
+/** Fresh copy of the default settings. The optional times start absent: never. */
 export function defaultSettings(): Settings {
   return {
     newCardsPerDay: 20,

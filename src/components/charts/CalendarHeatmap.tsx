@@ -1,13 +1,16 @@
-import { useState } from 'react'
 import { intensity, type Calendar } from '../../lib/stats/activity.ts'
 import { dayAsUtcDate } from '../../lib/stats/days.ts'
 import DataTable from './DataTable.tsx'
+import { useChartSelection } from './useChartSelection.ts'
 import { useWidth } from './useWidth.ts'
 
 interface CalendarHeatmapProps {
   calendar: Calendar
   label: string
+  /** The total, shown above the calendar. */
   caption: string
+  /** Shown below the calendar until a day is picked out. */
+  hint: string
   less: string
   more: string
   columns: readonly [string, string]
@@ -34,6 +37,7 @@ export default function CalendarHeatmap({
   calendar,
   label,
   caption,
+  hint,
   less,
   more,
   columns,
@@ -43,7 +47,7 @@ export default function CalendarHeatmap({
   formatValue,
 }: CalendarHeatmapProps) {
   const [width, ref] = useWidth()
-  const [active, setActive] = useState<number>()
+  const { active, select, hover, leave } = useChartSelection<number>()
   const days = calendar.weeks.flat().filter((cell) => cell !== null)
   const weekCount = calendar.weeks.length
   const size = Math.max(
@@ -75,28 +79,23 @@ export default function CalendarHeatmap({
     const delta = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }[event.key]
     const first = days[0]?.day ?? 0
     const last = days.at(-1)?.day ?? 0
+    if (event.key === 'Escape') select(undefined)
     if (delta === undefined) return
     event.preventDefault()
-    setActive(Math.min(last, Math.max(first, (active ?? last - delta) + delta)))
+    leave()
+    select(Math.min(last, Math.max(first, (active ?? last - delta) + delta)))
   }
 
   return (
     <div className="space-y-2">
-      <p aria-live="polite" className="min-h-10 text-sm text-slate-600 dark:text-slate-400">
-        {picked ? describe(picked.day, picked.count) : caption}
-      </p>
+      <p className="text-sm text-slate-600 dark:text-slate-400">{caption}</p>
       <div
         ref={ref}
         role="group"
         aria-label={label}
         tabIndex={0}
         onKeyDown={move}
-        onPointerLeave={() => {
-          setActive(undefined)
-        }}
-        onBlur={() => {
-          setActive(undefined)
-        }}
+        onPointerLeave={leave}
         className="overflow-x-auto rounded focus-visible:outline-2 focus-visible:outline-indigo-600"
       >
         <svg
@@ -143,8 +142,29 @@ export default function CalendarHeatmap({
                     className={
                       cell.day === active ? 'stroke-slate-900 stroke-2 dark:stroke-white' : ''
                     }
-                    onPointerEnter={() => {
-                      setActive(cell.day)
+                  />
+                ),
+            ),
+          )}
+          {/* What is tapped: the squares and the gaps between them. */}
+          {calendar.weeks.map((week, x) =>
+            week.map(
+              (cell, y) =>
+                cell && (
+                  <rect
+                    key={cell.day}
+                    data-hit={cell.day}
+                    x={LEFT + x * step - GAP / 2}
+                    y={TOP + y * step - GAP / 2}
+                    width={step}
+                    height={step}
+                    fill="transparent"
+                    className="cursor-pointer"
+                    onPointerEnter={(event) => {
+                      hover(cell.day, event.pointerType)
+                    }}
+                    onClick={() => {
+                      select(cell.day)
                     }}
                   >
                     <title>{describe(cell.day, cell.count)}</title>
@@ -154,6 +174,13 @@ export default function CalendarHeatmap({
           )}
         </svg>
       </div>
+      <p aria-live="polite" data-readout className="min-h-5 text-sm">
+        {picked ? (
+          describe(picked.day, picked.count)
+        ) : (
+          <span className="text-slate-500 dark:text-slate-400">{hint}</span>
+        )}
+      </p>
       <div className="flex items-center justify-end gap-1 text-xs text-slate-500 dark:text-slate-400">
         <span>{less}</span>
         {[0, 1, 2, 3, 4].map((level) => (

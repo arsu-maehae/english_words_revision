@@ -22,6 +22,7 @@ import BackupReminder from './BackupReminder.tsx'
 import DeckCard from './DeckCard.tsx'
 import DeckFormDialog from './DeckFormDialog.tsx'
 import TodaySummary from './TodaySummary.tsx'
+import WelcomeCard from './WelcomeCard.tsx'
 import { useNow } from './useNow.ts'
 
 type TodaySummaryData = ReturnType<typeof getTodaySummary>
@@ -176,6 +177,7 @@ export default function HomePage() {
 
   return (
     <div className="space-y-8">
+      <WelcomeCard />
       <BackupReminder />
       <TodaySummary summary={rows.today} />
       {/* Your own decks come first once you have one. */}

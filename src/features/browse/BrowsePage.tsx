@@ -261,7 +261,7 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
       )}
       <Pagination page={page.page} pageCount={page.pageCount} onPage={goToPage} />
       {/* Room for the selection bar that phones have fixed at the bottom. */}
-      {selection.size > 0 && <div aria-hidden="true" className="h-14 md:hidden" />}
+      {selection.size > 0 && <div aria-hidden="true" className="h-20 md:hidden" />}
       {adding && (
         <AddToDeckDialog
           wordIds={[...selection]}

@@ -341,6 +341,13 @@ export const en = {
     'Your progress lives only in this browser, and browser storage can be cleared.',
   'backup.reminder.link': 'Go to backup',
   'backup.reminder.dismiss': 'Dismiss for a week',
+  'stats.chart.hint': 'Tap a day, or use the arrow keys, to see its numbers.',
+  'welcome.title': 'Welcome',
+  'welcome.what':
+    'Vocab SRS is a flashcard app for English words with Thai meanings, which brings each word back just before you are likely to forget it.',
+  'welcome.start': 'Start with Oxford 3000 · A1.',
+  'welcome.backup': 'Your progress stays in this browser, so back it up in Settings.',
+  'welcome.dismiss': 'Got it',
   'settings.title': 'Settings',
   'settings.translationNote': 'Thai translations are AI-assisted and are still being reviewed.',
   'review.title': 'Review',
