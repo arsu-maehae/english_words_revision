@@ -26915,6 +26915,12 @@
     "exampleTh": "ตั๋วใบนี้ให้สิทธิ์รับเครื่องดื่มฟรี",
     "verified": false
   },
+  "5000-entity-n": {
+    "thai": "หน่วยที่มีตัวตนแยกเป็นอิสระ",
+    "exampleEn": "The two schools are separate legal entities.",
+    "exampleTh": "สองโรงเรียนนี้เป็นนิติบุคคลแยกจากกัน",
+    "verified": false
+  },
   "5000-entrepreneur-n": {
     "thai": "ผู้ประกอบการ",
     "exampleEn": "She is a successful young entrepreneur.",
@@ -26927,10 +26933,34 @@
     "exampleTh": "เขาใส่จดหมายลงในซอง",
     "verified": false
   },
+  "5000-epidemic-n": {
+    "thai": "โรคระบาด",
+    "exampleEn": "The country is facing a flu epidemic.",
+    "exampleTh": "ประเทศกำลังเผชิญกับการระบาดของไข้หวัดใหญ่",
+    "verified": false
+  },
+  "5000-equality-n": {
+    "thai": "ความเสมอภาค, ความเท่าเทียม",
+    "exampleEn": "They are fighting for equality.",
+    "exampleTh": "พวกเขากำลังต่อสู้เพื่อความเท่าเทียม",
+    "verified": false
+  },
+  "5000-equation-n": {
+    "thai": "สมการ, ปัจจัยที่ต้องคิดรวม",
+    "exampleEn": "Can you solve this equation?",
+    "exampleTh": "คุณแก้สมการนี้ได้ไหม",
+    "verified": false
+  },
   "5000-equip-v": {
     "thai": "จัดหาอุปกรณ์ให้, เตรียมให้พร้อม",
     "exampleEn": "The kitchen is equipped with a new oven.",
     "exampleTh": "ห้องครัวติดตั้งเตาอบเครื่องใหม่",
+    "verified": false
+  },
+  "5000-equity-n": {
+    "thai": "ความเป็นธรรม, ส่วนของผู้ถือหุ้น",
+    "exampleEn": "The policy aims for equity in education.",
+    "exampleTh": "นโยบายนี้มุ่งให้การศึกษามีความเป็นธรรม",
     "verified": false
   },
   "5000-equivalent-adj": {
@@ -26951,16 +26981,40 @@
     "exampleTh": "เราอยู่ในยุคดิจิทัล",
     "verified": false
   },
+  "5000-erect-v": {
+    "thai": "สร้าง, ตั้งขึ้น",
+    "exampleEn": "The city erected a statue of the king.",
+    "exampleTh": "เมืองสร้างพระบรมรูปของกษัตริย์",
+    "verified": false
+  },
   "5000-erupt-v": {
     "thai": "ปะทุ, ระเบิดออกมา",
     "exampleEn": "The volcano erupted last year.",
     "exampleTh": "ภูเขาไฟปะทุเมื่อปีที่แล้ว",
     "verified": false
   },
+  "5000-escalate-v": {
+    "thai": "รุนแรงขึ้น, บานปลาย",
+    "exampleEn": "The fight escalated quickly.",
+    "exampleTh": "การทะเลาะบานปลายอย่างรวดเร็ว",
+    "verified": false
+  },
+  "5000-essence-n": {
+    "thai": "แก่นแท้, สาระสำคัญ, หัวน้ำสกัด",
+    "exampleEn": "The essence of the problem is money.",
+    "exampleTh": "แก่นของปัญหาคือเรื่องเงิน",
+    "verified": false
+  },
   "5000-essentially-adv": {
     "thai": "โดยพื้นฐานแล้ว, โดยแก่นแท้",
     "exampleEn": "The two ideas are essentially the same.",
     "exampleTh": "สองความคิดนี้โดยพื้นฐานแล้วเหมือนกัน",
+    "verified": false
+  },
+  "5000-establishment-n": {
+    "thai": "การก่อตั้ง, สถานประกอบการ, กลุ่มผู้กุมอำนาจ",
+    "exampleEn": "The establishment of the school took two years.",
+    "exampleTh": "การก่อตั้งโรงเรียนใช้เวลาสองปี",
     "verified": false
   },
   "5000-ethic-n": {
@@ -26975,6 +27029,12 @@
     "exampleTh": "เมืองนี้มีกลุ่มชาติพันธุ์มากมาย",
     "verified": false
   },
+  "5000-evacuate-v": {
+    "thai": "อพยพ",
+    "exampleEn": "Residents were evacuated because of the flood.",
+    "exampleTh": "ชาวบ้านถูกอพยพเพราะน้ำท่วม",
+    "verified": false
+  },
   "5000-evaluation-n": {
     "thai": "การประเมินผล",
     "exampleEn": "The course includes an evaluation of your work.",
@@ -26987,10 +27047,22 @@
     "exampleTh": "เห็นได้ชัดว่าเขาประหม่า",
     "verified": false
   },
+  "5000-evoke-v": {
+    "thai": "ทำให้หวนนึกถึง, ก่อให้เกิดความรู้สึก",
+    "exampleEn": "The smell evoked memories of my childhood.",
+    "exampleTh": "กลิ่นนั้นทำให้นึกถึงความทรงจำวัยเด็ก",
+    "verified": false
+  },
   "5000-evolution-n": {
     "thai": "วิวัฒนาการ",
     "exampleEn": "We studied the theory of evolution.",
     "exampleTh": "เราเรียนทฤษฎีวิวัฒนาการ",
+    "verified": false
+  },
+  "5000-evolutionary-adj": {
+    "thai": "เกี่ยวกับวิวัฒนาการ, ที่ค่อย ๆ พัฒนา",
+    "exampleEn": "This is a book on evolutionary biology.",
+    "exampleTh": "นี่คือหนังสือเรื่องชีววิทยาวิวัฒนาการ",
     "verified": false
   },
   "5000-evolve-v": {
@@ -26999,16 +27071,46 @@
     "exampleTh": "บริษัทค่อย ๆ พัฒนามาตลอดหลายปี",
     "verified": false
   },
+  "5000-exaggerate-v": {
+    "thai": "พูดเกินจริง",
+    "exampleEn": "He tends to exaggerate his problems.",
+    "exampleTh": "เขามักพูดถึงปัญหาของตัวเองเกินจริง",
+    "verified": false
+  },
   "5000-exceed-v": {
     "thai": "เกิน, เหนือกว่า",
     "exampleEn": "Do not exceed the speed limit.",
     "exampleTh": "อย่าขับเกินความเร็วที่กำหนด",
     "verified": false
   },
+  "5000-excellence-n": {
+    "thai": "ความเป็นเลิศ",
+    "exampleEn": "The school is known for academic excellence.",
+    "exampleTh": "โรงเรียนนี้ขึ้นชื่อเรื่องความเป็นเลิศทางวิชาการ",
+    "verified": false
+  },
   "5000-exception-n": {
     "thai": "ข้อยกเว้น",
     "exampleEn": "Everyone was on time, with one exception.",
     "exampleTh": "ทุกคนมาตรงเวลา มียกเว้นคนเดียว",
+    "verified": false
+  },
+  "5000-exceptional-adj": {
+    "thai": "ดีเยี่ยมเป็นพิเศษ, ผิดจากปกติ",
+    "exampleEn": "She has exceptional talent.",
+    "exampleTh": "เธอมีพรสวรรค์เป็นพิเศษ",
+    "verified": false
+  },
+  "5000-excess-adj": {
+    "thai": "ส่วนเกิน",
+    "exampleEn": "Cut any excess fat off the meat.",
+    "exampleTh": "ตัดไขมันส่วนเกินออกจากเนื้อ",
+    "verified": false
+  },
+  "5000-excess-n": {
+    "thai": "ส่วนที่เกิน, ความมากเกินไป",
+    "exampleEn": "An excess of salt is bad for you.",
+    "exampleTh": "เกลือที่มากเกินไปไม่ดีต่อร่างกาย",
     "verified": false
   },
   "5000-excessive-adj": {
@@ -27023,6 +27125,42 @@
     "exampleTh": "ราคานี้ไม่รวมภาษี",
     "verified": false
   },
+  "5000-exclusion-n": {
+    "thai": "การกีดกันออก, การไม่รวมเข้าไว้",
+    "exampleEn": "The club was criticized for its exclusion of women.",
+    "exampleTh": "สโมสรถูกวิจารณ์ที่กีดกันผู้หญิง",
+    "verified": false
+  },
+  "5000-exclusive-adj": {
+    "thai": "เฉพาะกลุ่มและหรูหรา, สงวนสิทธิ์เฉพาะ",
+    "exampleEn": "He belongs to an exclusive club.",
+    "exampleTh": "เขาเป็นสมาชิกสโมสรหรูเฉพาะกลุ่ม",
+    "verified": false
+  },
+  "5000-exclusively-adv": {
+    "thai": "โดยเฉพาะ, เท่านั้น",
+    "exampleEn": "This offer is exclusively for members.",
+    "exampleTh": "ข้อเสนอนี้สำหรับสมาชิกเท่านั้น",
+    "verified": false
+  },
+  "5000-execute-v": {
+    "thai": "ประหารชีวิต, ดำเนินการตามแผน",
+    "exampleEn": "The prisoner was executed at dawn.",
+    "exampleTh": "นักโทษถูกประหารตอนรุ่งสาง",
+    "verified": false
+  },
+  "5000-execution-n": {
+    "thai": "การประหารชีวิต, การดำเนินการ",
+    "exampleEn": "The execution of the prisoner was delayed.",
+    "exampleTh": "การประหารนักโทษถูกเลื่อนออกไป",
+    "verified": false
+  },
+  "5000-exile-n": {
+    "thai": "การเนรเทศ, การลี้ภัยต่างแดน, ผู้ถูกเนรเทศ",
+    "exampleEn": "The former leader lives in exile.",
+    "exampleTh": "อดีตผู้นำใช้ชีวิตลี้ภัยในต่างแดน",
+    "verified": false
+  },
   "5000-exotic-adj": {
     "thai": "แปลกตาแบบต่างแดน, จากต่างถิ่น",
     "exampleEn": "The market sells exotic fruit.",
@@ -27035,16 +27173,58 @@
     "exampleTh": "บริษัทกำลังวางแผนขยายกิจการครั้งใหญ่",
     "verified": false
   },
+  "5000-expenditure-n": {
+    "thai": "รายจ่าย, การใช้จ่าย",
+    "exampleEn": "The government must reduce public expenditure.",
+    "exampleTh": "รัฐบาลต้องลดรายจ่ายภาครัฐ",
+    "verified": false
+  },
+  "5000-experimental-adj": {
+    "thai": "เชิงทดลอง",
+    "exampleEn": "The treatment is still experimental.",
+    "exampleTh": "วิธีรักษานี้ยังอยู่ในขั้นทดลอง",
+    "verified": false
+  },
   "5000-expertise-n": {
     "thai": "ความเชี่ยวชาญ",
     "exampleEn": "We need someone with computer expertise.",
     "exampleTh": "เราต้องการคนที่เชี่ยวชาญคอมพิวเตอร์",
     "verified": false
   },
+  "5000-expire-v": {
+    "thai": "หมดอายุ",
+    "exampleEn": "My passport expires next month.",
+    "exampleTh": "หนังสือเดินทางของฉันจะหมดอายุเดือนหน้า",
+    "verified": false
+  },
+  "5000-explicit-adj": {
+    "thai": "ชัดแจ้ง, โจ่งแจ้งทางเพศ",
+    "exampleEn": "He gave explicit instructions.",
+    "exampleTh": "เขาให้คำสั่งไว้อย่างชัดเจน",
+    "verified": false
+  },
   "5000-exploit-v": {
     "thai": "เอารัดเอาเปรียบ, ใช้ประโยชน์",
     "exampleEn": "Some employers exploit young workers.",
     "exampleTh": "นายจ้างบางคนเอาเปรียบคนงานอายุน้อย",
+    "verified": false
+  },
+  "5000-exploitation-n": {
+    "thai": "การเอารัดเอาเปรียบ, การแสวงหาประโยชน์",
+    "exampleEn": "The law protects children from exploitation.",
+    "exampleTh": "กฎหมายคุ้มครองเด็กจากการถูกเอารัดเอาเปรียบ",
+    "verified": false
+  },
+  "5000-explosive-adj": {
+    "thai": "ระเบิดได้, ที่พุ่งขึ้นรวดเร็ว, อารมณ์รุนแรง",
+    "exampleEn": "This gas is highly explosive.",
+    "exampleTh": "ก๊าซชนิดนี้ระเบิดได้ง่ายมาก",
+    "verified": false
+  },
+  "5000-explosive-n": {
+    "thai": "วัตถุระเบิด",
+    "exampleEn": "Police found explosives in the car.",
+    "exampleTh": "ตำรวจพบวัตถุระเบิดในรถ",
     "verified": false
   },
   "5000-exposure-n": {
@@ -27071,6 +27251,18 @@
     "exampleTh": "เขาอ่านข้อความตอนหนึ่งจากนวนิยายของเขา",
     "verified": false
   },
+  "5000-extract-v": {
+    "thai": "สกัด, ถอนออก, คัดข้อความ",
+    "exampleEn": "The dentist extracted the tooth.",
+    "exampleTh": "ทันตแพทย์ถอนฟันซี่นั้นออก",
+    "verified": false
+  },
+  "5000-extremist-n": {
+    "thai": "ผู้มีแนวคิดสุดโต่ง",
+    "exampleEn": "The attack was carried out by extremists.",
+    "exampleTh": "การโจมตีเป็นฝีมือของกลุ่มหัวรุนแรง",
+    "verified": false
+  },
   "5000-fabric-n": {
     "thai": "ผ้า, สิ่งทอ",
     "exampleEn": "This fabric is very soft.",
@@ -27083,10 +27275,34 @@
     "exampleTh": "เรามีวันหยุดที่วิเศษมาก",
     "verified": false
   },
+  "5000-facilitate-v": {
+    "thai": "อำนวยความสะดวก, ทำให้ง่ายขึ้น",
+    "exampleEn": "The new system will facilitate payment.",
+    "exampleTh": "ระบบใหม่จะช่วยให้การจ่ายเงินสะดวกขึ้น",
+    "verified": false
+  },
+  "5000-faction-n": {
+    "thai": "กลุ่มย่อยภายใน, ก๊ก",
+    "exampleEn": "The party split into two factions.",
+    "exampleTh": "พรรคแตกออกเป็นสองกลุ่ม",
+    "verified": false
+  },
   "5000-faculty-n": {
     "thai": "คณะในมหาวิทยาลัย, คณาจารย์, ความสามารถตามธรรมชาติ",
     "exampleEn": "She studies at the Faculty of Law.",
     "exampleTh": "เธอเรียนอยู่คณะนิติศาสตร์",
+    "verified": false
+  },
+  "5000-fade-v": {
+    "thai": "จางหาย, ซีดลง, เลือนราง",
+    "exampleEn": "The colours have faded in the sun.",
+    "exampleTh": "สีซีดลงเพราะโดนแดด",
+    "verified": false
+  },
+  "5000-fairness-n": {
+    "thai": "ความยุติธรรม, ความเป็นธรรม",
+    "exampleEn": "People expect fairness from a judge.",
+    "exampleTh": "ผู้คนคาดหวังความยุติธรรมจากผู้พิพากษา",
     "verified": false
   },
   "5000-fake-adj": {
@@ -27113,6 +27329,90 @@
     "exampleTh": "ค่ารถเมล์สิบห้าบาท",
     "verified": false
   },
+  "5000-fatal-adj": {
+    "thai": "ถึงแก่ชีวิต, ร้ายแรงจนพัง",
+    "exampleEn": "It was a fatal accident.",
+    "exampleTh": "เป็นอุบัติเหตุที่มีผู้เสียชีวิต",
+    "verified": false
+  },
+  "5000-fate-n": {
+    "thai": "ชะตากรรม, โชคชะตา",
+    "exampleEn": "The fate of the factory is unknown.",
+    "exampleTh": "ชะตากรรมของโรงงานยังไม่มีใครรู้",
+    "verified": false
+  },
+  "5000-favorable-adj": {
+    "thai": "เป็นไปในทางที่ดี, เอื้ออำนวย",
+    "exampleEn": "The film received favorable reviews.",
+    "exampleTh": "ภาพยนตร์ได้รับคำวิจารณ์ในทางที่ดี",
+    "verified": false
+  },
+  "5000-felony-n": {
+    "thai": "ความผิดอาญาร้ายแรง",
+    "exampleEn": "Robbery is a felony.",
+    "exampleTh": "การปล้นเป็นความผิดอาญาร้ายแรง",
+    "verified": false
+  },
+  "5000-feminist-adj": {
+    "thai": "สตรีนิยม",
+    "exampleEn": "She wrote a feminist novel.",
+    "exampleTh": "เธอเขียนนวนิยายแนวสตรีนิยม",
+    "verified": false
+  },
+  "5000-feminist-n": {
+    "thai": "นักสตรีนิยม",
+    "exampleEn": "My aunt is a feminist.",
+    "exampleTh": "ป้าของฉันเป็นนักสตรีนิยม",
+    "verified": false
+  },
+  "5000-fiber-n": {
+    "thai": "เส้นใย, ใยอาหาร",
+    "exampleEn": "Vegetables are rich in fiber.",
+    "exampleTh": "ผักมีใยอาหารสูง",
+    "verified": false
+  },
+  "5000-fierce-adj": {
+    "thai": "ดุร้าย, รุนแรงดุเดือด",
+    "exampleEn": "The house is guarded by a fierce dog.",
+    "exampleTh": "บ้านหลังนี้มีหมาดุเฝ้าอยู่",
+    "verified": false
+  },
+  "5000-filmmaker-n": {
+    "thai": "ผู้สร้างภาพยนตร์",
+    "exampleEn": "He is a young filmmaker from Thailand.",
+    "exampleTh": "เขาเป็นผู้สร้างภาพยนตร์รุ่นใหม่จากไทย",
+    "verified": false
+  },
+  "5000-filter-n": {
+    "thai": "ตัวกรอง, ไส้กรอง",
+    "exampleEn": "Change the water filter every six months.",
+    "exampleTh": "เปลี่ยนไส้กรองน้ำทุกหกเดือน",
+    "verified": false
+  },
+  "5000-filter-v": {
+    "thai": "กรอง",
+    "exampleEn": "You should filter the water before drinking.",
+    "exampleTh": "ควรกรองน้ำก่อนดื่ม",
+    "verified": false
+  },
+  "5000-fine-n": {
+    "thai": "ค่าปรับ",
+    "exampleEn": "He paid a fine for speeding.",
+    "exampleTh": "เขาจ่ายค่าปรับเพราะขับรถเร็วเกินกำหนด",
+    "verified": false
+  },
+  "5000-fine-v": {
+    "thai": "ปรับเงิน",
+    "exampleEn": "She was fined for illegal parking.",
+    "exampleTh": "เธอถูกปรับเพราะจอดรถผิดกฎหมาย",
+    "verified": false
+  },
+  "5000-firearm-n": {
+    "thai": "อาวุธปืน",
+    "exampleEn": "You need a licence to own a firearm.",
+    "exampleTh": "ต้องมีใบอนุญาตจึงจะครอบครองอาวุธปืนได้",
+    "verified": false
+  },
   "5000-firefighter-n": {
     "thai": "นักดับเพลิง",
     "exampleEn": "Firefighters put out the fire.",
@@ -27137,10 +27437,82 @@
     "exampleTh": "จับเชือกไว้ให้แน่น",
     "verified": false
   },
+  "5000-fiscal-adj": {
+    "thai": "ด้านการคลัง, เกี่ยวกับงบประมาณรัฐ",
+    "exampleEn": "The government changed its fiscal policy.",
+    "exampleTh": "รัฐบาลเปลี่ยนนโยบายการคลัง",
+    "verified": false
+  },
+  "5000-fit-n": {
+    "thai": "ความพอดีตัว, ความเข้ากัน, อาการชัก",
+    "exampleEn": "The jacket is a perfect fit.",
+    "exampleTh": "เสื้อแจ็กเก็ตตัวนี้พอดีตัวเลย",
+    "verified": false
+  },
   "5000-flavor-n": {
     "thai": "รสชาติ, กลิ่นรส",
     "exampleEn": "Which flavor of ice cream do you like?",
     "exampleTh": "คุณชอบไอศกรีมรสอะไร",
+    "verified": false
+  },
+  "5000-flaw-n": {
+    "thai": "ข้อบกพร่อง, ตำหนิ",
+    "exampleEn": "There is a flaw in your argument.",
+    "exampleTh": "เหตุผลของคุณมีช่องโหว่",
+    "verified": false
+  },
+  "5000-flawed-adj": {
+    "thai": "บกพร่อง, มีตำหนิ",
+    "exampleEn": "The study was seriously flawed.",
+    "exampleTh": "งานวิจัยนั้นมีข้อบกพร่องร้ายแรง",
+    "verified": false
+  },
+  "5000-flee-v": {
+    "thai": "หลบหนี",
+    "exampleEn": "Many families fled the war.",
+    "exampleTh": "หลายครอบครัวหนีภัยสงคราม",
+    "verified": false
+  },
+  "5000-fleet-n": {
+    "thai": "กองเรือ, ขบวนยานพาหนะ",
+    "exampleEn": "The company has a fleet of trucks.",
+    "exampleTh": "บริษัทมีรถบรรทุกทั้งฝูง",
+    "verified": false
+  },
+  "5000-flesh-n": {
+    "thai": "เนื้อหนัง, เนื้อผลไม้",
+    "exampleEn": "The thorn went deep into my flesh.",
+    "exampleTh": "หนามตำลึกเข้าไปในเนื้อ",
+    "verified": false
+  },
+  "5000-flexibility-n": {
+    "thai": "ความยืดหยุ่น",
+    "exampleEn": "The job offers flexibility in working hours.",
+    "exampleTh": "งานนี้ให้ความยืดหยุ่นเรื่องเวลาทำงาน",
+    "verified": false
+  },
+  "5000-flourish-v": {
+    "thai": "เจริญรุ่งเรือง, เติบโตงอกงาม",
+    "exampleEn": "Small businesses flourished in the town.",
+    "exampleTh": "ธุรกิจเล็ก ๆ ในเมืองนี้เจริญรุ่งเรือง",
+    "verified": false
+  },
+  "5000-fluid-n": {
+    "thai": "ของเหลว",
+    "exampleEn": "Drink plenty of fluids.",
+    "exampleTh": "ดื่มน้ำมาก ๆ",
+    "verified": false
+  },
+  "5000-follow-up-adj": {
+    "thai": "ที่ติดตามผล",
+    "exampleEn": "I have a follow-up visit next week.",
+    "exampleTh": "ฉันมีนัดติดตามผลสัปดาห์หน้า",
+    "verified": false
+  },
+  "5000-follow-up-n": {
+    "thai": "การติดตามผล, เรื่องต่อเนื่อง",
+    "exampleEn": "This meeting is a follow-up to the last one.",
+    "exampleTh": "การประชุมนี้เป็นการติดตามผลจากครั้งก่อน",
     "verified": false
   },
   "5000-follower-n": {
@@ -27159,6 +27531,12 @@
     "thai": "คนโง่, คนเขลา",
     "exampleEn": "I was a fool to believe him.",
     "exampleTh": "ฉันโง่เองที่เชื่อเขา",
+    "verified": false
+  },
+  "5000-footage-n": {
+    "thai": "ภาพเหตุการณ์ที่ถ่ายวิดีโอไว้",
+    "exampleEn": "The police checked the camera footage.",
+    "exampleTh": "ตำรวจตรวจดูภาพจากกล้องวงจรปิด",
     "verified": false
   },
   "5000-footprint-n": {
@@ -27185,6 +27563,12 @@
     "exampleTh": "ผู้เชี่ยวชาญคาดการณ์ว่าราคาจะสูงขึ้น",
     "verified": false
   },
+  "5000-forge-v": {
+    "thai": "ปลอมแปลง, สร้างความสัมพันธ์ให้แน่นแฟ้น, ตีเหล็ก",
+    "exampleEn": "He forged his boss's signature.",
+    "exampleTh": "เขาปลอมลายเซ็นหัวหน้า",
+    "verified": false
+  },
   "5000-format-n": {
     "thai": "รูปแบบ, ฟอร์แมต",
     "exampleEn": "The book is also available in digital format.",
@@ -27201,6 +27585,30 @@
     "thai": "แต่ก่อน, เมื่อก่อน",
     "exampleEn": "The hotel was formerly a school.",
     "exampleTh": "โรงแรมนี้เมื่อก่อนเป็นโรงเรียน",
+    "verified": false
+  },
+  "5000-formula-n": {
+    "thai": "สูตร, วิธีการ",
+    "exampleEn": "What is the formula for water?",
+    "exampleTh": "สูตรเคมีของน้ำคืออะไร",
+    "verified": false
+  },
+  "5000-formulate-v": {
+    "thai": "คิดวางแผนอย่างเป็นระบบ, เรียบเรียงความคิด",
+    "exampleEn": "We need to formulate a new plan.",
+    "exampleTh": "เราต้องวางแผนใหม่อย่างเป็นระบบ",
+    "verified": false
+  },
+  "5000-forth-adv": {
+    "thai": "ออกไปข้างหน้า",
+    "exampleEn": "He walked back and forth.",
+    "exampleTh": "เขาเดินกลับไปกลับมา",
+    "verified": false
+  },
+  "5000-forthcoming-adj": {
+    "thai": "ที่จะมาถึง, เต็มใจให้ข้อมูล",
+    "exampleEn": "She talked about the forthcoming election.",
+    "exampleTh": "เธอพูดถึงการเลือกตั้งที่จะมาถึง",
     "verified": false
   },
   "5000-fortunate-adj": {
@@ -27221,6 +27629,12 @@
     "exampleTh": "พวกเขาพบฟอสซิลไดโนเสาร์",
     "verified": false
   },
+  "5000-foster-v": {
+    "thai": "ส่งเสริม, อุปการะเลี้ยงดู",
+    "exampleEn": "The club fosters friendship between students.",
+    "exampleTh": "ชมรมนี้ส่งเสริมมิตรภาพระหว่างนักเรียน",
+    "verified": false
+  },
   "5000-foundation-n": {
     "thai": "รากฐาน, ฐานราก, มูลนิธิ",
     "exampleEn": "Trust is the foundation of friendship.",
@@ -27239,6 +27653,12 @@
     "exampleTh": "มันมีราคาแค่เศษเสี้ยวเดียว",
     "verified": false
   },
+  "5000-fragile-adj": {
+    "thai": "แตกหักง่าย, เปราะบาง",
+    "exampleEn": "Be careful, the box is fragile.",
+    "exampleTh": "ระวังด้วย ของในกล่องแตกง่าย",
+    "verified": false
+  },
   "5000-fragment-n": {
     "thai": "เศษ, ชิ้นส่วน",
     "exampleEn": "They found fragments of an old pot.",
@@ -27251,16 +27671,58 @@
     "exampleTh": "กฎหมายกำหนดกรอบสำหรับการค้า",
     "verified": false
   },
+  "5000-franchise-n": {
+    "thai": "แฟรนไชส์, สิทธิเลือกตั้ง",
+    "exampleEn": "He owns a coffee shop franchise.",
+    "exampleTh": "เขาเป็นเจ้าของร้านกาแฟแฟรนไชส์",
+    "verified": false
+  },
+  "5000-frankly-adv": {
+    "thai": "พูดตรง ๆ, อย่างตรงไปตรงมา",
+    "exampleEn": "Frankly, I don't like the idea.",
+    "exampleTh": "พูดตรง ๆ ฉันไม่ชอบความคิดนี้",
+    "verified": false
+  },
   "5000-fraud-n": {
     "thai": "การฉ้อโกง, การหลอกลวง",
     "exampleEn": "He was arrested for credit card fraud.",
     "exampleTh": "เขาถูกจับข้อหาฉ้อโกงบัตรเครดิต",
     "verified": false
   },
+  "5000-freely-adv": {
+    "thai": "อย่างเสรี, อย่างอิสระ",
+    "exampleEn": "People can speak freely here.",
+    "exampleTh": "ที่นี่ผู้คนพูดได้อย่างเสรี",
+    "verified": false
+  },
   "5000-frequent-adj": {
     "thai": "บ่อย, เป็นประจำ",
     "exampleEn": "He makes frequent trips to Japan.",
     "exampleTh": "เขาเดินทางไปญี่ปุ่นบ่อย",
+    "verified": false
+  },
+  "5000-freshman-n": {
+    "thai": "นักศึกษาชั้นปีหนึ่ง",
+    "exampleEn": "My brother is a freshman at college.",
+    "exampleTh": "น้องชายฉันเป็นนักศึกษาปีหนึ่ง",
+    "verified": false
+  },
+  "5000-frustrated-adj": {
+    "thai": "หงุดหงิดคับข้องใจ",
+    "exampleEn": "She got frustrated with the slow computer.",
+    "exampleTh": "เธอหงุดหงิดกับคอมพิวเตอร์ที่ช้า",
+    "verified": false
+  },
+  "5000-frustrating-adj": {
+    "thai": "น่าหงุดหงิด",
+    "exampleEn": "It is frustrating to wait so long.",
+    "exampleTh": "การรอนานขนาดนี้น่าหงุดหงิด",
+    "verified": false
+  },
+  "5000-frustration-n": {
+    "thai": "ความคับข้องใจ, ความหงุดหงิด",
+    "exampleEn": "He shouted in frustration.",
+    "exampleTh": "เขาตะโกนด้วยความหงุดหงิด",
     "verified": false
   },
   "5000-fulfill-v": {
@@ -27275,6 +27737,24 @@
     "exampleTh": "เขามีงานประจำเต็มเวลา",
     "verified": false
   },
+  "5000-functional-adj": {
+    "thai": "ใช้งานได้จริง, ด้านการทำหน้าที่",
+    "exampleEn": "The furniture is simple and functional.",
+    "exampleTh": "เฟอร์นิเจอร์เรียบง่ายและใช้งานได้ดี",
+    "verified": false
+  },
+  "5000-fundraising-n": {
+    "thai": "การระดมทุน",
+    "exampleEn": "The school held a fundraising event.",
+    "exampleTh": "โรงเรียนจัดงานระดมทุน",
+    "verified": false
+  },
+  "5000-funeral-n": {
+    "thai": "งานศพ",
+    "exampleEn": "Hundreds of people attended the funeral.",
+    "exampleTh": "ผู้คนหลายร้อยมาร่วมงานศพ",
+    "verified": false
+  },
   "5000-furious-adj": {
     "thai": "โกรธจัด, เดือดดาล",
     "exampleEn": "My father was furious with me.",
@@ -27287,10 +27767,22 @@
     "exampleTh": "รถต้องเติมน้ำมันสิบแกลลอน",
     "verified": false
   },
+  "5000-gambling-n": {
+    "thai": "การพนัน",
+    "exampleEn": "Gambling is illegal in many countries.",
+    "exampleTh": "การพนันผิดกฎหมายในหลายประเทศ",
+    "verified": false
+  },
   "5000-gaming-n": {
     "thai": "การเล่นเกมคอมพิวเตอร์, การพนัน",
     "exampleEn": "Online gaming is very popular.",
     "exampleTh": "การเล่นเกมออนไลน์ได้รับความนิยมมาก",
+    "verified": false
+  },
+  "5000-gathering-n": {
+    "thai": "การชุมนุมพบปะ, การรวมตัว",
+    "exampleEn": "We had a family gathering at New Year.",
+    "exampleTh": "เรามีการรวมญาติตอนปีใหม่",
     "verified": false
   },
   "5000-gay-adj": {
@@ -27299,10 +27791,34 @@
     "exampleTh": "กฎหมายให้สิทธิเท่าเทียมแก่คู่รักเพศเดียวกัน",
     "verified": false
   },
+  "5000-gaze-n": {
+    "thai": "สายตาที่จ้องมอง",
+    "exampleEn": "She felt his gaze on her.",
+    "exampleTh": "เธอรู้สึกได้ว่าเขาจ้องมองอยู่",
+    "verified": false
+  },
+  "5000-gaze-v": {
+    "thai": "จ้องมอง, เพ่งมอง",
+    "exampleEn": "He gazed at the sea.",
+    "exampleTh": "เขาจ้องมองทะเล",
+    "verified": false
+  },
+  "5000-gear-n": {
+    "thai": "เกียร์, อุปกรณ์เฉพาะกิจ",
+    "exampleEn": "Change gear before you go up the hill.",
+    "exampleTh": "เปลี่ยนเกียร์ก่อนขึ้นเนิน",
+    "verified": false
+  },
   "5000-gene-n": {
     "thai": "ยีน, หน่วยพันธุกรรม",
     "exampleEn": "Genes control the colour of your eyes.",
     "exampleTh": "ยีนเป็นตัวกำหนดสีตาของคุณ",
+    "verified": false
+  },
+  "5000-generic-adj": {
+    "thai": "ทั่วไปไม่เฉพาะเจาะจง, ไม่มียี่ห้อ",
+    "exampleEn": "Fruit juice is a generic term.",
+    "exampleTh": "น้ำผลไม้เป็นคำเรียกรวมทั่วไป",
     "verified": false
   },
   "5000-genetic-adj": {
@@ -27315,6 +27831,12 @@
     "thai": "อัจฉริยะ, ความอัจฉริยะ",
     "exampleEn": "Einstein was a genius.",
     "exampleTh": "ไอน์สไตน์เป็นอัจฉริยะ",
+    "verified": false
+  },
+  "5000-genocide-n": {
+    "thai": "การฆ่าล้างเผ่าพันธุ์",
+    "exampleEn": "The leader was accused of genocide.",
+    "exampleTh": "ผู้นำคนนั้นถูกกล่าวหาว่าฆ่าล้างเผ่าพันธุ์",
     "verified": false
   },
   "5000-genuine-adj": {
@@ -27335,6 +27857,30 @@
     "exampleTh": "เขาทำท่าทางหยาบคาย",
     "verified": false
   },
+  "5000-gig-n": {
+    "thai": "การแสดงดนตรีสด, งานจ้างชั่วคราว",
+    "exampleEn": "The band is playing a gig tonight.",
+    "exampleTh": "คืนนี้วงมีงานเล่นดนตรีสด",
+    "verified": false
+  },
+  "5000-glance-n": {
+    "thai": "การเหลือบมอง",
+    "exampleEn": "She took a glance at her watch.",
+    "exampleTh": "เธอเหลือบมองนาฬิกา",
+    "verified": false
+  },
+  "5000-glance-v": {
+    "thai": "เหลือบมอง, ชำเลือง",
+    "exampleEn": "He glanced at the newspaper.",
+    "exampleTh": "เขาเหลือบมองหนังสือพิมพ์",
+    "verified": false
+  },
+  "5000-glimpse-n": {
+    "thai": "การเห็นแวบหนึ่ง",
+    "exampleEn": "I caught a glimpse of the singer.",
+    "exampleTh": "ฉันได้เห็นนักร้องคนนั้นแวบหนึ่ง",
+    "verified": false
+  },
   "5000-globalization-n": {
     "thai": "โลกาภิวัตน์",
     "exampleEn": "Globalization has changed the way we work.",
@@ -27345,6 +27891,18 @@
     "thai": "โลก, ลูกโลก",
     "exampleEn": "She has travelled all over the globe.",
     "exampleTh": "เธอเดินทางมาแล้วทั่วโลก",
+    "verified": false
+  },
+  "5000-glorious-adj": {
+    "thai": "งดงามตระการตา, รุ่งโรจน์",
+    "exampleEn": "It was a glorious morning.",
+    "exampleTh": "เป็นเช้าที่สวยงามสดใส",
+    "verified": false
+  },
+  "5000-glory-n": {
+    "thai": "เกียรติยศ, ความรุ่งโรจน์, ความงดงาม",
+    "exampleEn": "The team returned home in glory.",
+    "exampleTh": "ทีมกลับบ้านอย่างสมเกียรติ",
     "verified": false
   },
   "5000-golden-adj": {
@@ -27365,6 +27923,18 @@
     "exampleTh": "ชุดสวยมากเลย",
     "verified": false
   },
+  "5000-governance-n": {
+    "thai": "การกำกับดูแลบริหาร, ธรรมาภิบาล",
+    "exampleEn": "The company needs better governance.",
+    "exampleTh": "บริษัทต้องมีการกำกับดูแลที่ดีกว่านี้",
+    "verified": false
+  },
+  "5000-grace-n": {
+    "thai": "ความสง่างาม, ความเมตตาของพระเจ้า, ระยะผ่อนผัน",
+    "exampleEn": "She moves with grace.",
+    "exampleTh": "เธอเคลื่อนไหวอย่างสง่างาม",
+    "verified": false
+  },
   "5000-graphic-adj": {
     "thai": "เกี่ยวกับกราฟิก, ชัดเจนเห็นภาพ",
     "exampleEn": "She works in graphic design.",
@@ -27375,6 +27945,36 @@
     "thai": "ภาพกราฟิก",
     "exampleEn": "The game has excellent graphics.",
     "exampleTh": "เกมนี้มีภาพกราฟิกยอดเยี่ยม",
+    "verified": false
+  },
+  "5000-grasp-n": {
+    "thai": "ความเข้าใจ, การจับยึด",
+    "exampleEn": "She has a good grasp of English.",
+    "exampleTh": "เธอเข้าใจภาษาอังกฤษดี",
+    "verified": false
+  },
+  "5000-grasp-v": {
+    "thai": "เข้าใจ, คว้าจับ",
+    "exampleEn": "He could not grasp the idea.",
+    "exampleTh": "เขาจับความคิดนั้นไม่ได้",
+    "verified": false
+  },
+  "5000-grave-adj-serious": {
+    "thai": "ร้ายแรง, หนักหนา, เคร่งขรึม",
+    "exampleEn": "The situation is very grave.",
+    "exampleTh": "สถานการณ์ร้ายแรงมาก",
+    "verified": false
+  },
+  "5000-grave-n-for-dead-person": {
+    "thai": "หลุมฝังศพ",
+    "exampleEn": "We put flowers on his grave.",
+    "exampleTh": "เราวางดอกไม้ที่หลุมศพของเขา",
+    "verified": false
+  },
+  "5000-gravity-n": {
+    "thai": "แรงโน้มถ่วง, ความร้ายแรง",
+    "exampleEn": "Gravity makes things fall to the ground.",
+    "exampleTh": "แรงโน้มถ่วงทำให้สิ่งของตกลงพื้น",
     "verified": false
   },
   "5000-greatly-adv": {
