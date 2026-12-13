@@ -219,8 +219,8 @@
     },
     "3000-face-v": {
       "thai": "เผชิญหน้า, หันหน้าไปทาง",
-      "exampleEn": "Our room faces the sea.",
-      "exampleTh": "ห้องของเราหันหน้าออกทะเล",
+      "exampleEn": "She has to face many problems.",
+      "exampleTh": "เธอต้องเผชิญกับปัญหามากมาย",
       "verified": false
     },
     "3000-fairly-adv": {
@@ -314,7 +314,7 @@
       "verified": false
     },
     "3000-fire-v": {
-      "thai": "ยิง, ไล่ออก",
+      "thai": "ไล่ออก, ยิง",
       "exampleEn": "The company fired him last week.",
       "exampleTh": "บริษัทไล่เขาออกเมื่อสัปดาห์ที่แล้ว",
       "verified": false
@@ -597,8 +597,8 @@
     },
     "3000-grain-n": {
       "thai": "ธัญพืช, เมล็ด, เม็ด",
-      "exampleEn": "There is a grain of sand in my eye.",
-      "exampleTh": "มีเม็ดทรายเข้าตาฉัน",
+      "exampleEn": "The farmers store grain for the winter.",
+      "exampleTh": "ชาวนาเก็บธัญพืชไว้สำหรับฤดูหนาว",
       "verified": false
     }
   },

@@ -2178,7 +2178,7 @@
     "verified": false
   },
   "3000-block-n": {
-    "thai": "ก้อน, อาคาร, ช่วงตึก",
+    "thai": "ช่วงตึก, อาคาร, ก้อน",
     "exampleEn": "The bank is two blocks from here.",
     "exampleTh": "ธนาคารอยู่ห่างจากที่นี่สองช่วงตึก",
     "verified": false
@@ -7255,8 +7255,8 @@
   },
   "3000-face-v": {
     "thai": "เผชิญหน้า, หันหน้าไปทาง",
-    "exampleEn": "Our room faces the sea.",
-    "exampleTh": "ห้องของเราหันหน้าออกทะเล",
+    "exampleEn": "She has to face many problems.",
+    "exampleTh": "เธอต้องเผชิญกับปัญหามากมาย",
     "verified": false
   },
   "3000-facility-n": {
@@ -7788,7 +7788,7 @@
     "verified": false
   },
   "3000-fire-v": {
-    "thai": "ยิง, ไล่ออก",
+    "thai": "ไล่ออก, ยิง",
     "exampleEn": "The company fired him last week.",
     "exampleTh": "บริษัทไล่เขาออกเมื่อสัปดาห์ที่แล้ว",
     "verified": false
@@ -8803,8 +8803,8 @@
   },
   "3000-grain-n": {
     "thai": "ธัญพืช, เมล็ด, เม็ด",
-    "exampleEn": "There is a grain of sand in my eye.",
-    "exampleTh": "มีเม็ดทรายเข้าตาฉัน",
+    "exampleEn": "The farmers store grain for the winter.",
+    "exampleTh": "ชาวนาเก็บธัญพืชไว้สำหรับฤดูหนาว",
     "verified": false
   },
   "3000-grand-adj": {
@@ -12349,8 +12349,8 @@
   },
   "3000-mild-adj": {
     "thai": "ไม่รุนแรง, อ่อน ๆ, อบอุ่น (อากาศ)",
-    "exampleEn": "We had a mild winter this year.",
-    "exampleTh": "ปีนี้ฤดูหนาวไม่หนาวมาก",
+    "exampleEn": "She only has a mild cold.",
+    "exampleTh": "เธอเป็นหวัดเพียงเล็กน้อย",
     "verified": false
   },
   "3000-mile-n": {
@@ -16404,7 +16404,7 @@
     "verified": false
   },
   "3000-release-n": {
-    "thai": "การปล่อยตัว, การเผยแพร่, ผลงานออกใหม่",
+    "thai": "การเผยแพร่, การปล่อยตัว, ผลงานออกใหม่",
     "exampleEn": "Fans are waiting for the release of the film.",
     "exampleTh": "แฟน ๆ กำลังรอภาพยนตร์เรื่องนี้ออกฉาย",
     "verified": false
