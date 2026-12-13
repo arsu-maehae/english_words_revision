@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo } from 'react'
 import { wordEditRepo } from '../../db/index.ts'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
+import { accountAvailable } from '../../lib/auth/account.ts'
 import { buildDisplayMap } from '../../lib/translations/displayEntry.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
@@ -41,6 +42,7 @@ export default function AboutSection() {
           />
         ))}
       </dl>
+      {accountAvailable() && <p className="text-sm">{t('settings.about.privacy')}</p>}
       <p className="text-sm text-slate-600 dark:text-slate-400">{t('settings.about.credit')}</p>
       <p className="text-sm">
         <a

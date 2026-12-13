@@ -118,3 +118,33 @@ export const ClockIcon = () => (
     <path d="M12 8v4.5l3 2" />
   </Icon>
 )
+
+const CLOUD = 'M7 18.5a4.5 4.5 0 0 1-.6-8.96 6 6 0 0 1 11.5 1.5A3.75 3.75 0 0 1 17.25 18.5Z'
+
+export const CloudIcon = () => (
+  <Icon>
+    <path d={CLOUD} />
+    <path d="m9.5 13.5 2 2 3.5-3.5" />
+  </Icon>
+)
+
+export const CloudSyncIcon = () => (
+  <Icon>
+    <path d={CLOUD} />
+    <path d="M9 13h6l-2-2M15 15.5H9l2 2" />
+  </Icon>
+)
+
+export const CloudOffIcon = () => (
+  <Icon>
+    <path d={CLOUD} />
+    <path d="M4 4l16 16" />
+  </Icon>
+)
+
+export const CloudAlertIcon = () => (
+  <Icon>
+    <path d={CLOUD} />
+    <path d="M12 10.5v3M12 16h.01" />
+  </Icon>
+)

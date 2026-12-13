@@ -22,6 +22,8 @@ export interface FakeClient extends SyncBackend {
   cutPush: number
   /** Fail the n-th pull from now (1 = next). */
   cutPull: number
+  /** How far this device's clock is ahead of the server's (ms). Unset: unknown. */
+  clockSkew: number | undefined
   /** Every batch this client has tried to push. */
   readonly pushes: SyncRecord[][]
 }
@@ -55,7 +57,17 @@ export function createFakeServer({ pageSize = 1000 } = {}) {
         signedOut: false,
         cutPush: 0,
         cutPull: 0,
+        clockSkew: undefined,
         pushes: [],
+        serverNow() {
+          return client.clockSkew === undefined ? undefined : Date.now() - client.clockSkew
+        },
+        deleteAll() {
+          return Promise.resolve().then(() => {
+            check()
+            users.delete(userId)
+          })
+        },
         push(records) {
           return Promise.resolve().then(() => {
             check()

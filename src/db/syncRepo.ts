@@ -3,7 +3,9 @@
  * syncs. Changes that come from the account are applied WITHOUT being queued for
  * upload, so they are not sent back.
  */
+import { liveQuery } from 'dexie'
 import type { BackupData } from '../lib/backup/format.ts'
+import { clampStamps } from '../lib/sync/clockSkew.ts'
 import { decide, compareRecords } from '../lib/sync/merge.ts'
 import {
   deletedRecord,
@@ -273,6 +275,62 @@ export function recordsFor(entries: readonly OutboxEntry[]): Promise<SyncRecord[
       .map((entry) => found.get(name(entry.kind, entry.key)))
       .filter((record) => record !== undefined)
   })
+}
+
+/**
+ * Bring what is waiting to be sent back from the future: nothing may be dated
+ * later than `max`. The rows here are changed too, or this device would go on
+ * disagreeing with the account about them.
+ */
+export function clampOutbox(max: number): Promise<void> {
+  return db.transaction('rw', db.tables, async () => {
+    const records = await recordsFor(await db.outbox.toArray())
+    const moved = clampStamps(
+      records.map((record) => record.updatedAt),
+      max,
+    )
+    const logs: SyncRecord[] = []
+    for (const record of records) {
+      const stamp = moved.get(record.updatedAt)
+      if (stamp === undefined) continue
+      const { kind, key, deleted } = record
+      if (deleted) await db.tombstones.update([kind, key], { deletedAt: stamp })
+      else if (kind === 'reviewLog') logs.push(record)
+      else if (kind !== 'reset') {
+        await db.table(TABLE_OF[kind]).update(key, { updatedAt: stamp })
+      }
+    }
+    if (logs.length === 0) return
+    const rows = await logsBySyncId(logs.map((record) => record.key))
+    const stamps = new Map(logs.map((record) => [record.key, moved.get(record.updatedAt)]))
+    await db.reviewLogs.bulkPut(
+      rows.map((row) => ({ ...row, updatedAt: stamps.get(row.syncId ?? '') })),
+    )
+  })
+}
+
+/** Whether there is any row here that a first sign-in would have to merge. */
+export async function hasRowsToMerge(): Promise<boolean> {
+  for (const kind of ROW_KINDS) {
+    if ((await allRows(kind)).some((row) => stampOf(kind, row) !== undefined)) return true
+  }
+  return false
+}
+
+/** Calls back with the sync state whenever it changes, in this tab or another. */
+export function watchSyncState(listener: (state: SyncState) => void): () => void {
+  const subscription = liveQuery(getSyncState).subscribe({ next: listener })
+  return () => {
+    subscription.unsubscribe()
+  }
+}
+
+/** The same for what is waiting to be uploaded. */
+export function watchOutbox(listener: (entries: OutboxEntry[]) => void): () => void {
+  const subscription = liveQuery(() => db.outbox.toArray()).subscribe({ next: listener })
+  return () => {
+    subscription.unsubscribe()
+  }
 }
 
 /** Forget entries that have been sent, unless written again in the meantime. */

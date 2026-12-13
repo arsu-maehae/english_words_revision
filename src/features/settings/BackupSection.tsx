@@ -5,6 +5,7 @@ import { restoreBackup, schemaVersion } from '../../db/backupRepo.ts'
 import { isSignedIn } from '../../db/syncStateRepo.ts'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { BACKUP_TABLES, countUnknownCards, type Backup } from '../../lib/backup/format.ts'
+import { syncBeforeRestore, useAccount } from '../../lib/auth/account.ts'
 import { parseBackup, type BackupProblem } from '../../lib/backup/validateBackup.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
 import { Section } from '../stats/Section.tsx'
@@ -36,6 +37,7 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
   const t = useT()
   const language = useUiLanguage()
   const vocab = useVocab()
+  const synced = useAccount().signedIn
   const [state, setState] = useState<State>({ step: 'idle' })
   const [saveFirst, setSaveFirst] = useState(true)
   const anchor = useRef<HTMLDivElement>(null)
@@ -63,15 +65,15 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
     )
   }
 
-  async function restore(backup: Backup) {
+  async function restore(backup: Backup, signedIn: boolean) {
     setState({ step: 'restoring' })
     try {
+      // So that newer changes and deletions elsewhere are known to the merge.
+      const caughtUp = signedIn ? await syncBeforeRestore() : true
       if (saveFirst) await downloadBackup()
       const result = await restoreBackup(backup)
-      setState({
-        step: 'idle',
-        message: result === 'merged' ? 'backup.merged' : 'backup.restored',
-      })
+      const merged = caughtUp ? 'backup.merged' : 'backup.mergedUnsynced'
+      setState({ step: 'idle', message: result === 'merged' ? merged : 'backup.restored' })
     } catch {
       setState({ step: 'idle', message: 'backup.restoreFailed' })
     }
@@ -85,7 +87,9 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
   return (
     <div ref={anchor} id="backup" className="scroll-mt-20">
       <Section title={t('backup.title')}>
-        <p className="text-sm text-slate-600 dark:text-slate-400">{t('backup.why')}</p>
+        <p className="text-sm text-slate-600 dark:text-slate-400">
+          {t(synced ? 'backup.whySynced' : 'backup.why')}
+        </p>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <p className="text-sm">
             {lastBackupAt === undefined
@@ -185,7 +189,7 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
                 type="button"
                 className={primary}
                 onClick={() => {
-                  void restore(state.backup)
+                  void restore(state.backup, state.signedIn)
                 }}
               >
                 {t(state.signedIn ? 'backup.merge' : 'backup.replace')}

@@ -16,6 +16,10 @@ export interface SyncBackend {
   push(records: readonly SyncRecord[]): Promise<void>
   /** One page of what changed. `null` starts from the beginning. */
   pull(cursor: string | null): Promise<PullResult>
+  /** The server's time now, as far as the last answer tells it. */
+  serverNow(): number | undefined
+  /** Delete everything this account holds. */
+  deleteAll(): Promise<void>
 }
 
 /** A failure the engine knows how to handle. Anything else is a plain error. */

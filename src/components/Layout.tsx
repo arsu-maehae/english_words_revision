@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useT, type TranslationKey } from '../i18n/index.ts'
 import { BrowseIcon, HomeIcon, SettingsIcon, StatsIcon } from './icons.tsx'
 import PageBoundary from './PageBoundary.tsx'
+import SyncStatusIcon from './SyncStatusIcon.tsx'
 import UpdateBanner from './UpdateBanner.tsx'
 import WriteErrorBanner from './WriteErrorBanner.tsx'
 
@@ -38,20 +39,23 @@ export default function Layout() {
           <Link to="/" className="text-lg font-semibold tracking-tight">
             {t('app.name')}
           </Link>
-          <nav
-            aria-label={t('nav.main')}
-            className={[
-              inReview ? 'max-md:hidden' : '',
-              'fixed inset-x-0 bottom-0 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:static md:inset-auto md:border-0 md:bg-transparent md:p-0 dark:border-slate-800 dark:bg-slate-900',
-            ].join(' ')}
-          >
-            {NAV_ITEMS.map((item) => (
-              <NavLink key={item.to} to={item.to} end={item.end} className={linkClass}>
-                {item.icon}
-                {t(item.label)}
-              </NavLink>
-            ))}
-          </nav>
+          <div className="flex items-center gap-2">
+            <nav
+              aria-label={t('nav.main')}
+              className={[
+                inReview ? 'max-md:hidden' : '',
+                'fixed inset-x-0 bottom-0 flex border-t border-slate-200 bg-white pb-[env(safe-area-inset-bottom)] md:static md:inset-auto md:border-0 md:bg-transparent md:p-0 dark:border-slate-800 dark:bg-slate-900',
+              ].join(' ')}
+            >
+              {NAV_ITEMS.map((item) => (
+                <NavLink key={item.to} to={item.to} end={item.end} className={linkClass}>
+                  {item.icon}
+                  {t(item.label)}
+                </NavLink>
+              ))}
+            </nav>
+            <SyncStatusIcon />
+          </div>
         </div>
       </header>
       <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 pb-24 md:pb-8">

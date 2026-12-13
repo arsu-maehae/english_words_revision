@@ -16,7 +16,15 @@ import * as syncStateRepo from '../../db/syncStateRepo.ts'
 import * as wordEditRepo from '../../db/wordEditRepo.ts'
 import { SYNCED_SETTINGS } from '../../types/settings.ts'
 import { newStoredCard, rate, schedulerConfig } from '../scheduler/scheduler.ts'
-import { createSyncEngine, PUSH_BATCH, type SyncEngine, type SyncResult } from './engine.ts'
+import {
+  APPLY_CHUNK,
+  createSyncEngine,
+  PUSH_BATCH,
+  type SyncEngine,
+  type SyncResult,
+} from './engine.ts'
+import { MAX_AHEAD_MS } from './clockSkew.ts'
+import * as syncRepo from '../../db/syncRepo.ts'
 import { createFakeServer, type FakeClient } from './fakeBackend.ts'
 import { canonical } from './merge.ts'
 
@@ -700,4 +708,85 @@ describe('a long history', () => {
     expect(await sync(b)).toMatchObject({ status: 'ok', pulled: 12_000, pushed: 0 })
     expect(await on(b, () => b.database.reviewLogs.count())).toBe(12_000)
   }, 60_000)
+})
+
+describe('a device whose clock runs fast', () => {
+  const FAST = 10 * 60_000
+  const fast = async () => {
+    const device = await newDevice('alice', FAST)
+    device.backend.clockSkew = FAST
+    return device
+  }
+  const latest = () => Math.max(...server.records('alice').map((record) => record.updatedAt))
+
+  it('uploads nothing dated later than the server’s time and a minute', async () => {
+    const a = await fast()
+    await on(a, async () => {
+      await answer('cat')
+      await deckRepo.createDeck({ name: 'Mine' })
+      await ignoredRepo.ignore(['dog'])
+      await settingsRepo.update({ newCardsPerDay: 7 })
+    })
+    expect((await sync(a)).status).toBe('ok')
+    expect(latest()).toBeLessThanOrEqual(time + MAX_AHEAD_MS)
+    expect(server.records('alice').length).toBeGreaterThan(4)
+  })
+
+  it('changes its own copies too, so nothing is sent twice', async () => {
+    const a = await fast()
+    await on(a, async () => {
+      await answer('cat')
+      await ignoredRepo.ignore(['dog'])
+    })
+    await sync(a)
+    expect(await sync(a)).toMatchObject({ status: 'ok', pushed: 0 })
+    expect(await on(a, () => a.database.outbox.count())).toBe(0)
+    const [card] = await on(a, () => a.database.cards.toArray())
+    expect(card?.updatedAt).toBeLessThanOrEqual(time + MAX_AHEAD_MS)
+    const [log] = await on(a, () => a.database.reviewLogs.toArray())
+    expect(log?.updatedAt).toBeLessThanOrEqual(time + MAX_AHEAD_MS)
+  })
+
+  it('keeps study done after a reset after it', async () => {
+    const [a, b] = [await fast(), await newDevice()]
+    await on(a, () => answer('cat'))
+    await settle(a, b)
+    await on(a, async () => {
+      await resetProgress()
+      await answer('dog')
+    })
+    await settle(a, b)
+    expect((await snapshot(b)).cards).toHaveLength(1)
+    expect(await snapshot(b)).toEqual(await snapshot(a))
+  })
+
+  it('lets a later change from a device with a good clock win, a minute on', async () => {
+    const [a, b] = [await fast(), await newDevice()]
+    await on(a, () => deckRepo.createDeck({ name: 'Old' }))
+    await settle(a, b)
+    time += 2 * 60_000
+    const [deck] = await on(b, () => deckRepo.getAllDecks())
+    await on(b, () => deckRepo.updateDeck(deck?.id ?? '', { name: 'New' }))
+    await settle(b, a)
+    expect((await on(a, () => deckRepo.getAllDecks())).map((d) => d.name)).toEqual(['New'])
+  })
+})
+
+describe('a large page', () => {
+  it('is applied in pieces, with the cursor moved only by the last', async () => {
+    server = createFakeServer()
+    const [a, b] = [await newDevice(), await newDevice()]
+    await on(b, () => answer('mine'))
+    await sync(b)
+    const words = Array.from({ length: APPLY_CHUNK * 2 + 5 }, (_, i) => `w${String(i)}`)
+    await on(a, () => ignoredRepo.ignore(words))
+    await sync(a)
+
+    const applied = vi.spyOn(syncRepo, 'applyRemote')
+    expect(await sync(b)).toMatchObject({ status: 'ok' })
+    expect(applied.mock.calls.map(([records]) => records.length)).toEqual([200, 200, 7]) // with b's own card and log
+    expect(applied.mock.calls.map(([, cursor]) => cursor === null)).toEqual([true, true, false])
+    expect(await on(b, () => b.database.ignoredWords.count())).toBe(words.length)
+    applied.mockRestore()
+  })
 })

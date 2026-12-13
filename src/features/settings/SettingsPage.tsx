@@ -13,6 +13,7 @@ import {
   RETENTION_RANGE,
 } from '../../lib/settings/validation.ts'
 import type { Settings, Theme, UiLanguage } from '../../types/settings.ts'
+import AccountSection from '../account/AccountSection.tsx'
 import { Note, Section } from '../stats/Section.tsx'
 import AboutSection from './AboutSection.tsx'
 import BackupSection from './BackupSection.tsx'
@@ -188,6 +189,7 @@ export default function SettingsPage() {
         />
       </Section>
 
+      <AccountSection />
       <BackupSection lastBackupAt={settings.lastBackupAt} />
       <AboutSection />
       <DangerZone />

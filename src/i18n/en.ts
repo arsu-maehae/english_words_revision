@@ -367,6 +367,84 @@ export const en = {
   'settings.title': 'Settings',
   'settings.translationNote': 'Thai translations are AI-assisted and are still being reviewed.',
   'review.title': 'Review',
+  'account.title': 'Sync between devices',
+  'account.intro':
+    'Optional. Your progress is already saved on this device. Sign in to keep the same progress on several devices.',
+  'account.stored': 'Only your study data is stored online, linked to your email address.',
+  'account.email': 'Email',
+  'account.sendCode': 'Send code',
+  'account.sending': 'Sending…',
+  'account.codeSent': 'We emailed a code to {email}.',
+  'account.codeHint': 'It can take a minute. Check your spam folder too.',
+  'account.code': 'Code from the email',
+  'account.verify': 'Verify',
+  'account.verifying': 'Checking…',
+  'account.resend': 'Send a new code',
+  'account.resendIn': 'Send a new code in {seconds} s',
+  'account.changeEmail': 'Use a different email',
+  'account.error.invalid-email': 'Enter a valid email address.',
+  'account.error.wrong-code': 'That code is wrong or has expired. Check it, or send a new one.',
+  'account.error.rate-limit': 'Too many requests. Wait a while, then try again.',
+  'account.error.signup-disabled': 'New accounts can’t be created at the moment.',
+  'account.error.email-not-allowed': 'The server can’t send email to this address.',
+  'account.error.network': 'No connection. Check your internet, then try again.',
+  'account.error.unknown': 'Something went wrong. Try again.',
+  'account.signedInAs': 'Signed in as {email}',
+  'account.expiredBody':
+    'Nothing was lost. What you do from now on stays on this device and syncs after you sign in.',
+  'account.pending': 'Changes waiting to sync: {count}',
+  'account.skew':
+    'This device’s clock is off by {minutes} minutes. When two devices change the same thing, the wrong version can win. Set the clock to update automatically.',
+  'account.syncNow': 'Sync now',
+  'account.signOut': 'Sign out',
+  'account.merge.title': 'Combine your progress?',
+  'account.merge.body':
+    'Your progress on this device will be combined with your account. Where both have the same item, the newer one is kept.',
+  'account.merge.confirm': 'Combine and sync',
+  'account.other.title': 'This device has another account’s data',
+  'account.other.body':
+    'The study data here belongs to a different account, so the two are not mixed. To use this account, download a backup of this data, then clear it from this device.',
+  'account.other.unsynced':
+    'Changes that never reached the other account: {count}. They will only be in the backup.',
+  'account.other.download': 'Download backup',
+  'account.other.replace': 'Clear this device and sign in',
+  'account.other.cancel': 'Stay signed out',
+  'account.signOutDialog.title': 'Sign out?',
+  'account.signOutDialog.body':
+    'Your study data stays on this device. Your other devices stay signed in.',
+  'account.signOutDialog.bodyRemove':
+    'The study data is removed from this device only. Your account and your other devices are not changed.',
+  'account.signOutDialog.remove': 'Also remove study data from this device',
+  'account.signOutDialog.removeHint': 'Download a backup first if you want to keep a copy.',
+  'account.signOutDialog.unsynced': 'Changes not synced yet, which would be lost: {count}',
+  'account.signOutDialog.neverSynced':
+    'This device has not synced yet, so your account may not have this data.',
+  'account.deleteCloud': 'Delete my cloud data',
+  'account.deleteCloud.body':
+    'Deletes all the study data stored online for this account. The data on this device stays, and you will be signed out here.',
+  'account.deleteCloud.others':
+    'Sign out on your other devices first, or they will upload their newer changes again.',
+  'account.deleteCloud.login':
+    'Your login account (your email address) still exists. To have it removed, ask the person who runs this app.',
+  'account.deleteCloud.how': 'How to have it removed',
+  'account.deleteCloud.type': 'Type DELETE to confirm',
+  'account.deleteCloud.done': 'Cloud data deleted. You are signed out.',
+  'account.deleteCloud.failed':
+    'Couldn’t delete the cloud data. Check your connection and try again.',
+  'sync.idle': 'Not synced yet',
+  'sync.syncing': 'Syncing…',
+  'sync.synced': 'Synced · {time}',
+  'sync.offline': 'Offline, will sync later',
+  'sync.expired': 'Session expired, sign in again',
+  'sync.error': 'Sync failed',
+  'sync.iconLabel': 'Sync: {status}',
+  'sync.short.synced': 'up to date',
+  'backup.whySynced':
+    'Your data is saved in this browser and synced to your account. A backup file is still a good idea.',
+  'backup.mergedUnsynced':
+    'Backup merged. The sync before it did not work, so items deleted on another device may come back.',
+  'settings.about.privacy':
+    'Privacy: your study data stays in this browser. If you sign in to sync, a copy of it (progress, review history, your decks, word edits, ignored words and study settings) is stored with Supabase, linked to your email address. There is no tracking or advertising. The person who runs this app can access what is stored.',
 } as const
 
 /** Every key of the dictionary. */

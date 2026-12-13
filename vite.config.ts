@@ -61,6 +61,15 @@ export default defineConfig(({ command, isPreview }) => ({
         globIgnores: ['**/node_modules/**/*', 'assets/supabase-*.js'],
         // The translations file grows as batches are added.
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+        // Once a signed-in device has fetched it, keep it: the app then syncs
+        // after starting offline without having to fetch it again.
+        runtimeCaching: [
+          {
+            urlPattern: /\/assets\/supabase-[\w-]+\.js$/,
+            handler: 'CacheFirst',
+            options: { cacheName: 'supabase-library', expiration: { maxEntries: 2 } },
+          },
+        ],
       },
     }),
   ],

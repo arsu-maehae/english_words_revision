@@ -177,6 +177,53 @@ describe('failures', () => {
   })
 })
 
+describe('the server’s clock and deleting everything', () => {
+  it('deletes this user’s rows', async () => {
+    const { requests, backend } = setup({ status: 204 })
+    await backend.deleteAll()
+    expect(requests).toHaveLength(1)
+    expect(requests[0]?.method).toBe('DELETE')
+    expect(requests[0]?.url.pathname).toBe('/rest/v1/records')
+    expect(requests[0]?.url.searchParams.get('user_id')).toBe('eq.user-1')
+  })
+
+  it('deletes nothing without a session', async () => {
+    const { requests, backend } = setup({ status: 204 }, null)
+    expect(await kindOfFailure(backend.deleteAll())).toBe('auth')
+    expect(requests).toEqual([])
+  })
+
+  it('reads the server’s time from the Date header', async () => {
+    const serverTime = 'Sun, 13 Dec 2026 11:00:00 GMT'
+    const client = createSupabaseClient(CONFIG, {
+      global: {
+        fetch: () => Promise.resolve(new Response('[]', { headers: { date: serverTime } })),
+      },
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    })
+    const backend = createSupabaseBackend(client, 'user-1')
+    expect(backend.serverNow()).toBeUndefined()
+    await client.from('records').select()
+    const estimate = backend.serverNow() ?? 0
+    expect(Math.abs(estimate - Date.parse(serverTime))).toBeLessThan(2000)
+  })
+
+  it('gives every request a time limit', async () => {
+    let signal: AbortSignal | null | undefined
+    const client = createSupabaseClient(CONFIG, {
+      global: {
+        fetch: (_, init) => {
+          signal = init?.signal
+          return Promise.resolve(new Response('[]'))
+        },
+      },
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    })
+    await client.from('records').select()
+    expect(signal).toBeInstanceOf(AbortSignal)
+  })
+})
+
 describe('configuration', () => {
   it('needs both the address and the key', () => {
     expect(syncConfig({})).toBeNull()

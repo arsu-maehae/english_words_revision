@@ -1,12 +1,15 @@
 /**
  * One round of sync: pull what changed, merge it, then push what is waiting.
  * Every step is saved as it happens, so a round that stops half way is simply
- * continued by the next one.
+ * continued by the next one. Changes are applied a few at a time, so that a
+ * review answer never waits long for the database.
  */
 import {
   acknowledge,
   applyRemote,
+  clampOutbox,
   getState,
+  hasRowsToMerge,
   joinAccount,
   link,
   markSynced,
@@ -15,8 +18,11 @@ import {
 } from '../../db/syncRepo.ts'
 import type { SyncRecord } from '../../types/sync.ts'
 import { SyncError, type PullResult, type SyncBackend } from './backend.ts'
+import { MAX_AHEAD_MS } from './clockSkew.ts'
 
 export const PUSH_BATCH = 500
+/** How many pulled records are applied in one transaction. */
+export const APPLY_CHUNK = 200
 
 export type SyncStatus =
   | 'ok'
@@ -45,6 +51,19 @@ export interface SyncEngine {
 const statusOf = (error: unknown): SyncStatus => {
   if (!(error instanceof SyncError)) return 'error'
   return error.kind === 'offline' ? 'offline' : 'signed-out'
+}
+
+/** Apply records in pieces. The cursor moves only with the last one. */
+async function applyInPieces(records: readonly SyncRecord[], cursor: string | null) {
+  // Resets first: everything else is judged against them.
+  const ordered = [
+    ...records.filter((record) => record.kind === 'reset'),
+    ...records.filter((record) => record.kind !== 'reset'),
+  ]
+  for (let from = 0; from < ordered.length; from += APPLY_CHUNK) {
+    const last = from + APPLY_CHUNK >= ordered.length
+    await applyRemote(ordered.slice(from, from + APPLY_CHUNK), last ? cursor : null)
+  }
 }
 
 export function createSyncEngine({
@@ -87,7 +106,14 @@ export function createSyncEngine({
           account.push(...page.records)
           cursor = page.cursor
         }
-        if (!(await joinAccount(userId, account, cursor))) return done('other-account')
+        if (await hasRowsToMerge()) {
+          // All or nothing, so that the device's own rows are never half merged.
+          if (!(await joinAccount(userId, account, cursor))) return done('other-account')
+        } else {
+          // Nothing here to protect, so it can be taken in pieces.
+          if (!(await link(userId))) return done('other-account')
+          await applyInPieces(account, cursor)
+        }
         pulled = account.length
       } else {
         let linked = false
@@ -96,7 +122,7 @@ export function createSyncEngine({
           if (!linked && !(await link(userId))) return done('other-account')
           linked = true
           if (page.records.length === 0) continue
-          await applyRemote(page.records, page.cursor)
+          await applyInPieces(page.records, page.cursor)
           pulled += page.records.length
         }
       }
@@ -107,9 +133,16 @@ export function createSyncEngine({
         ...pending.filter((entry) => entry.kind !== 'reset'),
         ...pending.filter((entry) => entry.kind === 'reset'),
       ]
+      const serverNow = backend.serverNow()
+      const latest = serverNow === undefined ? Infinity : serverNow + MAX_AHEAD_MS
       for (let from = 0; from < ordered.length; from += PUSH_BATCH) {
         const batch = ordered.slice(from, from + PUSH_BATCH)
-        const records = await recordsFor(batch)
+        let records = await recordsFor(batch)
+        // A device whose clock runs fast must not date its changes in the future.
+        if (records.some((record) => record.updatedAt > latest)) {
+          await clampOutbox(latest)
+          records = await recordsFor(batch)
+        }
         if (records.length > 0) await backend.push(records)
         pushed += records.length
         await acknowledge(batch)

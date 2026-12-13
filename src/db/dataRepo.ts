@@ -6,6 +6,7 @@ import {
   ignoredStamp,
   logStamp,
   nextStamp,
+  settingsStamp,
   syncIdOf,
 } from '../lib/sync/stamp.ts'
 import { SETTINGS_KEY } from '../types/settings.ts'
@@ -38,6 +39,33 @@ export async function countData(): Promise<DataCounts> {
     db.ignoredWords.count(),
   ])
   return { cards, reviewLogs, customDecks, wordEdits, ignoredWords }
+}
+
+/** Whether this device holds anything of the user's own that signing in would take along. */
+export async function hasOwnData(): Promise<boolean> {
+  const counts = await countData()
+  if (Object.values(counts).some((count) => count > 0)) return true
+  const settings = await db.settings.get(SETTINGS_KEY)
+  return settings !== undefined && settingsStamp(settings) !== undefined
+}
+
+/**
+ * Take this device's study data away, whatever account it belongs to, without
+ * deleting anything from any account. Theme and language belong to the device
+ * and stay.
+ */
+export function clearDevice(): Promise<void> {
+  return db.transaction('rw', db.tables, async () => {
+    const before = await db.settings.get(SETTINGS_KEY)
+    for (const table of db.tables) await table.clear()
+    await ensureSettings()
+    if (before !== undefined) {
+      await db.settings.update(SETTINGS_KEY, {
+        theme: before.theme,
+        uiLanguage: before.uiLanguage,
+      })
+    }
+  })
 }
 
 /** Every row of one erasable kind, as its key and time. */

@@ -53,6 +53,13 @@ export interface SyncState {
   key: 'sync'
   /** The account the local data is linked to. Absent: never linked. */
   userId?: string
+  /**
+   * The account that last signed in here and took this data on. It is set at
+   * sign-in, before the first sync has linked anything.
+   */
+  accountId?: string
+  /** Shown while signed in. Forgotten on sign-out. */
+  email?: string
   /** False after signing out: deletions then stay on this device. */
   signedIn: boolean
   /** Where the next pull starts: a server timestamp, never the device clock. */

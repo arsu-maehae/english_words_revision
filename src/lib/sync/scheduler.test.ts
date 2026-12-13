@@ -1,4 +1,4 @@
-import type { SyncStatus } from './engine.ts'
+import type { SyncResult, SyncStatus } from './engine.ts'
 import { createSyncScheduler, DEBOUNCE_MS, FIRST_RETRY_MS, MAX_RETRY_MS } from './scheduler.ts'
 
 function setup(statuses: SyncStatus[] = []) {
@@ -101,4 +101,43 @@ it('does nothing after stop', async () => {
   scheduler.stop()
   await wait(DEBOUNCE_MS)
   expect(syncOnce).not.toHaveBeenCalled()
+})
+
+it('leaves a pause alone on the periodic nudge', async () => {
+  const { syncOnce, scheduler } = setup(['offline'])
+  scheduler.tick()
+  await wait(0)
+  scheduler.tick()
+  await wait(0)
+  expect(syncOnce).toHaveBeenCalledTimes(1)
+  await wait(FIRST_RETRY_MS)
+  expect(syncOnce).toHaveBeenCalledTimes(2)
+  scheduler.tick()
+  await wait(0)
+  expect(syncOnce).toHaveBeenCalledTimes(3)
+})
+
+it('never has two rounds at once, and counts a failed one once', async () => {
+  const seen: SyncStatus[] = []
+  const started = vi.fn()
+  let finish: (status: SyncStatus) => void = () => undefined
+  const syncOnce = vi.fn(
+    () =>
+      new Promise<SyncResult>((done) => {
+        finish = (status) => {
+          done({ status, pulled: 0, pushed: 0 })
+        }
+      }),
+  )
+  const scheduler = createSyncScheduler({ syncOnce }, (result) => seen.push(result.status), started)
+  scheduler.start()
+  const asked = scheduler.syncNow()
+  scheduler.online()
+  finish('offline')
+  await expect(asked).resolves.toMatchObject({ status: 'offline' })
+  expect(syncOnce).toHaveBeenCalledTimes(1)
+  expect(started).toHaveBeenCalledTimes(1)
+  expect(seen).toEqual(['offline'])
+  await wait(FIRST_RETRY_MS)
+  expect(syncOnce).toHaveBeenCalledTimes(2)
 })

@@ -10,11 +10,14 @@ import {
 } from '@supabase/supabase-js'
 import type { SyncKind, SyncRecord } from '../../types/sync.ts'
 import { SyncError, type SyncBackend } from './backend.ts'
+import { skewFrom } from './clockSkew.ts'
 import type { SyncConfig } from './config.ts'
 
 const TABLE = 'records'
 /** Supabase returns at most 1000 rows for one request by default. */
 export const PAGE_SIZE = 1000
+/** A request with no answer by then has failed: nothing waits for ever. */
+export const REQUEST_TIMEOUT_MS = 30_000
 
 interface Row {
   kind: SyncKind
@@ -28,12 +31,29 @@ interface Row {
 
 export type Client = ReturnType<typeof createSupabaseClient>
 
+/** How far ahead of the server the device is, as each client last saw it. */
+const skews = new WeakMap<object, { skew?: number }>()
+
 export function createSupabaseClient(
   config: SyncConfig,
   options: SupabaseClientOptions<'public'> = {},
 ) {
-  return createClient(config.url, config.anonKey, {
+  const clock: { skew?: number } = {}
+  const send = options.global?.fetch
+  const timedFetch: typeof fetch = async (input, init) => {
+    const sentAt = Date.now()
+    const response = await (send ?? fetch)(input, {
+      ...init,
+      signal: init?.signal ?? AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    })
+    // The data API lets a browser read this header; the sign-in API doesn't.
+    const skew = skewFrom(response.headers.get('date'), sentAt, Date.now())
+    if (skew !== undefined) clock.skew = skew
+    return response
+  }
+  const client = createClient(config.url, config.anonKey, {
     ...options,
+    global: { ...options.global, fetch: timedFetch },
     auth: {
       // The default flow returns tokens in the URL fragment, where this app
       // keeps its routes. PKCE returns a ?code= instead.
@@ -44,6 +64,8 @@ export function createSupabaseClient(
       ...options.auth,
     },
   })
+  skews.set(client, clock)
+  return client
 }
 
 /** A failed request, as the engine understands it. */
@@ -74,6 +96,18 @@ export function createSupabaseBackend(
   }
 
   return {
+    serverNow() {
+      const skew = skews.get(client)?.skew
+      return skew === undefined ? undefined : Date.now() - skew
+    },
+
+    async deleteAll() {
+      await requireSession()
+      // Row Level Security already limits this to the user's own rows.
+      const { error, status } = await client.from(TABLE).delete().eq('user_id', userId).retry(false)
+      if (error) throw failure(status, error.message)
+    },
+
     async push(records) {
       await requireSession()
       const rows = records.map((record) => ({

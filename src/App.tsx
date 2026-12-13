@@ -1,5 +1,6 @@
 import { lazy } from 'react'
 import { Route, Routes } from 'react-router-dom'
+import AccountSync from './components/AccountSync.tsx'
 import DatabaseGate from './components/DatabaseGate.tsx'
 import Layout from './components/Layout.tsx'
 import NotFoundPage from './components/NotFoundPage.tsx'
@@ -19,6 +20,7 @@ export default function App() {
     <DatabaseGate>
       <RedundantEditCleanup />
       <ThemeSync />
+      <AccountSync />
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
