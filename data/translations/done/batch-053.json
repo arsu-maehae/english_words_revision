@@ -1,0 +1,606 @@
+{
+  "batch": "053",
+  "entries": {
+    "5000-intake-n": {
+      "thai": "ปริมาณที่กินหรือรับเข้าไป, จำนวนคนที่รับเข้า",
+      "exampleEn": "You should reduce your salt intake.",
+      "exampleTh": "คุณควรลดปริมาณเกลือที่กินเข้าไป",
+      "verified": false
+    },
+    "5000-integral-adj": {
+      "thai": "เป็นส่วนสำคัญที่ขาดไม่ได้",
+      "exampleEn": "Exercise is an integral part of my life.",
+      "exampleTh": "การออกกำลังกายเป็นส่วนสำคัญในชีวิตฉัน",
+      "verified": false
+    },
+    "5000-integrated-adj": {
+      "thai": "ที่ผสานรวมกันเป็นหนึ่ง",
+      "exampleEn": "The city has an integrated transport system.",
+      "exampleTh": "เมืองนี้มีระบบขนส่งที่เชื่อมต่อถึงกัน",
+      "verified": false
+    },
+    "5000-integration-n": {
+      "thai": "การผสมผสานรวมกัน, การปรับตัวเข้ากับสังคม",
+      "exampleEn": "The integration of the two systems took months.",
+      "exampleTh": "การรวมสองระบบเข้าด้วยกันใช้เวลาหลายเดือน",
+      "verified": false
+    },
+    "5000-integrity-n": {
+      "thai": "ความซื่อสัตย์ยึดมั่นในคุณธรรม, ความสมบูรณ์เป็นหนึ่งเดียว",
+      "exampleEn": "He is a man of great integrity.",
+      "exampleTh": "เขาเป็นคนที่ยึดมั่นในคุณธรรมมาก",
+      "verified": false
+    },
+    "5000-intellectual-n": {
+      "thai": "ปัญญาชน",
+      "exampleEn": "She is a leading intellectual.",
+      "exampleTh": "เธอเป็นปัญญาชนแนวหน้า",
+      "verified": false
+    },
+    "5000-intensify-v": {
+      "thai": "ทวีความรุนแรง, เพิ่มความเข้มข้น",
+      "exampleEn": "The storm intensified overnight.",
+      "exampleTh": "พายุทวีความรุนแรงขึ้นในชั่วข้ามคืน",
+      "verified": false
+    },
+    "5000-intensity-n": {
+      "thai": "ความรุนแรง, ความเข้ม",
+      "exampleEn": "The pain increased in intensity.",
+      "exampleTh": "ความเจ็บปวดรุนแรงขึ้น",
+      "verified": false
+    },
+    "5000-intensive-adj": {
+      "thai": "อย่างเข้มข้น",
+      "exampleEn": "I took an intensive English course.",
+      "exampleTh": "ฉันเรียนคอร์สภาษาอังกฤษแบบเข้มข้น",
+      "verified": false
+    },
+    "5000-intent-n": {
+      "thai": "เจตนา",
+      "exampleEn": "He entered the house with intent to steal.",
+      "exampleTh": "เขาเข้าบ้านนั้นโดยมีเจตนาจะขโมย",
+      "verified": false
+    },
+    "5000-interactive-adj": {
+      "thai": "แบบโต้ตอบกันได้",
+      "exampleEn": "The museum has interactive displays.",
+      "exampleTh": "พิพิธภัณฑ์มีนิทรรศการที่ผู้ชมโต้ตอบได้",
+      "verified": false
+    },
+    "5000-interface-n": {
+      "thai": "ส่วนติดต่อกับผู้ใช้, จุดเชื่อมต่อ",
+      "exampleEn": "The app has a simple interface.",
+      "exampleTh": "แอปนี้มีหน้าจอใช้งานที่เรียบง่าย",
+      "verified": false
+    },
+    "5000-interfere-v": {
+      "thai": "แทรกแซง, ก้าวก่าย, รบกวน",
+      "exampleEn": "Don't interfere in other people's business.",
+      "exampleTh": "อย่าไปยุ่งเรื่องของคนอื่น",
+      "verified": false
+    },
+    "5000-interference-n": {
+      "thai": "การแทรกแซง, สัญญาณรบกวน",
+      "exampleEn": "The country rejected foreign interference.",
+      "exampleTh": "ประเทศนั้นปฏิเสธการแทรกแซงจากต่างชาติ",
+      "verified": false
+    },
+    "5000-interim-adj": {
+      "thai": "ชั่วคราวในระหว่างรอ",
+      "exampleEn": "He was named interim manager.",
+      "exampleTh": "เขาได้รับแต่งตั้งเป็นผู้จัดการชั่วคราว",
+      "verified": false
+    },
+    "5000-interior-adj": {
+      "thai": "ภายใน",
+      "exampleEn": "The interior walls are white.",
+      "exampleTh": "ผนังด้านในเป็นสีขาว",
+      "verified": false
+    },
+    "5000-interior-n": {
+      "thai": "ภายใน, ส่วนใน, ดินแดนตอนใน",
+      "exampleEn": "The interior of the car is very clean.",
+      "exampleTh": "ภายในรถสะอาดมาก",
+      "verified": false
+    },
+    "5000-intersection-n": {
+      "thai": "สี่แยก, จุดตัด",
+      "exampleEn": "Turn left at the next intersection.",
+      "exampleTh": "เลี้ยวซ้ายที่สี่แยกหน้า",
+      "verified": false
+    },
+    "5000-intervene-v": {
+      "thai": "เข้าแทรกแซง, เข้าห้าม",
+      "exampleEn": "The teacher intervened to stop the fight.",
+      "exampleTh": "ครูเข้าห้ามการทะเลาะ",
+      "verified": false
+    },
+    "5000-intervention-n": {
+      "thai": "การเข้าแทรกแซง",
+      "exampleEn": "The fight ended without police intervention.",
+      "exampleTh": "การทะเลาะจบลงโดยตำรวจไม่ต้องเข้าแทรกแซง",
+      "verified": false
+    },
+    "5000-intimate-adj": {
+      "thai": "สนิทสนม, อบอุ่นเป็นกันเอง, ลึกซึ้ง",
+      "exampleEn": "They are intimate friends.",
+      "exampleTh": "พวกเขาเป็นเพื่อนสนิทกัน",
+      "verified": false
+    },
+    "5000-intriguing-adj": {
+      "thai": "ชวนให้สนใจใคร่รู้",
+      "exampleEn": "She told us an intriguing story.",
+      "exampleTh": "เธอเล่าเรื่องที่ชวนติดตามให้เราฟัง",
+      "verified": false
+    },
+    "5000-inventory-n": {
+      "thai": "บัญชีรายการสิ่งของ, สินค้าคงคลัง",
+      "exampleEn": "We made an inventory of the furniture.",
+      "exampleTh": "เราทำบัญชีรายการเฟอร์นิเจอร์",
+      "verified": false
+    },
+    "5000-investigator-n": {
+      "thai": "ผู้สืบสวน, ผู้ตรวจสอบ",
+      "exampleEn": "Investigators are looking into the fire.",
+      "exampleTh": "ผู้สืบสวนกำลังตรวจสอบเหตุไฟไหม้",
+      "verified": false
+    },
+    "5000-invisible-adj": {
+      "thai": "มองไม่เห็น",
+      "exampleEn": "Germs are invisible to the eye.",
+      "exampleTh": "เชื้อโรคมองด้วยตาเปล่าไม่เห็น",
+      "verified": false
+    },
+    "5000-invoke-v": {
+      "thai": "อ้างกฎหมายหรือหลักการ, ร้องขอต่อสิ่งศักดิ์สิทธิ์",
+      "exampleEn": "He invoked his right to remain silent.",
+      "exampleTh": "เขาอ้างสิทธิ์ที่จะไม่ให้การ",
+      "verified": false
+    },
+    "5000-involvement-n": {
+      "thai": "การมีส่วนเกี่ยวข้อง, การมีส่วนร่วม",
+      "exampleEn": "He denied any involvement in the crime.",
+      "exampleTh": "เขาปฏิเสธว่าไม่ได้เกี่ยวข้องกับคดีนั้น",
+      "verified": false
+    },
+    "5000-ironically-adv": {
+      "thai": "อย่างน่าขันที่กลับตาลปัตร, อย่างประชดประชัน",
+      "exampleEn": "Ironically, the fire station burned down.",
+      "exampleTh": "ตลกร้ายที่สถานีดับเพลิงกลับถูกไฟไหม้",
+      "verified": false
+    },
+    "5000-irony-n": {
+      "thai": "เรื่องกลับตาลปัตรน่าขัน, การพูดประชด",
+      "exampleEn": "The irony is that he hates noise.",
+      "exampleTh": "ที่น่าขันคือเขาเกลียดเสียงดัง",
+      "verified": false
+    },
+    "5000-irrelevant-adj": {
+      "thai": "ไม่เกี่ยวข้อง, ไม่ตรงประเด็น",
+      "exampleEn": "His age is irrelevant.",
+      "exampleTh": "อายุของเขาไม่เกี่ยว",
+      "verified": false
+    },
+    "5000-isolation-n": {
+      "thai": "การแยกตัว, ความโดดเดี่ยว",
+      "exampleEn": "Many old people suffer from isolation.",
+      "exampleTh": "ผู้สูงอายุหลายคนต้องทนกับความโดดเดี่ยว",
+      "verified": false
+    },
+    "5000-joint-adj": {
+      "thai": "ร่วมกัน",
+      "exampleEn": "We opened a joint bank account.",
+      "exampleTh": "เราเปิดบัญชีธนาคารร่วมกัน",
+      "verified": false
+    },
+    "5000-joint-n": {
+      "thai": "ข้อต่อ, ข้อ",
+      "exampleEn": "My joints ache in cold weather.",
+      "exampleTh": "ฉันปวดข้อเวลาอากาศหนาว",
+      "verified": false
+    },
+    "5000-judicial-adj": {
+      "thai": "เกี่ยวกับศาลหรือตุลาการ",
+      "exampleEn": "The country needs judicial reform.",
+      "exampleTh": "ประเทศต้องปฏิรูประบบตุลาการ",
+      "verified": false
+    },
+    "5000-jurisdiction-n": {
+      "thai": "เขตอำนาจศาล, อำนาจตามกฎหมาย",
+      "exampleEn": "The court has no jurisdiction in this case.",
+      "exampleTh": "ศาลไม่มีอำนาจพิจารณาคดีนี้",
+      "verified": false
+    },
+    "5000-just-adj": {
+      "thai": "ยุติธรรม, ชอบธรรม",
+      "exampleEn": "He was a just ruler.",
+      "exampleTh": "เขาเป็นผู้ปกครองที่ยุติธรรม",
+      "verified": false
+    },
+    "5000-justification-n": {
+      "thai": "เหตุผลอันสมควร",
+      "exampleEn": "There is no justification for violence.",
+      "exampleTh": "ไม่มีเหตุผลใดมารองรับความรุนแรงได้",
+      "verified": false
+    },
+    "5000-kidnap-v": {
+      "thai": "ลักพาตัว",
+      "exampleEn": "The businessman was kidnapped.",
+      "exampleTh": "นักธุรกิจคนนั้นถูกลักพาตัว",
+      "verified": false
+    },
+    "5000-kidney-n": {
+      "thai": "ไต",
+      "exampleEn": "He has a kidney problem.",
+      "exampleTh": "เขามีปัญหาเกี่ยวกับไต",
+      "verified": false
+    },
+    "5000-kingdom-n": {
+      "thai": "ราชอาณาจักร, อาณาจักร",
+      "exampleEn": "Thailand is a kingdom.",
+      "exampleTh": "ประเทศไทยเป็นราชอาณาจักร",
+      "verified": false
+    },
+    "5000-landlord-n": {
+      "thai": "เจ้าของบ้านเช่า",
+      "exampleEn": "Our landlord raised the rent.",
+      "exampleTh": "เจ้าของบ้านเช่าขึ้นค่าเช่า",
+      "verified": false
+    },
+    "5000-landmark-n": {
+      "thai": "จุดสังเกตสำคัญ, หมุดหมายสำคัญ",
+      "exampleEn": "The tower is a famous landmark.",
+      "exampleTh": "หอคอยแห่งนี้เป็นจุดสังเกตที่มีชื่อเสียง",
+      "verified": false
+    },
+    "5000-lap-n": {
+      "thai": "ตัก, รอบสนาม",
+      "exampleEn": "The cat sat on my lap.",
+      "exampleTh": "แมวนั่งบนตักฉัน",
+      "verified": false
+    },
+    "5000-large-scale-adj": {
+      "thai": "ขนาดใหญ่, ในวงกว้าง",
+      "exampleEn": "This is a large-scale project.",
+      "exampleTh": "นี่เป็นโครงการขนาดใหญ่",
+      "verified": false
+    },
+    "5000-laser-n": {
+      "thai": "เลเซอร์",
+      "exampleEn": "The doctor used a laser.",
+      "exampleTh": "หมอใช้เลเซอร์",
+      "verified": false
+    },
+    "5000-latter-adj": {
+      "thai": "อย่างหลัง, ช่วงหลัง",
+      "exampleEn": "I prefer the latter option.",
+      "exampleTh": "ฉันชอบตัวเลือกอย่างหลังมากกว่า",
+      "verified": false
+    },
+    "5000-latter-n": {
+      "thai": "อย่างหลัง, คนหลัง",
+      "exampleEn": "He offered tea or coffee; I chose the latter.",
+      "exampleTh": "เขาเสนอชาหรือกาแฟ ฉันเลือกอย่างหลัง",
+      "verified": false
+    },
+    "5000-lawmaker-n": {
+      "thai": "ผู้ออกกฎหมาย, สมาชิกสภานิติบัญญัติ",
+      "exampleEn": "Lawmakers will vote on the bill.",
+      "exampleTh": "สมาชิกสภาจะลงมติร่างกฎหมายนี้",
+      "verified": false
+    },
+    "5000-lawn-n": {
+      "thai": "สนามหญ้า",
+      "exampleEn": "He is mowing the lawn.",
+      "exampleTh": "เขากำลังตัดหญ้าในสนาม",
+      "verified": false
+    },
+    "5000-lawsuit-n": {
+      "thai": "คดีความฟ้องร้อง",
+      "exampleEn": "They filed a lawsuit against the company.",
+      "exampleTh": "พวกเขายื่นฟ้องบริษัท",
+      "verified": false
+    },
+    "5000-layout-n": {
+      "thai": "แผนผัง, การจัดวาง",
+      "exampleEn": "I like the layout of the room.",
+      "exampleTh": "ฉันชอบการจัดวางของห้องนี้",
+      "verified": false
+    },
+    "5000-leak-n": {
+      "thai": "รอยรั่ว, การรั่วไหลของข้อมูล",
+      "exampleEn": "There is a leak in the roof.",
+      "exampleTh": "หลังคามีรอยรั่ว",
+      "verified": false
+    },
+    "5000-leak-v": {
+      "thai": "รั่ว, ปล่อยข้อมูลรั่วไหล",
+      "exampleEn": "The pipe is leaking.",
+      "exampleTh": "ท่อน้ำรั่ว",
+      "verified": false
+    },
+    "5000-leap-n": {
+      "thai": "การกระโดด, การเพิ่มขึ้นหรือก้าวหน้าอย่างพรวดพราด",
+      "exampleEn": "The cat made a sudden leap.",
+      "exampleTh": "แมวกระโดดพรวดขึ้นมา",
+      "verified": false
+    },
+    "5000-leap-v": {
+      "thai": "กระโดด, กระโจน",
+      "exampleEn": "The frog leapt into the pond.",
+      "exampleTh": "กบกระโจนลงสระ",
+      "verified": false
+    },
+    "5000-legacy-n": {
+      "thai": "มรดกตกทอด, ผลที่หลงเหลือจากอดีต",
+      "exampleEn": "The building is part of his legacy.",
+      "exampleTh": "อาคารหลังนี้เป็นส่วนหนึ่งของมรดกที่เขาทิ้งไว้",
+      "verified": false
+    },
+    "5000-legendary-adj": {
+      "thai": "เป็นตำนาน, เลื่องชื่อ",
+      "exampleEn": "He was a legendary singer.",
+      "exampleTh": "เขาเป็นนักร้องระดับตำนาน",
+      "verified": false
+    },
+    "5000-legislation-n": {
+      "thai": "กฎหมาย, การออกกฎหมาย",
+      "exampleEn": "The government introduced new legislation.",
+      "exampleTh": "รัฐบาลเสนอกฎหมายใหม่",
+      "verified": false
+    },
+    "5000-legislative-adj": {
+      "thai": "ด้านนิติบัญญัติ",
+      "exampleEn": "Parliament is the legislative body.",
+      "exampleTh": "รัฐสภาเป็นองค์กรนิติบัญญัติ",
+      "verified": false
+    },
+    "5000-legislature-n": {
+      "thai": "สภานิติบัญญัติ",
+      "exampleEn": "The legislature passed the law.",
+      "exampleTh": "สภานิติบัญญัติผ่านกฎหมายฉบับนี้",
+      "verified": false
+    },
+    "5000-legitimate-adj": {
+      "thai": "ถูกต้องตามกฎหมาย, มีเหตุผลสมควร",
+      "exampleEn": "He runs a legitimate business.",
+      "exampleTh": "เขาทำธุรกิจที่ถูกกฎหมาย",
+      "verified": false
+    },
+    "5000-lengthy-adj": {
+      "thai": "ยาวนาน, ยืดยาว",
+      "exampleEn": "After a lengthy wait, we got in.",
+      "exampleTh": "หลังจากรออยู่นาน เราก็ได้เข้าไป",
+      "verified": false
+    },
+    "5000-lesbian-adj": {
+      "thai": "เลสเบี้ยน, เกี่ยวกับหญิงรักหญิง",
+      "exampleEn": "The film tells a lesbian love story.",
+      "exampleTh": "ภาพยนตร์เล่าเรื่องความรักของหญิงรักหญิง",
+      "verified": false
+    },
+    "5000-lesser-adj": {
+      "thai": "น้อยกว่า, ด้อยกว่า",
+      "exampleEn": "This road is used to a lesser extent.",
+      "exampleTh": "ถนนสายนี้มีคนใช้น้อยกว่า",
+      "verified": false
+    },
+    "5000-lethal-adj": {
+      "thai": "ถึงตายได้",
+      "exampleEn": "This is a lethal dose of the drug.",
+      "exampleTh": "นี่คือปริมาณยาที่ทำให้ถึงตายได้",
+      "verified": false
+    },
+    "5000-levy-n": {
+      "thai": "ภาษีหรือเงินเรียกเก็บ",
+      "exampleEn": "The government put a levy on plastic bags.",
+      "exampleTh": "รัฐบาลเก็บค่าธรรมเนียมถุงพลาสติก",
+      "verified": false
+    },
+    "5000-levy-v": {
+      "thai": "เรียกเก็บภาษีหรือค่าธรรมเนียม",
+      "exampleEn": "The city levies a tax on hotel rooms.",
+      "exampleTh": "เมืองนี้เก็บภาษีห้องพักโรงแรม",
+      "verified": false
+    },
+    "5000-liable-adj": {
+      "thai": "ต้องรับผิดตามกฎหมาย, มีแนวโน้มจะ",
+      "exampleEn": "The company is liable for the damage.",
+      "exampleTh": "บริษัทต้องรับผิดชอบค่าเสียหาย",
+      "verified": false
+    },
+    "5000-liberal-adj": {
+      "thai": "เสรีนิยม, ใจกว้าง, ให้อย่างมากมาย",
+      "exampleEn": "Her parents have liberal views.",
+      "exampleTh": "พ่อแม่ของเธอมีทัศนคติเปิดกว้าง",
+      "verified": false
+    },
+    "5000-liberal-n": {
+      "thai": "นักเสรีนิยม",
+      "exampleEn": "He describes himself as a liberal.",
+      "exampleTh": "เขาเรียกตัวเองว่านักเสรีนิยม",
+      "verified": false
+    },
+    "5000-liberty-n": {
+      "thai": "เสรีภาพ",
+      "exampleEn": "They fought for their liberty.",
+      "exampleTh": "พวกเขาต่อสู้เพื่อเสรีภาพ",
+      "verified": false
+    },
+    "5000-lifelong-adj": {
+      "thai": "ตลอดชีวิต",
+      "exampleEn": "She is my lifelong friend.",
+      "exampleTh": "เธอเป็นเพื่อนตลอดชีวิตของฉัน",
+      "verified": false
+    },
+    "5000-likelihood-n": {
+      "thai": "ความเป็นไปได้, โอกาสที่จะเกิด",
+      "exampleEn": "There is little likelihood of rain.",
+      "exampleTh": "มีโอกาสฝนตกน้อย",
+      "verified": false
+    },
+    "5000-limb-n": {
+      "thai": "แขนขา, กิ่งใหญ่ของต้นไม้",
+      "exampleEn": "He injured a limb in the accident.",
+      "exampleTh": "เขาบาดเจ็บที่แขนขาข้างหนึ่งจากอุบัติเหตุ",
+      "verified": false
+    },
+    "5000-linear-adj": {
+      "thai": "เป็นเส้นตรง, เป็นลำดับต่อเนื่อง",
+      "exampleEn": "The story is not told in a linear way.",
+      "exampleTh": "เรื่องนี้ไม่ได้เล่าตามลำดับเวลา",
+      "verified": false
+    },
+    "5000-lineup-n": {
+      "thai": "รายชื่อผู้เล่นหรือผู้ร่วมรายการ, แถวคน",
+      "exampleEn": "The team announced its lineup.",
+      "exampleTh": "ทีมประกาศรายชื่อผู้เล่นแล้ว",
+      "verified": false
+    },
+    "5000-linger-v": {
+      "thai": "อ้อยอิ่ง, ค้างอยู่",
+      "exampleEn": "The smell of smoke lingered in the room.",
+      "exampleTh": "กลิ่นควันยังอบอวลอยู่ในห้อง",
+      "verified": false
+    },
+    "5000-listing-n": {
+      "thai": "รายการ, บัญชีรายชื่อ",
+      "exampleEn": "I saw the listing for the house online.",
+      "exampleTh": "ฉันเห็นประกาศขายบ้านหลังนี้ทางออนไลน์",
+      "verified": false
+    },
+    "5000-liter-n": {
+      "thai": "ลิตร",
+      "exampleEn": "Drink two liters of water a day.",
+      "exampleTh": "ดื่มน้ำวันละสองลิตร",
+      "verified": false
+    },
+    "5000-literacy-n": {
+      "thai": "การรู้หนังสือ",
+      "exampleEn": "The programme aims to improve literacy.",
+      "exampleTh": "โครงการนี้มุ่งเพิ่มการรู้หนังสือ",
+      "verified": false
+    },
+    "5000-liver-n": {
+      "thai": "ตับ",
+      "exampleEn": "Alcohol can damage the liver.",
+      "exampleTh": "แอลกอฮอล์ทำลายตับได้",
+      "verified": false
+    },
+    "5000-lobby-n": {
+      "thai": "ล็อบบี้, กลุ่มผลักดันผลประโยชน์",
+      "exampleEn": "I'll meet you in the hotel lobby.",
+      "exampleTh": "เจอกันที่ล็อบบี้โรงแรมนะ",
+      "verified": false
+    },
+    "5000-lobby-v": {
+      "thai": "วิ่งเต้น, ผลักดันให้ออกนโยบาย",
+      "exampleEn": "Farmers are lobbying the government for help.",
+      "exampleTh": "ชาวนากำลังเรียกร้องผลักดันให้รัฐบาลช่วยเหลือ",
+      "verified": false
+    },
+    "5000-logic-n": {
+      "thai": "ตรรกะ, เหตุผล, ตรรกศาสตร์",
+      "exampleEn": "I don't follow your logic.",
+      "exampleTh": "ฉันไม่เข้าใจตรรกะของคุณ",
+      "verified": false
+    },
+    "5000-long-standing-adj": {
+      "thai": "ที่มีมาช้านาน",
+      "exampleEn": "It is a long-standing problem.",
+      "exampleTh": "เป็นปัญหาที่มีมานานแล้ว",
+      "verified": false
+    },
+    "5000-longtime-adj": {
+      "thai": "ที่เป็นมานาน",
+      "exampleEn": "He is a longtime friend of the family.",
+      "exampleTh": "เขาเป็นเพื่อนเก่าแก่ของครอบครัว",
+      "verified": false
+    },
+    "5000-loom-v": {
+      "thai": "ปรากฏตระหง่านน่าเกรงขาม, ใกล้เข้ามาอย่างน่ากังวล",
+      "exampleEn": "A large ship loomed out of the fog.",
+      "exampleTh": "เรือลำใหญ่โผล่ตระหง่านออกมาจากหมอก",
+      "verified": false
+    },
+    "5000-loop-n": {
+      "thai": "ห่วง, วง, วงวน",
+      "exampleEn": "Tie a loop in the rope.",
+      "exampleTh": "ผูกเชือกให้เป็นห่วง",
+      "verified": false
+    },
+    "5000-loyalty-n": {
+      "thai": "ความจงรักภักดี, ความซื่อสัตย์ต่อกัน",
+      "exampleEn": "The company rewards customer loyalty.",
+      "exampleTh": "บริษัทให้รางวัลความภักดีของลูกค้า",
+      "verified": false
+    },
+    "5000-machinery-n": {
+      "thai": "เครื่องจักร, กลไกการทำงาน",
+      "exampleEn": "The factory bought new machinery.",
+      "exampleTh": "โรงงานซื้อเครื่องจักรใหม่",
+      "verified": false
+    },
+    "5000-magical-adj": {
+      "thai": "มีเวทมนตร์, น่าอัศจรรย์ใจ",
+      "exampleEn": "It was a magical evening.",
+      "exampleTh": "เป็นค่ำคืนที่น่าประทับใจราวต้องมนตร์",
+      "verified": false
+    },
+    "5000-magnetic-adj": {
+      "thai": "เป็นแม่เหล็ก, มีเสน่ห์ดึงดูด",
+      "exampleEn": "The card has a magnetic strip.",
+      "exampleTh": "บัตรมีแถบแม่เหล็ก",
+      "verified": false
+    },
+    "5000-magnitude-n": {
+      "thai": "ความใหญ่โต, ขนาดความรุนแรง",
+      "exampleEn": "We did not realize the magnitude of the problem.",
+      "exampleTh": "เราไม่รู้ว่าปัญหาใหญ่ขนาดไหน",
+      "verified": false
+    },
+    "5000-mainland-n": {
+      "thai": "แผ่นดินใหญ่",
+      "exampleEn": "The ferry goes back to the mainland.",
+      "exampleTh": "เรือข้ามฟากกลับไปยังแผ่นดินใหญ่",
+      "verified": false
+    },
+    "5000-mainstream-adj": {
+      "thai": "กระแสหลัก",
+      "exampleEn": "The idea is now part of mainstream thinking.",
+      "exampleTh": "ตอนนี้แนวคิดนี้เป็นส่วนหนึ่งของความคิดกระแสหลัก",
+      "verified": false
+    },
+    "5000-mainstream-n": {
+      "thai": "กระแสหลัก",
+      "exampleEn": "Organic food has entered the mainstream.",
+      "exampleTh": "อาหารอินทรีย์เข้าสู่กระแสหลักแล้ว",
+      "verified": false
+    },
+    "5000-maintenance-n": {
+      "thai": "การบำรุงรักษา, ค่าเลี้ยงดู",
+      "exampleEn": "The lift is closed for maintenance.",
+      "exampleTh": "ลิฟต์ปิดเพื่อซ่อมบำรุง",
+      "verified": false
+    },
+    "5000-mandate-n": {
+      "thai": "อาณัติจากประชาชน, คำสั่งให้ดำเนินการ",
+      "exampleEn": "The government has a mandate to reform.",
+      "exampleTh": "รัฐบาลได้รับฉันทานุมัติจากประชาชนให้ปฏิรูป",
+      "verified": false
+    },
+    "5000-mandatory-adj": {
+      "thai": "บังคับ, จำเป็นตามกฎ",
+      "exampleEn": "Wearing a helmet is mandatory.",
+      "exampleTh": "การสวมหมวกกันน็อกเป็นข้อบังคับ",
+      "verified": false
+    },
+    "5000-manifest-v": {
+      "thai": "แสดงให้ปรากฏชัด",
+      "exampleEn": "The disease manifests itself in many ways.",
+      "exampleTh": "โรคนี้แสดงอาการได้หลายแบบ",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
