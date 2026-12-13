@@ -14,6 +14,8 @@ npm-debug.log*
 *.local
 .env
 .env.*
+# The committed template, with empty values.
+!.env.example
 
 # Editor / OS
 .vscode/*

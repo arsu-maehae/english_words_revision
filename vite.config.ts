@@ -56,6 +56,9 @@ export default defineConfig(({ command, isPreview }) => ({
           'assets/translations.th-*.json',
           'assets/noto-sans-thai-{thai,latin}-{400,600}-normal-*.woff2',
         ],
+        // Only people who sign in need the Supabase library, and signing in
+        // needs a connection anyway.
+        globIgnores: ['**/node_modules/**/*', 'assets/supabase-*.js'],
         // The translations file grows as batches are added.
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       },
@@ -69,6 +72,8 @@ export default defineConfig(({ command, isPreview }) => ({
         // an update doesn't make anyone download them again.
         codeSplitting: {
           groups: [
+            // Loaded on demand (lib/sync/loadSync), and left out of the precache.
+            { name: 'supabase', test: /node_modules[\\/]@supabase[\\/]/ },
             {
               name: 'vendor',
               test: /node_modules[\\/](react|react-dom|react-router|react-router-dom|scheduler|dexie|dexie-react-hooks|ts-fsrs)[\\/]/,
@@ -82,6 +87,8 @@ export default defineConfig(({ command, isPreview }) => ({
     environment: 'jsdom',
     globals: true,
     testTimeout: 20_000,
+    // Tests never reach a real project, whatever .env.local says.
+    env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_ANON_KEY: '' },
     alias: {
       'virtual:pwa-register/react': fileURLToPath(
         new URL('./src/test-pwa-register.ts', import.meta.url),
