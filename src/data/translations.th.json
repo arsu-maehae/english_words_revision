@@ -33521,6 +33521,54 @@
     "exampleTh": "เธอฉีดพ่นน้ำใส่ต้นไม้",
     "verified": false
   },
+  "5000-spy-n": {
+    "thai": "สายลับ",
+    "exampleEn": "He was accused of being a spy.",
+    "exampleTh": "เขาถูกกล่าวหาว่าเป็นสายลับ",
+    "verified": false
+  },
+  "5000-spy-v": {
+    "thai": "สอดแนม, เป็นสายลับ",
+    "exampleEn": "She spied on her neighbours.",
+    "exampleTh": "เธอแอบสอดแนมเพื่อนบ้าน",
+    "verified": false
+  },
+  "5000-squad-n": {
+    "thai": "หน่วย, ชุดผู้เล่น",
+    "exampleEn": "He made it into the national squad.",
+    "exampleTh": "เขาได้ติดทีมชาติ",
+    "verified": false
+  },
+  "5000-squeeze-v": {
+    "thai": "บีบ, คั้น, เบียด",
+    "exampleEn": "Squeeze the juice from the lemon.",
+    "exampleTh": "บีบน้ำมะนาวออกมา",
+    "verified": false
+  },
+  "5000-stab-v": {
+    "thai": "แทง",
+    "exampleEn": "The man was stabbed in the arm.",
+    "exampleTh": "ชายคนนั้นถูกแทงที่แขน",
+    "verified": false
+  },
+  "5000-stability-n": {
+    "thai": "เสถียรภาพ, ความมั่นคง",
+    "exampleEn": "The country needs political stability.",
+    "exampleTh": "ประเทศต้องการเสถียรภาพทางการเมือง",
+    "verified": false
+  },
+  "5000-stabilize-v": {
+    "thai": "ทำให้คงที่, ทรงตัว",
+    "exampleEn": "The patient's condition has stabilized.",
+    "exampleTh": "อาการของผู้ป่วยทรงตัวแล้ว",
+    "verified": false
+  },
+  "5000-stake-n": {
+    "thai": "เดิมพัน, ส่วนได้ส่วนเสียในกิจการ, หลักปัก",
+    "exampleEn": "Many jobs are at stake.",
+    "exampleTh": "งานจำนวนมากกำลังตกอยู่ในความเสี่ยง",
+    "verified": false
+  },
   "5000-stall-n": {
     "thai": "แผงลอย, ร้านแผง, คอกสัตว์",
     "exampleEn": "We bought noodles at a street stall.",
@@ -33531,6 +33579,30 @@
     "thai": "จุดยืน, ท่ายืน",
     "exampleEn": "What is your stance on this issue?",
     "exampleTh": "คุณมีจุดยืนอย่างไรในประเด็นนี้",
+    "verified": false
+  },
+  "5000-stark-adj": {
+    "thai": "ชัดเจนจนน่าสะเทือนใจ, แห้งแล้งโล่งเตียน",
+    "exampleEn": "There is a stark contrast between them.",
+    "exampleTh": "สองอย่างนี้ต่างกันอย่างชัดเจน",
+    "verified": false
+  },
+  "5000-start-up-adj": {
+    "thai": "สำหรับเริ่มต้นกิจการ",
+    "exampleEn": "The start-up costs were high.",
+    "exampleTh": "ต้นทุนเริ่มต้นกิจการสูง",
+    "verified": false
+  },
+  "5000-start-up-n": {
+    "thai": "บริษัทสตาร์ตอัป, กิจการเกิดใหม่",
+    "exampleEn": "She works for a tech start-up.",
+    "exampleTh": "เธอทำงานที่บริษัทสตาร์ตอัปด้านเทคโนโลยี",
+    "verified": false
+  },
+  "5000-statistical-adj": {
+    "thai": "ทางสถิติ",
+    "exampleEn": "We need statistical evidence.",
+    "exampleTh": "เราต้องการหลักฐานทางสถิติ",
     "verified": false
   },
   "5000-steadily-adv": {
@@ -33545,10 +33617,76 @@
     "exampleTh": "ไอน้ำลอยขึ้นจากซุปร้อน",
     "verified": false
   },
+  "5000-steer-v": {
+    "thai": "บังคับทิศทาง, นำพา",
+    "exampleEn": "He steered the boat towards the shore.",
+    "exampleTh": "เขาบังคับเรือเข้าหาฝั่ง",
+    "verified": false
+  },
+  "5000-stem-n": {
+    "thai": "ก้านพืช, ลำต้น",
+    "exampleEn": "Cut the stems of the flowers.",
+    "exampleTh": "ตัดก้านดอกไม้",
+    "verified": false
+  },
+  "5000-stem-v": {
+    "thai": "มีต้นเหตุมาจาก, หยุดยั้ง",
+    "exampleEn": "His problems stem from his childhood.",
+    "exampleTh": "ปัญหาของเขามีต้นเหตุมาจากวัยเด็ก",
+    "verified": false
+  },
+  "5000-stereotype-n": {
+    "thai": "ภาพเหมารวม",
+    "exampleEn": "The film challenges gender stereotypes.",
+    "exampleTh": "ภาพยนตร์เรื่องนี้ท้าทายภาพเหมารวมทางเพศ",
+    "verified": false
+  },
   "5000-stimulate-v": {
     "thai": "กระตุ้น, ส่งเสริม",
     "exampleEn": "The plan should stimulate the economy.",
     "exampleTh": "แผนนี้น่าจะกระตุ้นเศรษฐกิจได้",
+    "verified": false
+  },
+  "5000-stimulus-n": {
+    "thai": "สิ่งกระตุ้น",
+    "exampleEn": "The tax cut was a stimulus to the economy.",
+    "exampleTh": "การลดภาษีเป็นตัวกระตุ้นเศรษฐกิจ",
+    "verified": false
+  },
+  "5000-stir-v": {
+    "thai": "คน, กวน, ปลุกเร้า",
+    "exampleEn": "Stir the soup from time to time.",
+    "exampleTh": "คนซุปเป็นระยะ",
+    "verified": false
+  },
+  "5000-storage-n": {
+    "thai": "การเก็บรักษา, พื้นที่เก็บของ",
+    "exampleEn": "We need more storage space.",
+    "exampleTh": "เราต้องการพื้นที่เก็บของเพิ่ม",
+    "verified": false
+  },
+  "5000-straightforward-adj": {
+    "thai": "ง่ายไม่ซับซ้อน, ตรงไปตรงมา",
+    "exampleEn": "The task is quite straightforward.",
+    "exampleTh": "งานนี้ค่อนข้างง่ายไม่ซับซ้อน",
+    "verified": false
+  },
+  "5000-strain-n": {
+    "thai": "ความตึงเครียด, อาการเคล็ด, สายพันธุ์เชื้อ",
+    "exampleEn": "The long hours put a strain on him.",
+    "exampleTh": "การทำงานนานหลายชั่วโมงทำให้เขาเครียด",
+    "verified": false
+  },
+  "5000-strategic-adj": {
+    "thai": "เชิงกลยุทธ์",
+    "exampleEn": "The company made a strategic decision.",
+    "exampleTh": "บริษัทตัดสินใจเชิงกลยุทธ์",
+    "verified": false
+  },
+  "5000-streaming-n": {
+    "thai": "การสตรีม",
+    "exampleEn": "Music streaming is very popular.",
+    "exampleTh": "การฟังเพลงแบบสตรีมได้รับความนิยมมาก",
     "verified": false
   },
   "5000-strengthen-v": {
@@ -33569,16 +33707,76 @@
     "exampleTh": "ทั้งสองแตกต่างกันอย่างเห็นได้ชัด",
     "verified": false
   },
+  "5000-strip-n-long-narrow-piece": {
+    "thai": "แถบ, เส้นยาวแคบ",
+    "exampleEn": "Cut the paper into strips.",
+    "exampleTh": "ตัดกระดาษเป็นแถบ ๆ",
+    "verified": false
+  },
+  "5000-strip-v-remove-clothes-a-layer": {
+    "thai": "ถอดเสื้อผ้า, ลอกออก",
+    "exampleEn": "We stripped the paint off the door.",
+    "exampleTh": "เราลอกสีออกจากประตู",
+    "verified": false
+  },
+  "5000-strive-v": {
+    "thai": "พากเพียรมุ่งมั่น",
+    "exampleEn": "We strive to give good service.",
+    "exampleTh": "เรามุ่งมั่นที่จะให้บริการที่ดี",
+    "verified": false
+  },
   "5000-stroke-n": {
     "thai": "โรคหลอดเลือดสมอง, การตีลูก, ฝีแปรง",
     "exampleEn": "My grandfather had a stroke.",
     "exampleTh": "ปู่ของฉันเป็นโรคหลอดเลือดสมอง",
     "verified": false
   },
+  "5000-structural-adj": {
+    "thai": "เชิงโครงสร้าง",
+    "exampleEn": "The house has structural damage.",
+    "exampleTh": "บ้านเสียหายที่โครงสร้าง",
+    "verified": false
+  },
+  "5000-stumble-v": {
+    "thai": "สะดุด, พูดตะกุกตะกัก",
+    "exampleEn": "He stumbled over a stone.",
+    "exampleTh": "เขาสะดุดก้อนหิน",
+    "verified": false
+  },
+  "5000-stun-v": {
+    "thai": "ทำให้ตกตะลึง, ทำให้สลบ",
+    "exampleEn": "The news stunned everyone.",
+    "exampleTh": "ข่าวนั้นทำให้ทุกคนตกตะลึง",
+    "verified": false
+  },
   "5000-stunning-adj": {
     "thai": "สวยจนตะลึง, น่าตกตะลึง",
     "exampleEn": "The view is absolutely stunning.",
     "exampleTh": "วิวสวยจนตะลึง",
+    "verified": false
+  },
+  "5000-submission-n": {
+    "thai": "การยื่นส่ง, การยอมจำนน",
+    "exampleEn": "The deadline for submission is Friday.",
+    "exampleTh": "กำหนดส่งคือวันศุกร์",
+    "verified": false
+  },
+  "5000-subscribe-v": {
+    "thai": "สมัครสมาชิก, บอกรับ",
+    "exampleEn": "I subscribe to a science magazine.",
+    "exampleTh": "ฉันสมัครสมาชิกนิตยสารวิทยาศาสตร์",
+    "verified": false
+  },
+  "5000-subscriber-n": {
+    "thai": "ผู้สมัครสมาชิก, ผู้ติดตามช่อง",
+    "exampleEn": "The channel has a million subscribers.",
+    "exampleTh": "ช่องนี้มีผู้ติดตามหนึ่งล้านคน",
+    "verified": false
+  },
+  "5000-subscription-n": {
+    "thai": "ค่าสมาชิก, การสมัครสมาชิก",
+    "exampleEn": "I cancelled my subscription.",
+    "exampleTh": "ฉันยกเลิกการสมัครสมาชิก",
     "verified": false
   },
   "5000-subsequent-adj": {
@@ -33593,10 +33791,88 @@
     "exampleTh": "ต่อมาเขาได้เป็นแพทย์",
     "verified": false
   },
+  "5000-subsidy-n": {
+    "thai": "เงินอุดหนุน",
+    "exampleEn": "Farmers receive a government subsidy.",
+    "exampleTh": "ชาวนาได้รับเงินอุดหนุนจากรัฐบาล",
+    "verified": false
+  },
+  "5000-substantial-adj": {
+    "thai": "จำนวนมาก, เป็นกอบเป็นกำ",
+    "exampleEn": "We made a substantial profit.",
+    "exampleTh": "เราได้กำไรเป็นกอบเป็นกำ",
+    "verified": false
+  },
+  "5000-substantially-adv": {
+    "thai": "อย่างมาก",
+    "exampleEn": "Costs have risen substantially.",
+    "exampleTh": "ต้นทุนเพิ่มขึ้นอย่างมาก",
+    "verified": false
+  },
+  "5000-substitute-n": {
+    "thai": "ตัวแทน, ของใช้แทน, ผู้เล่นสำรอง",
+    "exampleEn": "Honey is a good substitute for sugar.",
+    "exampleTh": "น้ำผึ้งใช้แทนน้ำตาลได้ดี",
+    "verified": false
+  },
+  "5000-substitute-v": {
+    "thai": "ใช้แทน, เปลี่ยนตัว",
+    "exampleEn": "You can substitute oil for butter.",
+    "exampleTh": "ใช้น้ำมันแทนเนยได้",
+    "verified": false
+  },
+  "5000-substitution-n": {
+    "thai": "การแทนที่, การเปลี่ยนตัวผู้เล่น",
+    "exampleEn": "The coach made two substitutions.",
+    "exampleTh": "โค้ชเปลี่ยนตัวผู้เล่นสองคน",
+    "verified": false
+  },
+  "5000-subtle-adj": {
+    "thai": "แนบเนียนจนสังเกตยาก, ละเอียดอ่อน",
+    "exampleEn": "There is a subtle difference in flavour.",
+    "exampleTh": "รสชาติต่างกันเพียงเล็กน้อยจนแทบสังเกตไม่ออก",
+    "verified": false
+  },
   "5000-suburb-n": {
     "thai": "ชานเมือง",
     "exampleEn": "They live in a suburb of Bangkok.",
     "exampleTh": "พวกเขาอาศัยอยู่ชานเมืองกรุงเทพฯ",
+    "verified": false
+  },
+  "5000-suburban-adj": {
+    "thai": "แถบชานเมือง",
+    "exampleEn": "They live a quiet suburban life.",
+    "exampleTh": "พวกเขาใช้ชีวิตเงียบสงบแถบชานเมือง",
+    "verified": false
+  },
+  "5000-succession-n": {
+    "thai": "สิ่งที่ตามกันมาต่อเนื่อง, การสืบทอดตำแหน่ง",
+    "exampleEn": "We had a succession of visitors.",
+    "exampleTh": "มีแขกมาหาเราต่อเนื่องไม่ขาดสาย",
+    "verified": false
+  },
+  "5000-successive-adj": {
+    "thai": "ต่อเนื่องกัน",
+    "exampleEn": "The team won for three successive years.",
+    "exampleTh": "ทีมชนะสามปีต่อเนื่องกัน",
+    "verified": false
+  },
+  "5000-successor-n": {
+    "thai": "ผู้สืบทอดตำแหน่ง",
+    "exampleEn": "The director has not named a successor.",
+    "exampleTh": "ผู้อำนวยการยังไม่ได้ระบุผู้สืบทอดตำแหน่ง",
+    "verified": false
+  },
+  "5000-suck-v": {
+    "thai": "ดูด, อม",
+    "exampleEn": "The baby sucked her thumb.",
+    "exampleTh": "ทารกดูดนิ้วหัวแม่มือ",
+    "verified": false
+  },
+  "5000-sue-v": {
+    "thai": "ฟ้องร้อง",
+    "exampleEn": "He threatened to sue the newspaper.",
+    "exampleTh": "เขาขู่ว่าจะฟ้องหนังสือพิมพ์",
     "verified": false
   },
   "5000-suffering-n": {
@@ -33611,16 +33887,142 @@
     "exampleTh": "เรามีเวลาเพียงพอที่จะทำให้เสร็จ",
     "verified": false
   },
+  "5000-suicide-n": {
+    "thai": "การฆ่าตัวตาย",
+    "exampleEn": "The hotline helps to prevent suicide.",
+    "exampleTh": "สายด่วนช่วยป้องกันการฆ่าตัวตาย",
+    "verified": false
+  },
+  "5000-suite-n": {
+    "thai": "ห้องชุด, ชุดโปรแกรม",
+    "exampleEn": "We stayed in a hotel suite.",
+    "exampleTh": "เราพักห้องชุดของโรงแรม",
+    "verified": false
+  },
+  "5000-summit-n": {
+    "thai": "การประชุมสุดยอด, ยอดเขา",
+    "exampleEn": "The leaders met at a summit.",
+    "exampleTh": "บรรดาผู้นำพบกันในการประชุมสุดยอด",
+    "verified": false
+  },
   "5000-super-adj": {
     "thai": "ยอดเยี่ยม, สุดยอด",
     "exampleEn": "We had a super time.",
     "exampleTh": "เราสนุกกันสุด ๆ",
     "verified": false
   },
+  "5000-superb-adj": {
+    "thai": "ยอดเยี่ยม",
+    "exampleEn": "The food was superb.",
+    "exampleTh": "อาหารยอดเยี่ยมมาก",
+    "verified": false
+  },
+  "5000-superintendent-n": {
+    "thai": "ผู้ดูแลกำกับ, ผู้กำกับการตำรวจ",
+    "exampleEn": "She is the superintendent of the city schools.",
+    "exampleTh": "เธอเป็นผู้ดูแลโรงเรียนของเมือง",
+    "verified": false
+  },
+  "5000-superior-adj": {
+    "thai": "เหนือกว่า, ที่ถือตัวว่าเหนือคนอื่น",
+    "exampleEn": "This model is superior to the old one.",
+    "exampleTh": "รุ่นนี้เหนือกว่ารุ่นเก่า",
+    "verified": false
+  },
+  "5000-supervise-v": {
+    "thai": "ควบคุมดูแล",
+    "exampleEn": "She supervises a team of ten.",
+    "exampleTh": "เธอควบคุมดูแลทีมสิบคน",
+    "verified": false
+  },
+  "5000-supervision-n": {
+    "thai": "การควบคุมดูแล",
+    "exampleEn": "Children must swim under adult supervision.",
+    "exampleTh": "เด็กต้องว่ายน้ำโดยมีผู้ใหญ่ดูแล",
+    "verified": false
+  },
+  "5000-supervisor-n": {
+    "thai": "หัวหน้างาน, อาจารย์ที่ปรึกษา",
+    "exampleEn": "Ask your supervisor for permission.",
+    "exampleTh": "ขออนุญาตจากหัวหน้างานของคุณ",
+    "verified": false
+  },
+  "5000-supplement-n": {
+    "thai": "สิ่งเสริม, อาหารเสริม, ฉบับแทรก",
+    "exampleEn": "He takes a vitamin supplement.",
+    "exampleTh": "เขากินวิตามินเสริม",
+    "verified": false
+  },
+  "5000-supplement-v": {
+    "thai": "เสริมเพิ่มเติม",
+    "exampleEn": "She works nights to supplement her income.",
+    "exampleTh": "เธอทำงานกลางคืนเพื่อหารายได้เสริม",
+    "verified": false
+  },
+  "5000-supportive-adj": {
+    "thai": "ที่คอยสนับสนุนให้กำลังใจ",
+    "exampleEn": "My family has been very supportive.",
+    "exampleTh": "ครอบครัวคอยสนับสนุนฉันเป็นอย่างดี",
+    "verified": false
+  },
+  "5000-supposedly-adv": {
+    "thai": "ตามที่ว่ากัน, ที่เชื่อกันว่า",
+    "exampleEn": "The house is supposedly haunted.",
+    "exampleTh": "เขาว่ากันว่าบ้านหลังนี้มีผีสิง",
+    "verified": false
+  },
+  "5000-suppress-v": {
+    "thai": "ปราบปราม, กลั้นไว้, ปิดบังข้อมูล",
+    "exampleEn": "The army suppressed the protest.",
+    "exampleTh": "กองทัพปราบปรามการประท้วง",
+    "verified": false
+  },
+  "5000-surge-n": {
+    "thai": "การพุ่งขึ้นอย่างฉับพลัน",
+    "exampleEn": "There was a surge in prices.",
+    "exampleTh": "ราคาพุ่งขึ้นอย่างฉับพลัน",
+    "verified": false
+  },
+  "5000-surge-v": {
+    "thai": "พุ่งขึ้น, กรูกันไป",
+    "exampleEn": "The crowd surged forward.",
+    "exampleTh": "ฝูงชนกรูกันไปข้างหน้า",
+    "verified": false
+  },
   "5000-surgeon-n": {
     "thai": "ศัลยแพทย์",
     "exampleEn": "The surgeon operated on his heart.",
     "exampleTh": "ศัลยแพทย์ผ่าตัดหัวใจเขา",
+    "verified": false
+  },
+  "5000-surgical-adj": {
+    "thai": "เกี่ยวกับการผ่าตัด",
+    "exampleEn": "The doctor wore a surgical mask.",
+    "exampleTh": "หมอสวมหน้ากากอนามัยทางการแพทย์",
+    "verified": false
+  },
+  "5000-surpass-v": {
+    "thai": "เหนือกว่า, เกินกว่า",
+    "exampleEn": "The results surpassed our expectations.",
+    "exampleTh": "ผลที่ได้เกินความคาดหมายของเรา",
+    "verified": false
+  },
+  "5000-surplus-n": {
+    "thai": "ส่วนเกิน, การเกินดุล",
+    "exampleEn": "The country has a rice surplus.",
+    "exampleTh": "ประเทศมีข้าวเหลือเกินความต้องการ",
+    "verified": false
+  },
+  "5000-surrender-v": {
+    "thai": "ยอมจำนน, มอบตัว, ยอมสละ",
+    "exampleEn": "The soldiers surrendered to the enemy.",
+    "exampleTh": "ทหารยอมจำนนต่อข้าศึก",
+    "verified": false
+  },
+  "5000-surveillance-n": {
+    "thai": "การเฝ้าระวังติดตาม",
+    "exampleEn": "The building is under police surveillance.",
+    "exampleTh": "อาคารนี้ถูกตำรวจเฝ้าจับตาดู",
     "verified": false
   },
   "5000-survival-n": {
@@ -33641,6 +34043,36 @@
     "exampleTh": "บริษัทสั่งพักงานเขาหนึ่งเดือน",
     "verified": false
   },
+  "5000-suspension-n": {
+    "thai": "การระงับชั่วคราว, การพักงานหรือพักการเรียน, ระบบกันสะเทือน",
+    "exampleEn": "The player received a two-match suspension.",
+    "exampleTh": "ผู้เล่นถูกพักการแข่งขันสองนัด",
+    "verified": false
+  },
+  "5000-suspicion-n": {
+    "thai": "ความสงสัย, ความระแวง",
+    "exampleEn": "He was arrested on suspicion of theft.",
+    "exampleTh": "เขาถูกจับเพราะต้องสงสัยว่าลักทรัพย์",
+    "verified": false
+  },
+  "5000-suspicious-adj": {
+    "thai": "สงสัย, น่าสงสัย",
+    "exampleEn": "The police are suspicious of his story.",
+    "exampleTh": "ตำรวจสงสัยเรื่องที่เขาเล่า",
+    "verified": false
+  },
+  "5000-sustain-v": {
+    "thai": "ค้ำจุนให้คงอยู่ต่อไป, ได้รับบาดเจ็บหรือความเสียหาย",
+    "exampleEn": "She found it hard to sustain her interest.",
+    "exampleTh": "เธอพบว่ายากที่จะรักษาความสนใจไว้",
+    "verified": false
+  },
+  "5000-sustainability-n": {
+    "thai": "ความยั่งยืน",
+    "exampleEn": "The company cares about sustainability.",
+    "exampleTh": "บริษัทให้ความสำคัญกับความยั่งยืน",
+    "verified": false
+  },
   "5000-sustainable-adj": {
     "thai": "ยั่งยืน",
     "exampleEn": "We need sustainable farming methods.",
@@ -33653,16 +34085,70 @@
     "exampleTh": "เคี้ยวอาหารก่อนกลืน",
     "verified": false
   },
+  "5000-swing-n": {
+    "thai": "ชิงช้า, การแกว่ง, การเปลี่ยนแปลงฉับพลัน",
+    "exampleEn": "The children are playing on the swings.",
+    "exampleTh": "เด็ก ๆ กำลังเล่นชิงช้า",
+    "verified": false
+  },
+  "5000-swing-v": {
+    "thai": "แกว่ง, เหวี่ยง",
+    "exampleEn": "He swung his arms as he walked.",
+    "exampleTh": "เขาแกว่งแขนขณะเดิน",
+    "verified": false
+  },
+  "5000-sword-n": {
+    "thai": "ดาบ",
+    "exampleEn": "The knight drew his sword.",
+    "exampleTh": "อัศวินชักดาบออกมา",
+    "verified": false
+  },
+  "5000-symbolic-adj": {
+    "thai": "เชิงสัญลักษณ์",
+    "exampleEn": "The gesture was purely symbolic.",
+    "exampleTh": "การกระทำนั้นเป็นเพียงเชิงสัญลักษณ์",
+    "verified": false
+  },
   "5000-sympathetic-adj": {
     "thai": "เห็นอกเห็นใจ",
     "exampleEn": "My boss was very sympathetic.",
     "exampleTh": "หัวหน้าเห็นอกเห็นใจมาก",
     "verified": false
   },
+  "5000-syndrome-n": {
+    "thai": "กลุ่มอาการ",
+    "exampleEn": "He suffers from a rare syndrome.",
+    "exampleTh": "เขาป่วยเป็นกลุ่มอาการที่พบได้ยาก",
+    "verified": false
+  },
+  "5000-systematic-adj": {
+    "thai": "เป็นระบบ",
+    "exampleEn": "We made a systematic search.",
+    "exampleTh": "เราค้นหาอย่างเป็นระบบ",
+    "verified": false
+  },
+  "5000-tackle-n": {
+    "thai": "การเข้าสกัด, อุปกรณ์ตกปลา",
+    "exampleEn": "It was a dangerous tackle.",
+    "exampleTh": "เป็นการเข้าสกัดที่อันตราย",
+    "verified": false
+  },
   "5000-tackle-v": {
     "thai": "จัดการปัญหา, รับมือ, เข้าสกัด",
     "exampleEn": "The government is trying to tackle crime.",
     "exampleTh": "รัฐบาลพยายามจัดการกับอาชญากรรม",
+    "verified": false
+  },
+  "5000-tactic-n": {
+    "thai": "กลวิธี, ยุทธวิธี",
+    "exampleEn": "We need to change our tactics.",
+    "exampleTh": "เราต้องเปลี่ยนกลวิธี",
+    "verified": false
+  },
+  "5000-tactical-adj": {
+    "thai": "เชิงยุทธวิธี",
+    "exampleEn": "The coach made a tactical change.",
+    "exampleTh": "โค้ชเปลี่ยนแปลงด้านแท็กติก",
     "verified": false
   },
   "5000-tag-n": {
@@ -33701,6 +34187,12 @@
     "exampleTh": "เธอสักรูปดอกกุหลาบไว้ที่ไหล่",
     "verified": false
   },
+  "5000-taxpayer-n": {
+    "thai": "ผู้เสียภาษี",
+    "exampleEn": "The project cost taxpayers a lot of money.",
+    "exampleTh": "โครงการนี้ใช้เงินผู้เสียภาษีไปมาก",
+    "verified": false
+  },
   "5000-tease-v": {
     "thai": "ล้อเลียน, แหย่",
     "exampleEn": "The other children teased him.",
@@ -33737,6 +34229,18 @@
     "exampleTh": "ถนนปิดชั่วคราว",
     "verified": false
   },
+  "5000-tempt-v": {
+    "thai": "ล่อใจ, ยั่วยวน",
+    "exampleEn": "The smell of food tempted me.",
+    "exampleTh": "กลิ่นอาหารยั่วใจฉัน",
+    "verified": false
+  },
+  "5000-tenant-n": {
+    "thai": "ผู้เช่า",
+    "exampleEn": "The tenant pays rent every month.",
+    "exampleTh": "ผู้เช่าจ่ายค่าเช่าทุกเดือน",
+    "verified": false
+  },
   "5000-tendency-n": {
     "thai": "แนวโน้ม, นิสัยที่มักจะ",
     "exampleEn": "He has a tendency to talk too much.",
@@ -33749,10 +34253,28 @@
     "exampleTh": "มีความตึงเครียดระหว่างสองประเทศ",
     "verified": false
   },
+  "5000-tenure-n": {
+    "thai": "ระยะเวลาดำรงตำแหน่ง, สิทธิ์การจ้างถาวร",
+    "exampleEn": "The school grew during her tenure.",
+    "exampleTh": "โรงเรียนเติบโตในช่วงที่เธอดำรงตำแหน่ง",
+    "verified": false
+  },
+  "5000-terminal-adj": {
+    "thai": "ระยะสุดท้ายรักษาไม่หาย",
+    "exampleEn": "He has a terminal illness.",
+    "exampleTh": "เขาป่วยระยะสุดท้าย",
+    "verified": false
+  },
   "5000-terminal-n": {
     "thai": "อาคารผู้โดยสาร, สถานีปลายทาง, เครื่องปลายทาง",
     "exampleEn": "Our flight leaves from Terminal 2.",
     "exampleTh": "เที่ยวบินของเราออกจากอาคารผู้โดยสารสอง",
+    "verified": false
+  },
+  "5000-terminate-v": {
+    "thai": "ยุติ, สิ้นสุด",
+    "exampleEn": "The company terminated the contract.",
+    "exampleTh": "บริษัทบอกเลิกสัญญา",
     "verified": false
   },
   "5000-terms-n": {
@@ -33761,10 +34283,22 @@
     "exampleTh": "อ่านข้อกำหนดก่อนเซ็นชื่อ",
     "verified": false
   },
+  "5000-terrain-n": {
+    "thai": "ภูมิประเทศ",
+    "exampleEn": "The car can handle rough terrain.",
+    "exampleTh": "รถคันนี้ลุยภูมิประเทศขรุขระได้",
+    "verified": false
+  },
   "5000-terribly-adv": {
     "thai": "อย่างมาก, แย่มาก",
     "exampleEn": "I'm terribly sorry.",
     "exampleTh": "ฉันขอโทษจริง ๆ",
+    "verified": false
+  },
+  "5000-terrific-adj": {
+    "thai": "ยอดเยี่ยม, มหาศาล",
+    "exampleEn": "You did a terrific job.",
+    "exampleTh": "คุณทำได้ยอดเยี่ยมมาก",
     "verified": false
   },
   "5000-terrify-v": {
@@ -33797,6 +34331,18 @@
     "exampleTh": "ตำรวจจับกุมผู้ต้องสงสัยว่าเป็นผู้ก่อการร้าย",
     "verified": false
   },
+  "5000-testify-v": {
+    "thai": "ให้การเป็นพยาน",
+    "exampleEn": "She testified in court.",
+    "exampleTh": "เธอให้การเป็นพยานในศาล",
+    "verified": false
+  },
+  "5000-testimony-n": {
+    "thai": "คำให้การของพยาน, เครื่องพิสูจน์",
+    "exampleEn": "The court heard his testimony.",
+    "exampleTh": "ศาลรับฟังคำให้การของเขา",
+    "verified": false
+  },
   "5000-testing-n": {
     "thai": "การทดสอบ, การตรวจ",
     "exampleEn": "The new drug is still undergoing testing.",
@@ -33809,16 +34355,46 @@
     "exampleTh": "เปิดหนังสือเรียนหน้าสิบ",
     "verified": false
   },
+  "5000-texture-n": {
+    "thai": "เนื้อสัมผัส",
+    "exampleEn": "This cake has a soft texture.",
+    "exampleTh": "เค้กนี้เนื้อสัมผัสนุ่ม",
+    "verified": false
+  },
+  "5000-thankfully-adv": {
+    "thai": "โชคดีที่",
+    "exampleEn": "Thankfully, nobody was hurt.",
+    "exampleTh": "โชคดีที่ไม่มีใครบาดเจ็บ",
+    "verified": false
+  },
   "5000-theft-n": {
     "thai": "การลักขโมย",
     "exampleEn": "He reported the theft of his car.",
     "exampleTh": "เขาแจ้งความว่ารถถูกขโมย",
     "verified": false
   },
+  "5000-theoretical-adj": {
+    "thai": "เชิงทฤษฎี",
+    "exampleEn": "The course is mainly theoretical.",
+    "exampleTh": "หลักสูตรเน้นทฤษฎีเป็นหลัก",
+    "verified": false
+  },
   "5000-therapist-n": {
     "thai": "นักบำบัด",
     "exampleEn": "She sees a therapist once a week.",
     "exampleTh": "เธอพบนักบำบัดสัปดาห์ละครั้ง",
+    "verified": false
+  },
+  "5000-thereafter-adv": {
+    "thai": "หลังจากนั้น",
+    "exampleEn": "He left and was never seen thereafter.",
+    "exampleTh": "เขาจากไปและไม่มีใครพบอีกหลังจากนั้น",
+    "verified": false
+  },
+  "5000-thereby-adv": {
+    "thai": "ด้วยเหตุนั้นจึง",
+    "exampleEn": "He paid early, thereby saving money.",
+    "exampleTh": "เขาจ่ายก่อนกำหนด จึงประหยัดเงินได้",
     "verified": false
   },
   "5000-thesis-n": {
@@ -33837,6 +34413,30 @@
     "thai": "อย่างละเอียด, อย่างยิ่ง",
     "exampleEn": "Wash the vegetables thoroughly.",
     "exampleTh": "ล้างผักให้สะอาดทั่วถึง",
+    "verified": false
+  },
+  "5000-thoughtful-adj": {
+    "thai": "มีน้ำใจคิดถึงผู้อื่น, ครุ่นคิด",
+    "exampleEn": "It was thoughtful of you to call.",
+    "exampleTh": "คุณช่างมีน้ำใจที่โทรมา",
+    "verified": false
+  },
+  "5000-thread-n": {
+    "thai": "เส้นด้าย, กระทู้, ประเด็นที่ร้อยเรียง",
+    "exampleEn": "I need a needle and thread.",
+    "exampleTh": "ฉันต้องการเข็มกับด้าย",
+    "verified": false
+  },
+  "5000-threshold-n": {
+    "thai": "ธรณีประตู, เกณฑ์ขั้นต่ำ",
+    "exampleEn": "She stopped at the threshold.",
+    "exampleTh": "เธอหยุดอยู่ที่ธรณีประตู",
+    "verified": false
+  },
+  "5000-thrilled-adj": {
+    "thai": "ตื่นเต้นดีใจมาก",
+    "exampleEn": "We were thrilled with the news.",
+    "exampleTh": "เราตื่นเต้นดีใจกับข่าวมาก",
     "verified": false
   },
   "5000-thumb-n": {
