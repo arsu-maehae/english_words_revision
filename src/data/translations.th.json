@@ -30713,16 +30713,70 @@
     "exampleTh": "เธอมีทักษะการจัดการที่ดี",
     "verified": false
   },
+  "5000-orientation-n": {
+    "thai": "การปฐมนิเทศ, รสนิยมหรือแนวโน้ม, การวางทิศทาง",
+    "exampleEn": "New students attend an orientation day.",
+    "exampleTh": "นักศึกษาใหม่เข้าร่วมวันปฐมนิเทศ",
+    "verified": false
+  },
+  "5000-originate-v": {
+    "thai": "มีจุดกำเนิด, ริเริ่ม",
+    "exampleEn": "The custom originated in China.",
+    "exampleTh": "ประเพณีนี้มีต้นกำเนิดจากจีน",
+    "verified": false
+  },
+  "5000-outbreak-n": {
+    "thai": "การระบาด, การปะทุ",
+    "exampleEn": "There was an outbreak of dengue fever.",
+    "exampleTh": "เกิดการระบาดของไข้เลือดออก",
+    "verified": false
+  },
   "5000-outfit-n": {
     "thai": "ชุดแต่งกาย",
     "exampleEn": "She bought a new outfit for the party.",
     "exampleTh": "เธอซื้อชุดใหม่ไปงานเลี้ยง",
     "verified": false
   },
+  "5000-outing-n": {
+    "thai": "การออกไปเที่ยวสั้น ๆ",
+    "exampleEn": "The class went on an outing to the zoo.",
+    "exampleTh": "ทั้งชั้นออกไปเที่ยวสวนสัตว์",
+    "verified": false
+  },
+  "5000-outlet-n": {
+    "thai": "ร้านจำหน่าย, ช่องทางระบายออก, เต้ารับไฟฟ้า",
+    "exampleEn": "The company has outlets in every city.",
+    "exampleTh": "บริษัทมีร้านจำหน่ายในทุกเมือง",
+    "verified": false
+  },
+  "5000-outlook-n": {
+    "thai": "ทัศนคติต่อชีวิต, แนวโน้มในอนาคต",
+    "exampleEn": "She has a positive outlook on life.",
+    "exampleTh": "เธอมองชีวิตในแง่บวก",
+    "verified": false
+  },
   "5000-output-n": {
     "thai": "ผลผลิต, ปริมาณการผลิต",
     "exampleEn": "The factory increased its output.",
     "exampleTh": "โรงงานเพิ่มปริมาณการผลิต",
+    "verified": false
+  },
+  "5000-outrage-n": {
+    "thai": "ความโกรธแค้น, เรื่องอุกอาจ",
+    "exampleEn": "The decision caused public outrage.",
+    "exampleTh": "การตัดสินใจนั้นทำให้ประชาชนโกรธแค้น",
+    "verified": false
+  },
+  "5000-outrage-v": {
+    "thai": "ทำให้โกรธแค้น",
+    "exampleEn": "The news outraged local people.",
+    "exampleTh": "ข่าวนั้นทำให้คนในพื้นที่โกรธแค้น",
+    "verified": false
+  },
+  "5000-outsider-n": {
+    "thai": "คนนอก, ม้านอกสายตา",
+    "exampleEn": "She felt like an outsider at the party.",
+    "exampleTh": "เธอรู้สึกเป็นคนนอกในงานเลี้ยง",
     "verified": false
   },
   "5000-outstanding-adj": {
@@ -30737,10 +30791,52 @@
     "exampleTh": "เขาเอาชนะความกลัวน้ำได้",
     "verified": false
   },
+  "5000-overlook-v": {
+    "thai": "มองข้าม, มองเห็นจากที่สูง",
+    "exampleEn": "You have overlooked one important fact.",
+    "exampleTh": "คุณมองข้ามข้อเท็จจริงสำคัญข้อหนึ่ง",
+    "verified": false
+  },
+  "5000-overly-adv": {
+    "thai": "มากเกินไป",
+    "exampleEn": "She is not overly worried.",
+    "exampleTh": "เธอไม่ได้กังวลมากเกินไป",
+    "verified": false
+  },
   "5000-overnight-adv": {
     "thai": "ข้ามคืน, ชั่วข้ามคืน",
     "exampleEn": "We stayed overnight in Hua Hin.",
     "exampleTh": "เราค้างคืนที่หัวหิน",
+    "verified": false
+  },
+  "5000-oversee-v": {
+    "thai": "กำกับดูแล",
+    "exampleEn": "He oversees the whole project.",
+    "exampleTh": "เขากำกับดูแลโครงการทั้งหมด",
+    "verified": false
+  },
+  "5000-overtime-n": {
+    "thai": "เวลาทำงานล่วงเวลา, ค่าล่วงเวลา",
+    "exampleEn": "I worked overtime last night.",
+    "exampleTh": "เมื่อคืนฉันทำงานล่วงเวลา",
+    "verified": false
+  },
+  "5000-overturn-v": {
+    "thai": "กลับคำตัดสิน, พลิกคว่ำ",
+    "exampleEn": "The court overturned the decision.",
+    "exampleTh": "ศาลกลับคำตัดสิน",
+    "verified": false
+  },
+  "5000-overwhelm-v": {
+    "thai": "ท่วมท้นจนรับไม่ไหว, เอาชนะอย่างราบคาบ",
+    "exampleEn": "She was overwhelmed by the amount of work.",
+    "exampleTh": "งานมากมายจนเธอรับไม่ไหว",
+    "verified": false
+  },
+  "5000-overwhelming-adj": {
+    "thai": "ท่วมท้น",
+    "exampleEn": "An overwhelming majority voted yes.",
+    "exampleTh": "คนส่วนใหญ่อย่างท่วมท้นลงมติเห็นชอบ",
     "verified": false
   },
   "5000-ownership-n": {
@@ -30759,6 +30855,12 @@
     "thai": "ซอง, ห่อเล็ก",
     "exampleEn": "I bought a packet of biscuits.",
     "exampleTh": "ฉันซื้อบิสกิตมาหนึ่งห่อ",
+    "verified": false
+  },
+  "5000-pad-n": {
+    "thai": "สมุดฉีก, แผ่นรอง",
+    "exampleEn": "I wrote his number on a pad.",
+    "exampleTh": "ฉันจดเบอร์เขาลงในสมุดฉีก",
     "verified": false
   },
   "5000-palm-n": {
@@ -30803,10 +30905,34 @@
     "exampleTh": "สองกรณีนี้มีส่วนคล้ายคลึงกัน",
     "verified": false
   },
+  "5000-parameter-n": {
+    "thai": "กรอบกำหนด, ค่าพารามิเตอร์",
+    "exampleEn": "We must work within certain parameters.",
+    "exampleTh": "เราต้องทำงานภายในกรอบที่กำหนด",
+    "verified": false
+  },
+  "5000-parental-adj": {
+    "thai": "ของพ่อแม่",
+    "exampleEn": "You need parental permission.",
+    "exampleTh": "ต้องได้รับอนุญาตจากผู้ปกครอง",
+    "verified": false
+  },
   "5000-part-time-adj-adv": {
     "thai": "นอกเวลา, ไม่เต็มเวลา",
     "exampleEn": "She has a part-time job at a cafe.",
     "exampleTh": "เธอทำงานพาร์ตไทม์ที่คาเฟ่",
+    "verified": false
+  },
+  "5000-partial-adj": {
+    "thai": "บางส่วน, ลำเอียง",
+    "exampleEn": "The show was only a partial success.",
+    "exampleTh": "การแสดงประสบความสำเร็จเพียงบางส่วน",
+    "verified": false
+  },
+  "5000-partially-adv": {
+    "thai": "บางส่วน",
+    "exampleEn": "The road is partially blocked.",
+    "exampleTh": "ถนนถูกปิดบางส่วน",
     "verified": false
   },
   "5000-participation-n": {
@@ -30821,10 +30947,22 @@
     "exampleTh": "สองโรงเรียนทำงานร่วมมือกัน",
     "verified": false
   },
+  "5000-passing-n": {
+    "thai": "การผ่านไป, การเสียชีวิต",
+    "exampleEn": "The pain eased with the passing of time.",
+    "exampleTh": "ความเจ็บปวดค่อย ๆ จางลงตามกาลเวลา",
+    "verified": false
+  },
   "5000-passionate-adj": {
     "thai": "หลงใหลอย่างแรงกล้า, เร่าร้อน",
     "exampleEn": "He is passionate about football.",
     "exampleTh": "เขาหลงใหลฟุตบอลมาก",
+    "verified": false
+  },
+  "5000-passive-adj": {
+    "thai": "เฉื่อยชาไม่โต้ตอบ, ที่เป็นผู้ถูกกระทำ",
+    "exampleEn": "He played a passive role in the meeting.",
+    "exampleTh": "เขาเป็นฝ่ายนั่งเฉยในการประชุม",
     "verified": false
   },
   "5000-password-n": {
@@ -30833,16 +30971,52 @@
     "exampleTh": "อย่าบอกรหัสผ่านของคุณกับใคร",
     "verified": false
   },
+  "5000-pastor-n": {
+    "thai": "ศิษยาภิบาล",
+    "exampleEn": "The pastor gave a short speech.",
+    "exampleTh": "ศิษยาภิบาลกล่าวสั้น ๆ",
+    "verified": false
+  },
   "5000-patch-n": {
     "thai": "แผ่นปะ, หย่อม, แปลงเล็ก ๆ",
     "exampleEn": "He has patches on his jeans.",
     "exampleTh": "กางเกงยีนส์ของเขามีรอยปะ",
     "verified": false
   },
+  "5000-patent-n": {
+    "thai": "สิทธิบัตร",
+    "exampleEn": "The company holds a patent on the design.",
+    "exampleTh": "บริษัทถือสิทธิบัตรแบบนี้",
+    "verified": false
+  },
+  "5000-pathway-n": {
+    "thai": "ทางเดิน, เส้นทางสู่เป้าหมาย",
+    "exampleEn": "A narrow pathway leads to the beach.",
+    "exampleTh": "ทางเดินแคบ ๆ ทอดไปสู่ชายหาด",
+    "verified": false
+  },
   "5000-patience-n": {
     "thai": "ความอดทน",
     "exampleEn": "Teaching young children requires patience.",
     "exampleTh": "การสอนเด็กเล็กต้องใช้ความอดทน",
+    "verified": false
+  },
+  "5000-patrol-n": {
+    "thai": "การลาดตระเวน, หน่วยลาดตระเวน",
+    "exampleEn": "The soldiers are on patrol.",
+    "exampleTh": "ทหารกำลังลาดตระเวน",
+    "verified": false
+  },
+  "5000-patrol-v": {
+    "thai": "ลาดตระเวน",
+    "exampleEn": "Police patrol the area at night.",
+    "exampleTh": "ตำรวจลาดตระเวนบริเวณนี้ตอนกลางคืน",
+    "verified": false
+  },
+  "5000-patron-n": {
+    "thai": "ผู้อุปถัมภ์, ลูกค้าประจำ",
+    "exampleEn": "She is a patron of the arts.",
+    "exampleTh": "เธอเป็นผู้อุปถัมภ์งานศิลปะ",
     "verified": false
   },
   "5000-pause-n": {
@@ -30855,6 +31029,12 @@
     "thai": "หยุดชั่วคราว, หยุดพัก",
     "exampleEn": "She paused before answering the question.",
     "exampleTh": "เธอหยุดคิดก่อนตอบคำถาม",
+    "verified": false
+  },
+  "5000-peak-n": {
+    "thai": "จุดสูงสุด, ยอดเขา",
+    "exampleEn": "Traffic reaches its peak at six.",
+    "exampleTh": "การจราจรหนาแน่นสุดตอนหกโมง",
     "verified": false
   },
   "5000-peer-n": {
@@ -30887,10 +31067,52 @@
     "exampleTh": "ร้านนี้ปิดถาวรแล้ว",
     "verified": false
   },
+  "5000-persist-v": {
+    "thai": "ยังคงมีอยู่ต่อไป, ดื้อดึงทำต่อ",
+    "exampleEn": "If the pain persists, see a doctor.",
+    "exampleTh": "ถ้ายังปวดอยู่ให้ไปหาหมอ",
+    "verified": false
+  },
+  "5000-persistent-adj": {
+    "thai": "ไม่ลดละ, ที่เป็นอยู่เรื้อรัง",
+    "exampleEn": "He has a persistent cough.",
+    "exampleTh": "เขาไอไม่หายสักที",
+    "verified": false
+  },
+  "5000-personnel-n": {
+    "thai": "บุคลากร, ฝ่ายบุคคล",
+    "exampleEn": "All personnel must wear a badge.",
+    "exampleTh": "บุคลากรทุกคนต้องติดบัตร",
+    "verified": false
+  },
+  "5000-petition-n": {
+    "thai": "หนังสือร้องเรียนที่ลงชื่อกันหลายคน, คำร้องต่อศาล",
+    "exampleEn": "Thousands signed the petition.",
+    "exampleTh": "คนหลายพันลงชื่อในคำร้อง",
+    "verified": false
+  },
+  "5000-pharmaceutical-adj": {
+    "thai": "เกี่ยวกับเภสัชภัณฑ์",
+    "exampleEn": "She works for a pharmaceutical company.",
+    "exampleTh": "เธอทำงานที่บริษัทยา",
+    "verified": false
+  },
+  "5000-pharmaceutical-n": {
+    "thai": "ยาและเวชภัณฑ์",
+    "exampleEn": "The country exports pharmaceuticals.",
+    "exampleTh": "ประเทศนั้นส่งออกเวชภัณฑ์",
+    "verified": false
+  },
   "5000-pharmacy-n": {
     "thai": "ร้านขายยา, เภสัชศาสตร์",
     "exampleEn": "You can buy it at any pharmacy.",
     "exampleTh": "คุณหาซื้อได้ตามร้านขายยาทั่วไป",
+    "verified": false
+  },
+  "5000-philosopher-n": {
+    "thai": "นักปรัชญา",
+    "exampleEn": "Socrates was a famous philosopher.",
+    "exampleTh": "โสกราตีสเป็นนักปรัชญาที่มีชื่อเสียง",
     "verified": false
   },
   "5000-physician-n": {
@@ -30899,10 +31121,46 @@
     "exampleTh": "ปรึกษาแพทย์ก่อนใช้ยานี้",
     "verified": false
   },
+  "5000-pickup-n": {
+    "thai": "รถกระบะ, การมารับ, การเพิ่มขึ้น",
+    "exampleEn": "He drives an old pickup.",
+    "exampleTh": "เขาขับรถกระบะคันเก่า",
+    "verified": false
+  },
   "5000-pill-n": {
     "thai": "ยาเม็ด",
     "exampleEn": "Take one pill after each meal.",
     "exampleTh": "กินยาหนึ่งเม็ดหลังอาหารทุกมื้อ",
+    "verified": false
+  },
+  "5000-pioneer-n": {
+    "thai": "ผู้บุกเบิก",
+    "exampleEn": "She was a pioneer in heart surgery.",
+    "exampleTh": "เธอเป็นผู้บุกเบิกด้านการผ่าตัดหัวใจ",
+    "verified": false
+  },
+  "5000-pioneer-v": {
+    "thai": "บุกเบิก",
+    "exampleEn": "The hospital pioneered the new treatment.",
+    "exampleTh": "โรงพยาบาลแห่งนี้บุกเบิกวิธีรักษาใหม่",
+    "verified": false
+  },
+  "5000-pipeline-n": {
+    "thai": "ท่อส่งขนาดใหญ่, สิ่งที่อยู่ระหว่างเตรียมการ",
+    "exampleEn": "The pipeline carries gas to the city.",
+    "exampleTh": "ท่อส่งก๊าซเข้าสู่เมือง",
+    "verified": false
+  },
+  "5000-pirate-n": {
+    "thai": "โจรสลัด, ผู้ละเมิดลิขสิทธิ์",
+    "exampleEn": "The ship was attacked by pirates.",
+    "exampleTh": "เรือถูกโจรสลัดโจมตี",
+    "verified": false
+  },
+  "5000-pit-n": {
+    "thai": "หลุมลึก, เหมือง, เมล็ดแข็งของผลไม้",
+    "exampleEn": "They dug a deep pit.",
+    "exampleTh": "พวกเขาขุดหลุมลึก",
     "verified": false
   },
   "5000-pity-n": {
@@ -30917,10 +31175,94 @@
     "exampleTh": "หลักสูตรมีการฝึกงานด้วย",
     "verified": false
   },
+  "5000-plea-n": {
+    "thai": "คำวิงวอน, คำให้การต่อศาล",
+    "exampleEn": "He made a plea for help.",
+    "exampleTh": "เขาวิงวอนขอความช่วยเหลือ",
+    "verified": false
+  },
+  "5000-plead-v": {
+    "thai": "วิงวอน, ให้การต่อศาล",
+    "exampleEn": "She pleaded with him to stay.",
+    "exampleTh": "เธอวิงวอนให้เขาอยู่ต่อ",
+    "verified": false
+  },
+  "5000-pledge-n": {
+    "thai": "คำมั่นสัญญา",
+    "exampleEn": "The government made a pledge to cut taxes.",
+    "exampleTh": "รัฐบาลให้คำมั่นว่าจะลดภาษี",
+    "verified": false
+  },
+  "5000-pledge-v": {
+    "thai": "ให้คำมั่น",
+    "exampleEn": "They pledged to support the school.",
+    "exampleTh": "พวกเขาให้คำมั่นว่าจะสนับสนุนโรงเรียน",
+    "verified": false
+  },
+  "5000-plug-n": {
+    "thai": "ปลั๊กไฟ, จุกอุด",
+    "exampleEn": "The plug does not fit the socket.",
+    "exampleTh": "ปลั๊กเสียบกับเต้ารับไม่ได้",
+    "verified": false
+  },
+  "5000-plug-v": {
+    "thai": "อุด, เสียบ",
+    "exampleEn": "He plugged the hole with a cloth.",
+    "exampleTh": "เขาเอาผ้าอุดรู",
+    "verified": false
+  },
+  "5000-plunge-v": {
+    "thai": "ดิ่งลง, กระโจนลง",
+    "exampleEn": "The price of oil plunged.",
+    "exampleTh": "ราคาน้ำมันดิ่งลง",
+    "verified": false
+  },
+  "5000-pole-n": {
+    "thai": "เสา, ขั้วโลก",
+    "exampleEn": "The flag hangs from a tall pole.",
+    "exampleTh": "ธงแขวนอยู่บนเสาสูง",
+    "verified": false
+  },
+  "5000-poll-n": {
+    "thai": "การสำรวจความคิดเห็น, การลงคะแนนเสียง",
+    "exampleEn": "A recent poll shows support for the plan.",
+    "exampleTh": "ผลสำรวจล่าสุดพบว่ามีคนสนับสนุนแผนนี้",
+    "verified": false
+  },
+  "5000-pond-n": {
+    "thai": "บ่อน้ำ, สระเล็ก",
+    "exampleEn": "There are fish in the pond.",
+    "exampleTh": "มีปลาอยู่ในบ่อ",
+    "verified": false
+  },
+  "5000-pop-v": {
+    "thai": "แตกดังโป๊ะ, แวะไปแป๊บหนึ่ง, โผล่ขึ้นมา",
+    "exampleEn": "The balloon popped.",
+    "exampleTh": "ลูกโป่งแตกดังโป๊ะ",
+    "verified": false
+  },
+  "5000-portfolio-n": {
+    "thai": "แฟ้มสะสมผลงาน, กลุ่มหลักทรัพย์ที่ลงทุน",
+    "exampleEn": "The artist showed me her portfolio.",
+    "exampleTh": "ศิลปินให้ฉันดูแฟ้มผลงานของเธอ",
+    "verified": false
+  },
   "5000-portion-n": {
     "thai": "ส่วน, ปริมาณอาหารหนึ่งที่",
     "exampleEn": "The restaurant serves large portions.",
     "exampleTh": "ร้านอาหารนี้ให้อาหารจานใหญ่",
+    "verified": false
+  },
+  "5000-portray-v": {
+    "thai": "ถ่ายทอดภาพให้เห็น, แสดงบทเป็น",
+    "exampleEn": "The film portrays life in a small town.",
+    "exampleTh": "ภาพยนตร์ถ่ายทอดชีวิตในเมืองเล็ก",
+    "verified": false
+  },
+  "5000-postpone-v": {
+    "thai": "เลื่อนออกไป",
+    "exampleEn": "The match was postponed because of rain.",
+    "exampleTh": "การแข่งขันถูกเลื่อนเพราะฝน",
     "verified": false
   },
   "5000-potentially-adv": {
@@ -30929,10 +31271,22 @@
     "exampleTh": "นี่เป็นสถานการณ์ที่อาจเป็นอันตรายได้",
     "verified": false
   },
+  "5000-practitioner-n": {
+    "thai": "ผู้ประกอบวิชาชีพ",
+    "exampleEn": "She is a medical practitioner.",
+    "exampleTh": "เธอเป็นผู้ประกอบวิชาชีพแพทย์",
+    "verified": false
+  },
   "5000-precede-v": {
     "thai": "เกิดก่อน, นำหน้า",
     "exampleEn": "A short film preceded the main programme.",
     "exampleTh": "มีหนังสั้นฉายก่อนรายการหลัก",
+    "verified": false
+  },
+  "5000-precedent-n": {
+    "thai": "แบบอย่างที่เคยมีมาก่อน",
+    "exampleEn": "This decision sets a precedent.",
+    "exampleTh": "คำตัดสินนี้สร้างบรรทัดฐานใหม่",
     "verified": false
   },
   "5000-precious-adj": {
@@ -30953,10 +31307,34 @@
     "exampleTh": "การประชุมเริ่มตอนเก้าโมงตรงเป๊ะ",
     "verified": false
   },
+  "5000-precision-n": {
+    "thai": "ความแม่นยำ",
+    "exampleEn": "The parts are made with great precision.",
+    "exampleTh": "ชิ้นส่วนผลิตอย่างแม่นยำมาก",
+    "verified": false
+  },
+  "5000-predator-n": {
+    "thai": "สัตว์ผู้ล่า, ผู้ที่คอยเอาเปรียบผู้อื่น",
+    "exampleEn": "Lions are powerful predators.",
+    "exampleTh": "สิงโตเป็นนักล่าที่ทรงพลัง",
+    "verified": false
+  },
+  "5000-predecessor-n": {
+    "thai": "คนที่ดำรงตำแหน่งก่อนหน้า, รุ่นก่อน",
+    "exampleEn": "The new manager praised his predecessor.",
+    "exampleTh": "ผู้จัดการคนใหม่กล่าวชมคนก่อน",
+    "verified": false
+  },
   "5000-predictable-adj": {
     "thai": "คาดเดาได้",
     "exampleEn": "The end of the film was predictable.",
     "exampleTh": "ตอนจบของหนังเดาได้ง่าย",
+    "verified": false
+  },
+  "5000-predominantly-adv": {
+    "thai": "โดยส่วนใหญ่",
+    "exampleEn": "The population is predominantly Buddhist.",
+    "exampleTh": "ประชากรส่วนใหญ่นับถือพุทธ",
     "verified": false
   },
   "5000-preference-n": {
@@ -30965,10 +31343,112 @@
     "exampleTh": "คุณอยากดื่มชาหรือกาแฟมากกว่ากัน",
     "verified": false
   },
+  "5000-pregnancy-n": {
+    "thai": "การตั้งครรภ์",
+    "exampleEn": "Avoid alcohol during pregnancy.",
+    "exampleTh": "งดแอลกอฮอล์ระหว่างตั้งครรภ์",
+    "verified": false
+  },
+  "5000-prejudice-n": {
+    "thai": "อคติ",
+    "exampleEn": "We must fight racial prejudice.",
+    "exampleTh": "เราต้องต่อสู้กับอคติทางเชื้อชาติ",
+    "verified": false
+  },
+  "5000-preliminary-adj": {
+    "thai": "เบื้องต้น",
+    "exampleEn": "These are only preliminary results.",
+    "exampleTh": "นี่เป็นเพียงผลเบื้องต้น",
+    "verified": false
+  },
+  "5000-premise-n": {
+    "thai": "ข้อสมมติฐานที่ใช้เป็นหลัก",
+    "exampleEn": "His argument is based on a false premise.",
+    "exampleTh": "ข้อโต้แย้งของเขาตั้งอยู่บนสมมติฐานที่ผิด",
+    "verified": false
+  },
+  "5000-premium-n": {
+    "thai": "เบี้ยประกัน, เงินส่วนเพิ่ม",
+    "exampleEn": "My insurance premium has gone up.",
+    "exampleTh": "เบี้ยประกันของฉันขึ้น",
+    "verified": false
+  },
+  "5000-prescribe-v": {
+    "thai": "สั่งยา, กำหนดให้ทำ",
+    "exampleEn": "The doctor prescribed some medicine.",
+    "exampleTh": "หมอสั่งยาให้",
+    "verified": false
+  },
+  "5000-prescription-n": {
+    "thai": "ใบสั่งยา",
+    "exampleEn": "You need a prescription for this drug.",
+    "exampleTh": "ยาตัวนี้ต้องมีใบสั่งแพทย์",
+    "verified": false
+  },
+  "5000-presently-adv": {
+    "thai": "ในขณะนี้, อีกไม่ช้า",
+    "exampleEn": "She is presently working in Japan.",
+    "exampleTh": "ปัจจุบันเธอทำงานอยู่ที่ญี่ปุ่น",
+    "verified": false
+  },
+  "5000-preservation-n": {
+    "thai": "การอนุรักษ์, การถนอมรักษา",
+    "exampleEn": "The group works for the preservation of forests.",
+    "exampleTh": "กลุ่มนี้ทำงานเพื่ออนุรักษ์ป่าไม้",
+    "verified": false
+  },
+  "5000-preside-v": {
+    "thai": "เป็นประธาน",
+    "exampleEn": "The mayor presided over the meeting.",
+    "exampleTh": "นายกเทศมนตรีเป็นประธานในการประชุม",
+    "verified": false
+  },
+  "5000-presidency-n": {
+    "thai": "ตำแหน่งประธานาธิบดี, ช่วงเวลาที่ดำรงตำแหน่งประธาน",
+    "exampleEn": "The law changed during his presidency.",
+    "exampleTh": "กฎหมายเปลี่ยนในช่วงที่เขาเป็นประธานาธิบดี",
+    "verified": false
+  },
   "5000-presidential-adj": {
     "thai": "เกี่ยวกับประธานาธิบดี",
     "exampleEn": "The presidential election is in November.",
     "exampleTh": "การเลือกตั้งประธานาธิบดีมีขึ้นในเดือนพฤศจิกายน",
+    "verified": false
+  },
+  "5000-prestigious-adj": {
+    "thai": "ทรงเกียรติ, มีชื่อเสียงเป็นที่ยกย่อง",
+    "exampleEn": "She won a prestigious award.",
+    "exampleTh": "เธอได้รับรางวัลอันทรงเกียรติ",
+    "verified": false
+  },
+  "5000-presumably-adv": {
+    "thai": "คาดว่า, น่าจะ",
+    "exampleEn": "Presumably, he missed the bus.",
+    "exampleTh": "เขาน่าจะตกรถเมล์",
+    "verified": false
+  },
+  "5000-presume-v": {
+    "thai": "สันนิษฐาน, ทึกทักเอา",
+    "exampleEn": "I presume you have met each other.",
+    "exampleTh": "ฉันเดาว่าพวกคุณคงเคยเจอกันแล้ว",
+    "verified": false
+  },
+  "5000-prevail-v": {
+    "thai": "มีอยู่ทั่วไป, มีชัยในที่สุด",
+    "exampleEn": "This belief still prevails in some areas.",
+    "exampleTh": "ความเชื่อนี้ยังแพร่หลายในบางพื้นที่",
+    "verified": false
+  },
+  "5000-prevalence-n": {
+    "thai": "ความชุก, ความแพร่หลาย",
+    "exampleEn": "The study measures the prevalence of obesity.",
+    "exampleTh": "การศึกษานี้วัดความชุกของโรคอ้วน",
+    "verified": false
+  },
+  "5000-prevention-n": {
+    "thai": "การป้องกัน",
+    "exampleEn": "Crime prevention is important.",
+    "exampleTh": "การป้องกันอาชญากรรมเป็นเรื่องสำคัญ",
     "verified": false
   },
   "5000-preview-n": {
@@ -30981,6 +31461,12 @@
     "thai": "ดูตัวอย่างก่อน, จัดให้ชมล่วงหน้า",
     "exampleEn": "You can preview the document before printing.",
     "exampleTh": "คุณดูตัวอย่างเอกสารก่อนพิมพ์ได้",
+    "verified": false
+  },
+  "5000-prey-n": {
+    "thai": "เหยื่อของสัตว์ผู้ล่า",
+    "exampleEn": "The eagle caught its prey.",
+    "exampleTh": "นกอินทรีจับเหยื่อได้",
     "verified": false
   },
   "5000-pride-n": {
@@ -31001,10 +31487,28 @@
     "exampleTh": "ข้าวเป็นอาหารหลักของที่นี่",
     "verified": false
   },
+  "5000-principal-n": {
+    "thai": "ครูใหญ่, เงินต้น, ตัวการหลัก",
+    "exampleEn": "The principal spoke to the students.",
+    "exampleTh": "ครูใหญ่พูดกับนักเรียน",
+    "verified": false
+  },
   "5000-prior-adj": {
     "thai": "ก่อนหน้า, มาก่อน",
     "exampleEn": "No prior experience is needed.",
     "exampleTh": "ไม่จำเป็นต้องมีประสบการณ์มาก่อน",
+    "verified": false
+  },
+  "5000-prioritize-v": {
+    "thai": "จัดลำดับความสำคัญ, ให้ความสำคัญก่อน",
+    "exampleEn": "You need to prioritize your tasks.",
+    "exampleTh": "คุณต้องจัดลำดับความสำคัญของงาน",
+    "verified": false
+  },
+  "5000-privilege-n": {
+    "thai": "สิทธิพิเศษ, เกียรติ",
+    "exampleEn": "Education should not be a privilege.",
+    "exampleTh": "การศึกษาไม่ควรเป็นสิทธิพิเศษ",
     "verified": false
   },
   "5000-probability-n": {
@@ -31019,10 +31523,82 @@
     "exampleTh": "สาเหตุของเพลิงไหม้น่าจะมาจากการสูบบุหรี่",
     "verified": false
   },
+  "5000-probe-n": {
+    "thai": "การสอบสวนเจาะลึก, อุปกรณ์สำรวจ",
+    "exampleEn": "Police launched a probe into the fire.",
+    "exampleTh": "ตำรวจเริ่มสอบสวนเหตุไฟไหม้",
+    "verified": false
+  },
+  "5000-probe-v": {
+    "thai": "สอบสวนเจาะลึก, แหย่สำรวจ",
+    "exampleEn": "Reporters probed into his past.",
+    "exampleTh": "นักข่าวขุดคุ้ยอดีตของเขา",
+    "verified": false
+  },
+  "5000-problematic-adj": {
+    "thai": "เป็นปัญหา, ยุ่งยาก",
+    "exampleEn": "The new rule is problematic.",
+    "exampleTh": "กฎใหม่ข้อนี้มีปัญหา",
+    "verified": false
+  },
   "5000-proceed-v": {
     "thai": "ดำเนินการต่อ, เดินหน้าต่อไป",
     "exampleEn": "We decided to proceed with the plan.",
     "exampleTh": "เราตัดสินใจเดินหน้าตามแผนต่อไป",
+    "verified": false
+  },
+  "5000-proceeding-n": {
+    "thai": "การดำเนินคดี, เหตุการณ์ที่ดำเนินไป",
+    "exampleEn": "They started legal proceedings against him.",
+    "exampleTh": "พวกเขาเริ่มดำเนินคดีกับเขา",
+    "verified": false
+  },
+  "5000-proceeds-n": {
+    "thai": "รายได้จากการขายหรือจัดงาน",
+    "exampleEn": "The proceeds will go to charity.",
+    "exampleTh": "รายได้จะนำไปบริจาคการกุศล",
+    "verified": false
+  },
+  "5000-processing-n": {
+    "thai": "การแปรรูป, การประมวลผล",
+    "exampleEn": "The fish is sent for processing.",
+    "exampleTh": "ปลาถูกส่งไปแปรรูป",
+    "verified": false
+  },
+  "5000-processor-n": {
+    "thai": "หน่วยประมวลผล, ผู้แปรรูป",
+    "exampleEn": "This computer has a fast processor.",
+    "exampleTh": "คอมพิวเตอร์เครื่องนี้มีหน่วยประมวลผลที่เร็ว",
+    "verified": false
+  },
+  "5000-proclaim-v": {
+    "thai": "ประกาศ",
+    "exampleEn": "The country proclaimed its independence.",
+    "exampleTh": "ประเทศนั้นประกาศเอกราช",
+    "verified": false
+  },
+  "5000-productive-adj": {
+    "thai": "ให้ผลผลิตสูง, ได้ผลดี",
+    "exampleEn": "We had a very productive meeting.",
+    "exampleTh": "การประชุมของเราได้ผลดีมาก",
+    "verified": false
+  },
+  "5000-productivity-n": {
+    "thai": "ผลิตภาพ, ประสิทธิภาพการผลิต",
+    "exampleEn": "The new system increased productivity.",
+    "exampleTh": "ระบบใหม่ช่วยเพิ่มผลผลิต",
+    "verified": false
+  },
+  "5000-profitable-adj": {
+    "thai": "มีกำไร, เป็นประโยชน์",
+    "exampleEn": "It is a highly profitable business.",
+    "exampleTh": "เป็นธุรกิจที่ทำกำไรสูง",
+    "verified": false
+  },
+  "5000-profound-adj": {
+    "thai": "ลึกซึ้ง, ใหญ่หลวง",
+    "exampleEn": "The book had a profound effect on me.",
+    "exampleTh": "หนังสือเล่มนี้ส่งผลต่อฉันอย่างลึกซึ้ง",
     "verified": false
   },
   "5000-programming-n": {
@@ -31043,6 +31619,18 @@
     "exampleTh": "กฎหมายห้ามสูบบุหรี่ในร้านอาหาร",
     "verified": false
   },
+  "5000-projection-n": {
+    "thai": "การคาดการณ์, การฉายภาพ",
+    "exampleEn": "Sales projections look good.",
+    "exampleTh": "ยอดขายที่คาดการณ์ไว้ดูดี",
+    "verified": false
+  },
+  "5000-prominent-adj": {
+    "thai": "มีชื่อเสียงโดดเด่น, เด่นสะดุดตา",
+    "exampleEn": "He is a prominent lawyer.",
+    "exampleTh": "เขาเป็นทนายความที่มีชื่อเสียง",
+    "verified": false
+  },
   "5000-promising-adj": {
     "thai": "มีแวว, มีอนาคต",
     "exampleEn": "She is a promising young artist.",
@@ -31059,6 +31647,18 @@
     "thai": "กระตุ้นให้เกิด, ทำให้, บอกบท",
     "exampleEn": "The news prompted many questions.",
     "exampleTh": "ข่าวนั้นทำให้เกิดคำถามมากมาย",
+    "verified": false
+  },
+  "5000-pronounced-adj": {
+    "thai": "เด่นชัด",
+    "exampleEn": "He walks with a pronounced limp.",
+    "exampleTh": "เขาเดินกะเผลกอย่างเห็นได้ชัด",
+    "verified": false
+  },
+  "5000-propaganda-n": {
+    "thai": "การโฆษณาชวนเชื่อ",
+    "exampleEn": "The film was used as propaganda.",
+    "exampleTh": "ภาพยนตร์ถูกใช้เป็นการโฆษณาชวนเชื่อ",
     "verified": false
   },
   "5000-proportion-n": {
