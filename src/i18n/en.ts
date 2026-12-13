@@ -425,8 +425,8 @@ export const en = {
   'account.deleteCloud.others':
     'Sign out on your other devices first, or they will upload their newer changes again.',
   'account.deleteCloud.login':
-    'Your login account (your email address) still exists. To have it removed, ask the person who runs this app.',
-  'account.deleteCloud.how': 'How to have it removed',
+    'Your login account (your email address) still exists. To have it removed, open a request on the project’s issues page. That page is public, so do not write your email address there.',
+  'account.deleteCloud.how': 'Open GitHub Issues',
   'account.deleteCloud.type': 'Type DELETE to confirm',
   'account.deleteCloud.done': 'Cloud data deleted. You are signed out.',
   'account.deleteCloud.failed':

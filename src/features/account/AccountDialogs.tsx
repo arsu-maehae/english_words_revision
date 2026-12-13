@@ -8,8 +8,8 @@ import { danger, muted, primary, secondary, warning, field } from './styles.ts'
 
 /** Typed to confirm, in every language. */
 export const DELETE_WORD = 'DELETE'
-const DOCS_URL =
-  'https://github.com/arsu-maehae/english_words_revision/blob/main/docs/sync.md#removing-a-login-account'
+/** Where to ask for a login account to be removed. A fork should use its own. */
+const ISSUES_URL = 'https://github.com/arsu-maehae/english_words_revision/issues'
 
 function Dialog({
   title,
@@ -200,7 +200,7 @@ export function DeleteCloudDialog({
         <p className="text-sm">
           {t('account.deleteCloud.login')}{' '}
           <a
-            href={DOCS_URL}
+            href={ISSUES_URL}
             target="_blank"
             rel="noreferrer"
             className="font-medium text-indigo-700 underline dark:text-indigo-300"

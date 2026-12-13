@@ -403,8 +403,9 @@ export const th: Dictionary = {
   'account.deleteCloud.body':
     'ลบข้อมูลการเรียนทั้งหมดของบัญชีนี้ที่เก็บไว้ออนไลน์ ข้อมูลในอุปกรณ์นี้ยังอยู่ และระบบจะพาคุณออกจากระบบบนอุปกรณ์นี้',
   'account.deleteCloud.others': 'ออกจากระบบบนอุปกรณ์อื่นก่อน ไม่อย่างนั้นอุปกรณ์เหล่านั้นจะส่งข้อมูลใหม่ขึ้นไปอีก',
-  'account.deleteCloud.login': 'บัญชีเข้าสู่ระบบ (อีเมลของคุณ) ยังคงอยู่ ถ้าต้องการให้ลบ ให้แจ้งผู้ดูแลแอปนี้',
-  'account.deleteCloud.how': 'วิธีขอลบบัญชี',
+  'account.deleteCloud.login':
+    'บัญชีเข้าสู่ระบบ (อีเมลของคุณ) ยังคงอยู่ ถ้าต้องการให้ลบ แจ้งได้ที่หน้า Issues ของโปรเจกต์ หน้านี้เป็นสาธารณะ อย่าเขียนอีเมลของคุณลงไป',
+  'account.deleteCloud.how': 'เปิด GitHub Issues',
   'account.deleteCloud.type': 'พิมพ์ DELETE เพื่อยืนยัน',
   'account.deleteCloud.done': 'ลบข้อมูลบนคลาวด์แล้ว และออกจากระบบแล้ว',
   'account.deleteCloud.failed': 'ลบข้อมูลบนคลาวด์ไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองใหม่',
@@ -412,7 +413,7 @@ export const th: Dictionary = {
   'sync.syncing': 'กำลังซิงค์…',
   'sync.synced': 'ซิงค์แล้ว · {time}',
   'sync.offline': 'ออฟไลน์อยู่ จะซิงค์ให้ภายหลัง',
-  'sync.expired': 'เซสชันหมดอายุ โปรดเข้าสู่ระบบอีกครั้ง',
+  'sync.expired': 'เซสชันหมดอายุ เข้าสู่ระบบอีกครั้ง',
   'sync.error': 'ซิงค์ไม่สำเร็จ',
   'sync.iconLabel': 'การซิงค์: {status}',
   'sync.short.synced': 'เป็นปัจจุบันแล้ว',

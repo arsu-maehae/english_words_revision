@@ -4,6 +4,20 @@ What the automated tests cannot show: real emails, the real Supabase project,
 its Row Level Security and two real devices. Tick each box, and note anything
 that differs from **Expected**.
 
+## Not yet run by hand
+
+As of 13 December 2026 these sections have been skipped. Their behaviour is
+covered by **automated tests only**, which use an in-memory server and a
+stand-in for sign-in, so it has not been seen on a real project.
+
+| Section                           | Automated tests                                                           |
+| --------------------------------- | ------------------------------------------------------------------------- |
+| 3. Changes on both while offline  | `src/lib/sync/engine.test.ts`                                             |
+| 5. Reset                          | `src/lib/sync/engine.test.ts`, `src/db/syncMeta.test.ts`                  |
+| 7. An expired session             | `src/lib/auth/controller.test.ts`, `AccountSection.test.tsx`              |
+| 8. A second account on one device | `src/lib/auth/controller.test.ts`, `AccountSection.test.tsx`              |
+| 9. Delete my cloud data           | `src/lib/auth/controller.test.ts`, `src/lib/sync/supabaseBackend.test.ts` |
+
 ## Before you start
 
 - **Export a backup** of any study data you care about (Settings → Backup).

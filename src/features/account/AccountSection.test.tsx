@@ -308,9 +308,9 @@ describe('signed in', () => {
     await user.click(button('Delete my cloud data'))
     const box = await dialog()
     expect(box).toHaveTextContent('Your login account (your email address) still exists.')
-    expect(within(box).getByRole('link', { name: 'How to have it removed' })).toHaveAttribute(
+    expect(within(box).getByRole('link', { name: 'Open GitHub Issues' })).toHaveAttribute(
       'href',
-      expect.stringContaining('docs/sync.md#removing-a-login-account'),
+      'https://github.com/arsu-maehae/english_words_revision/issues',
     )
     const confirm = within(box).getByRole('button', { name: 'Delete my cloud data' })
     await user.type(within(box).getByRole('textbox'), 'delete')

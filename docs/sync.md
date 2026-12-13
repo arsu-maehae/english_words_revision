@@ -206,9 +206,12 @@ Deleting cloud data does not remove the login account: its email address stays
 in Supabase Auth, and the app cannot remove it (that needs a key that must never
 be in a browser).
 
-- **If you use someone else's copy of the app:** ask the person who runs it to
-  delete your account, from the email address of the account. Do not put your
-  address in a public issue.
+- **If you use the app:** open a request on the project's
+  [GitHub Issues](https://github.com/arsu-maehae/english_words_revision/issues)
+  page. Issues are public, so **do not write your email address there**: the
+  maintainer answers and agrees with you how to confirm privately which account
+  is yours. A fork should point the link in `AccountDialogs.tsx` at its own
+  repository.
 - **If you run it:** in Supabase, open **Authentication → Users**, find the
   address and choose **Delete user**. Any rows left are deleted with it.
 
@@ -265,3 +268,6 @@ Supabase removes everything.
   keeps working locally and syncs when the project is resumed.
 - The automated tests use an in-memory server and a stand-in for sign-in. What
   only a real project can show is in [sync-manual-test.md](sync-manual-test.md).
+  Its offline, reset, expired-session, second-account and delete-cloud-data
+  checks (sections 3, 5, 7, 8 and 9) have not been run by hand: they are covered
+  by automated tests only.
