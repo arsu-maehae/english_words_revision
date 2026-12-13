@@ -31,3 +31,6 @@ Thumbs.db
 
 # Derived from src/data/vocab.json by `npm run translations:prepare`
 data/translations/todo/
+
+# Working sheets from `npm run translations:sample`
+data/review/

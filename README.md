@@ -123,11 +123,28 @@ The Thai meanings and example sentences were written with AI assistance (Claude)
 
 **Coverage as of 13 December 2026:** all 5,921 entries (100%), from 60 batches. See the [translations report](data/reports/translations-report.md).
 
-Each translation has a `verified` flag, and every generated one is `false`. To review them:
+Each translation has a `verified` flag, and every generated one is `false` until a person has checked it.
 
-1. In the app, open **Browse**, pick a word and choose **Edit translation**. Tick **I have checked this translation** when you are satisfied.
+## Reviewing translations
+
+**1. Draw a sample.**
+
+```bash
+npm run translations:sample                                  # default seed, 20 per deck
+npm run translations:sample -- --seed 7 --per-group 10
+```
+
+This writes `data/review/review-sample.md` (a working file, not committed): a random sample from each of the six decks, plus 30 words that list 2 or 3 meanings, where an example may show a later meaning than the first. Fill in the columns **Meaning OK?**, **Example OK?** and **Sounds natural?**. The same seed gives the same sheet. Words already verified are left out, and only they are replaced by others. A sheet with answers in it is not overwritten without `--force`.
+
+**2. Correct the entries.**
+
+1. In the app, open **Browse**, find the word and choose **Edit translation**. Fix what is wrong, and tick **I have checked this translation**. Tick it for correct entries too, so that they are not sampled again.
 2. Press **Export my edits**.
-3. Run `npm run translations:apply-edits -- path/to/edits.json`, which writes your corrections back into the batches.
+3. Run `npm run translations:apply-edits -- path/to/edits.json`. It writes your corrections into the batches and rebuilds the translations file. Commit the result.
+
+**3. Record the result** here, one line per review, as "N of M entries reviewed, E errors found, date".
+
+No review recorded yet.
 
 ## Testing
 
@@ -135,7 +152,7 @@ Each translation has a `verified` flag, and every generated one is `false`. To r
 npm test
 ```
 
-1153 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1164 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
@@ -173,6 +190,7 @@ Then open <http://localhost:4173/english_words_revision/>. The build is served u
 | `npm run translations:prepare`               | Write the next translation batches to fill in                |
 | `npm run translations:build`                 | Validate the finished batches and merge them                 |
 | `npm run translations:apply-edits -- <file>` | Put corrections exported from the app into the batches       |
+| `npm run translations:sample`                | Write a sheet of translations for a person to check          |
 
 Deployment is automatic: when CI passes on `main`, the [deploy workflow](.github/workflows/deploy.yml) publishes to GitHub Pages.
 

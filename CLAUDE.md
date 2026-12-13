@@ -150,4 +150,4 @@ Adding an optional field to a stored row needs no schema version when the field 
 
 ## Commands
 
-`npm run dev` · `build` · `preview` · `lint` · `format` · `test` · `test:watch` · `build:vocab` · `translations:prepare` · `translations:build` · `translations:apply-edits`
+`npm run dev` · `build` · `preview` · `lint` · `format` · `test` · `test:watch` · `build:vocab` · `translations:prepare` · `translations:build` · `translations:apply-edits` · `translations:sample`
