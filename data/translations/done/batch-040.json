@@ -1,0 +1,606 @@
+{
+  "batch": "040",
+  "entries": {
+    "5000-console-n": {
+      "thai": "แผงควบคุม, เครื่องเล่นเกมคอนโซล",
+      "exampleEn": "The pilot checked the lights on the console.",
+      "exampleTh": "นักบินตรวจไฟบนแผงควบคุม",
+      "verified": false
+    },
+    "5000-conspiracy-n": {
+      "thai": "การสมคบคิด, แผนลับ",
+      "exampleEn": "He was accused of conspiracy to steal.",
+      "exampleTh": "เขาถูกกล่าวหาว่าสมคบกันลักทรัพย์",
+      "verified": false
+    },
+    "5000-consult-v": {
+      "thai": "ปรึกษา, ค้นคว้าข้อมูลจาก",
+      "exampleEn": "You should consult a doctor.",
+      "exampleTh": "คุณควรปรึกษาแพทย์",
+      "verified": false
+    },
+    "5000-consultant-n": {
+      "thai": "ที่ปรึกษา, แพทย์ผู้เชี่ยวชาญ",
+      "exampleEn": "The company hired a management consultant.",
+      "exampleTh": "บริษัทจ้างที่ปรึกษาด้านการจัดการ",
+      "verified": false
+    },
+    "5000-consumption-n": {
+      "thai": "การบริโภค, การใช้สิ้นเปลือง",
+      "exampleEn": "We need to reduce our energy consumption.",
+      "exampleTh": "เราต้องลดการใช้พลังงาน",
+      "verified": false
+    },
+    "5000-controversial-adj": {
+      "thai": "เป็นที่ถกเถียง, อื้อฉาว",
+      "exampleEn": "The new law is very controversial.",
+      "exampleTh": "กฎหมายใหม่เป็นที่ถกเถียงกันมาก",
+      "verified": false
+    },
+    "5000-controversy-n": {
+      "thai": "ข้อโต้แย้ง, ความขัดแย้งในสังคม",
+      "exampleEn": "The decision caused a lot of controversy.",
+      "exampleTh": "การตัดสินใจครั้งนั้นก่อให้เกิดข้อถกเถียงมาก",
+      "verified": false
+    },
+    "5000-convenience-n": {
+      "thai": "ความสะดวกสบาย",
+      "exampleEn": "We bought it for convenience.",
+      "exampleTh": "เราซื้อมันมาเพื่อความสะดวก",
+      "verified": false
+    },
+    "5000-convention-n": {
+      "thai": "การประชุมใหญ่, ธรรมเนียมปฏิบัติ, อนุสัญญา",
+      "exampleEn": "She attended a teachers' convention.",
+      "exampleTh": "เธอเข้าร่วมการประชุมใหญ่ของครู",
+      "verified": false
+    },
+    "5000-conventional-adj": {
+      "thai": "ตามแบบแผนเดิม, ธรรมดาทั่วไป",
+      "exampleEn": "He prefers conventional medicine.",
+      "exampleTh": "เขาชอบการแพทย์แผนปัจจุบันมากกว่า",
+      "verified": false
+    },
+    "5000-convey-v": {
+      "thai": "สื่อ, ถ่ายทอด, ขนส่ง",
+      "exampleEn": "The photo conveys a sense of peace.",
+      "exampleTh": "ภาพถ่ายนี้สื่อถึงความสงบ",
+      "verified": false
+    },
+    "5000-convincing-adj": {
+      "thai": "น่าเชื่อ, ฟังขึ้น",
+      "exampleEn": "She gave a convincing reason.",
+      "exampleTh": "เธอให้เหตุผลที่ฟังขึ้น",
+      "verified": false
+    },
+    "5000-cop-n": {
+      "thai": "ตำรวจ (ภาษาปาก)",
+      "exampleEn": "A cop stopped our car.",
+      "exampleTh": "ตำรวจเรียกให้รถเราหยุด",
+      "verified": false
+    },
+    "5000-cope-v": {
+      "thai": "รับมือ, จัดการได้",
+      "exampleEn": "How do you cope with stress?",
+      "exampleTh": "คุณรับมือกับความเครียดอย่างไร",
+      "verified": false
+    },
+    "5000-corporation-n": {
+      "thai": "บริษัทขนาดใหญ่, นิติบุคคล",
+      "exampleEn": "He works for a large corporation.",
+      "exampleTh": "เขาทำงานให้บริษัทขนาดใหญ่",
+      "verified": false
+    },
+    "5000-corridor-n": {
+      "thai": "ทางเดินในอาคาร, ระเบียงทางเดิน",
+      "exampleEn": "The toilet is at the end of the corridor.",
+      "exampleTh": "ห้องน้ำอยู่สุดทางเดิน",
+      "verified": false
+    },
+    "5000-counter-n-long-flat-surface": {
+      "thai": "เคาน์เตอร์",
+      "exampleEn": "She put the money on the counter.",
+      "exampleTh": "เธอวางเงินลงบนเคาน์เตอร์",
+      "verified": false
+    },
+    "5000-coverage-n": {
+      "thai": "การรายงานข่าว, ความครอบคลุม",
+      "exampleEn": "The election received wide media coverage.",
+      "exampleTh": "การเลือกตั้งได้รับการรายงานข่าวอย่างกว้างขวาง",
+      "verified": false
+    },
+    "5000-cowboy-n": {
+      "thai": "คาวบอย",
+      "exampleEn": "He likes films about cowboys.",
+      "exampleTh": "เขาชอบหนังคาวบอย",
+      "verified": false
+    },
+    "5000-crack-n": {
+      "thai": "รอยร้าว, รอยแตก, ช่องแคบ ๆ",
+      "exampleEn": "There is a crack in the window.",
+      "exampleTh": "หน้าต่างมีรอยร้าว",
+      "verified": false
+    },
+    "5000-crack-v": {
+      "thai": "ร้าว, แตก, ทำให้แตก",
+      "exampleEn": "The ice began to crack.",
+      "exampleTh": "น้ำแข็งเริ่มร้าว",
+      "verified": false
+    },
+    "5000-craft-n": {
+      "thai": "งานฝีมือ, หัตถกรรม, เรือหรืออากาศยาน",
+      "exampleEn": "The village is famous for its traditional crafts.",
+      "exampleTh": "หมู่บ้านนี้มีชื่อเสียงด้านงานหัตถกรรมพื้นบ้าน",
+      "verified": false
+    },
+    "5000-creativity-n": {
+      "thai": "ความคิดสร้างสรรค์",
+      "exampleEn": "Art classes encourage creativity.",
+      "exampleTh": "ชั้นเรียนศิลปะส่งเสริมความคิดสร้างสรรค์",
+      "verified": false
+    },
+    "5000-critically-adv": {
+      "thai": "อย่างวิกฤต, อย่างสำคัญยิ่ง, อย่างวิพากษ์วิจารณ์",
+      "exampleEn": "He is critically ill.",
+      "exampleTh": "เขาป่วยอยู่ในขั้นวิกฤต",
+      "verified": false
+    },
+    "5000-cruise-n": {
+      "thai": "การล่องเรือท่องเที่ยว",
+      "exampleEn": "They went on a cruise for their anniversary.",
+      "exampleTh": "พวกเขาไปล่องเรือเที่ยวในวันครบรอบ",
+      "verified": false
+    },
+    "5000-cruise-v": {
+      "thai": "ล่องเรือเที่ยว, แล่นด้วยความเร็วคงที่",
+      "exampleEn": "The ship cruised along the coast.",
+      "exampleTh": "เรือล่องไปตามชายฝั่ง",
+      "verified": false
+    },
+    "5000-cue-n": {
+      "thai": "สัญญาณบอกให้เริ่ม, คิว, ไม้คิว",
+      "exampleEn": "The actor waited for her cue.",
+      "exampleTh": "นักแสดงรอคิวของเธอ",
+      "verified": false
+    },
+    "5000-curious-adj": {
+      "thai": "อยากรู้อยากเห็น, แปลกประหลาด",
+      "exampleEn": "Cats are very curious animals.",
+      "exampleTh": "แมวเป็นสัตว์ที่อยากรู้อยากเห็นมาก",
+      "verified": false
+    },
+    "5000-curriculum-n": {
+      "thai": "หลักสูตร",
+      "exampleEn": "Computer studies is part of the curriculum.",
+      "exampleTh": "วิชาคอมพิวเตอร์เป็นส่วนหนึ่งของหลักสูตร",
+      "verified": false
+    },
+    "5000-cute-adj": {
+      "thai": "น่ารัก",
+      "exampleEn": "What a cute puppy!",
+      "exampleTh": "ลูกหมาน่ารักจัง",
+      "verified": false
+    },
+    "5000-dairy-adj": {
+      "thai": "ที่ทำจากนม, เกี่ยวกับการผลิตนม",
+      "exampleEn": "She can't eat dairy products.",
+      "exampleTh": "เธอกินผลิตภัณฑ์จากนมไม่ได้",
+      "verified": false
+    },
+    "5000-dairy-n": {
+      "thai": "โรงรีดนม, ผลิตภัณฑ์นม",
+      "exampleEn": "The farmer takes the milk to the dairy.",
+      "exampleTh": "ชาวนานำนมไปส่งที่โรงงานนม",
+      "verified": false
+    },
+    "5000-dare-v": {
+      "thai": "กล้า, ท้า",
+      "exampleEn": "I didn't dare to tell him.",
+      "exampleTh": "ฉันไม่กล้าบอกเขา",
+      "verified": false
+    },
+    "5000-darkness-n": {
+      "thai": "ความมืด",
+      "exampleEn": "The house was in complete darkness.",
+      "exampleTh": "บ้านทั้งหลังมืดสนิท",
+      "verified": false
+    },
+    "5000-database-n": {
+      "thai": "ฐานข้อมูล",
+      "exampleEn": "The names are stored in a database.",
+      "exampleTh": "รายชื่อถูกเก็บไว้ในฐานข้อมูล",
+      "verified": false
+    },
+    "5000-deadline-n": {
+      "thai": "กำหนดส่ง, เส้นตาย",
+      "exampleEn": "The deadline for applications is Friday.",
+      "exampleTh": "วันสุดท้ายของการรับสมัครคือวันศุกร์",
+      "verified": false
+    },
+    "5000-deadly-adj": {
+      "thai": "ร้ายแรงถึงตาย",
+      "exampleEn": "This snake has a deadly bite.",
+      "exampleTh": "งูชนิดนี้กัดแล้วถึงตายได้",
+      "verified": false
+    },
+    "5000-dealer-n": {
+      "thai": "ผู้ค้า, ตัวแทนจำหน่าย, เจ้ามือแจกไพ่",
+      "exampleEn": "He bought the car from a local dealer.",
+      "exampleTh": "เขาซื้อรถจากตัวแทนจำหน่ายในท้องถิ่น",
+      "verified": false
+    },
+    "5000-deck-n": {
+      "thai": "ดาดฟ้าเรือ, ชั้นของรถ, สำรับไพ่",
+      "exampleEn": "We sat on the deck and watched the sea.",
+      "exampleTh": "เรานั่งบนดาดฟ้าเรือดูทะเล",
+      "verified": false
+    },
+    "5000-defender-n": {
+      "thai": "ผู้ป้องกัน, กองหลัง, ผู้ปกป้อง",
+      "exampleEn": "The defender stopped the ball.",
+      "exampleTh": "กองหลังสกัดลูกบอลไว้ได้",
+      "verified": false
+    },
+    "5000-delete-v": {
+      "thai": "ลบ",
+      "exampleEn": "I deleted the email by mistake.",
+      "exampleTh": "ฉันลบอีเมลนั้นไปโดยไม่ตั้งใจ",
+      "verified": false
+    },
+    "5000-democracy-n": {
+      "thai": "ประชาธิปไตย",
+      "exampleEn": "People have the right to vote in a democracy.",
+      "exampleTh": "ในระบอบประชาธิปไตยประชาชนมีสิทธิเลือกตั้ง",
+      "verified": false
+    },
+    "5000-democratic-adj": {
+      "thai": "เป็นประชาธิปไตย",
+      "exampleEn": "The country has a democratic government.",
+      "exampleTh": "ประเทศนี้มีรัฐบาลแบบประชาธิปไตย",
+      "verified": false
+    },
+    "5000-demonstration-n": {
+      "thai": "การชุมนุมประท้วง, การสาธิต",
+      "exampleEn": "Thousands joined the demonstration.",
+      "exampleTh": "ผู้คนหลายพันเข้าร่วมการชุมนุม",
+      "verified": false
+    },
+    "5000-depart-v": {
+      "thai": "ออกเดินทาง",
+      "exampleEn": "The train departs at nine.",
+      "exampleTh": "รถไฟออกตอนเก้าโมง",
+      "verified": false
+    },
+    "5000-dependent-adj": {
+      "thai": "ต้องพึ่งพา, ขึ้นอยู่กับ",
+      "exampleEn": "The baby is completely dependent on its mother.",
+      "exampleTh": "ทารกต้องพึ่งพาแม่โดยสิ้นเชิง",
+      "verified": false
+    },
+    "5000-deposit-n": {
+      "thai": "เงินมัดจำ, เงินฝาก, ตะกอน",
+      "exampleEn": "We paid a deposit on the flat.",
+      "exampleTh": "เราจ่ายเงินมัดจำห้องชุดแล้ว",
+      "verified": false
+    },
+    "5000-deposit-v": {
+      "thai": "ฝากเงิน, วาง, ทับถม",
+      "exampleEn": "She deposited 1,000 baht in her account.",
+      "exampleTh": "เธอฝากเงินหนึ่งพันบาทเข้าบัญชี",
+      "verified": false
+    },
+    "5000-depression-n": {
+      "thai": "โรคซึมเศร้า, ความหดหู่, ภาวะเศรษฐกิจตกต่ำ",
+      "exampleEn": "He has suffered from depression for years.",
+      "exampleTh": "เขาเป็นโรคซึมเศร้ามาหลายปี",
+      "verified": false
+    },
+    "5000-derive-v": {
+      "thai": "ได้รับมาจาก, มีที่มาจาก",
+      "exampleEn": "She derives great pleasure from gardening.",
+      "exampleTh": "เธอมีความสุขมากจากการทำสวน",
+      "verified": false
+    },
+    "5000-desperately-adv": {
+      "thai": "อย่างมาก, อย่างสุดกำลัง, อย่างสิ้นหวัง",
+      "exampleEn": "They desperately need food and water.",
+      "exampleTh": "พวกเขาต้องการอาหารและน้ำอย่างมาก",
+      "verified": false
+    },
+    "5000-destruction-n": {
+      "thai": "การทำลาย, ความพินาศ",
+      "exampleEn": "The war caused great destruction.",
+      "exampleTh": "สงครามก่อให้เกิดความพินาศอย่างมาก",
+      "verified": false
+    },
+    "5000-determination-n": {
+      "thai": "ความมุ่งมั่น, การกำหนด",
+      "exampleEn": "She showed great determination.",
+      "exampleTh": "เธอแสดงความมุ่งมั่นอย่างมาก",
+      "verified": false
+    },
+    "5000-devote-v": {
+      "thai": "อุทิศ, ทุ่มเท",
+      "exampleEn": "He devoted his life to teaching.",
+      "exampleTh": "เขาอุทิศชีวิตให้กับการสอน",
+      "verified": false
+    },
+    "5000-diabetes-n": {
+      "thai": "โรคเบาหวาน",
+      "exampleEn": "My grandfather has diabetes.",
+      "exampleTh": "ปู่ของฉันเป็นโรคเบาหวาน",
+      "verified": false
+    },
+    "5000-differ-v": {
+      "thai": "แตกต่าง, เห็นไม่ตรงกัน",
+      "exampleEn": "The two plans differ in several ways.",
+      "exampleTh": "สองแผนนี้ต่างกันหลายอย่าง",
+      "verified": false
+    },
+    "5000-dime-n": {
+      "thai": "เหรียญสิบเซนต์",
+      "exampleEn": "He didn't pay a dime for it.",
+      "exampleTh": "เขาไม่ได้จ่ายเงินสักแดงเดียว",
+      "verified": false
+    },
+    "5000-disability-n": {
+      "thai": "ความพิการ, ความบกพร่องทางร่างกายหรือสติปัญญา",
+      "exampleEn": "The school welcomes children with disabilities.",
+      "exampleTh": "โรงเรียนยินดีรับเด็กที่มีความพิการ",
+      "verified": false
+    },
+    "5000-disabled-adj": {
+      "thai": "พิการ",
+      "exampleEn": "There is a lift for disabled visitors.",
+      "exampleTh": "มีลิฟต์สำหรับผู้เข้าชมที่พิการ",
+      "verified": false
+    },
+    "5000-disagreement-n": {
+      "thai": "ความเห็นไม่ตรงกัน, ความขัดแย้ง",
+      "exampleEn": "We had a small disagreement about money.",
+      "exampleTh": "เราเห็นไม่ตรงกันเล็กน้อยเรื่องเงิน",
+      "verified": false
+    },
+    "5000-disappoint-v": {
+      "thai": "ทำให้ผิดหวัง",
+      "exampleEn": "I'm sorry to disappoint you.",
+      "exampleTh": "ขอโทษที่ทำให้คุณผิดหวัง",
+      "verified": false
+    },
+    "5000-disappointment-n": {
+      "thai": "ความผิดหวัง",
+      "exampleEn": "To my disappointment, the show was cancelled.",
+      "exampleTh": "การแสดงถูกยกเลิก ทำให้ฉันผิดหวัง",
+      "verified": false
+    },
+    "5000-discourage-v": {
+      "thai": "ทำให้ท้อใจ, ไม่สนับสนุน, ยับยั้ง",
+      "exampleEn": "Don't let one failure discourage you.",
+      "exampleTh": "อย่าให้ความล้มเหลวครั้งเดียวทำให้คุณท้อ",
+      "verified": false
+    },
+    "5000-disorder-n": {
+      "thai": "ความผิดปกติ, ความไม่เป็นระเบียบ, ความวุ่นวาย",
+      "exampleEn": "He has a sleep disorder.",
+      "exampleTh": "เขามีความผิดปกติด้านการนอน",
+      "verified": false
+    },
+    "5000-distant-adj": {
+      "thai": "ห่างไกล, ห่างเหิน",
+      "exampleEn": "We could see the distant mountains.",
+      "exampleTh": "เรามองเห็นภูเขาที่อยู่ไกลออกไป",
+      "verified": false
+    },
+    "5000-distinct-adj": {
+      "thai": "แตกต่างอย่างชัดเจน, ชัดเจน",
+      "exampleEn": "The two languages are quite distinct.",
+      "exampleTh": "สองภาษานี้แตกต่างกันอย่างชัดเจน",
+      "verified": false
+    },
+    "5000-distinguish-v": {
+      "thai": "แยกแยะ, จำแนก",
+      "exampleEn": "Can you distinguish butter from margarine?",
+      "exampleTh": "คุณแยกเนยกับมาการีนออกไหม",
+      "verified": false
+    },
+    "5000-distract-v": {
+      "thai": "ทำให้เสียสมาธิ, เบี่ยงเบนความสนใจ",
+      "exampleEn": "The noise distracted me from my work.",
+      "exampleTh": "เสียงดังทำให้ฉันเสียสมาธิจากงาน",
+      "verified": false
+    },
+    "5000-disturb-v": {
+      "thai": "รบกวน, ทำให้วุ่นวายใจ",
+      "exampleEn": "Please do not disturb the baby.",
+      "exampleTh": "กรุณาอย่ารบกวนทารก",
+      "verified": false
+    },
+    "5000-dive-n": {
+      "thai": "การกระโดดน้ำ, การดำน้ำ",
+      "exampleEn": "She made a perfect dive into the pool.",
+      "exampleTh": "เธอกระโดดลงสระได้สวยงาม",
+      "verified": false
+    },
+    "5000-dive-v": {
+      "thai": "กระโดดน้ำ, ดำน้ำ, พุ่งลง",
+      "exampleEn": "He dived into the river.",
+      "exampleTh": "เขากระโดดพุ่งหลาวลงแม่น้ำ",
+      "verified": false
+    },
+    "5000-diverse-adj": {
+      "thai": "หลากหลาย",
+      "exampleEn": "The city has a diverse population.",
+      "exampleTh": "เมืองนี้มีประชากรหลากหลาย",
+      "verified": false
+    },
+    "5000-diversity-n": {
+      "thai": "ความหลากหลาย",
+      "exampleEn": "The forest has a great diversity of plants.",
+      "exampleTh": "ป่าแห่งนี้มีพืชหลากหลายชนิดมาก",
+      "verified": false
+    },
+    "5000-divorce-n": {
+      "thai": "การหย่าร้าง",
+      "exampleEn": "Their marriage ended in divorce.",
+      "exampleTh": "ชีวิตคู่ของพวกเขาจบลงด้วยการหย่า",
+      "verified": false
+    },
+    "5000-divorce-v": {
+      "thai": "หย่า",
+      "exampleEn": "She divorced her husband last year.",
+      "exampleTh": "เธอหย่ากับสามีเมื่อปีที่แล้ว",
+      "verified": false
+    },
+    "5000-dominant-adj": {
+      "thai": "ที่มีอำนาจเหนือกว่า, เด่น",
+      "exampleEn": "The company has a dominant position in the market.",
+      "exampleTh": "บริษัทนี้ครองตำแหน่งเหนือกว่าในตลาด",
+      "verified": false
+    },
+    "5000-donation-n": {
+      "thai": "การบริจาค, เงินบริจาค",
+      "exampleEn": "The hospital received a large donation.",
+      "exampleTh": "โรงพยาบาลได้รับเงินบริจาคก้อนใหญ่",
+      "verified": false
+    },
+    "5000-dot-n": {
+      "thai": "จุด",
+      "exampleEn": "Join the dots to make a picture.",
+      "exampleTh": "ลากเส้นต่อจุดให้เป็นรูป",
+      "verified": false
+    },
+    "5000-dramatically-adv": {
+      "thai": "อย่างมาก, อย่างน่าตื่นเต้น",
+      "exampleEn": "Prices have risen dramatically.",
+      "exampleTh": "ราคาพุ่งสูงขึ้นอย่างมาก",
+      "verified": false
+    },
+    "5000-drought-n": {
+      "thai": "ภัยแล้ง, ความแห้งแล้ง",
+      "exampleEn": "The farmers lost their crops in the drought.",
+      "exampleTh": "ชาวนาสูญเสียพืชผลจากภัยแล้ง",
+      "verified": false
+    },
+    "5000-dull-adj": {
+      "thai": "น่าเบื่อ, หม่นหมอง, ทื่อ",
+      "exampleEn": "The lecture was very dull.",
+      "exampleTh": "การบรรยายน่าเบื่อมาก",
+      "verified": false
+    },
+    "5000-dump-v": {
+      "thai": "ทิ้ง, เทกอง, บอกเลิก",
+      "exampleEn": "Don't dump rubbish in the river.",
+      "exampleTh": "อย่าทิ้งขยะลงแม่น้ำ",
+      "verified": false
+    },
+    "5000-duration-n": {
+      "thai": "ระยะเวลา",
+      "exampleEn": "The hotel is free for the duration of the course.",
+      "exampleTh": "ที่พักโรงแรมฟรีตลอดระยะเวลาของหลักสูตร",
+      "verified": false
+    },
+    "5000-dynamic-adj": {
+      "thai": "มีพลัง, กระตือรือร้น, เปลี่ยนแปลงอยู่เสมอ",
+      "exampleEn": "She is young and dynamic.",
+      "exampleTh": "เธออายุน้อยและเต็มไปด้วยพลัง",
+      "verified": false
+    },
+    "5000-eager-adj": {
+      "thai": "กระตือรือร้น, อยากมาก",
+      "exampleEn": "The children are eager to learn.",
+      "exampleTh": "เด็ก ๆ กระตือรือร้นอยากเรียนรู้",
+      "verified": false
+    },
+    "5000-economics-n": {
+      "thai": "เศรษฐศาสตร์",
+      "exampleEn": "She studies economics at university.",
+      "exampleTh": "เธอเรียนเศรษฐศาสตร์ที่มหาวิทยาลัย",
+      "verified": false
+    },
+    "5000-economist-n": {
+      "thai": "นักเศรษฐศาสตร์",
+      "exampleEn": "Economists expect prices to fall.",
+      "exampleTh": "นักเศรษฐศาสตร์คาดว่าราคาจะลดลง",
+      "verified": false
+    },
+    "5000-ecosystem-n": {
+      "thai": "ระบบนิเวศ",
+      "exampleEn": "Pollution can destroy a whole ecosystem.",
+      "exampleTh": "มลพิษทำลายระบบนิเวศได้ทั้งระบบ",
+      "verified": false
+    },
+    "5000-editorial-adj": {
+      "thai": "เกี่ยวกับกองบรรณาธิการ",
+      "exampleEn": "He joined the editorial team.",
+      "exampleTh": "เขาเข้าร่วมทีมกองบรรณาธิการ",
+      "verified": false
+    },
+    "5000-efficiently-adv": {
+      "thai": "อย่างมีประสิทธิภาพ",
+      "exampleEn": "The new system works efficiently.",
+      "exampleTh": "ระบบใหม่ทำงานได้อย่างมีประสิทธิภาพ",
+      "verified": false
+    },
+    "5000-elbow-n": {
+      "thai": "ข้อศอก",
+      "exampleEn": "He hurt his elbow playing tennis.",
+      "exampleTh": "เขาเจ็บข้อศอกจากการเล่นเทนนิส",
+      "verified": false
+    },
+    "5000-electronics-n": {
+      "thai": "อิเล็กทรอนิกส์, อุปกรณ์อิเล็กทรอนิกส์",
+      "exampleEn": "He works in the electronics industry.",
+      "exampleTh": "เขาทำงานในอุตสาหกรรมอิเล็กทรอนิกส์",
+      "verified": false
+    },
+    "5000-elegant-adj": {
+      "thai": "สง่างาม, หรูหราอย่างมีรสนิยม",
+      "exampleEn": "She wore an elegant black dress.",
+      "exampleTh": "เธอสวมชุดสีดำที่ดูสง่างาม",
+      "verified": false
+    },
+    "5000-elementary-adj": {
+      "thai": "ขั้นพื้นฐาน, ระดับประถม, ง่าย ๆ",
+      "exampleEn": "I am taking an elementary course in French.",
+      "exampleTh": "ฉันกำลังเรียนภาษาฝรั่งเศสขั้นต้น",
+      "verified": false
+    },
+    "5000-eliminate-v": {
+      "thai": "กำจัด, ขจัด, คัดออก",
+      "exampleEn": "We need to eliminate waste.",
+      "exampleTh": "เราต้องกำจัดความสิ้นเปลือง",
+      "verified": false
+    },
+    "5000-embrace-v": {
+      "thai": "โอบกอด, ยอมรับอย่างเต็มใจ",
+      "exampleEn": "She embraced her son at the airport.",
+      "exampleTh": "เธอโอบกอดลูกชายที่สนามบิน",
+      "verified": false
+    },
+    "5000-emission-n": {
+      "thai": "การปล่อยก๊าซ, สิ่งที่ปล่อยออกมา",
+      "exampleEn": "Cars produce harmful emissions.",
+      "exampleTh": "รถยนต์ปล่อยไอเสียที่เป็นอันตราย",
+      "verified": false
+    },
+    "5000-empire-n": {
+      "thai": "จักรวรรดิ, อาณาจักรธุรกิจ",
+      "exampleEn": "The Roman Empire was very large.",
+      "exampleTh": "จักรวรรดิโรมันกว้างใหญ่มาก",
+      "verified": false
+    },
+    "5000-enjoyable-adj": {
+      "thai": "สนุกสนาน, น่าเพลิดเพลิน",
+      "exampleEn": "We had a very enjoyable evening.",
+      "exampleTh": "เรามีค่ำคืนที่สนุกมาก",
+      "verified": false
+    },
+    "5000-entertaining-adj": {
+      "thai": "สนุก, ให้ความบันเทิง",
+      "exampleEn": "The show was very entertaining.",
+      "exampleTh": "รายการสนุกมาก",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
