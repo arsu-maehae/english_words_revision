@@ -5,7 +5,7 @@ A flashcard app for learning English vocabulary with Thai meanings. It runs enti
 [![CI](https://github.com/arsu-maehae/english_words_revision/actions/workflows/ci.yml/badge.svg)](https://github.com/arsu-maehae/english_words_revision/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Live demo:** <https://arsu-maehae.github.io/english_words_revision/> (available after the first deploy)
+**Live demo:** <https://tickettriag.me/english_words_revision/>
 
 ![The back of a flashcard: the word, its Thai meaning, an example in both languages, and four rating buttons](docs/screenshots/review-card-back.png)
 
@@ -133,7 +133,7 @@ Each translation has a `verified` flag, and every generated one is `false`. To r
 npm test
 ```
 
-994 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1006 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
