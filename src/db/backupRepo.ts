@@ -3,6 +3,7 @@ import { makeBackup, type Backup, type BackupData } from '../lib/backup/format.t
 import { cardStamp, deckStamp, ignoredStamp, settingsStamp, syncIdOf } from '../lib/sync/stamp.ts'
 import { db } from './db.ts'
 import { ensure as ensureSettings, update as updateSettings } from './settingsRepo.ts'
+import { isSignedIn } from './syncStateRepo.ts'
 
 /** The schema version of the database as it is open now. */
 export const schemaVersion = () => db.verno
@@ -44,15 +45,26 @@ export function withSyncFields(data: BackupData): BackupData {
   }
 }
 
+export type RestoreResult = 'replaced' | 'merged'
+
 /**
- * Replace everything with the backup's rows, in one transaction: if any row is
- * refused, nothing changes. Review logs keep their ids, and IndexedDB carries
- * on numbering after the highest one. The sync bookkeeping is emptied, which
- * unlinks the device: signing in again merges with the account.
+ * Restore a backup, in one transaction: if any row is refused, nothing changes.
+ *
+ * Signed out, it REPLACES everything. Review logs keep their ids, and IndexedDB
+ * carries on numbering after the highest one. The sync bookkeeping is emptied,
+ * which unlinks the device: signing in again merges with the account.
+ *
+ * Signed in, it MERGES with what is here, so that nothing in the account is lost.
  */
-export function restoreBackup(backup: Backup): Promise<void> {
-  return db.transaction('rw', db.tables, async () => {
-    const data = withSyncFields(backup.data)
+export async function restoreBackup(backup: Backup): Promise<RestoreResult> {
+  const data = withSyncFields(backup.data)
+  if (await isSignedIn()) {
+    // Loaded only here: most people never sync.
+    const { mergeBackup } = await import('./syncRepo.ts')
+    await mergeBackup(data, Date.now())
+    return 'merged'
+  }
+  await db.transaction('rw', db.tables, async () => {
     for (const table of db.tables) await table.clear()
     await db.cards.bulkAdd(data.cards)
     await db.reviewLogs.bulkAdd(data.reviewLogs)
@@ -62,4 +74,5 @@ export function restoreBackup(backup: Backup): Promise<void> {
     await db.ignoredWords.bulkAdd(data.ignoredWords)
     await ensureSettings()
   })
+  return 'replaced'
 }

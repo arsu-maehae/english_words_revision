@@ -20,11 +20,15 @@ export async function getSyncState(): Promise<SyncState> {
 }
 
 /**
- * Note records that must be uploaded. A device that has never been linked to an
- * account keeps no list: linking it lists everything it holds.
+ * Whether this device belongs to an account. One that never did keeps no
+ * bookkeeping: linking it uploads everything it holds, and what it deleted
+ * before then was never a reason to delete anything in the account.
  */
+const isLinked = async () => (await getSyncState()).userId !== undefined
+
+/** Note records that must be uploaded. */
 export async function enqueue(kind: SyncKind, keys: readonly string[]): Promise<void> {
-  if (keys.length === 0 || (await getSyncState()).userId === undefined) return
+  if (keys.length === 0 || !(await isLinked())) return
   await db.outbox.bulkPut(keys.map((key) => ({ kind, key, rev: newId() })))
 }
 
@@ -79,7 +83,7 @@ export async function bury(
   records: readonly Replaced[],
   now: number,
 ): Promise<void> {
-  if (records.length === 0) return
+  if (records.length === 0 || !(await isLinked())) return
   const stamps = await stampsFor(kind, records, now)
   await db.tombstones.bulkPut(
     records.map(({ key }, i) => ({ kind, key, deletedAt: stamps[i] ?? now })),

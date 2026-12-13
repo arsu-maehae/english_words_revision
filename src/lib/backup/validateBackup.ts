@@ -159,6 +159,11 @@ function findBadRow(table: BackupTable, rows: unknown[]): string | undefined {
   return undefined
 }
 
+/** Whether one row would be accepted in a backup. Sync checks rows with it too. */
+export function isValidRow(table: BackupTable, row: unknown): boolean {
+  return findBadRow(table, [row]) === undefined
+}
+
 const fail = (problem: BackupProblem): ParsedBackup => ({ ok: false, problem })
 const invalid = (where: string) => fail({ kind: 'invalid', where })
 

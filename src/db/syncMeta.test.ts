@@ -35,16 +35,15 @@ async function answer(word: string, grade: Grade = Rating.Good, at = NOW) {
 }
 
 describe('a device that was never linked', () => {
-  it('keeps no upload list, but remembers deletions', async () => {
+  it('keeps no bookkeeping: there is no account to tell', async () => {
     await answer('a')
     const deck = await deckRepo.createDeck({ name: 'x' })
     await ignoredRepo.ignore(['b'])
     await settingsRepo.update({ newCardsPerDay: 3 })
-    expect(await queued()).toEqual([])
-
     await deckRepo.deleteDeck(deck.id)
     await ignoredRepo.unignore(['b'])
-    expect(await buried()).toEqual([`customDeck ${deck.id}`, 'ignoredWord b'])
+    expect(await queued()).toEqual([])
+    expect(await buried()).toEqual([])
   })
 
   it('stamps every write', async () => {

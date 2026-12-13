@@ -2,6 +2,7 @@ import { useId, useState } from 'react'
 import Modal from '../../components/Modal.tsx'
 import { reportWriteError } from '../../components/writeError.ts'
 import { countData, deleteAllData, resetProgress, type DataCounts } from '../../db/dataRepo.ts'
+import { isSignedIn } from '../../db/syncStateRepo.ts'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { Section } from '../stats/Section.tsx'
 
@@ -13,6 +14,7 @@ const ACTIONS = {
     title: 'settings.reset.title',
     body: 'settings.reset.body',
     done: 'settings.reset.done',
+    cloud: 'settings.reset.cloud',
     deletes: ['cards', 'reviewLogs'],
     run: resetProgress,
   },
@@ -20,6 +22,7 @@ const ACTIONS = {
     title: 'settings.delete.title',
     body: 'settings.delete.body',
     done: 'settings.delete.done',
+    cloud: 'settings.delete.cloud',
     deletes: ['cards', 'reviewLogs', 'customDecks', 'wordEdits', 'ignoredWords'],
     run: deleteAllData,
   },
@@ -29,6 +32,8 @@ const ACTIONS = {
     title: TranslationKey
     body: TranslationKey
     done: TranslationKey
+    /** Added to the dialog while signed in. */
+    cloud: TranslationKey
     deletes: readonly (keyof DataCounts)[]
     run: () => Promise<void>
   }
@@ -42,11 +47,13 @@ const danger =
 function ConfirmDialog({
   action,
   counts,
+  signedIn,
   onConfirm,
   onClose,
 }: {
   action: Action
   counts: DataCounts
+  signedIn: boolean
   onConfirm: () => void
   onClose: () => void
 }) {
@@ -54,7 +61,7 @@ function ConfirmDialog({
   const language = useUiLanguage()
   const id = useId()
   const [typed, setTyped] = useState('')
-  const { title, body, deletes } = ACTIONS[action]
+  const { title, body, cloud, deletes } = ACTIONS[action]
   const ready = typed.trim() === CONFIRM_WORD
 
   return (
@@ -70,6 +77,9 @@ function ConfirmDialog({
           {t(title)}
         </h2>
         <p className="text-sm">{t(body)}</p>
+        {signedIn && (
+          <p className="text-sm font-medium text-red-700 dark:text-red-400">{t(cloud)}</p>
+        )}
         <div className="text-sm">
           <p className="font-medium">{t('settings.willDelete')}</p>
           <ul className="mt-1 list-disc pl-5 tabular-nums">
@@ -120,7 +130,7 @@ function ConfirmDialog({
 /** The two ways of deleting data. Each shows what will go, and needs "RESET". */
 export default function DangerZone() {
   const t = useT()
-  const [open, setOpen] = useState<{ action: Action; counts: DataCounts }>()
+  const [open, setOpen] = useState<{ action: Action; counts: DataCounts; signedIn: boolean }>()
   const [done, setDone] = useState<TranslationKey>()
 
   return (
@@ -135,9 +145,9 @@ export default function DangerZone() {
             className={danger}
             onClick={() => {
               setDone(undefined)
-              countData()
-                .then((counts) => {
-                  setOpen({ action, counts })
+              Promise.all([countData(), isSignedIn()])
+                .then(([counts, signedIn]) => {
+                  setOpen({ action, counts, signedIn })
                 })
                 .catch(reportWriteError)
             }}
@@ -153,6 +163,7 @@ export default function DangerZone() {
         <ConfirmDialog
           action={open.action}
           counts={open.counts}
+          signedIn={open.signedIn}
           onClose={() => {
             setOpen(undefined)
           }}

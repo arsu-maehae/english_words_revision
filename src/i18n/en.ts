@@ -304,10 +304,14 @@ export const en = {
   'settings.reset.body':
     'Deletes every card and review. Your decks, word edits, ignored words and settings stay.',
   'settings.reset.done': 'Study progress reset.',
+  'settings.reset.cloud':
+    'You are signed in: this also deletes the progress stored in your account, on all your devices.',
   'settings.delete.title': 'Delete all my data',
   'settings.delete.body':
     'Deletes everything you have saved here and puts the settings back to their defaults. This cannot be undone.',
   'settings.delete.done': 'All data deleted.',
+  'settings.delete.cloud':
+    'You are signed in: this also deletes the data stored in your account, on all your devices.',
   'settings.willDelete': 'This will delete:',
   'settings.count.cards': 'Cards: {count}',
   'settings.count.reviewLogs': 'Reviews in your history: {count}',
@@ -328,10 +332,14 @@ export const en = {
   'backup.unknownCards':
     'Cards for words this version of the app does not have: {count}. They are kept, but cannot be studied.',
   'backup.replaces': 'Restoring replaces all the data you have now.',
+  'backup.merges':
+    'You are signed in: the backup is merged with your current data and your account. Where both have the same item, the newer one is kept. Nothing is removed.',
   'backup.saveFirst': 'Download a backup of my current data first',
   'backup.replace': 'Replace my data',
+  'backup.merge': 'Merge with my data',
   'backup.restoring': 'Restoring…',
   'backup.restored': 'Backup restored.',
+  'backup.merged': 'Backup merged.',
   'backup.restoreFailed': 'The restore failed. Nothing was changed.',
   'backup.unchanged': 'Nothing was changed.',
   'backup.error.notJson': 'This file is damaged or is not a backup: it is not valid JSON.',

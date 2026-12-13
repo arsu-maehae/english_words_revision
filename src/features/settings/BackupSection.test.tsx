@@ -2,7 +2,7 @@ import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, reviewLogRepo, settingsRepo } from '../../db/index.ts'
-import { resetDatabase } from '../../db/test-utils.ts'
+import { linkDevice, resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
 import { makeBackup, type BackupData } from '../../lib/backup/format.ts'
 import { downloadJson } from '../../lib/download.ts'
@@ -197,5 +197,25 @@ describe('the reminder on Home', () => {
       expect(banner()).not.toBeInTheDocument()
     })
     expect((await settingsRepo.get()).backupReminderDismissedAt).toBeGreaterThan(Date.now() - 5000)
+  })
+})
+
+describe('restore while signed in', () => {
+  it('says that it merges with the account, and does', async () => {
+    await db.ignoredWords.add({ wordId: 'current', ignoredAt: 1 })
+    await linkDevice()
+    const user = userEvent.setup()
+    await user.upload(renderSection(), file(incoming()))
+
+    const box = await preview()
+    expect(box).toHaveTextContent('merged with your current data and your account')
+    expect(box).not.toHaveTextContent('replaces all the data')
+    await user.click(button('Merge with my data'))
+    expect(await screen.findByText('Backup merged.')).toBeInTheDocument()
+    expect((await db.ignoredWords.toArray()).map((w) => w.wordId).sort()).toEqual([
+      '3000-cat',
+      'current',
+    ])
+    expect(await db.cards.count()).toBe(2)
   })
 })

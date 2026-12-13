@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { reportWriteError } from '../../components/writeError.ts'
 import { restoreBackup, schemaVersion } from '../../db/backupRepo.ts'
+import { isSignedIn } from '../../db/syncStateRepo.ts'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { BACKUP_TABLES, countUnknownCards, type Backup } from '../../lib/backup/format.ts'
 import { parseBackup, type BackupProblem } from '../../lib/backup/validateBackup.ts'
@@ -24,10 +25,13 @@ const secondary =
 type State =
   | { step: 'idle'; message?: TranslationKey }
   | { step: 'rejected'; fileName: string; problem: BackupProblem }
-  | { step: 'preview'; fileName: string; backup: Backup }
+  | { step: 'preview'; fileName: string; backup: Backup; signedIn: boolean }
   | { step: 'restoring' }
 
-/** Export everything to a file, or replace everything from one. */
+/**
+ * Export everything to a file, or restore one: replacing everything, or merging
+ * while signed in.
+ */
 export default function BackupSection({ lastBackupAt }: { lastBackupAt: number | undefined }) {
   const t = useT()
   const language = useUiLanguage()
@@ -50,10 +54,11 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
 
   async function choose(file: File) {
     const parsed = parseBackup(await file.text(), schemaVersion())
+    const signedIn = await isSignedIn()
     setSaveFirst(true)
     setState(
       parsed.ok
-        ? { step: 'preview', fileName: file.name, backup: parsed.backup }
+        ? { step: 'preview', fileName: file.name, backup: parsed.backup, signedIn }
         : { step: 'rejected', fileName: file.name, problem: parsed.problem },
     )
   }
@@ -62,8 +67,11 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
     setState({ step: 'restoring' })
     try {
       if (saveFirst) await downloadBackup()
-      await restoreBackup(backup)
-      setState({ step: 'idle', message: 'backup.restored' })
+      const result = await restoreBackup(backup)
+      setState({
+        step: 'idle',
+        message: result === 'merged' ? 'backup.merged' : 'backup.restored',
+      })
     } catch {
       setState({ step: 'idle', message: 'backup.restoreFailed' })
     }
@@ -149,7 +157,9 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
                 {t('backup.unknownCards', { count: formatNumber(unknown, language) })}
               </p>
             )}
-            <p className="text-sm font-medium">{t('backup.replaces')}</p>
+            <p className="text-sm font-medium">
+              {t(state.signedIn ? 'backup.merges' : 'backup.replaces')}
+            </p>
             <label className="flex items-start gap-2 text-sm">
               <input
                 type="checkbox"
@@ -178,7 +188,7 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
                   void restore(state.backup)
                 }}
               >
-                {t('backup.replace')}
+                {t(state.signedIn ? 'backup.merge' : 'backup.replace')}
               </button>
             </div>
           </div>

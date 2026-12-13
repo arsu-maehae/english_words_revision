@@ -18,6 +18,17 @@ export type SyncKind = (typeof SYNC_KINDS)[number]
  */
 export type ResetScope = 'progress' | 'everything'
 
+/** One thing as it travels between devices and the server. */
+export interface SyncRecord {
+  kind: SyncKind
+  key: string
+  /** What last-writer-wins compares (epoch ms, from the device that wrote it). */
+  updatedAt: number
+  deleted: boolean
+  /** The row without its `updatedAt`; empty when deleted. */
+  data: Record<string, unknown>
+}
+
 /** A record that still has to be uploaded. The payload is read when it is sent. */
 export interface OutboxEntry {
   kind: SyncKind
