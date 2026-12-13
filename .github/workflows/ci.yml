@@ -20,6 +20,12 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
+        env:
+          # Optional cloud sync. Public values, set as repository variables.
+          # They are empty for forks and their pull requests, which then build
+          # the app without sync.
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
       - name: Generated files are current
         run: |
           npm run build:vocab
