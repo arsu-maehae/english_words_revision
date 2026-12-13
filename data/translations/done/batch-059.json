@@ -1,0 +1,606 @@
+{
+  "batch": "059",
+  "entries": {
+    "5000-thrive-v": {
+      "thai": "เจริญเติบโตงอกงาม, รุ่งเรือง",
+      "exampleEn": "These plants thrive in the shade.",
+      "exampleTh": "พืชพวกนี้เติบโตงอกงามในที่ร่ม",
+      "verified": false
+    },
+    "5000-tide-n": {
+      "thai": "น้ำขึ้นน้ำลง, กระแส",
+      "exampleEn": "The tide is coming in.",
+      "exampleTh": "น้ำกำลังขึ้น",
+      "verified": false
+    },
+    "5000-tighten-v": {
+      "thai": "ขันให้แน่น, เข้มงวดขึ้น",
+      "exampleEn": "Tighten the screws.",
+      "exampleTh": "ขันสกรูให้แน่น",
+      "verified": false
+    },
+    "5000-timber-n": {
+      "thai": "ไม้ซุง, ไม้แปรรูป",
+      "exampleEn": "The house is built of timber.",
+      "exampleTh": "บ้านหลังนี้สร้างด้วยไม้",
+      "verified": false
+    },
+    "5000-timely-adj": {
+      "thai": "ทันเวลา, ถูกจังหวะ",
+      "exampleEn": "Thank you for the timely reminder.",
+      "exampleTh": "ขอบคุณที่เตือนได้ทันเวลา",
+      "verified": false
+    },
+    "5000-tobacco-n": {
+      "thai": "ยาสูบ",
+      "exampleEn": "The government raised the tax on tobacco.",
+      "exampleTh": "รัฐบาลขึ้นภาษียาสูบ",
+      "verified": false
+    },
+    "5000-tolerance-n": {
+      "thai": "ความอดกลั้นยอมรับความต่าง, ความทนต่อสิ่งใดสิ่งหนึ่ง",
+      "exampleEn": "We should teach children tolerance.",
+      "exampleTh": "เราควรสอนเด็กให้รู้จักยอมรับความแตกต่าง",
+      "verified": false
+    },
+    "5000-tolerate-v": {
+      "thai": "ยอมให้มี, อดทน",
+      "exampleEn": "The school will not tolerate bullying.",
+      "exampleTh": "โรงเรียนไม่ยอมให้มีการกลั่นแกล้ง",
+      "verified": false
+    },
+    "5000-toll-n": {
+      "thai": "ค่าผ่านทาง, จำนวนผู้เสียชีวิตหรือความเสียหาย",
+      "exampleEn": "You must pay a toll to use this road.",
+      "exampleTh": "ใช้ถนนสายนี้ต้องจ่ายค่าผ่านทาง",
+      "verified": false
+    },
+    "5000-top-v": {
+      "thai": "อยู่อันดับหนึ่ง, มีจำนวนเกิน, โรยหน้า",
+      "exampleEn": "The song topped the charts.",
+      "exampleTh": "เพลงนี้ขึ้นอันดับหนึ่ง",
+      "verified": false
+    },
+    "5000-torture-n": {
+      "thai": "การทรมาน",
+      "exampleEn": "The prisoners suffered torture.",
+      "exampleTh": "นักโทษถูกทรมาน",
+      "verified": false
+    },
+    "5000-torture-v": {
+      "thai": "ทรมาน",
+      "exampleEn": "He claims he was tortured.",
+      "exampleTh": "เขาอ้างว่าถูกทรมาน",
+      "verified": false
+    },
+    "5000-toss-v": {
+      "thai": "โยน, โยนหัวโยนก้อย",
+      "exampleEn": "He tossed the ball to me.",
+      "exampleTh": "เขาโยนลูกบอลให้ฉัน",
+      "verified": false
+    },
+    "5000-total-v": {
+      "thai": "รวมเป็นจำนวน",
+      "exampleEn": "The donations totalled a million baht.",
+      "exampleTh": "เงินบริจาครวมเป็นหนึ่งล้านบาท",
+      "verified": false
+    },
+    "5000-toxic-adj": {
+      "thai": "เป็นพิษ",
+      "exampleEn": "The factory released toxic gas.",
+      "exampleTh": "โรงงานปล่อยก๊าซพิษ",
+      "verified": false
+    },
+    "5000-trace-n": {
+      "thai": "ร่องรอย, ปริมาณเพียงเล็กน้อย",
+      "exampleEn": "The thief left no trace.",
+      "exampleTh": "ขโมยไม่ทิ้งร่องรอยไว้เลย",
+      "verified": false
+    },
+    "5000-trademark-n": {
+      "thai": "เครื่องหมายการค้า, เอกลักษณ์ประจำตัว",
+      "exampleEn": "The name is a registered trademark.",
+      "exampleTh": "ชื่อนี้เป็นเครื่องหมายการค้าจดทะเบียน",
+      "verified": false
+    },
+    "5000-trafficking-n": {
+      "thai": "การลักลอบค้าสิ่งผิดกฎหมาย",
+      "exampleEn": "He was arrested for drug trafficking.",
+      "exampleTh": "เขาถูกจับข้อหาค้ายาเสพติด",
+      "verified": false
+    },
+    "5000-trail-n": {
+      "thai": "ทางเดินในป่า, ร่องรอย",
+      "exampleEn": "We followed a trail through the forest.",
+      "exampleTh": "เราเดินตามทางเดินในป่า",
+      "verified": false
+    },
+    "5000-trail-v": {
+      "thai": "ลากตาม, สะกดรอย, ตามหลังอยู่",
+      "exampleEn": "Her long dress trailed along the floor.",
+      "exampleTh": "ชุดยาวของเธอลากไปตามพื้น",
+      "verified": false
+    },
+    "5000-trailer-n": {
+      "thai": "รถพ่วง, ตัวอย่างภาพยนตร์",
+      "exampleEn": "The car was pulling a trailer.",
+      "exampleTh": "รถคันนั้นกำลังลากรถพ่วง",
+      "verified": false
+    },
+    "5000-trans-adj": {
+      "thai": "ข้ามเพศ",
+      "exampleEn": "The group supports trans people.",
+      "exampleTh": "กลุ่มนี้สนับสนุนคนข้ามเพศ",
+      "verified": false
+    },
+    "5000-transaction-n": {
+      "thai": "ธุรกรรม, การซื้อขาย",
+      "exampleEn": "The bank records every transaction.",
+      "exampleTh": "ธนาคารบันทึกธุรกรรมทุกรายการ",
+      "verified": false
+    },
+    "5000-transcript-n": {
+      "thai": "บทถอดความ, ใบแสดงผลการเรียน",
+      "exampleEn": "I read the transcript of the interview.",
+      "exampleTh": "ฉันอ่านบทถอดความการสัมภาษณ์",
+      "verified": false
+    },
+    "5000-transformation-n": {
+      "thai": "การเปลี่ยนรูปโฉมอย่างสิ้นเชิง",
+      "exampleEn": "The city has undergone a transformation.",
+      "exampleTh": "เมืองนี้เปลี่ยนโฉมไปอย่างสิ้นเชิง",
+      "verified": false
+    },
+    "5000-transit-n": {
+      "thai": "การขนส่งระหว่างทาง, การเปลี่ยนเครื่อง",
+      "exampleEn": "The goods were damaged in transit.",
+      "exampleTh": "สินค้าเสียหายระหว่างขนส่ง",
+      "verified": false
+    },
+    "5000-transmission-n": {
+      "thai": "การแพร่เชื้อ, การส่งสัญญาณ, ระบบเกียร์",
+      "exampleEn": "Washing hands reduces the transmission of disease.",
+      "exampleTh": "การล้างมือช่วยลดการแพร่โรค",
+      "verified": false
+    },
+    "5000-transparency-n": {
+      "thai": "ความโปร่งใส",
+      "exampleEn": "Voters demand transparency from the government.",
+      "exampleTh": "ผู้มีสิทธิเลือกตั้งเรียกร้องความโปร่งใสจากรัฐบาล",
+      "verified": false
+    },
+    "5000-transparent-adj": {
+      "thai": "โปร่งใส",
+      "exampleEn": "The box has a transparent lid.",
+      "exampleTh": "กล่องมีฝาใส",
+      "verified": false
+    },
+    "5000-trauma-n": {
+      "thai": "บาดแผลทางใจ, การบาดเจ็บรุนแรง",
+      "exampleEn": "The child suffered emotional trauma.",
+      "exampleTh": "เด็กคนนั้นมีบาดแผลทางใจ",
+      "verified": false
+    },
+    "5000-treaty-n": {
+      "thai": "สนธิสัญญา",
+      "exampleEn": "The two countries signed a peace treaty.",
+      "exampleTh": "สองประเทศลงนามในสนธิสัญญาสันติภาพ",
+      "verified": false
+    },
+    "5000-tremendous-adj": {
+      "thai": "มหาศาล, ยอดเยี่ยม",
+      "exampleEn": "She made a tremendous effort.",
+      "exampleTh": "เธอทุ่มเทความพยายามอย่างมาก",
+      "verified": false
+    },
+    "5000-tribal-adj": {
+      "thai": "ของชนเผ่า",
+      "exampleEn": "They wore tribal dress.",
+      "exampleTh": "พวกเขาสวมชุดประจำเผ่า",
+      "verified": false
+    },
+    "5000-tribute-n": {
+      "thai": "การแสดงความยกย่องรำลึกถึง",
+      "exampleEn": "The concert was a tribute to the singer.",
+      "exampleTh": "คอนเสิร์ตนี้จัดเพื่อรำลึกถึงนักร้องคนนั้น",
+      "verified": false
+    },
+    "5000-trigger-n": {
+      "thai": "ไกปืน, ชนวนเหตุ",
+      "exampleEn": "He pulled the trigger.",
+      "exampleTh": "เขาเหนี่ยวไก",
+      "verified": false
+    },
+    "5000-trio-n": {
+      "thai": "กลุ่มสามคน, วงดนตรีสามคน",
+      "exampleEn": "A jazz trio played at the party.",
+      "exampleTh": "วงแจ๊สสามคนเล่นในงานเลี้ยง",
+      "verified": false
+    },
+    "5000-triumph-n": {
+      "thai": "ชัยชนะอันยิ่งใหญ่",
+      "exampleEn": "The win was a great triumph for the team.",
+      "exampleTh": "ชัยชนะครั้งนี้เป็นความสำเร็จยิ่งใหญ่ของทีม",
+      "verified": false
+    },
+    "5000-trophy-n": {
+      "thai": "ถ้วยรางวัล",
+      "exampleEn": "The captain lifted the trophy.",
+      "exampleTh": "กัปตันชูถ้วยรางวัล",
+      "verified": false
+    },
+    "5000-troubled-adj": {
+      "thai": "กลัดกลุ้ม, ที่เต็มไปด้วยปัญหา",
+      "exampleEn": "She looked troubled.",
+      "exampleTh": "เธอดูกลัดกลุ้ม",
+      "verified": false
+    },
+    "5000-trustee-n": {
+      "thai": "ผู้ดูแลทรัพย์สินแทน, กรรมการมูลนิธิ",
+      "exampleEn": "She is a trustee of the charity.",
+      "exampleTh": "เธอเป็นกรรมการองค์กรการกุศลแห่งนี้",
+      "verified": false
+    },
+    "5000-tuition-n": {
+      "thai": "ค่าเล่าเรียน, การสอน",
+      "exampleEn": "University tuition is very expensive.",
+      "exampleTh": "ค่าเล่าเรียนมหาวิทยาลัยแพงมาก",
+      "verified": false
+    },
+    "5000-tumor-n": {
+      "thai": "เนื้องอก",
+      "exampleEn": "Doctors removed a tumor from his brain.",
+      "exampleTh": "แพทย์ผ่าตัดเอาเนื้องอกออกจากสมองเขา",
+      "verified": false
+    },
+    "5000-turnout-n": {
+      "thai": "จำนวนผู้มาร่วมหรือมาใช้สิทธิ์",
+      "exampleEn": "The turnout at the election was high.",
+      "exampleTh": "มีผู้มาใช้สิทธิ์เลือกตั้งมาก",
+      "verified": false
+    },
+    "5000-turnover-n": {
+      "thai": "ยอดขายรวม, อัตราการเข้าออกของพนักงาน",
+      "exampleEn": "The company has a large annual turnover.",
+      "exampleTh": "บริษัทมียอดขายต่อปีสูง",
+      "verified": false
+    },
+    "5000-twist-n": {
+      "thai": "การบิด, การหักมุมของเรื่อง",
+      "exampleEn": "The story has a surprising twist.",
+      "exampleTh": "เรื่องนี้หักมุมอย่างน่าแปลกใจ",
+      "verified": false
+    },
+    "5000-twist-v": {
+      "thai": "บิด, พันเกลียว",
+      "exampleEn": "She twisted her ankle.",
+      "exampleTh": "เธอข้อเท้าพลิก",
+      "verified": false
+    },
+    "5000-unconstitutional-adj": {
+      "thai": "ขัดรัฐธรรมนูญ",
+      "exampleEn": "The court ruled the law unconstitutional.",
+      "exampleTh": "ศาลตัดสินว่ากฎหมายนี้ขัดรัฐธรรมนูญ",
+      "verified": false
+    },
+    "5000-underlying-adj": {
+      "thai": "ที่เป็นสาเหตุแฝงอยู่, พื้นฐาน",
+      "exampleEn": "We must find the underlying cause.",
+      "exampleTh": "เราต้องหาสาเหตุที่แท้จริงซึ่งแฝงอยู่",
+      "verified": false
+    },
+    "5000-undermine-v": {
+      "thai": "บั่นทอน, กัดเซาะความมั่นคง",
+      "exampleEn": "The scandal undermined public trust.",
+      "exampleTh": "เรื่องอื้อฉาวบั่นทอนความไว้วางใจของประชาชน",
+      "verified": false
+    },
+    "5000-undoubtedly-adv": {
+      "thai": "อย่างไม่ต้องสงสัย",
+      "exampleEn": "She is undoubtedly the best player.",
+      "exampleTh": "เธอเป็นผู้เล่นที่เก่งที่สุดอย่างไม่ต้องสงสัย",
+      "verified": false
+    },
+    "5000-unify-v": {
+      "thai": "รวมเป็นหนึ่งเดียว",
+      "exampleEn": "The leader tried to unify the country.",
+      "exampleTh": "ผู้นำพยายามรวมชาติให้เป็นหนึ่งเดียว",
+      "verified": false
+    },
+    "5000-unprecedented-adj": {
+      "thai": "ที่ไม่เคยมีมาก่อน",
+      "exampleEn": "The floods were unprecedented.",
+      "exampleTh": "น้ำท่วมครั้งนี้ไม่เคยมีมาก่อน",
+      "verified": false
+    },
+    "5000-unveil-v": {
+      "thai": "เปิดตัว, เปิดผ้าคลุม",
+      "exampleEn": "The company unveiled a new phone.",
+      "exampleTh": "บริษัทเปิดตัวโทรศัพท์รุ่นใหม่",
+      "verified": false
+    },
+    "5000-upcoming-adj": {
+      "thai": "ที่กำลังจะมาถึง",
+      "exampleEn": "We are preparing for the upcoming election.",
+      "exampleTh": "เรากำลังเตรียมตัวสำหรับการเลือกตั้งที่จะมาถึง",
+      "verified": false
+    },
+    "5000-upgrade-n": {
+      "thai": "การยกระดับ, การอัปเกรด",
+      "exampleEn": "The computer needs an upgrade.",
+      "exampleTh": "คอมพิวเตอร์ต้องอัปเกรดแล้ว",
+      "verified": false
+    },
+    "5000-upgrade-v": {
+      "thai": "อัปเกรด, ยกระดับ",
+      "exampleEn": "We upgraded the software.",
+      "exampleTh": "เราอัปเกรดซอฟต์แวร์แล้ว",
+      "verified": false
+    },
+    "5000-uphold-v": {
+      "thai": "รักษาไว้ซึ่งกฎหรือหลักการ, ยืนยันคำตัดสิน",
+      "exampleEn": "Judges must uphold the law.",
+      "exampleTh": "ผู้พิพากษาต้องรักษาไว้ซึ่งกฎหมาย",
+      "verified": false
+    },
+    "5000-urgent-adj": {
+      "thai": "เร่งด่วน",
+      "exampleEn": "He needs urgent medical help.",
+      "exampleTh": "เขาต้องการความช่วยเหลือทางการแพทย์อย่างเร่งด่วน",
+      "verified": false
+    },
+    "5000-utility-n": {
+      "thai": "สาธารณูปโภค, ประโยชน์ใช้สอย",
+      "exampleEn": "The rent does not include utilities.",
+      "exampleTh": "ค่าเช่าไม่รวมค่าน้ำค่าไฟ",
+      "verified": false
+    },
+    "5000-utilize-v": {
+      "thai": "ใช้ประโยชน์",
+      "exampleEn": "We should utilize all our resources.",
+      "exampleTh": "เราควรใช้ทรัพยากรทั้งหมดให้เกิดประโยชน์",
+      "verified": false
+    },
+    "5000-utterly-adv": {
+      "thai": "อย่างสิ้นเชิง",
+      "exampleEn": "I felt utterly exhausted.",
+      "exampleTh": "ฉันรู้สึกหมดแรงสิ้นเชิง",
+      "verified": false
+    },
+    "5000-vacuum-n": {
+      "thai": "สุญญากาศ, เครื่องดูดฝุ่น, ช่องว่าง",
+      "exampleEn": "The food is packed in a vacuum.",
+      "exampleTh": "อาหารบรรจุแบบสุญญากาศ",
+      "verified": false
+    },
+    "5000-vague-adj": {
+      "thai": "คลุมเครือ",
+      "exampleEn": "He gave a vague answer.",
+      "exampleTh": "เขาตอบแบบคลุมเครือ",
+      "verified": false
+    },
+    "5000-vanish-v": {
+      "thai": "หายวับไป, สูญสิ้น",
+      "exampleEn": "The man vanished without a trace.",
+      "exampleTh": "ชายคนนั้นหายตัวไปอย่างไร้ร่องรอย",
+      "verified": false
+    },
+    "5000-variable-adj": {
+      "thai": "แปรปรวน, เปลี่ยนแปลงได้",
+      "exampleEn": "The weather here is very variable.",
+      "exampleTh": "อากาศที่นี่แปรปรวนมาก",
+      "verified": false
+    },
+    "5000-variable-n": {
+      "thai": "ตัวแปร",
+      "exampleEn": "Time is an important variable.",
+      "exampleTh": "เวลาเป็นตัวแปรสำคัญ",
+      "verified": false
+    },
+    "5000-varied-adj": {
+      "thai": "หลากหลาย",
+      "exampleEn": "She has had a varied career.",
+      "exampleTh": "เธอผ่านงานมาหลากหลาย",
+      "verified": false
+    },
+    "5000-vegan-adj": {
+      "thai": "วีแกน, ปลอดผลิตภัณฑ์จากสัตว์",
+      "exampleEn": "The restaurant has vegan dishes.",
+      "exampleTh": "ร้านนี้มีอาหารวีแกน",
+      "verified": false
+    },
+    "5000-vegan-n": {
+      "thai": "คนกินวีแกน",
+      "exampleEn": "My friend is a vegan.",
+      "exampleTh": "เพื่อนฉันกินวีแกน",
+      "verified": false
+    },
+    "5000-vein-n": {
+      "thai": "หลอดเลือดดำ, เส้นใบ, สายแร่",
+      "exampleEn": "The nurse found a vein in his arm.",
+      "exampleTh": "พยาบาลหาหลอดเลือดดำที่แขนเขาเจอ",
+      "verified": false
+    },
+    "5000-venture-n": {
+      "thai": "กิจการที่มีความเสี่ยง",
+      "exampleEn": "His latest business venture failed.",
+      "exampleTh": "กิจการล่าสุดของเขาล้มเหลว",
+      "verified": false
+    },
+    "5000-venture-v": {
+      "thai": "เสี่ยงออกไป, กล้าเอ่ย",
+      "exampleEn": "We ventured out into the storm.",
+      "exampleTh": "เราเสี่ยงออกไปกลางพายุ",
+      "verified": false
+    },
+    "5000-verbal-adj": {
+      "thai": "ด้วยวาจา, เกี่ยวกับถ้อยคำ",
+      "exampleEn": "We had a verbal agreement.",
+      "exampleTh": "เรามีข้อตกลงกันด้วยวาจา",
+      "verified": false
+    },
+    "5000-verdict-n": {
+      "thai": "คำตัดสินของคณะลูกขุน, ความเห็นตัดสิน",
+      "exampleEn": "The jury reached a verdict.",
+      "exampleTh": "คณะลูกขุนมีคำตัดสินแล้ว",
+      "verified": false
+    },
+    "5000-verify-v": {
+      "thai": "ตรวจสอบยืนยัน",
+      "exampleEn": "Please verify your email address.",
+      "exampleTh": "กรุณายืนยันที่อยู่อีเมลของคุณ",
+      "verified": false
+    },
+    "5000-verse-n": {
+      "thai": "บทร้อยกรอง, ท่อนเพลง",
+      "exampleEn": "He wrote the story in verse.",
+      "exampleTh": "เขาแต่งเรื่องนี้เป็นร้อยกรอง",
+      "verified": false
+    },
+    "5000-versus-conj": {
+      "thai": "ปะทะกับ, เทียบกับ",
+      "exampleEn": "The final is Brazil versus France.",
+      "exampleTh": "นัดชิงคือบราซิลพบฝรั่งเศส",
+      "verified": false
+    },
+    "5000-vessel-n": {
+      "thai": "เรือขนาดใหญ่, หลอดเลือด, ภาชนะ",
+      "exampleEn": "The vessel was carrying oil.",
+      "exampleTh": "เรือลำนั้นบรรทุกน้ำมัน",
+      "verified": false
+    },
+    "5000-veteran-n": {
+      "thai": "ทหารผ่านศึก, ผู้มีประสบการณ์มายาวนาน",
+      "exampleEn": "He is a veteran of the war.",
+      "exampleTh": "เขาเป็นทหารผ่านศึกจากสงครามครั้งนั้น",
+      "verified": false
+    },
+    "5000-viable-adj": {
+      "thai": "ทำได้จริง, อยู่รอดได้",
+      "exampleEn": "We need a viable plan.",
+      "exampleTh": "เราต้องการแผนที่ทำได้จริง",
+      "verified": false
+    },
+    "5000-vibrant-adj": {
+      "thai": "มีชีวิตชีวา, สีสดใส",
+      "exampleEn": "Bangkok is a vibrant city.",
+      "exampleTh": "กรุงเทพฯ เป็นเมืองที่มีชีวิตชีวา",
+      "verified": false
+    },
+    "5000-vice-n": {
+      "thai": "นิสัยเสีย, อบายมุข",
+      "exampleEn": "Greed is a terrible vice.",
+      "exampleTh": "ความโลภเป็นนิสัยที่เลวร้าย",
+      "verified": false
+    },
+    "5000-vicious-adj": {
+      "thai": "โหดร้าย, ดุร้าย",
+      "exampleEn": "It was a vicious attack.",
+      "exampleTh": "เป็นการทำร้ายที่โหดร้าย",
+      "verified": false
+    },
+    "5000-violate-v": {
+      "thai": "ละเมิด, ฝ่าฝืน",
+      "exampleEn": "The company violated the law.",
+      "exampleTh": "บริษัทฝ่าฝืนกฎหมาย",
+      "verified": false
+    },
+    "5000-violation-n": {
+      "thai": "การละเมิด, การฝ่าฝืน",
+      "exampleEn": "This is a violation of human rights.",
+      "exampleTh": "นี่เป็นการละเมิดสิทธิมนุษยชน",
+      "verified": false
+    },
+    "5000-viral-adj": {
+      "thai": "แพร่กระจายรวดเร็วทางอินเทอร์เน็ต, เกิดจากไวรัส",
+      "exampleEn": "The video went viral.",
+      "exampleTh": "คลิปนั้นกลายเป็นไวรัล",
+      "verified": false
+    },
+    "5000-virtue-n": {
+      "thai": "คุณธรรม, ข้อดี",
+      "exampleEn": "Patience is a virtue.",
+      "exampleTh": "ความอดทนเป็นคุณธรรม",
+      "verified": false
+    },
+    "5000-vocal-adj": {
+      "thai": "เกี่ยวกับเสียงร้อง, ที่แสดงความเห็นอย่างเปิดเผย",
+      "exampleEn": "She takes vocal lessons.",
+      "exampleTh": "เธอเรียนร้องเพลง",
+      "verified": false
+    },
+    "5000-vow-v": {
+      "thai": "ให้สัตย์ปฏิญาณ",
+      "exampleEn": "He vowed never to drink again.",
+      "exampleTh": "เขาสาบานว่าจะไม่ดื่มอีก",
+      "verified": false
+    },
+    "5000-vulnerability-n": {
+      "thai": "ความเปราะบาง, ช่องโหว่",
+      "exampleEn": "The update fixes a security vulnerability.",
+      "exampleTh": "การอัปเดตนี้แก้ช่องโหว่ด้านความปลอดภัย",
+      "verified": false
+    },
+    "5000-vulnerable-adj": {
+      "thai": "เปราะบาง, เสี่ยงต่อการถูกทำร้าย",
+      "exampleEn": "Old people are vulnerable to the disease.",
+      "exampleTh": "ผู้สูงอายุเสี่ยงต่อโรคนี้",
+      "verified": false
+    },
+    "5000-ward-n": {
+      "thai": "หอผู้ป่วย, เขตเลือกตั้ง, เด็กในความอุปการะ",
+      "exampleEn": "He works on the children's ward.",
+      "exampleTh": "เขาทำงานที่หอผู้ป่วยเด็ก",
+      "verified": false
+    },
+    "5000-warehouse-n": {
+      "thai": "คลังสินค้า, โกดัง",
+      "exampleEn": "The goods are stored in a warehouse.",
+      "exampleTh": "สินค้าเก็บอยู่ในโกดัง",
+      "verified": false
+    },
+    "5000-warfare-n": {
+      "thai": "การทำสงคราม",
+      "exampleEn": "The book is about modern warfare.",
+      "exampleTh": "หนังสือว่าด้วยการทำสงครามสมัยใหม่",
+      "verified": false
+    },
+    "5000-warrant-n": {
+      "thai": "หมายศาล",
+      "exampleEn": "The police have a warrant for his arrest.",
+      "exampleTh": "ตำรวจมีหมายจับเขา",
+      "verified": false
+    },
+    "5000-warrant-v": {
+      "thai": "เป็นเหตุอันควรให้",
+      "exampleEn": "The problem warrants further study.",
+      "exampleTh": "ปัญหานี้สมควรศึกษาเพิ่มเติม",
+      "verified": false
+    },
+    "5000-warrior-n": {
+      "thai": "นักรบ",
+      "exampleEn": "He was a brave warrior.",
+      "exampleTh": "เขาเป็นนักรบผู้กล้าหาญ",
+      "verified": false
+    },
+    "5000-weaken-v": {
+      "thai": "ทำให้อ่อนแอลง, อ่อนกำลังลง",
+      "exampleEn": "The illness weakened his heart.",
+      "exampleTh": "โรคนี้ทำให้หัวใจเขาอ่อนแอลง",
+      "verified": false
+    },
+    "5000-weave-v": {
+      "thai": "ทอ, สาน",
+      "exampleEn": "She weaves cloth by hand.",
+      "exampleTh": "เธอทอผ้าด้วยมือ",
+      "verified": false
+    },
+    "5000-weed-n": {
+      "thai": "วัชพืช",
+      "exampleEn": "The garden is full of weeds.",
+      "exampleTh": "สวนเต็มไปด้วยวัชพืช",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
