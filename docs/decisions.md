@@ -97,3 +97,11 @@ Short records of the choices that shape this app: what we faced, what we chose, 
 **Decision.** The version written later stays, with fixed tie-breaks. FSRS state is never combined or recalculated from the two histories.
 
 **Trade-off.** Simple and the same on every device. A card reviewed on two offline devices follows only the later schedule, and the result depends on device clocks. Replaying both histories through FSRS would be more faithful; the logs are all kept, so it remains possible.
+
+## 13. Sign in with an emailed code, not a link
+
+**Context.** The app is installed on phones, where an installed app and the browser keep separate storage. A sign-in link opens in the browser.
+
+**Decision.** The email carries a code that is typed into the app which asked for it. No redirect, and no social providers.
+
+**Trade-off.** One flow that works installed or not. In exchange people switch to their mail and type digits, and the project needs its own SMTP server and two edited templates.

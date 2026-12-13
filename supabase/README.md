@@ -1,8 +1,7 @@
 # Supabase setup for cloud sync
 
-Sync is optional. Without these steps the app works as before, on one device.
-The sign-in screens are not built yet (Phase 9B): after these steps the server is
-ready, and nothing in the app changes until 9B ships.
+Sync is optional. Without these steps the app works on one device, with no
+account section at all.
 
 ## 1. Create the project
 
@@ -23,39 +22,37 @@ It must finish with no error. It creates two temporary users, tries to read and
 write across them, and rolls everything back. Run it again after any change to
 the policies.
 
-To see it for yourself once 9B ships: sign in as one account and study a word,
-then sign in as a second account in a private window. The second account must
-start empty.
+To see it for yourself in the app: sign in as one account and study a word, then
+sign in as a second account in a private window. The second account must start
+empty. The full checklist is in
+[docs/sync-manual-test.md](../docs/sync-manual-test.md).
 
-## 4. Sign-in methods
+## 4. Email sign-in
 
-In **Authentication**:
+People sign in with a code sent by email. In **Authentication**:
 
-- **Providers → Email**: enabled by default. Leave "Confirm email" on. The
-  built-in mail sender is rate-limited and meant for testing; add your own SMTP
-  server if more than a few people will sign up.
-- **URL Configuration**:
-  - _Site URL_: `https://tickettriag.me/english_words_revision/`
-  - _Redirect URLs_: add both
-    - `https://tickettriag.me/english_words_revision/`
-    - `http://localhost:5173/`
+1. **Providers → Email** is enabled by default. Leave "Confirm email" on.
+2. **SMTP:** set up your own server (Brevo, Resend, Postmark and others have free
+   tiers). The built-in sender is for testing: it is limited to a couple of
+   emails an hour and only writes to your team's addresses.
+3. **Email templates:** both **Magic Link** and **Confirm signup** must contain
+   the code, for example
+
+   ```html
+   <p>Your sign-in code: <strong>{{ .Token }}</strong></p>
+   ```
+
+   A new address gets the second, a known one the first. Leave links out: the app
+   does not use them, and a mail scanner that follows one can use up the code.
+
+4. The code's length and lifetime are settings of the Email provider. The app
+   accepts any length.
+5. **URL Configuration → Site URL:** the address of your copy of the app, such as
+   `https://tickettriag.me/english_words_revision/`.
 
 Anyone who can reach the app can create an account and store data in your
 project. If it is only for you, create your account first and then turn off
 **Allow new users to sign up**.
-
-### Google (optional)
-
-1. In Supabase, open **Authentication → Providers → Google** and copy the
-   **Callback URL** shown there.
-2. In the [Google Cloud console](https://console.cloud.google.com/), open
-   **Google Auth Platform → Clients** and create a client of type **Web
-   application**:
-   - _Authorized JavaScript origins_: `https://tickettriag.me` and
-     `http://localhost:5173`
-   - _Authorized redirect URIs_: the callback URL from step 1
-3. Put the client ID and client secret into the Supabase Google provider and
-   enable it. The secret stays in Supabase; it never goes into this repository.
 
 ## 5. Give the app the address and the key
 

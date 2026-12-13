@@ -4,12 +4,13 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 
 ## Roadmap (source of truth for phase numbers)
 
-0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations ✅ | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅ | 9 Cloud sync: A logic ✅, B sign-in and UI
+0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations ✅ | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅ | 9 Cloud sync ✅
 
 ## Architecture
 
 - **Local-first.** All user data lives in IndexedDB via Dexie, which is the source of truth: reads never wait for the network and the app works fully without an account.
 - **Cloud sync is optional** (`docs/sync.md`): Supabase, only when `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are set. Reach it only through `loadSync()`, never a static import, so unconfigured and signed-out users load nothing. No server code of our own, and only public keys in the client and the repo. A schema change on the server is a new file in `supabase/migrations/`, and a new record kind also needs `SYNC_KINDS`, the SQL check and a cursor reset.
+- **Accounts** (`src/lib/auth`): `account.ts` is in the initial bundle and holds only state; the controller and Supabase load on demand. `syncState.signedIn` is the truth, and only sign-out makes it false, BEFORE ending the session (otherwise it reads as an expiry). Another account's data is never merged. Tests use `setRemoteForTests(createTestRemote().load)`; no test may reach a real project.
 - **Spaced repetition uses `ts-fsrs`.** Never write a custom scheduling algorithm.
 - **Pages other than Home are lazy-loaded** (`App.tsx`), each behind `PageBoundary`. Keep heavy code out of what Home imports.
 - **The app runs on a hash data router** (`createAppRouter` in `src/router.tsx`), because the word panel uses `useBlocker` to guard unsaved edits. Tests that render such pages use `TestRouter` (`src/test-router.tsx`), not `MemoryRouter`.

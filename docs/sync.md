@@ -4,16 +4,13 @@ Optional sync of study progress between devices. The app stays local-first:
 IndexedDB is the source of truth, reads never wait for the network, and
 everything works signed out and offline.
 
-**Status:** the data layer, merge rules, engine and server setup exist (Phase 9A).
-Sign-in and sync screens are not built yet (Phase 9B), so the shipped app does
-not sync.
-
 ## Running without a backend
 
 Do nothing. Without `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` there are
-no requests to any server, no sign-in, and the Supabase library is never loaded
-(`src/noNetwork.test.tsx` holds the app to this). To set a backend up, follow
-[supabase/README.md](../supabase/README.md).
+no requests to any server, no account section, and the Supabase library is never
+loaded (`src/noNetwork.test.tsx` holds the app to this). To set a backend up,
+follow [supabase/README.md](../supabase/README.md). To check one, follow
+[sync-manual-test.md](sync-manual-test.md).
 
 ## Architecture
 
@@ -22,12 +19,16 @@ flowchart LR
   ui["pages"] --> repos["repositories<br/>(src/db)"]
   repos -->|"one transaction"| data[("data tables")]
   repos -->|"one transaction"| meta[("outbox, tombstones,<br/>syncState")]
+  account["account controller<br/>(src/lib/auth)"] --> engine
+  account --> auth{{"AuthBackend<br/>email code"}}
   engine["sync engine<br/>(src/lib/sync)"] --> syncRepo["syncRepo"]
   syncRepo --> data
   syncRepo --> meta
   engine --> backend{{"SyncBackend<br/>push / pull"}}
   backend --> supabase[("Supabase<br/>records table")]
   backend -.->|tests| fake["in-memory fake"]
+  auth --> supabase
+  auth -.->|tests| fake
 ```
 
 - Every synced row has `updatedAt`. A review log also has
@@ -35,8 +36,10 @@ flowchart LR
   even when a backup carried it to a second device.
 - The server holds one table of **records**: `(user, kind, key)`, the row as
   JSON, the device's `updatedAt`, a deleted flag and the server's own time.
-- One round (`syncOnce`): pull what changed since the cursor, merge it in pages
-  (each saved together with the new cursor), then push the outbox in batches of 500. Nothing pulled is queued again, so there is no echo.
+- One round (`syncOnce`): pull what changed since the cursor, merge it, then
+  push the outbox in batches of 500. Pulled records are applied 200 at a time, so
+  that a review answer never waits long for the database, and the cursor moves
+  with the last of them. Nothing pulled is queued again, so there is no echo.
 - A round can stop anywhere. Unsent entries stay queued, and applying or sending
   the same record twice changes nothing.
 - The result is `ok`, `offline`, `signed-out`, `other-account` or `error`.
@@ -64,11 +67,20 @@ holds.
 
 ### When to sync
 
-`createSyncScheduler` implements the triggers; 9B connects them: app start,
-local changes (5 s debounce, for instance from a live query on the outbox size),
-the browser's `online` event and a "Sync now" button. After a failure it waits
-30 s, doubling up to 15 minutes. A lost session or another account's data stops
-it.
+| Trigger                                  | Detail                            |
+| ---------------------------------------- | --------------------------------- |
+| Right after sign-in                      | at once                           |
+| App start, signed in                     | at once                           |
+| A change on this device                  | 5 s after the last one            |
+| The connection returns, the tab is shown | at once, ending any pause         |
+| Every 5 minutes while the tab is visible | unless a retry is already waiting |
+| Before restoring a backup                | so that newer changes are known   |
+| **Sync now** / **Try again**             | at once                           |
+
+Only one round runs at a time, across tabs too where the browser has Web Locks.
+After a failure it waits 30 s, doubling up to 15 minutes. It stops on sign-out
+and when the session ends. A request with no answer is given up after 30 s. Sync
+runs in the background and no screen waits for it.
 
 ## Merge rules
 
@@ -127,30 +139,78 @@ Two clocks are involved:
 
 - The **cursor** uses the server's time, assigned in commit order. A wrong device
   clock can never make a device miss a change.
-- **Last writer wins** uses the device's clock. A device running ten minutes fast
-  wins over changes made up to ten minutes after its own. A device that writes
-  over something it has already seen is always dated later than it, so this only
-  affects changes made without knowing of each other. A clock set far in the
-  future makes its records hard to override until real time catches up.
+- **Last writer wins** uses the device's clock.
 
-## Sign-in flow (requirements for 9B)
+Each round estimates how far the device is from the server, from the `Date`
+header of the data API's answers. More than two minutes off, and the account
+section warns. Nothing is uploaded dated later than the server's time plus one
+minute: later stamps are moved back, on the device as well as in the upload,
+keeping their order (so that study done after a reset stays after it). A device
+running **slow** is not corrected: its changes lose against ones made before
+them. A device that writes over something it has already seen is always dated
+later than it, so skew only affects changes made without knowing of each other.
 
-- Use the **PKCE** flow (`flowType: 'pkce'`, already set). The default implicit
-  flow returns tokens in the URL fragment, which this app uses for its routes.
-- The provider returns to the app's address with `?code=…`, before the `#`.
-  `detectSessionInUrl` exchanges it on load. Wait for that, then remove the
-  query with `history.replaceState`, keeping the hash.
-- Handle `?error=…` and `?error_description=…` the same way, and show a message.
-- `redirectTo` must be the app's own address (origin plus base path) and be
-  listed in Supabase.
-- A code works once, for five minutes, in the browser that asked for it. An email
-  link opened elsewhere fails: say so, and offer to send another.
-- Call `syncStateRepo.signOut()` on sign-out. An expired session is not a sign-out.
-- Offer a choice when `syncOnce` returns `other-account`.
-- Sync before restoring a backup, so that newer deletions are known.
-- The adapter and the engine's chunks load on demand. The Supabase chunk is left
-  out of the offline cache, so handle a failed import.
-- Test once against a real project: sign in, two devices, a second account.
+## Accounts
+
+### Signing in
+
+A code by email, typed into the app. There are no links to follow: an installed
+app keeps its storage apart from the browser's, so a link would sign in the
+wrong one.
+
+- `signInWithOtp({ email })`, then `verifyOtp({ email, token, type: 'email' })`.
+  A new address gets the _Confirm signup_ email and a known one the _Magic Link_
+  email, so both templates need `{{ .Token }}`.
+- The client uses the PKCE flow. The auth server accepts a code requested that
+  way.
+- The code field takes digits of any length (the length is a Supabase setting)
+  and ignores spaces. Supabase decides whether it is valid.
+- A new code can be asked for after 60 seconds. The pending address is kept in
+  localStorage for an hour, so a phone that reloads the app while its owner
+  reads the email still shows the code field.
+
+### Whose data it is
+
+`syncState` remembers the account that took this device's data on.
+
+| Who signs in                                | What happens                                |
+| ------------------------------------------- | ------------------------------------------- |
+| Anyone, on a device with no data of its own | Signed in                                   |
+| Anyone, on a device with data never linked  | Asked first, then merged                    |
+| The same account again                      | Signed in                                   |
+| A different account                         | **Never merged.** Back up and clear, or not |
+
+The check is made at sign-in, again when the sign-in is recorded, and by the
+engine before it touches anything.
+
+### Signed out, or expired
+
+`syncState.signedIn` is the truth, shared by every tab, and only signing out
+makes it false, before the session is dropped. So a session that ends while it
+is still true has **expired** (a rejected refresh, or ended elsewhere): the app
+says "Session expired", keeps the link and everything waiting to be uploaded,
+and goes on recording deletions. Signing in again sends it all.
+
+**Sign out** ends this device's session only (`scope: 'local'`). It keeps the
+study data unless "Also remove study data from this device" is ticked, which
+clears this device and deletes nothing from the account.
+
+**Delete my cloud data** removes every row the account stores, unlinks this
+device and signs it out. The data on the device stays. Other devices that are
+still signed in keep their copies and will upload their newer changes, so sign
+them out first.
+
+### Removing a login account
+
+Deleting cloud data does not remove the login account: its email address stays
+in Supabase Auth, and the app cannot remove it (that needs a key that must never
+be in a browser).
+
+- **If you use someone else's copy of the app:** ask the person who runs it to
+  delete your account, from the email address of the account. Do not put your
+  address in a public issue.
+- **If you run it:** in Supabase, open **Authentication → Users**, find the
+  address and choose **Delete user**. Any rows left are deleted with it.
 
 ## Security
 
@@ -168,7 +228,7 @@ Two clocks are involved:
 
 ## Privacy
 
-Stored on the server, per account: card progress, review history, custom decks,
+The app says this under **About**. Stored on the server, per account: card progress, review history, custom decks,
 word edits, ignored words and the four synced settings. Nothing else: no names,
 no analytics, no device identifiers. The only personal detail is the email
 address of the account itself, held by Supabase Auth.
@@ -186,16 +246,22 @@ Supabase removes everything.
 - Accuracy depends on device clocks (above).
 - A review session works with the cards it loaded when it opened. A change that
   arrives during it can be overwritten by the next answer for that card.
-- One device's data belongs to one account. Syncing it to another is refused.
+- A device left open and untouched learns of other devices' changes within five
+  minutes, not at once.
+- The first sign-in on a device that already has data is applied in one
+  transaction, so that it happens completely or not at all. An answer given
+  during that moment waits for it.
+- A first sign-in downloads the whole account into memory before saving it.
+- If the Supabase library cannot be fetched, the app stays local and tries again
+  later. This was checked in Chrome; another browser may need a reload.
+- While one tab is asking about a sign-in, opening Settings in another ends that
+  sign-in. Sign in again.
 - A record the app cannot read (damaged, or a new kind from a newer version) is
   skipped and not asked for again. A version that adds a kind must reset the
   cursor.
 - One record may be at most 512 KB. A batch holding a larger one is refused as a
   whole.
-- A first sign-in downloads the whole account into memory before saving it, so
-  that it happens completely or not at all.
 - **Free Supabase projects pause after about a week of little activity.** The app
   keeps working locally and syncs when the project is resumed.
-- The SQL has been run against an in-process Postgres with Supabase's sign-in
-  stubbed, and the adapter against a replaced network. Neither has met a real
-  Supabase project yet.
+- The automated tests use an in-memory server and a stand-in for sign-in. What
+  only a real project can show is in [sync-manual-test.md](sync-manual-test.md).

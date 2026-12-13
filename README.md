@@ -38,8 +38,8 @@ _The statistics screenshot uses generated sample data, not anyone's real history
 
 **Your data**
 
-- Everything stays in this browser: no account, no server, no tracking
-- Optional sync between devices with your own [Supabase project](supabase/README.md) is **in progress**: the groundwork is in, the sign-in screens are not, so the app does not sync yet
+- No account needed and no tracking: everything stays in this browser
+- Optional sync between devices: sign in with a code sent by email and keep the same progress everywhere, still working offline ([how it works](docs/sync.md))
 - Full backup to a JSON file, and restore that checks every row before replacing anything
 - English and Thai interface, light and dark theme
 
@@ -102,7 +102,7 @@ The static files are built ahead of time, committed, and fetched by the app. Ind
 | React Router with hash routing                  | GitHub Pages serves every page without redirect tricks                                                                                         |
 | vite-plugin-pwa (Workbox)                       | Offline support and installation from a few lines of configuration                                                                             |
 | Vitest, React Testing Library, fake-indexeddb   | Fast tests that use the real database code, in memory                                                                                          |
-| Supabase (optional, in progress)                | Accounts and a Postgres table guarded by Row Level Security, with no server code of our own                                                    |
+| Supabase (optional)                             | Accounts and a Postgres table guarded by Row Level Security, with no server code of our own                                                    |
 
 ## Data pipeline
 
@@ -152,7 +152,7 @@ No review recorded yet.
 npm test
 ```
 
-1164 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1269 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
@@ -194,6 +194,19 @@ Then open <http://localhost:4173/english_words_revision/>. The build is served u
 
 Deployment is automatic: when CI passes on `main`, the [deploy workflow](.github/workflows/deploy.yml) publishes to GitHub Pages.
 
+## Cloud sync (optional)
+
+The app works fully without it. A build has an account section only when it is
+given the address and publishable key of a Supabase project. To turn it on for
+your own copy:
+
+1. Create a free [Supabase](https://supabase.com) project.
+2. In its SQL Editor, run [`supabase/migrations/0001_init.sql`](supabase/migrations/0001_init.sql), then [`supabase/tests/rls.sql`](supabase/tests/rls.sql), which checks that users cannot see each other's data and leaves nothing behind.
+3. Set up your own SMTP server, and put `{{ .Token }}` in both the **Magic Link** and the **Confirm signup** email templates.
+4. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`: in `.env.local` for development, and as repository **variables** (not secrets) under _Settings → Secrets and variables → Actions_ for the deployed site. Both are public values; never use a secret key.
+
+Details are in [supabase/README.md](supabase/README.md), and a checklist for trying it on two devices in [docs/sync-manual-test.md](docs/sync-manual-test.md).
+
 ## Data and licensing
 
 The **code** is under the [MIT license](LICENSE).
@@ -204,8 +217,8 @@ The **Thai translations and example sentences** are AI-assisted original content
 
 ## Known limitations and future improvements
 
-- **No sync between devices yet.** It is [being built](docs/sync.md); until then a backup file is the only way to move your progress.
-- **Your browser holds the only copy.** The app asks the browser to keep its storage, but clearing site data erases it. Export a backup now and then.
+- **Without sync, your browser holds the only copy.** The app asks the browser to keep its storage, but clearing site data erases it. Sign in to sync, or export a backup now and then.
+- **Sync has [limits of its own](docs/sync.md#known-limitations):** for example, the later of two changes made apart wins, and synced data is not end-to-end encrypted.
 - **Translations are unverified.** Every word has one, but none has been checked by a person yet.
 - **The Thai interface text has been reviewed by one person at most** and may read unnaturally in places.
 - **You cannot add your own words**, only group and edit the listed ones.
