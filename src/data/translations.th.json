@@ -25193,6 +25193,606 @@
     "exampleTh": "เขาขาดแรงจูงใจในการเรียน",
     "verified": false
   },
+  "5000-moving-adj": {
+    "thai": "ซาบซึ้งกินใจ, เคลื่อนที่ได้",
+    "exampleEn": "It was a very moving story.",
+    "exampleTh": "เป็นเรื่องราวที่ซาบซึ้งกินใจมาก",
+    "verified": false
+  },
+  "5000-myth-n": {
+    "thai": "ตำนานปรัมปรา, ความเชื่อผิด ๆ",
+    "exampleEn": "It is a myth that bats are blind.",
+    "exampleTh": "ที่ว่าค้างคาวตาบอดนั้นเป็นความเชื่อผิด ๆ",
+    "verified": false
+  },
+  "5000-naked-adj": {
+    "thai": "เปลือยกาย, โล่งเปลือย",
+    "exampleEn": "The baby was lying naked on a towel.",
+    "exampleTh": "ทารกนอนตัวเปล่าอยู่บนผ้าขนหนู",
+    "verified": false
+  },
+  "5000-nasty-adj": {
+    "thai": "น่ารังเกียจ, ใจร้าย, ร้ายแรง",
+    "exampleEn": "There is a nasty smell in the fridge.",
+    "exampleTh": "ในตู้เย็นมีกลิ่นเหม็นน่ารังเกียจ",
+    "verified": false
+  },
+  "5000-navigate-v": {
+    "thai": "นำทาง, หาเส้นทาง, เดินเรือ",
+    "exampleEn": "Sailors used the stars to navigate.",
+    "exampleTh": "ชาวเรือใช้ดวงดาวนำทาง",
+    "verified": false
+  },
+  "5000-navigation-n": {
+    "thai": "การนำทาง, การเดินเรือ",
+    "exampleEn": "The car has a satellite navigation system.",
+    "exampleTh": "รถคันนี้มีระบบนำทางผ่านดาวเทียม",
+    "verified": false
+  },
+  "5000-nearby-adj": {
+    "thai": "ใกล้เคียง, ที่อยู่ใกล้ ๆ",
+    "exampleEn": "We had lunch at a nearby cafe.",
+    "exampleTh": "เรากินข้าวเที่ยงที่คาเฟ่ใกล้ ๆ",
+    "verified": false
+  },
+  "5000-nearby-adv": {
+    "thai": "ใกล้ ๆ, ในบริเวณใกล้เคียง",
+    "exampleEn": "Is there a bank nearby?",
+    "exampleTh": "แถวนี้มีธนาคารไหม",
+    "verified": false
+  },
+  "5000-necessity-n": {
+    "thai": "ความจำเป็น, สิ่งจำเป็น",
+    "exampleEn": "Water is a basic necessity.",
+    "exampleTh": "น้ำเป็นสิ่งจำเป็นพื้นฐาน",
+    "verified": false
+  },
+  "5000-negotiate-v": {
+    "thai": "เจรจาต่อรอง",
+    "exampleEn": "The union is negotiating with the company.",
+    "exampleTh": "สหภาพกำลังเจรจากับบริษัท",
+    "verified": false
+  },
+  "5000-negotiation-n": {
+    "thai": "การเจรจาต่อรอง",
+    "exampleEn": "The negotiations lasted all night.",
+    "exampleTh": "การเจรจาดำเนินไปตลอดทั้งคืน",
+    "verified": false
+  },
+  "5000-neutral-adj": {
+    "thai": "เป็นกลาง, โทนสีกลาง ๆ",
+    "exampleEn": "The country remained neutral during the war.",
+    "exampleTh": "ประเทศนี้คงความเป็นกลางระหว่างสงคราม",
+    "verified": false
+  },
+  "5000-newly-adv": {
+    "thai": "เพิ่งจะ, ใหม่",
+    "exampleEn": "They live in a newly built house.",
+    "exampleTh": "พวกเขาอยู่บ้านที่เพิ่งสร้างใหม่",
+    "verified": false
+  },
+  "5000-nickel-n": {
+    "thai": "นิกเกิล, เหรียญห้าเซนต์",
+    "exampleEn": "The coin contains nickel and copper.",
+    "exampleTh": "เหรียญนี้มีส่วนผสมของนิกเกิลกับทองแดง",
+    "verified": false
+  },
+  "5000-norm-n": {
+    "thai": "บรรทัดฐาน, เรื่องปกติ",
+    "exampleEn": "Working from home has become the norm.",
+    "exampleTh": "การทำงานจากบ้านกลายเป็นเรื่องปกติไปแล้ว",
+    "verified": false
+  },
+  "5000-notebook-n": {
+    "thai": "สมุดจด, คอมพิวเตอร์โน้ตบุ๊ก",
+    "exampleEn": "I wrote the address in my notebook.",
+    "exampleTh": "ฉันจดที่อยู่ไว้ในสมุด",
+    "verified": false
+  },
+  "5000-novelist-n": {
+    "thai": "นักเขียนนวนิยาย",
+    "exampleEn": "She is a well-known novelist.",
+    "exampleTh": "เธอเป็นนักเขียนนวนิยายที่มีชื่อเสียง",
+    "verified": false
+  },
+  "5000-nowadays-adv": {
+    "thai": "ทุกวันนี้, ปัจจุบันนี้",
+    "exampleEn": "Nowadays, most people have phones.",
+    "exampleTh": "ทุกวันนี้คนส่วนใหญ่มีโทรศัพท์",
+    "verified": false
+  },
+  "5000-nursing-adj": {
+    "thai": "เกี่ยวกับการพยาบาล",
+    "exampleEn": "The hospital needs more nursing staff.",
+    "exampleTh": "โรงพยาบาลต้องการบุคลากรพยาบาลเพิ่ม",
+    "verified": false
+  },
+  "5000-nutrition-n": {
+    "thai": "โภชนาการ, สารอาหาร",
+    "exampleEn": "Good nutrition is important for children.",
+    "exampleTh": "โภชนาการที่ดีสำคัญต่อเด็ก",
+    "verified": false
+  },
+  "5000-obesity-n": {
+    "thai": "โรคอ้วน",
+    "exampleEn": "Obesity can cause health problems.",
+    "exampleTh": "โรคอ้วนทำให้เกิดปัญหาสุขภาพได้",
+    "verified": false
+  },
+  "5000-observer-n": {
+    "thai": "ผู้สังเกตการณ์",
+    "exampleEn": "Foreign observers watched the election.",
+    "exampleTh": "ผู้สังเกตการณ์ต่างชาติเฝ้าดูการเลือกตั้ง",
+    "verified": false
+  },
+  "5000-obstacle-n": {
+    "thai": "อุปสรรค, สิ่งกีดขวาง",
+    "exampleEn": "Money is the main obstacle.",
+    "exampleTh": "เงินเป็นอุปสรรคสำคัญ",
+    "verified": false
+  },
+  "5000-occupation-n": {
+    "thai": "อาชีพ, การยึดครอง",
+    "exampleEn": "Please state your name and occupation.",
+    "exampleTh": "กรุณาระบุชื่อและอาชีพ",
+    "verified": false
+  },
+  "5000-occupy-v": {
+    "thai": "ครอบครองพื้นที่, เข้ายึดครอง, ทำให้ไม่ว่าง",
+    "exampleEn": "The bed occupies most of the room.",
+    "exampleTh": "เตียงกินพื้นที่เกือบทั้งห้อง",
+    "verified": false
+  },
+  "5000-offender-n": {
+    "thai": "ผู้กระทำผิด",
+    "exampleEn": "Young offenders need help, not just punishment.",
+    "exampleTh": "ผู้กระทำผิดที่เป็นเยาวชนต้องการความช่วยเหลือ ไม่ใช่แค่การลงโทษ",
+    "verified": false
+  },
+  "5000-ongoing-adj": {
+    "thai": "ที่ดำเนินอยู่, ต่อเนื่อง",
+    "exampleEn": "The talks are still ongoing.",
+    "exampleTh": "การเจรจายังดำเนินอยู่",
+    "verified": false
+  },
+  "5000-openly-adv": {
+    "thai": "อย่างเปิดเผย",
+    "exampleEn": "He talked openly about his problems.",
+    "exampleTh": "เขาพูดถึงปัญหาของตัวเองอย่างเปิดเผย",
+    "verified": false
+  },
+  "5000-opera-n": {
+    "thai": "อุปรากร, โอเปร่า",
+    "exampleEn": "We went to the opera last night.",
+    "exampleTh": "เมื่อคืนเราไปดูโอเปร่า",
+    "verified": false
+  },
+  "5000-operator-n": {
+    "thai": "ผู้ควบคุมเครื่อง, พนักงานรับโทรศัพท์, ผู้ประกอบการ",
+    "exampleEn": "He works as a machine operator.",
+    "exampleTh": "เขาทำงานเป็นผู้ควบคุมเครื่องจักร",
+    "verified": false
+  },
+  "5000-optimistic-adj": {
+    "thai": "มองโลกในแง่ดี",
+    "exampleEn": "She is optimistic about the future.",
+    "exampleTh": "เธอมองอนาคตในแง่ดี",
+    "verified": false
+  },
+  "5000-orchestra-n": {
+    "thai": "วงออร์เคสตรา, วงดุริยางค์",
+    "exampleEn": "He plays the violin in an orchestra.",
+    "exampleTh": "เขาเล่นไวโอลินในวงออร์เคสตรา",
+    "verified": false
+  },
+  "5000-organic-adj": {
+    "thai": "อินทรีย์, ปลอดสารเคมี",
+    "exampleEn": "We buy organic vegetables.",
+    "exampleTh": "เราซื้อผักอินทรีย์",
+    "verified": false
+  },
+  "5000-outfit-n": {
+    "thai": "ชุดแต่งกาย",
+    "exampleEn": "She bought a new outfit for the party.",
+    "exampleTh": "เธอซื้อชุดใหม่ไปงานเลี้ยง",
+    "verified": false
+  },
+  "5000-output-n": {
+    "thai": "ผลผลิต, ปริมาณการผลิต",
+    "exampleEn": "The factory increased its output.",
+    "exampleTh": "โรงงานเพิ่มปริมาณการผลิต",
+    "verified": false
+  },
+  "5000-outstanding-adj": {
+    "thai": "โดดเด่น, ยอดเยี่ยม, ค้างชำระ",
+    "exampleEn": "She is an outstanding student.",
+    "exampleTh": "เธอเป็นนักเรียนที่โดดเด่น",
+    "verified": false
+  },
+  "5000-overcome-v": {
+    "thai": "เอาชนะ, ก้าวข้าม",
+    "exampleEn": "He overcame his fear of water.",
+    "exampleTh": "เขาเอาชนะความกลัวน้ำได้",
+    "verified": false
+  },
+  "5000-overnight-adv": {
+    "thai": "ข้ามคืน, ชั่วข้ามคืน",
+    "exampleEn": "We stayed overnight in Hua Hin.",
+    "exampleTh": "เราค้างคืนที่หัวหิน",
+    "verified": false
+  },
+  "5000-ownership-n": {
+    "thai": "ความเป็นเจ้าของ, กรรมสิทธิ์",
+    "exampleEn": "Car ownership has increased.",
+    "exampleTh": "การมีรถเป็นของตัวเองเพิ่มขึ้น",
+    "verified": false
+  },
+  "5000-oxygen-n": {
+    "thai": "ออกซิเจน",
+    "exampleEn": "We need oxygen to live.",
+    "exampleTh": "เราต้องการออกซิเจนเพื่อมีชีวิตอยู่",
+    "verified": false
+  },
+  "5000-packet-n": {
+    "thai": "ซอง, ห่อเล็ก",
+    "exampleEn": "I bought a packet of biscuits.",
+    "exampleTh": "ฉันซื้อบิสกิตมาหนึ่งห่อ",
+    "verified": false
+  },
+  "5000-palm-n": {
+    "thai": "ฝ่ามือ, ต้นปาล์ม",
+    "exampleEn": "She held the coin in the palm of her hand.",
+    "exampleTh": "เธอกำเหรียญไว้ในฝ่ามือ",
+    "verified": false
+  },
+  "5000-pandemic-adj": {
+    "thai": "ที่ระบาดทั่วโลก",
+    "exampleEn": "The disease reached pandemic levels.",
+    "exampleTh": "โรคนี้ลุกลามถึงระดับระบาดทั่วโลก",
+    "verified": false
+  },
+  "5000-pandemic-n": {
+    "thai": "โรคระบาดใหญ่ทั่วโลก",
+    "exampleEn": "Many schools closed during the pandemic.",
+    "exampleTh": "โรงเรียนหลายแห่งปิดในช่วงโรคระบาดใหญ่",
+    "verified": false
+  },
+  "5000-panic-n": {
+    "thai": "ความตื่นตระหนก",
+    "exampleEn": "There was panic when the fire started.",
+    "exampleTh": "เกิดความตื่นตระหนกตอนไฟเริ่มไหม้",
+    "verified": false
+  },
+  "5000-parade-n": {
+    "thai": "ขบวนแห่, การเดินสวนสนาม",
+    "exampleEn": "Thousands watched the parade.",
+    "exampleTh": "ผู้คนหลายพันคนชมขบวนแห่",
+    "verified": false
+  },
+  "5000-parallel-adj": {
+    "thai": "ขนาน, คู่ขนาน",
+    "exampleEn": "The road runs parallel to the river.",
+    "exampleTh": "ถนนสายนี้ขนานไปกับแม่น้ำ",
+    "verified": false
+  },
+  "5000-parallel-n": {
+    "thai": "สิ่งที่คล้ายคลึงกัน, เส้นขนาน",
+    "exampleEn": "There are parallels between the two cases.",
+    "exampleTh": "สองกรณีนี้มีส่วนคล้ายคลึงกัน",
+    "verified": false
+  },
+  "5000-part-time-adj-adv": {
+    "thai": "นอกเวลา, ไม่เต็มเวลา",
+    "exampleEn": "She has a part-time job at a cafe.",
+    "exampleTh": "เธอทำงานพาร์ตไทม์ที่คาเฟ่",
+    "verified": false
+  },
+  "5000-participation-n": {
+    "thai": "การมีส่วนร่วม, การเข้าร่วม",
+    "exampleEn": "Class participation is important.",
+    "exampleTh": "การมีส่วนร่วมในชั้นเรียนเป็นสิ่งสำคัญ",
+    "verified": false
+  },
+  "5000-partnership-n": {
+    "thai": "ความเป็นหุ้นส่วน, ความร่วมมือ",
+    "exampleEn": "The two schools work in partnership.",
+    "exampleTh": "สองโรงเรียนทำงานร่วมมือกัน",
+    "verified": false
+  },
+  "5000-passionate-adj": {
+    "thai": "หลงใหลอย่างแรงกล้า, เร่าร้อน",
+    "exampleEn": "He is passionate about football.",
+    "exampleTh": "เขาหลงใหลฟุตบอลมาก",
+    "verified": false
+  },
+  "5000-password-n": {
+    "thai": "รหัสผ่าน",
+    "exampleEn": "Don't tell anyone your password.",
+    "exampleTh": "อย่าบอกรหัสผ่านของคุณกับใคร",
+    "verified": false
+  },
+  "5000-patch-n": {
+    "thai": "แผ่นปะ, หย่อม, แปลงเล็ก ๆ",
+    "exampleEn": "He has patches on his jeans.",
+    "exampleTh": "กางเกงยีนส์ของเขามีรอยปะ",
+    "verified": false
+  },
+  "5000-patience-n": {
+    "thai": "ความอดทน",
+    "exampleEn": "Teaching young children requires patience.",
+    "exampleTh": "การสอนเด็กเล็กต้องใช้ความอดทน",
+    "verified": false
+  },
+  "5000-pause-n": {
+    "thai": "การหยุดชั่วคราว",
+    "exampleEn": "There was a pause in the conversation.",
+    "exampleTh": "บทสนทนาหยุดไปครู่หนึ่ง",
+    "verified": false
+  },
+  "5000-pause-v": {
+    "thai": "หยุดชั่วคราว, หยุดพัก",
+    "exampleEn": "She paused before answering the question.",
+    "exampleTh": "เธอหยุดคิดก่อนตอบคำถาม",
+    "verified": false
+  },
+  "5000-peer-n": {
+    "thai": "คนรุ่นราวคราวเดียวกัน, ผู้ที่อยู่ระดับเดียวกัน",
+    "exampleEn": "Children learn a lot from their peers.",
+    "exampleTh": "เด็ก ๆ เรียนรู้หลายอย่างจากเพื่อนวัยเดียวกัน",
+    "verified": false
+  },
+  "5000-penalty-n": {
+    "thai": "บทลงโทษ, ค่าปรับ, ลูกโทษ",
+    "exampleEn": "The penalty for speeding is a fine.",
+    "exampleTh": "บทลงโทษของการขับรถเร็วคือการปรับ",
+    "verified": false
+  },
+  "5000-perceive-v": {
+    "thai": "รับรู้, มองว่า",
+    "exampleEn": "People perceive him as a hero.",
+    "exampleTh": "ผู้คนมองว่าเขาเป็นวีรบุรุษ",
+    "verified": false
+  },
+  "5000-perception-n": {
+    "thai": "การรับรู้, มุมมองความเข้าใจ",
+    "exampleEn": "The public perception of the police has changed.",
+    "exampleTh": "มุมมองของประชาชนต่อตำรวจเปลี่ยนไปแล้ว",
+    "verified": false
+  },
+  "5000-permanently-adv": {
+    "thai": "อย่างถาวร",
+    "exampleEn": "The shop is now permanently closed.",
+    "exampleTh": "ร้านนี้ปิดถาวรแล้ว",
+    "verified": false
+  },
+  "5000-pharmacy-n": {
+    "thai": "ร้านขายยา, เภสัชศาสตร์",
+    "exampleEn": "You can buy it at any pharmacy.",
+    "exampleTh": "คุณหาซื้อได้ตามร้านขายยาทั่วไป",
+    "verified": false
+  },
+  "5000-physician-n": {
+    "thai": "แพทย์, อายุรแพทย์",
+    "exampleEn": "Ask your physician before taking this drug.",
+    "exampleTh": "ปรึกษาแพทย์ก่อนใช้ยานี้",
+    "verified": false
+  },
+  "5000-pill-n": {
+    "thai": "ยาเม็ด",
+    "exampleEn": "Take one pill after each meal.",
+    "exampleTh": "กินยาหนึ่งเม็ดหลังอาหารทุกมื้อ",
+    "verified": false
+  },
+  "5000-pity-n": {
+    "thai": "ความสงสาร, เรื่องน่าเสียดาย",
+    "exampleEn": "It's a pity that you can't stay.",
+    "exampleTh": "น่าเสียดายที่คุณอยู่ต่อไม่ได้",
+    "verified": false
+  },
+  "5000-placement-n": {
+    "thai": "การฝึกงาน, การจัดวาง, การจัดหาที่ให้",
+    "exampleEn": "The course includes a work placement.",
+    "exampleTh": "หลักสูตรมีการฝึกงานด้วย",
+    "verified": false
+  },
+  "5000-portion-n": {
+    "thai": "ส่วน, ปริมาณอาหารหนึ่งที่",
+    "exampleEn": "The restaurant serves large portions.",
+    "exampleTh": "ร้านอาหารนี้ให้อาหารจานใหญ่",
+    "verified": false
+  },
+  "5000-potentially-adv": {
+    "thai": "อาจจะ, มีโอกาสที่จะ",
+    "exampleEn": "This is a potentially dangerous situation.",
+    "exampleTh": "นี่เป็นสถานการณ์ที่อาจเป็นอันตรายได้",
+    "verified": false
+  },
+  "5000-precede-v": {
+    "thai": "เกิดก่อน, นำหน้า",
+    "exampleEn": "A short film preceded the main programme.",
+    "exampleTh": "มีหนังสั้นฉายก่อนรายการหลัก",
+    "verified": false
+  },
+  "5000-precious-adj": {
+    "thai": "ล้ำค่า, มีค่ายิ่ง",
+    "exampleEn": "Clean water is a precious resource.",
+    "exampleTh": "น้ำสะอาดเป็นทรัพยากรล้ำค่า",
+    "verified": false
+  },
+  "5000-precise-adj": {
+    "thai": "แม่นยำ, เที่ยงตรง, ชัดเจน",
+    "exampleEn": "Can you give me the precise time?",
+    "exampleTh": "บอกเวลาที่แน่นอนให้ฉันได้ไหม",
+    "verified": false
+  },
+  "5000-precisely-adv": {
+    "thai": "อย่างแม่นยำ, ตรงเป๊ะ, นั่นแหละ",
+    "exampleEn": "The meeting started at precisely nine o'clock.",
+    "exampleTh": "การประชุมเริ่มตอนเก้าโมงตรงเป๊ะ",
+    "verified": false
+  },
+  "5000-predictable-adj": {
+    "thai": "คาดเดาได้",
+    "exampleEn": "The end of the film was predictable.",
+    "exampleTh": "ตอนจบของหนังเดาได้ง่าย",
+    "verified": false
+  },
+  "5000-preference-n": {
+    "thai": "ความชอบมากกว่า, ตัวเลือกที่พึงใจ",
+    "exampleEn": "Do you have a preference for tea or coffee?",
+    "exampleTh": "คุณอยากดื่มชาหรือกาแฟมากกว่ากัน",
+    "verified": false
+  },
+  "5000-presidential-adj": {
+    "thai": "เกี่ยวกับประธานาธิบดี",
+    "exampleEn": "The presidential election is in November.",
+    "exampleTh": "การเลือกตั้งประธานาธิบดีมีขึ้นในเดือนพฤศจิกายน",
+    "verified": false
+  },
+  "5000-preview-n": {
+    "thai": "การชมรอบพิเศษก่อนใคร, ตัวอย่าง",
+    "exampleEn": "We went to a preview of the film.",
+    "exampleTh": "เราไปชมภาพยนตร์เรื่องนี้รอบปฐมทัศน์พิเศษ",
+    "verified": false
+  },
+  "5000-preview-v": {
+    "thai": "ดูตัวอย่างก่อน, จัดให้ชมล่วงหน้า",
+    "exampleEn": "You can preview the document before printing.",
+    "exampleTh": "คุณดูตัวอย่างเอกสารก่อนพิมพ์ได้",
+    "verified": false
+  },
+  "5000-pride-n": {
+    "thai": "ความภาคภูมิใจ, ความหยิ่งในศักดิ์ศรี",
+    "exampleEn": "She takes pride in her work.",
+    "exampleTh": "เธอภูมิใจในงานของตน",
+    "verified": false
+  },
+  "5000-primarily-adv": {
+    "thai": "เป็นหลัก, ส่วนใหญ่",
+    "exampleEn": "The course is primarily for beginners.",
+    "exampleTh": "หลักสูตรนี้สำหรับผู้เริ่มต้นเป็นหลัก",
+    "verified": false
+  },
+  "5000-principal-adj": {
+    "thai": "หลัก, สำคัญที่สุด",
+    "exampleEn": "Rice is the principal food here.",
+    "exampleTh": "ข้าวเป็นอาหารหลักของที่นี่",
+    "verified": false
+  },
+  "5000-prior-adj": {
+    "thai": "ก่อนหน้า, มาก่อน",
+    "exampleEn": "No prior experience is needed.",
+    "exampleTh": "ไม่จำเป็นต้องมีประสบการณ์มาก่อน",
+    "verified": false
+  },
+  "5000-probability-n": {
+    "thai": "ความน่าจะเป็น",
+    "exampleEn": "The probability of winning is very low.",
+    "exampleTh": "ความน่าจะเป็นที่จะชนะต่ำมาก",
+    "verified": false
+  },
+  "5000-probable-adj": {
+    "thai": "น่าจะเป็นไปได้",
+    "exampleEn": "The probable cause of the fire was smoking.",
+    "exampleTh": "สาเหตุของเพลิงไหม้น่าจะมาจากการสูบบุหรี่",
+    "verified": false
+  },
+  "5000-proceed-v": {
+    "thai": "ดำเนินการต่อ, เดินหน้าต่อไป",
+    "exampleEn": "We decided to proceed with the plan.",
+    "exampleTh": "เราตัดสินใจเดินหน้าตามแผนต่อไป",
+    "verified": false
+  },
+  "5000-programming-n": {
+    "thai": "การเขียนโปรแกรม, การจัดผังรายการ",
+    "exampleEn": "He is learning computer programming.",
+    "exampleTh": "เขากำลังเรียนเขียนโปรแกรมคอมพิวเตอร์",
+    "verified": false
+  },
+  "5000-progressive-adj": {
+    "thai": "ก้าวหน้า, เป็นลำดับขั้น",
+    "exampleEn": "The school has progressive ideas.",
+    "exampleTh": "โรงเรียนนี้มีแนวคิดก้าวหน้า",
+    "verified": false
+  },
+  "5000-prohibit-v": {
+    "thai": "ห้าม (ตามกฎหมายหรือระเบียบ)",
+    "exampleEn": "The law prohibits smoking in restaurants.",
+    "exampleTh": "กฎหมายห้ามสูบบุหรี่ในร้านอาหาร",
+    "verified": false
+  },
+  "5000-promising-adj": {
+    "thai": "มีแวว, มีอนาคต",
+    "exampleEn": "She is a promising young artist.",
+    "exampleTh": "เธอเป็นศิลปินรุ่นใหม่ที่มีแวว",
+    "verified": false
+  },
+  "5000-promotion-n": {
+    "thai": "การเลื่อนตำแหน่ง, การส่งเสริมการขาย, การส่งเสริม",
+    "exampleEn": "He got a promotion last month.",
+    "exampleTh": "เขาได้เลื่อนตำแหน่งเมื่อเดือนที่แล้ว",
+    "verified": false
+  },
+  "5000-prompt-v": {
+    "thai": "กระตุ้นให้เกิด, ทำให้, บอกบท",
+    "exampleEn": "The news prompted many questions.",
+    "exampleTh": "ข่าวนั้นทำให้เกิดคำถามมากมาย",
+    "verified": false
+  },
+  "5000-proportion-n": {
+    "thai": "สัดส่วน, อัตราส่วน",
+    "exampleEn": "A large proportion of students are women.",
+    "exampleTh": "นักศึกษาสัดส่วนมากเป็นผู้หญิง",
+    "verified": false
+  },
+  "5000-protein-n": {
+    "thai": "โปรตีน",
+    "exampleEn": "Eggs are rich in protein.",
+    "exampleTh": "ไข่มีโปรตีนสูง",
+    "verified": false
+  },
+  "5000-protester-n": {
+    "thai": "ผู้ประท้วง",
+    "exampleEn": "Protesters gathered outside parliament.",
+    "exampleTh": "ผู้ประท้วงรวมตัวกันหน้ารัฐสภา",
+    "verified": false
+  },
+  "5000-psychological-adj": {
+    "thai": "ทางจิตวิทยา, ทางจิตใจ",
+    "exampleEn": "The war caused psychological damage to many.",
+    "exampleTh": "สงครามสร้างบาดแผลทางจิตใจแก่คนจำนวนมาก",
+    "verified": false
+  },
+  "5000-publicity-n": {
+    "thai": "การเป็นที่สนใจของสื่อ, การประชาสัมพันธ์",
+    "exampleEn": "The film received a lot of publicity.",
+    "exampleTh": "ภาพยนตร์เรื่องนี้ได้รับการประชาสัมพันธ์มาก",
+    "verified": false
+  },
+  "5000-publishing-n": {
+    "thai": "ธุรกิจสิ่งพิมพ์, การจัดพิมพ์",
+    "exampleEn": "She works in publishing.",
+    "exampleTh": "เธอทำงานในธุรกิจสำนักพิมพ์",
+    "verified": false
+  },
+  "5000-punk-n": {
+    "thai": "ดนตรีพังก์, ชาวพังก์",
+    "exampleEn": "He listens to punk.",
+    "exampleTh": "เขาฟังดนตรีพังก์",
+    "verified": false
+  },
+  "5000-pursuit-n": {
+    "thai": "การไล่ตาม, การแสวงหา",
+    "exampleEn": "The thief ran off with police in pursuit.",
+    "exampleTh": "คนร้ายวิ่งหนีโดยมีตำรวจไล่ตาม",
+    "verified": false
+  },
+  "5000-puzzle-n": {
+    "thai": "ปริศนา, เกมต่อภาพ, เรื่องน่าฉงน",
+    "exampleEn": "We did a puzzle together.",
+    "exampleTh": "เราเล่นเกมปริศนาด้วยกัน",
+    "verified": false
+  },
   "5000-specialize-v": {
     "thai": "เชี่ยวชาญเฉพาะด้าน",
     "exampleEn": "The shop specializes in old books.",
