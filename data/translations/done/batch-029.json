@@ -1,0 +1,606 @@
+{
+  "batch": "029",
+  "entries": {
+    "3000-state-adj": {
+      "thai": "ของรัฐ",
+      "exampleEn": "She goes to a state school.",
+      "exampleTh": "เธอเรียนโรงเรียนของรัฐ",
+      "verified": false
+    },
+    "3000-state-v": {
+      "thai": "ระบุ, แถลง",
+      "exampleEn": "The form states your name and address.",
+      "exampleTh": "แบบฟอร์มระบุชื่อและที่อยู่ของคุณ",
+      "verified": false
+    },
+    "3000-statistic-n": {
+      "thai": "สถิติ, ตัวเลขสถิติ",
+      "exampleEn": "The statistics show a rise in tourism.",
+      "exampleTh": "ตัวเลขสถิติแสดงว่าการท่องเที่ยวเพิ่มขึ้น",
+      "verified": false
+    },
+    "3000-statue-n": {
+      "thai": "รูปปั้น, อนุสาวรีย์",
+      "exampleEn": "There is a statue in the square.",
+      "exampleTh": "มีรูปปั้นอยู่กลางจัตุรัส",
+      "verified": false
+    },
+    "3000-stick-n-piece-of-wood": {
+      "thai": "กิ่งไม้, ไม้, ไม้เท้า",
+      "exampleEn": "The dog ran to fetch the stick.",
+      "exampleTh": "หมาวิ่งไปคาบกิ่งไม้กลับมา",
+      "verified": false
+    },
+    "3000-stick-v-push-into-attach": {
+      "thai": "ติด, แปะ, ปัก",
+      "exampleEn": "Stick the stamp on the envelope.",
+      "exampleTh": "ติดแสตมป์บนซองจดหมาย",
+      "verified": false
+    },
+    "3000-still-adj": {
+      "thai": "นิ่ง, สงบ",
+      "exampleEn": "Please keep still while I cut your hair.",
+      "exampleTh": "กรุณานั่งนิ่ง ๆ ตอนที่ฉันตัดผมให้",
+      "verified": false
+    },
+    "3000-store-v": {
+      "thai": "เก็บ, เก็บรักษา",
+      "exampleEn": "Store the milk in the fridge.",
+      "exampleTh": "เก็บนมไว้ในตู้เย็น",
+      "verified": false
+    },
+    "3000-stranger-n": {
+      "thai": "คนแปลกหน้า, คนต่างถิ่น",
+      "exampleEn": "Don't talk to strangers.",
+      "exampleTh": "อย่าคุยกับคนแปลกหน้า",
+      "verified": false
+    },
+    "3000-strength-n": {
+      "thai": "ความแข็งแรง, กำลัง, จุดแข็ง",
+      "exampleEn": "He doesn't have the strength to lift it.",
+      "exampleTh": "เขาไม่มีแรงพอจะยกมัน",
+      "verified": false
+    },
+    "3000-string-n": {
+      "thai": "เชือก, สาย (เครื่องดนตรี)",
+      "exampleEn": "I tied the box with string.",
+      "exampleTh": "ฉันมัดกล่องด้วยเชือก",
+      "verified": false
+    },
+    "3000-strongly-adv": {
+      "thai": "อย่างแรงกล้า, อย่างยิ่ง, อย่างแน่นหนา",
+      "exampleEn": "I strongly agree with you.",
+      "exampleTh": "ฉันเห็นด้วยกับคุณอย่างยิ่ง",
+      "verified": false
+    },
+    "3000-studio-n": {
+      "thai": "สตูดิโอ, ห้องทำงานศิลปะ, ห้องส่ง",
+      "exampleEn": "The band is recording in the studio.",
+      "exampleTh": "วงดนตรีกำลังอัดเสียงในสตูดิโอ",
+      "verified": false
+    },
+    "3000-stuff-n": {
+      "thai": "สิ่งของ, ข้าวของ",
+      "exampleEn": "Put your stuff in the car.",
+      "exampleTh": "เอาข้าวของของคุณใส่ในรถ",
+      "verified": false
+    },
+    "3000-substance-n": {
+      "thai": "สาร, สสาร, เนื้อหาสาระ",
+      "exampleEn": "This substance is dangerous.",
+      "exampleTh": "สารชนิดนี้เป็นอันตราย",
+      "verified": false
+    },
+    "3000-successfully-adv": {
+      "thai": "ได้สำเร็จ, อย่างประสบความสำเร็จ",
+      "exampleEn": "She successfully completed the course.",
+      "exampleTh": "เธอเรียนจบหลักสูตรได้สำเร็จ",
+      "verified": false
+    },
+    "3000-sudden-adj": {
+      "thai": "กะทันหัน, ฉับพลัน",
+      "exampleEn": "There was a sudden change in the weather.",
+      "exampleTh": "สภาพอากาศเปลี่ยนแปลงกะทันหัน",
+      "verified": false
+    },
+    "3000-suffer-v": {
+      "thai": "ทนทุกข์, ประสบ, เจ็บป่วย",
+      "exampleEn": "Many people suffer from headaches.",
+      "exampleTh": "หลายคนมีอาการปวดหัว",
+      "verified": false
+    },
+    "3000-suit-v": {
+      "thai": "เหมาะกับ, สะดวกสำหรับ",
+      "exampleEn": "That colour suits you.",
+      "exampleTh": "สีนั้นเหมาะกับคุณ",
+      "verified": false
+    },
+    "3000-suitable-adj": {
+      "thai": "เหมาะสม",
+      "exampleEn": "This film is not suitable for children.",
+      "exampleTh": "ภาพยนตร์เรื่องนี้ไม่เหมาะสำหรับเด็ก",
+      "verified": false
+    },
+    "3000-summarize-v": {
+      "thai": "สรุป, ย่อความ",
+      "exampleEn": "Can you summarize the story?",
+      "exampleTh": "คุณช่วยสรุปเรื่องได้ไหม",
+      "verified": false
+    },
+    "3000-summary-n": {
+      "thai": "บทสรุป, ใจความโดยย่อ",
+      "exampleEn": "Write a short summary of the article.",
+      "exampleTh": "เขียนสรุปบทความสั้น ๆ",
+      "verified": false
+    },
+    "3000-supply-n": {
+      "thai": "อุปทาน, การจัดหา, เสบียง",
+      "exampleEn": "The water supply was cut off.",
+      "exampleTh": "น้ำประปาถูกตัด",
+      "verified": false
+    },
+    "3000-supply-v": {
+      "thai": "จัดหา, จัดส่ง, ป้อน",
+      "exampleEn": "The farm supplies fresh eggs to the hotel.",
+      "exampleTh": "ฟาร์มส่งไข่สดให้โรงแรม",
+      "verified": false
+    },
+    "3000-supporter-n": {
+      "thai": "ผู้สนับสนุน, กองเชียร์",
+      "exampleEn": "The supporters cheered their team.",
+      "exampleTh": "กองเชียร์ส่งเสียงเชียร์ทีมของตน",
+      "verified": false
+    },
+    "3000-surely-adv": {
+      "thai": "แน่นอน, คง...อย่างแน่นอน",
+      "exampleEn": "Surely you don't believe that!",
+      "exampleTh": "คุณคงไม่เชื่อเรื่องนั้นหรอกนะ",
+      "verified": false
+    },
+    "3000-surface-n": {
+      "thai": "พื้นผิว, ผิวน้ำ",
+      "exampleEn": "The surface of the road is wet.",
+      "exampleTh": "ผิวถนนเปียก",
+      "verified": false
+    },
+    "3000-survive-v": {
+      "thai": "รอดชีวิต, อยู่รอด",
+      "exampleEn": "Only two people survived the crash.",
+      "exampleTh": "มีเพียงสองคนที่รอดชีวิตจากอุบัติเหตุ",
+      "verified": false
+    },
+    "3000-swim-n": {
+      "thai": "การว่ายน้ำ",
+      "exampleEn": "Let's go for a swim.",
+      "exampleTh": "ไปว่ายน้ำกันเถอะ",
+      "verified": false
+    },
+    "3000-switch-v": {
+      "thai": "เปลี่ยน, สลับ",
+      "exampleEn": "He switched to a new job.",
+      "exampleTh": "เขาเปลี่ยนไปทำงานใหม่",
+      "verified": false
+    },
+    "3000-symptom-n": {
+      "thai": "อาการ (ของโรค)",
+      "exampleEn": "A cough is a common symptom.",
+      "exampleTh": "อาการไอเป็นอาการที่พบได้บ่อย",
+      "verified": false
+    },
+    "3000-tail-n": {
+      "thai": "หาง",
+      "exampleEn": "The dog is wagging its tail.",
+      "exampleTh": "หมากำลังกระดิกหาง",
+      "verified": false
+    },
+    "3000-talent-n": {
+      "thai": "พรสวรรค์, ความสามารถพิเศษ",
+      "exampleEn": "She has a talent for drawing.",
+      "exampleTh": "เธอมีพรสวรรค์ด้านการวาดรูป",
+      "verified": false
+    },
+    "3000-talented-adj": {
+      "thai": "มีพรสวรรค์, เก่ง",
+      "exampleEn": "He is a talented young singer.",
+      "exampleTh": "เขาเป็นนักร้องรุ่นใหม่ที่มีพรสวรรค์",
+      "verified": false
+    },
+    "3000-tax-n": {
+      "thai": "ภาษี",
+      "exampleEn": "The government raised the tax on cigarettes.",
+      "exampleTh": "รัฐบาลขึ้นภาษีบุหรี่",
+      "verified": false
+    },
+    "3000-tax-v": {
+      "thai": "เก็บภาษี",
+      "exampleEn": "Luxury goods are heavily taxed.",
+      "exampleTh": "สินค้าฟุ่มเฟือยถูกเก็บภาษีสูง",
+      "verified": false
+    },
+    "3000-technical-adj": {
+      "thai": "ทางเทคนิค, เชิงวิชาการเฉพาะทาง",
+      "exampleEn": "We are having some technical problems.",
+      "exampleTh": "เรากำลังมีปัญหาทางเทคนิค",
+      "verified": false
+    },
+    "3000-technique-n": {
+      "thai": "เทคนิค, กลวิธี",
+      "exampleEn": "She learned a new painting technique.",
+      "exampleTh": "เธอเรียนรู้เทคนิคการวาดภาพแบบใหม่",
+      "verified": false
+    },
+    "3000-tend-v": {
+      "thai": "มักจะ, มีแนวโน้ม",
+      "exampleEn": "I tend to get up late at weekends.",
+      "exampleTh": "วันหยุดฉันมักจะตื่นสาย",
+      "verified": false
+    },
+    "3000-tent-n": {
+      "thai": "เต็นท์",
+      "exampleEn": "We put up our tent near the lake.",
+      "exampleTh": "เรากางเต็นท์ใกล้ทะเลสาบ",
+      "verified": false
+    },
+    "3000-that-adv": {
+      "thai": "ขนาดนั้น, เท่านั้น",
+      "exampleEn": "The test wasn't that difficult.",
+      "exampleTh": "ข้อสอบไม่ได้ยากขนาดนั้น",
+      "verified": false
+    },
+    "3000-theirs-pron": {
+      "thai": "ของพวกเขา",
+      "exampleEn": "Our house is smaller than theirs.",
+      "exampleTh": "บ้านเราเล็กกว่าบ้านของพวกเขา",
+      "verified": false
+    },
+    "3000-theme-n": {
+      "thai": "หัวข้อหลัก, ธีม, แก่นเรื่อง",
+      "exampleEn": "The theme of the party is the sea.",
+      "exampleTh": "ธีมของงานเลี้ยงคือทะเล",
+      "verified": false
+    },
+    "3000-theory-n": {
+      "thai": "ทฤษฎี",
+      "exampleEn": "The theory has not been proved.",
+      "exampleTh": "ทฤษฎีนี้ยังไม่ได้รับการพิสูจน์",
+      "verified": false
+    },
+    "3000-therefore-adv": {
+      "thai": "ดังนั้น, เพราะฉะนั้น",
+      "exampleEn": "It was raining; therefore, we stayed inside.",
+      "exampleTh": "ฝนตก ดังนั้นเราจึงอยู่ข้างใน",
+      "verified": false
+    },
+    "3000-this-adv": {
+      "thai": "ขนาดนี้, เท่านี้",
+      "exampleEn": "I've never been this tired before.",
+      "exampleTh": "ฉันไม่เคยเหนื่อยขนาดนี้มาก่อน",
+      "verified": false
+    },
+    "3000-though-adv": {
+      "thai": "อย่างไรก็ตาม, แต่ว่า",
+      "exampleEn": "The food was good. It was expensive, though.",
+      "exampleTh": "อาหารอร่อยดี แต่ก็แพง",
+      "verified": false
+    },
+    "3000-though-conj": {
+      "thai": "แม้ว่า, ถึงแม้",
+      "exampleEn": "Though it was cold, he didn't wear a coat.",
+      "exampleTh": "แม้อากาศจะหนาว เขาก็ไม่ใส่เสื้อโค้ต",
+      "verified": false
+    },
+    "3000-throat-n": {
+      "thai": "คอ, ลำคอ",
+      "exampleEn": "I have a sore throat.",
+      "exampleTh": "ฉันเจ็บคอ",
+      "verified": false
+    },
+    "3000-throughout-prep-adv": {
+      "thai": "ตลอด, ทั่ว",
+      "exampleEn": "It rained throughout the night.",
+      "exampleTh": "ฝนตกตลอดทั้งคืน",
+      "verified": false
+    },
+    "3000-tight-adj": {
+      "thai": "คับ, แน่น, ตึง",
+      "exampleEn": "These jeans are too tight.",
+      "exampleTh": "กางเกงยีนส์ตัวนี้คับเกินไป",
+      "verified": false
+    },
+    "3000-till-conj-prep": {
+      "thai": "จนกระทั่ง, จนถึง",
+      "exampleEn": "Wait here till I come back.",
+      "exampleTh": "รออยู่ที่นี่จนกว่าฉันจะกลับมา",
+      "verified": false
+    },
+    "3000-tin-n": {
+      "thai": "กระป๋อง, ดีบุก",
+      "exampleEn": "Open a tin of tomatoes.",
+      "exampleTh": "เปิดมะเขือเทศกระป๋องหนึ่ง",
+      "verified": false
+    },
+    "3000-tiny-adj": {
+      "thai": "เล็กจิ๋ว, เล็กมาก",
+      "exampleEn": "The baby has tiny fingers.",
+      "exampleTh": "ทารกมีนิ้วเล็กจิ๋ว",
+      "verified": false
+    },
+    "3000-tip-v": {
+      "thai": "ให้ทิป, เอียง, เท",
+      "exampleEn": "We tipped the waiter.",
+      "exampleTh": "เราให้ทิปพนักงานเสิร์ฟ",
+      "verified": false
+    },
+    "3000-toe-n": {
+      "thai": "นิ้วเท้า",
+      "exampleEn": "I hurt my big toe.",
+      "exampleTh": "ฉันเจ็บนิ้วหัวแม่เท้า",
+      "verified": false
+    },
+    "3000-tongue-n": {
+      "thai": "ลิ้น, ภาษา",
+      "exampleEn": "The hot soup burned my tongue.",
+      "exampleTh": "ซุปร้อนลวกลิ้นฉัน",
+      "verified": false
+    },
+    "3000-total-adj": {
+      "thai": "ทั้งหมด, โดยสิ้นเชิง",
+      "exampleEn": "The total cost is five hundred baht.",
+      "exampleTh": "ค่าใช้จ่ายรวมทั้งหมดคือห้าร้อยบาท",
+      "verified": false
+    },
+    "3000-total-n": {
+      "thai": "ยอดรวม, จำนวนทั้งหมด",
+      "exampleEn": "A total of thirty people came.",
+      "exampleTh": "มีคนมารวมทั้งหมดสามสิบคน",
+      "verified": false
+    },
+    "3000-totally-adv": {
+      "thai": "อย่างสิ้นเชิง, ทั้งหมด",
+      "exampleEn": "I totally agree with you.",
+      "exampleTh": "ฉันเห็นด้วยกับคุณเต็มที่",
+      "verified": false
+    },
+    "3000-touch-n": {
+      "thai": "การสัมผัส, การแตะ",
+      "exampleEn": "I felt the touch of her hand.",
+      "exampleTh": "ฉันรู้สึกถึงสัมผัสจากมือของเธอ",
+      "verified": false
+    },
+    "3000-tour-v": {
+      "thai": "ท่องเที่ยว, ตระเวน",
+      "exampleEn": "We toured the north of Italy.",
+      "exampleTh": "เราตระเวนเที่ยวภาคเหนือของอิตาลี",
+      "verified": false
+    },
+    "3000-trade-n": {
+      "thai": "การค้า, อาชีพช่าง",
+      "exampleEn": "Trade between the two countries has grown.",
+      "exampleTh": "การค้าระหว่างสองประเทศเติบโตขึ้น",
+      "verified": false
+    },
+    "3000-trade-v": {
+      "thai": "ค้าขาย, แลกเปลี่ยน",
+      "exampleEn": "The two countries trade with each other.",
+      "exampleTh": "สองประเทศนี้ค้าขายกัน",
+      "verified": false
+    },
+    "3000-translate-v": {
+      "thai": "แปล",
+      "exampleEn": "Can you translate this letter into Thai?",
+      "exampleTh": "คุณช่วยแปลจดหมายนี้เป็นภาษาไทยได้ไหม",
+      "verified": false
+    },
+    "3000-translation-n": {
+      "thai": "การแปล, คำแปล",
+      "exampleEn": "I read the book in translation.",
+      "exampleTh": "ฉันอ่านหนังสือเล่มนี้ฉบับแปล",
+      "verified": false
+    },
+    "3000-transport-v": {
+      "thai": "ขนส่ง",
+      "exampleEn": "The goods are transported by train.",
+      "exampleTh": "สินค้าถูกขนส่งทางรถไฟ",
+      "verified": false
+    },
+    "3000-treat-v": {
+      "thai": "ปฏิบัติต่อ, รักษาโรค, เลี้ยง",
+      "exampleEn": "She treats everyone with respect.",
+      "exampleTh": "เธอปฏิบัติต่อทุกคนด้วยความเคารพ",
+      "verified": false
+    },
+    "3000-treatment-n": {
+      "thai": "การรักษา, การปฏิบัติต่อ",
+      "exampleEn": "He is receiving treatment in hospital.",
+      "exampleTh": "เขากำลังรับการรักษาในโรงพยาบาล",
+      "verified": false
+    },
+    "3000-trend-n": {
+      "thai": "แนวโน้ม, กระแสนิยม",
+      "exampleEn": "There is a trend towards working from home.",
+      "exampleTh": "มีแนวโน้มที่คนจะทำงานจากบ้านกันมากขึ้น",
+      "verified": false
+    },
+    "3000-trick-n": {
+      "thai": "กลอุบาย, การแกล้ง, มายากล",
+      "exampleEn": "The children played a trick on me.",
+      "exampleTh": "เด็ก ๆ แกล้งฉัน",
+      "verified": false
+    },
+    "3000-trick-v": {
+      "thai": "หลอก",
+      "exampleEn": "He tricked me into paying.",
+      "exampleTh": "เขาหลอกให้ฉันจ่ายเงิน",
+      "verified": false
+    },
+    "3000-truth-n": {
+      "thai": "ความจริง",
+      "exampleEn": "Please tell me the truth.",
+      "exampleTh": "กรุณาบอกความจริงกับฉัน",
+      "verified": false
+    },
+    "3000-tube-n": {
+      "thai": "หลอด, ท่อ, รถไฟใต้ดินลอนดอน",
+      "exampleEn": "I need a new tube of toothpaste.",
+      "exampleTh": "ฉันต้องการยาสีฟันหลอดใหม่",
+      "verified": false
+    },
+    "3000-type-v": {
+      "thai": "พิมพ์ (ด้วยแป้นพิมพ์)",
+      "exampleEn": "He types very fast.",
+      "exampleTh": "เขาพิมพ์เร็วมาก",
+      "verified": false
+    },
+    "3000-typically-adv": {
+      "thai": "โดยปกติ, โดยทั่วไป",
+      "exampleEn": "The meal typically includes rice.",
+      "exampleTh": "โดยปกติอาหารมื้อนี้จะมีข้าว",
+      "verified": false
+    },
+    "3000-tyre-n": {
+      "thai": "ยางรถ",
+      "exampleEn": "My bike has a flat tyre.",
+      "exampleTh": "จักรยานของฉันยางแบน",
+      "verified": false
+    },
+    "3000-ugly-adj": {
+      "thai": "น่าเกลียด, ขี้เหร่",
+      "exampleEn": "That is an ugly building.",
+      "exampleTh": "นั่นเป็นอาคารที่น่าเกลียด",
+      "verified": false
+    },
+    "3000-unable-adj": {
+      "thai": "ไม่สามารถ",
+      "exampleEn": "I was unable to sleep last night.",
+      "exampleTh": "เมื่อคืนฉันนอนไม่หลับ",
+      "verified": false
+    },
+    "3000-uncomfortable-adj": {
+      "thai": "ไม่สบาย, อึดอัด",
+      "exampleEn": "This chair is very uncomfortable.",
+      "exampleTh": "เก้าอี้ตัวนี้นั่งไม่สบายเลย",
+      "verified": false
+    },
+    "3000-underwear-n": {
+      "thai": "ชุดชั้นใน",
+      "exampleEn": "Pack some clean underwear.",
+      "exampleTh": "จัดชุดชั้นในสะอาดใส่กระเป๋าด้วย",
+      "verified": false
+    },
+    "3000-unemployed-adj": {
+      "thai": "ว่างงาน, ตกงาน",
+      "exampleEn": "He has been unemployed for a year.",
+      "exampleTh": "เขาว่างงานมาหนึ่งปีแล้ว",
+      "verified": false
+    },
+    "3000-unemployment-n": {
+      "thai": "การว่างงาน, ภาวะว่างงาน",
+      "exampleEn": "Unemployment is rising.",
+      "exampleTh": "อัตราการว่างงานกำลังเพิ่มขึ้น",
+      "verified": false
+    },
+    "3000-unfair-adj": {
+      "thai": "ไม่ยุติธรรม",
+      "exampleEn": "It is unfair to blame her.",
+      "exampleTh": "การโทษเธอเป็นเรื่องไม่ยุติธรรม",
+      "verified": false
+    },
+    "3000-union-n": {
+      "thai": "สหภาพ, การรวมตัว",
+      "exampleEn": "The workers joined a union.",
+      "exampleTh": "คนงานเข้าร่วมสหภาพแรงงาน",
+      "verified": false
+    },
+    "3000-unless-conj": {
+      "thai": "นอกจาก...จะ, เว้นแต่ว่า",
+      "exampleEn": "You won't pass unless you study.",
+      "exampleTh": "คุณจะสอบไม่ผ่านถ้าไม่อ่านหนังสือ",
+      "verified": false
+    },
+    "3000-unlike-prep": {
+      "thai": "ไม่เหมือนกับ, ต่างจาก",
+      "exampleEn": "Unlike his brother, he is very quiet.",
+      "exampleTh": "เขาเงียบมาก ต่างจากพี่ชายของเขา",
+      "verified": false
+    },
+    "3000-unlikely-adj": {
+      "thai": "ไม่น่าจะ, ไม่น่าเป็นไปได้",
+      "exampleEn": "It is unlikely to rain today.",
+      "exampleTh": "วันนี้ฝนไม่น่าจะตก",
+      "verified": false
+    },
+    "3000-unnecessary-adj": {
+      "thai": "ไม่จำเป็น",
+      "exampleEn": "Try to avoid unnecessary spending.",
+      "exampleTh": "พยายามเลี่ยงการใช้จ่ายที่ไม่จำเป็น",
+      "verified": false
+    },
+    "3000-unpleasant-adj": {
+      "thai": "ไม่น่าพอใจ, ไม่น่ารื่นรมย์",
+      "exampleEn": "There is an unpleasant smell in here.",
+      "exampleTh": "ในนี้มีกลิ่นไม่พึงประสงค์",
+      "verified": false
+    },
+    "3000-update-n": {
+      "thai": "ข้อมูลล่าสุด, การอัปเดต",
+      "exampleEn": "Can you give me an update?",
+      "exampleTh": "ช่วยแจ้งความคืบหน้าล่าสุดให้ฉันหน่อยได้ไหม",
+      "verified": false
+    },
+    "3000-update-v": {
+      "thai": "ปรับปรุงให้ทันสมัย, อัปเดต",
+      "exampleEn": "I need to update my address.",
+      "exampleTh": "ฉันต้องอัปเดตที่อยู่ของฉัน",
+      "verified": false
+    },
+    "3000-upset-adj": {
+      "thai": "เสียใจ, ไม่สบายใจ",
+      "exampleEn": "She was upset about the news.",
+      "exampleTh": "เธอเสียใจกับข่าวนั้น",
+      "verified": false
+    },
+    "3000-upset-v": {
+      "thai": "ทำให้เสียใจ, ทำให้ไม่สบายใจ, ทำให้ปั่นป่วน",
+      "exampleEn": "I didn't mean to upset you.",
+      "exampleTh": "ฉันไม่ได้ตั้งใจทำให้คุณเสียใจ",
+      "verified": false
+    },
+    "3000-used-adj": {
+      "thai": "ใช้แล้ว, มือสอง",
+      "exampleEn": "He sells used cars.",
+      "exampleTh": "เขาขายรถมือสอง",
+      "verified": false
+    },
+    "3000-used-to-adj": {
+      "thai": "เคยชินกับ, คุ้นเคยกับ",
+      "exampleEn": "I'm not used to the heat.",
+      "exampleTh": "ฉันไม่ชินกับอากาศร้อน",
+      "verified": false
+    },
+    "3000-valuable-adj": {
+      "thai": "มีค่า, มีประโยชน์มาก",
+      "exampleEn": "This painting is very valuable.",
+      "exampleTh": "ภาพวาดนี้มีค่ามาก",
+      "verified": false
+    },
+    "3000-value-n": {
+      "thai": "มูลค่า, คุณค่า, ค่านิยม",
+      "exampleEn": "The value of the house has risen.",
+      "exampleTh": "มูลค่าของบ้านเพิ่มขึ้น",
+      "verified": false
+    },
+    "3000-various-adj": {
+      "thai": "หลากหลาย, ต่าง ๆ",
+      "exampleEn": "The shop sells various kinds of tea.",
+      "exampleTh": "ร้านนี้ขายชาหลากหลายชนิด",
+      "verified": false
+    },
+    "3000-version-n": {
+      "thai": "ฉบับ, เวอร์ชัน, รุ่น",
+      "exampleEn": "I prefer the original version of the song.",
+      "exampleTh": "ฉันชอบเพลงนี้เวอร์ชันต้นฉบับมากกว่า",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
