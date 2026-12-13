@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useMemo, useRef, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
+import { reportWriteError } from '../../components/writeError.ts'
 import {
   cardRepo,
   deckRepo,
@@ -130,7 +131,7 @@ export default function HomePage() {
   }
   const remove = (deck: CustomDeck) => {
     if (window.confirm(t('deck.deleteConfirm', { deck: deck.name }))) {
-      void deckRepo.deleteDeck(deck.id)
+      deckRepo.deleteDeck(deck.id).catch(reportWriteError)
     }
   }
 

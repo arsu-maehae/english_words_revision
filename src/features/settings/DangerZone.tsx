@@ -1,5 +1,6 @@
 import { useId, useState } from 'react'
 import Modal from '../../components/Modal.tsx'
+import { reportWriteError } from '../../components/writeError.ts'
 import { countData, deleteAllData, resetProgress, type DataCounts } from '../../db/dataRepo.ts'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { Section } from '../stats/Section.tsx'
@@ -134,9 +135,11 @@ export default function DangerZone() {
             className={danger}
             onClick={() => {
               setDone(undefined)
-              void countData().then((counts) => {
-                setOpen({ action, counts })
-              })
+              countData()
+                .then((counts) => {
+                  setOpen({ action, counts })
+                })
+                .catch(reportWriteError)
             }}
           >
             {t(ACTIONS[action].title)}
@@ -156,9 +159,11 @@ export default function DangerZone() {
           onConfirm={() => {
             const { run, done: message } = ACTIONS[open.action]
             setOpen(undefined)
-            void run().then(() => {
-              setDone(message)
-            })
+            run()
+              .then(() => {
+                setDone(message)
+              })
+              .catch(reportWriteError)
           }}
         />
       )}

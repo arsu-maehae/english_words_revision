@@ -11,6 +11,8 @@ import { createLoadedTranslations } from '../../lib/translations/validateTransla
 import { makeEntry, makeVocab } from '../../lib/vocab/testFixtures.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
 import { TestRouter } from '../../test-router.tsx'
+import { clearWriteError } from '../../components/writeError.ts'
+import WriteErrorBanner from '../../components/WriteErrorBanner.tsx'
 import SettingsPage from './SettingsPage.tsx'
 
 vi.mock('../../lib/vocab/useVocab.ts', () => ({ useVocab: vi.fn() }))
@@ -57,6 +59,7 @@ async function renderSettings() {
   const view = render(
     <I18nProvider>
       <ThemeSync />
+      <WriteErrorBanner />
       <TestRouter initialEntries={['/settings']}>
         <SettingsPage />
       </TestRouter>
@@ -152,6 +155,35 @@ describe('study settings', () => {
     await waitFor(async () => {
       expect((await stored()).directions).toEqual(['th-en'])
     })
+  })
+})
+
+describe('when saving fails', () => {
+  const diskFull = () => Promise.reject(new Error('disk full')) as never
+  const lost = 'Your last action couldn’t be saved. Please try again.'
+  afterEach(() => {
+    vi.restoreAllMocks()
+    clearWriteError()
+  })
+
+  it('a setting: says so, and does not claim "Saved"', async () => {
+    const user = userEvent.setup()
+    await renderSettings()
+    vi.spyOn(db.settings, 'put').mockImplementationOnce(diskFull)
+    await user.click(radio('Dark'))
+    expect(await screen.findByRole('alert')).toHaveTextContent(lost)
+    expect(screen.queryByText('Saved')).not.toBeInTheDocument()
+  })
+
+  it('resetting progress: says so instead of doing nothing', async () => {
+    const user = userEvent.setup()
+    await renderSettings()
+    vi.spyOn(db.cards, 'clear').mockImplementationOnce(diskFull)
+    await user.click(screen.getByRole('button', { name: 'Reset study progress' }))
+    const dialog = await screen.findByRole('dialog')
+    await user.type(within(dialog).getByRole('textbox'), 'RESET')
+    await user.click(within(dialog).getByRole('button', { name: 'Reset study progress' }))
+    expect(await screen.findByRole('alert')).toHaveTextContent(lost)
   })
 })
 

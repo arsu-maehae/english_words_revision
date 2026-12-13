@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useId, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
+import { reportWriteError } from '../../components/writeError.ts'
 import { settingsRepo } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
 import {
@@ -114,9 +115,12 @@ export default function SettingsPage() {
   }, [saved])
 
   const save = (part: Part, patch: Partial<Settings>) => {
-    void settingsRepo.update(patch).then(() => {
-      setSaved((last) => ({ part, n: (last?.n ?? 0) + 1 }))
-    })
+    settingsRepo
+      .update(patch)
+      .then(() => {
+        setSaved((last) => ({ part, n: (last?.n ?? 0) + 1 }))
+      })
+      .catch(reportWriteError)
   }
 
   if (!settings) return <StatusMessage title={t('common.loading')} />

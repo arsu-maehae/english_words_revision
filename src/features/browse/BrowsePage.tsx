@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import StatusMessage from '../../components/StatusMessage.tsx'
+import { reportWriteError } from '../../components/writeError.ts'
 import { deckRepo, ignoredRepo, wordEditRepo } from '../../db/index.ts'
 import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { matchesFilters, type BrowseFilters } from '../../lib/browse/filters.ts'
@@ -115,37 +116,43 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
     filteredDeck === undefined || isBuiltInDeck(filteredDeck)
       ? undefined
       : () => {
-          void deckRepo.removeWords(filteredDeck.id, [...selection]).then((count) => {
-            setSelection(new Set())
-            setNotice(
-              t('deck.removed', {
-                count: formatNumber(count, language),
-                deck: filteredDeck.name,
-              }),
-            )
-          })
+          deckRepo
+            .removeWords(filteredDeck.id, [...selection])
+            .then((count) => {
+              setSelection(new Set())
+              setNotice(
+                t('deck.removed', {
+                  count: formatNumber(count, language),
+                  deck: filteredDeck.name,
+                }),
+              )
+            })
+            .catch(reportWriteError)
         }
 
-  const setIgnored = (ids: readonly string[], ignore: boolean) => {
+  const setIgnored = (ids: readonly string[], ignore: boolean, then?: () => void) => {
     const save = ignore ? ignoredRepo.ignore(ids) : ignoredRepo.unignore(ids)
-    return save.then((count) => {
-      setNotice(
-        t(ignore ? 'ignore.done' : 'ignore.restored', { count: formatNumber(count, language) }),
-      )
-    })
+    save
+      .then((count) => {
+        setNotice(
+          t(ignore ? 'ignore.done' : 'ignore.restored', { count: formatNumber(count, language) }),
+        )
+        then?.()
+      })
+      .catch(reportWriteError)
   }
   const selectedIds = [...selection]
   /** Bulk ignore / restore, offered when it would change something. */
   const bulkIgnore = (ignore: boolean) =>
     selectedIds.some((id) => ignored.has(id) !== ignore)
       ? () => {
-          void setIgnored(selectedIds, ignore).then(() => {
+          setIgnored(selectedIds, ignore, () => {
             setSelection(new Set())
           })
         }
       : undefined
   const toggleIgnore = (id: string, ignore: boolean) => {
-    void setIgnored([id], ignore)
+    setIgnored([id], ignore)
   }
 
   const open = query.word === undefined ? undefined : vocab.byId.get(query.word)

@@ -340,6 +340,8 @@ export const th: Dictionary = {
   'app.pageError': 'โหลดหน้านี้ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วโหลดใหม่อีกครั้ง',
   'app.reload': 'โหลดใหม่',
   'update.ready': 'มีเวอร์ชันใหม่',
+  'error.write': 'บันทึกการทำรายการล่าสุดไม่สำเร็จ กรุณาลองอีกครั้ง',
+  'error.dismiss': 'ปิด',
   'settings.title': 'ตั้งค่า',
   'settings.translationNote': 'คำแปลภาษาไทยสร้างโดยใช้ AI ช่วย และกำลังอยู่ระหว่างตรวจทาน',
   'review.title': 'ทบทวน',

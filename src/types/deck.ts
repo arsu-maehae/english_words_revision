@@ -2,7 +2,7 @@ import type { Level, ListId } from './vocab.ts'
 
 /** A deck the user made. Stored in IndexedDB. */
 export interface CustomDeck {
-  /** crypto.randomUUID(). */
+  /** From `newId()`. */
   id: string
   name: string
   description: string

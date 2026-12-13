@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
+import { reportWriteError } from '../../components/writeError.ts'
 import { restoreBackup, schemaVersion } from '../../db/backupRepo.ts'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { BACKUP_TABLES, countUnknownCards, type Backup } from '../../lib/backup/format.ts'
@@ -88,7 +89,7 @@ export default function BackupSection({ lastBackupAt }: { lastBackupAt: number |
             className={primary}
             onClick={() => {
               setState({ step: 'idle' })
-              void downloadBackup()
+              downloadBackup().catch(reportWriteError)
             }}
           >
             {t('backup.export')}

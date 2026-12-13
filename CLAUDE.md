@@ -14,6 +14,8 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 - **The app runs on a hash data router** (`createAppRouter` in `src/router.tsx`), because the word panel uses `useBlocker` to guard unsaved edits. Tests that render such pages use `TestRouter` (`src/test-router.tsx`), not `MemoryRouter`.
 - **Redundant word edits are deleted on load** (`isRedundantEdit`): once an edit matches the shipped translation in every field it sets, it goes.
 - **Strict TypeScript, no `any`.** Domain types live in `src/types`.
+- **The app must also run on plain HTTP** (a phone opening the dev server). Ids come from `newId()` (`src/lib/id`), never `crypto.randomUUID` directly; guard any other secure-context-only API.
+- **No write fails silently.** Forms show their own message; a one-click write ends in `.catch(reportWriteError)` (`src/components/writeError.ts`).
 - **Business logic lives in `src/lib` as pure functions with unit tests.** Components stay thin.
 - **i18n is a plain typed dictionary** (`src/i18n/`): `en.ts` is the source, `th.ts` must satisfy the same type. No hard-coded UI strings in components; use `useT()`. `uiLanguage` is detected from `navigator.language` once, at first launch (`settingsRepo.ensure`).
 - **A study day starts at 04:00 local time** (`src/lib/time/studyDay.ts`). Anything "today" (daily limits, the same-day rules in the queue) is measured from `getStudyDayStart(now)`, never from midnight.

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { CloseIcon } from '../../components/icons.tsx'
+import { reportWriteError } from '../../components/writeError.ts'
 import { settingsRepo } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
 import { shouldRemindBackup } from '../../lib/backup/reminder.ts'
@@ -46,7 +47,7 @@ export default function BackupReminder({
         aria-label={t('backup.reminder.dismiss')}
         onClick={() => {
           // The time of the click, not the minute-old `now`.
-          void settingsRepo.update({ backupReminderDismissedAt: Date.now() })
+          settingsRepo.update({ backupReminderDismissedAt: Date.now() }).catch(reportWriteError)
         }}
         className="inline-flex size-11 shrink-0 items-center justify-center rounded-full hover:bg-orange-100 focus-visible:outline-2 focus-visible:outline-indigo-600 dark:hover:bg-orange-900"
       >

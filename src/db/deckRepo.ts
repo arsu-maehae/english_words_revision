@@ -1,3 +1,4 @@
+import { newId } from '../lib/id/newId.ts'
 import type { CustomDeck } from '../types/deck.ts'
 import { db } from './db.ts'
 
@@ -9,7 +10,7 @@ export interface NewDeckInput {
 
 export async function createDeck(input: NewDeckInput): Promise<CustomDeck> {
   const deck: CustomDeck = {
-    id: crypto.randomUUID(),
+    id: newId(),
     name: input.name,
     description: input.description ?? '',
     wordIds: input.wordIds ?? [],

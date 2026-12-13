@@ -10,7 +10,8 @@ import { loadTranslations, onTranslationsLoaded } from '../lib/translations/load
 export default function RedundantEditCleanup() {
   useEffect(() => {
     const stop = onTranslationsLoaded((translations) => {
-      void wordEditRepo.removeRedundant(translations.getTranslation)
+      // Housekeeping nobody asked for: if it fails, the next start tries again.
+      wordEditRepo.removeRedundant(translations.getTranslation).catch(() => undefined)
     })
     // A failed load is shown (and retried) by the pages that need the data.
     loadTranslations().catch(() => undefined)

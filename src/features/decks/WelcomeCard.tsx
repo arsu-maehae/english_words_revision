@@ -1,3 +1,4 @@
+import { reportWriteError } from '../../components/writeError.ts'
 import { settingsRepo } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
 import type { Settings } from '../../types/settings.ts'
@@ -36,7 +37,7 @@ export default function WelcomeCard({
         type="button"
         onClick={() => {
           onDismiss()
-          void settingsRepo.update({ welcomeDismissedAt: Date.now() })
+          settingsRepo.update({ welcomeDismissedAt: Date.now() }).catch(reportWriteError)
         }}
         className="mt-3 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
       >

@@ -1,6 +1,8 @@
 import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { Route, Routes } from 'react-router-dom'
+import { clearWriteError } from '../../components/writeError.ts'
+import WriteErrorBanner from '../../components/WriteErrorBanner.tsx'
 import { cardRepo, db, deckRepo, settingsRepo } from '../../db/index.ts'
 import { resetDatabase } from '../../db/test-utils.ts'
 import { I18nProvider } from '../../i18n/index.ts'
@@ -37,12 +39,14 @@ beforeEach(async () => {
 })
 afterEach(() => {
   vi.restoreAllMocks()
+  clearWriteError()
 })
 
 function renderAt(path: string) {
   return render(
     <I18nProvider>
       <TestRouter initialEntries={[path]}>
+        <WriteErrorBanner />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="browse" element={<BrowsePage />} />
@@ -305,5 +309,59 @@ describe('studying a custom deck', () => {
     const deck = await deckRepo.createDeck({ name: 'Empty' })
     renderAt(`/review/${deck.id}`)
     expect(await screen.findByText('This deck has no words yet')).toBeInTheDocument()
+  })
+})
+
+describe('when saving fails', () => {
+  const diskFull = () => Promise.reject(new Error('disk full')) as never
+  const lost = 'Your last action couldn’t be saved. Please try again.'
+
+  it.each([
+    ['en', 'New deck', 'Deck name', 'Create', 'Couldn’t save. Please try again.'],
+    ['th', 'สร้างสำรับใหม่', 'ชื่อสำรับ', 'สร้าง', 'บันทึกไม่สำเร็จ'],
+  ] as const)(
+    'a new deck: the form stays, and says so (%s)',
+    async (uiLanguage, newDeck, name, create, message) => {
+      await settingsRepo.update({ uiLanguage })
+      vi.spyOn(db.customDecks, 'add').mockImplementationOnce(diskFull)
+      const user = userEvent.setup()
+      renderAt('/')
+      await user.click(await screen.findByRole('button', { name: newDeck }))
+      await user.type(screen.getByRole('textbox', { name }), 'Travel')
+      await user.click(screen.getByRole('button', { name: create }))
+      expect(await screen.findByRole('alert')).toHaveTextContent(message)
+      expect(screen.getByRole('dialog')).toBeInTheDocument()
+      expect(await decks()).toHaveLength(0)
+    },
+  )
+
+  it('deleting a deck', async () => {
+    await deckRepo.createDeck({ name: 'Mine' })
+    vi.spyOn(db.customDecks, 'delete').mockImplementationOnce(diskFull)
+    vi.spyOn(window, 'confirm').mockReturnValue(true)
+    const user = userEvent.setup()
+    renderAt('/')
+    await user.click(await screen.findByRole('button', { name: 'Delete Mine' }))
+    expect(await screen.findByRole('alert')).toHaveTextContent(lost)
+    expect(await decks()).toHaveLength(1)
+  })
+
+  it('ignoring words: the selection is kept to try again', async () => {
+    vi.spyOn(db.ignoredWords, 'bulkAdd').mockImplementationOnce(diskFull)
+    const user = userEvent.setup()
+    renderAt('/browse')
+    await user.click(await screen.findByRole('checkbox', { name: 'Select word00' }))
+    await user.click(button('Ignore'))
+    expect(await screen.findByRole('alert')).toHaveTextContent(lost)
+    expect(check('Select word00')).toBeChecked()
+    expect(await db.ignoredWords.count()).toBe(0)
+  })
+
+  it('dismissing the welcome card', async () => {
+    vi.spyOn(db.settings, 'put').mockImplementationOnce(diskFull)
+    const user = userEvent.setup()
+    renderAt('/')
+    await user.click(await screen.findByRole('button', { name: 'Got it' }))
+    expect(await screen.findByRole('alert')).toHaveTextContent(lost)
   })
 })
