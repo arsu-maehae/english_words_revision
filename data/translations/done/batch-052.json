@@ -1,0 +1,606 @@
+{
+  "batch": "052",
+  "entries": {
+    "5000-grid-n": {
+      "thai": "ตาราง, โครงข่ายไฟฟ้า, ตะแกรง",
+      "exampleEn": "The city streets form a grid.",
+      "exampleTh": "ถนนในเมืองตัดกันเป็นตาราง",
+      "verified": false
+    },
+    "5000-grief-n": {
+      "thai": "ความโศกเศร้าจากการสูญเสีย",
+      "exampleEn": "She was overcome with grief.",
+      "exampleTh": "เธอโศกเศร้าจนทำอะไรไม่ถูก",
+      "verified": false
+    },
+    "5000-grind-v": {
+      "thai": "บด, ฝน, ลับ",
+      "exampleEn": "She grinds fresh coffee every morning.",
+      "exampleTh": "เธอบดกาแฟสดทุกเช้า",
+      "verified": false
+    },
+    "5000-grip-n": {
+      "thai": "การจับแน่น, การยึดกุม",
+      "exampleEn": "He kept a firm grip on the rope.",
+      "exampleTh": "เขาจับเชือกไว้แน่น",
+      "verified": false
+    },
+    "5000-grip-v": {
+      "thai": "จับแน่น, ดึงดูดความสนใจ",
+      "exampleEn": "The child gripped my hand.",
+      "exampleTh": "เด็กจับมือฉันไว้แน่น",
+      "verified": false
+    },
+    "5000-gross-adj": {
+      "thai": "รวมก่อนหัก, ร้ายแรงชัดเจน, น่าขยะแขยง",
+      "exampleEn": "His gross income is high.",
+      "exampleTh": "รายได้รวมก่อนหักภาษีของเขาสูง",
+      "verified": false
+    },
+    "5000-guidance-n": {
+      "thai": "คำแนะนำ, การชี้แนะ",
+      "exampleEn": "I need some guidance on this project.",
+      "exampleTh": "ฉันต้องการคำแนะนำเรื่องโครงการนี้",
+      "verified": false
+    },
+    "5000-guilt-n": {
+      "thai": "ความรู้สึกผิด, การมีความผิด",
+      "exampleEn": "He felt a sense of guilt.",
+      "exampleTh": "เขารู้สึกผิด",
+      "verified": false
+    },
+    "5000-gut-n": {
+      "thai": "ลำไส้, สัญชาตญาณ, ความกล้า",
+      "exampleEn": "This food is good for your gut.",
+      "exampleTh": "อาหารนี้ดีต่อลำไส้",
+      "verified": false
+    },
+    "5000-hack-n": {
+      "thai": "การแฮ็ก, เคล็ดลับง่าย ๆ",
+      "exampleEn": "The company reported a computer hack.",
+      "exampleTh": "บริษัทแจ้งว่าคอมพิวเตอร์ถูกแฮ็ก",
+      "verified": false
+    },
+    "5000-hack-v": {
+      "thai": "แฮ็กระบบ, สับฟัน",
+      "exampleEn": "Someone hacked into my account.",
+      "exampleTh": "มีคนแฮ็กเข้าบัญชีของฉัน",
+      "verified": false
+    },
+    "5000-hail-v": {
+      "thai": "ยกย่อง, โบกเรียกรถ",
+      "exampleEn": "The doctor was hailed as a hero.",
+      "exampleTh": "หมอคนนั้นได้รับการยกย่องว่าเป็นวีรบุรุษ",
+      "verified": false
+    },
+    "5000-halfway-adv": {
+      "thai": "ครึ่งทาง, กลางคัน",
+      "exampleEn": "We stopped halfway to rest.",
+      "exampleTh": "เราหยุดพักครึ่งทาง",
+      "verified": false
+    },
+    "5000-halt-n": {
+      "thai": "การหยุดชะงัก",
+      "exampleEn": "The train came to a halt.",
+      "exampleTh": "รถไฟหยุดลง",
+      "verified": false
+    },
+    "5000-halt-v": {
+      "thai": "หยุด, ระงับ",
+      "exampleEn": "The police halted the traffic.",
+      "exampleTh": "ตำรวจสั่งหยุดรถ",
+      "verified": false
+    },
+    "5000-hammer-n": {
+      "thai": "ค้อน",
+      "exampleEn": "He hit the nail with a hammer.",
+      "exampleTh": "เขาใช้ค้อนตอกตะปู",
+      "verified": false
+    },
+    "5000-hammer-v": {
+      "thai": "ตอก, ทุบกระหน่ำ",
+      "exampleEn": "She hammered a nail into the wall.",
+      "exampleTh": "เธอตอกตะปูเข้ากำแพง",
+      "verified": false
+    },
+    "5000-handful-n": {
+      "thai": "จำนวนน้อย, หนึ่งกำมือ",
+      "exampleEn": "Only a handful of people came.",
+      "exampleTh": "มีคนมาเพียงไม่กี่คน",
+      "verified": false
+    },
+    "5000-handling-n": {
+      "thai": "การจัดการ, การรับมือ, การจับต้อง",
+      "exampleEn": "He was praised for his handling of the crisis.",
+      "exampleTh": "เขาได้รับคำชมเรื่องการรับมือวิกฤต",
+      "verified": false
+    },
+    "5000-handy-adj": {
+      "thai": "ใช้สะดวก, อยู่ใกล้มือ, เก่งงานช่าง",
+      "exampleEn": "This little knife is very handy.",
+      "exampleTh": "มีดเล่มเล็กนี้ใช้สะดวกมาก",
+      "verified": false
+    },
+    "5000-harassment-n": {
+      "thai": "การคุกคาม, การก่อกวน",
+      "exampleEn": "The company does not allow harassment.",
+      "exampleTh": "บริษัทไม่ยอมให้มีการคุกคาม",
+      "verified": false
+    },
+    "5000-hardware-n": {
+      "thai": "ฮาร์ดแวร์, เครื่องมือช่างและอุปกรณ์",
+      "exampleEn": "The problem is in the hardware.",
+      "exampleTh": "ปัญหาอยู่ที่ฮาร์ดแวร์",
+      "verified": false
+    },
+    "5000-harmony-n": {
+      "thai": "ความปรองดอง, เสียงประสาน, ความกลมกลืน",
+      "exampleEn": "They live in harmony with nature.",
+      "exampleTh": "พวกเขาอยู่อย่างกลมกลืนกับธรรมชาติ",
+      "verified": false
+    },
+    "5000-harsh-adj": {
+      "thai": "รุนแรง, โหดร้าย, แข็งกระด้าง",
+      "exampleEn": "The winter here is very harsh.",
+      "exampleTh": "ฤดูหนาวที่นี่โหดร้ายมาก",
+      "verified": false
+    },
+    "5000-harvest-n": {
+      "thai": "การเก็บเกี่ยว, ผลผลิตที่เก็บเกี่ยวได้",
+      "exampleEn": "The farmers had a good harvest.",
+      "exampleTh": "ชาวนาได้ผลผลิตดี",
+      "verified": false
+    },
+    "5000-harvest-v": {
+      "thai": "เก็บเกี่ยว",
+      "exampleEn": "They harvest the rice in November.",
+      "exampleTh": "พวกเขาเกี่ยวข้าวในเดือนพฤศจิกายน",
+      "verified": false
+    },
+    "5000-hatred-n": {
+      "thai": "ความเกลียดชัง",
+      "exampleEn": "He was full of hatred.",
+      "exampleTh": "เขาเต็มไปด้วยความเกลียดชัง",
+      "verified": false
+    },
+    "5000-haunt-v": {
+      "thai": "หลอกหลอน, ตามรบกวนจิตใจ",
+      "exampleEn": "The memory still haunts him.",
+      "exampleTh": "ความทรงจำนั้นยังตามหลอกหลอนเขา",
+      "verified": false
+    },
+    "5000-hazard-n": {
+      "thai": "อันตราย, สิ่งที่เป็นภัย",
+      "exampleEn": "Smoking is a serious health hazard.",
+      "exampleTh": "การสูบบุหรี่เป็นอันตรายร้ายแรงต่อสุขภาพ",
+      "verified": false
+    },
+    "5000-heighten-v": {
+      "thai": "เพิ่มให้มากขึ้น, ทำให้รุนแรงขึ้น",
+      "exampleEn": "The news heightened our fears.",
+      "exampleTh": "ข่าวนั้นทำให้เรากลัวมากขึ้น",
+      "verified": false
+    },
+    "5000-heritage-n": {
+      "thai": "มรดกทางวัฒนธรรม",
+      "exampleEn": "The temple is part of our heritage.",
+      "exampleTh": "วัดแห่งนี้เป็นส่วนหนึ่งของมรดกของเรา",
+      "verified": false
+    },
+    "5000-hierarchy-n": {
+      "thai": "ลำดับชั้น, สายการบังคับบัญชา",
+      "exampleEn": "The company has a strict hierarchy.",
+      "exampleTh": "บริษัทนี้มีลำดับชั้นที่เคร่งครัด",
+      "verified": false
+    },
+    "5000-high-profile-adj": {
+      "thai": "เป็นที่จับตามอง, เป็นข่าวดัง",
+      "exampleEn": "It was a high-profile case.",
+      "exampleTh": "เป็นคดีที่สังคมจับตามอง",
+      "verified": false
+    },
+    "5000-hint-n": {
+      "thai": "คำใบ้, ร่องรอยเพียงเล็กน้อย, คำแนะนำสั้น ๆ",
+      "exampleEn": "Can you give me a hint?",
+      "exampleTh": "ช่วยใบ้ให้หน่อยได้ไหม",
+      "verified": false
+    },
+    "5000-hint-v": {
+      "thai": "บอกเป็นนัย",
+      "exampleEn": "He hinted that he might resign.",
+      "exampleTh": "เขาพูดเป็นนัยว่าอาจลาออก",
+      "verified": false
+    },
+    "5000-homeland-n": {
+      "thai": "บ้านเกิดเมืองนอน, มาตุภูมิ",
+      "exampleEn": "They were forced to leave their homeland.",
+      "exampleTh": "พวกเขาถูกบังคับให้จากบ้านเกิดเมืองนอน",
+      "verified": false
+    },
+    "5000-homicide-n": {
+      "thai": "การฆ่าคนตาย",
+      "exampleEn": "The police are treating it as homicide.",
+      "exampleTh": "ตำรวจถือว่าเป็นคดีฆาตกรรม",
+      "verified": false
+    },
+    "5000-hopeful-adj": {
+      "thai": "มีความหวัง, ที่ให้ความหวัง",
+      "exampleEn": "We are hopeful about the future.",
+      "exampleTh": "เรามีความหวังกับอนาคต",
+      "verified": false
+    },
+    "5000-horizon-n": {
+      "thai": "เส้นขอบฟ้า, ขอบเขตความรู้และประสบการณ์",
+      "exampleEn": "The sun sank below the horizon.",
+      "exampleTh": "ดวงอาทิตย์ลับขอบฟ้า",
+      "verified": false
+    },
+    "5000-horn-n": {
+      "thai": "เขาสัตว์, แตรรถ, แตร",
+      "exampleEn": "The bull has sharp horns.",
+      "exampleTh": "วัวตัวผู้มีเขาแหลม",
+      "verified": false
+    },
+    "5000-hospitality-n": {
+      "thai": "การต้อนรับขับสู้, ธุรกิจบริการต้อนรับ",
+      "exampleEn": "Thank you for your hospitality.",
+      "exampleTh": "ขอบคุณสำหรับการต้อนรับอย่างอบอุ่น",
+      "verified": false
+    },
+    "5000-hostage-n": {
+      "thai": "ตัวประกัน",
+      "exampleEn": "The gunman took three hostages.",
+      "exampleTh": "คนร้ายถือปืนจับตัวประกันไว้สามคน",
+      "verified": false
+    },
+    "5000-hostile-adj": {
+      "thai": "ไม่เป็นมิตร, เป็นปฏิปักษ์, ของฝ่ายศัตรู",
+      "exampleEn": "The crowd became hostile.",
+      "exampleTh": "ฝูงชนเริ่มแสดงท่าทีไม่เป็นมิตร",
+      "verified": false
+    },
+    "5000-hub-n": {
+      "thai": "ศูนย์กลาง",
+      "exampleEn": "Bangkok is a transport hub.",
+      "exampleTh": "กรุงเทพฯ เป็นศูนย์กลางการขนส่ง",
+      "verified": false
+    },
+    "5000-humanitarian-adj": {
+      "thai": "ด้านมนุษยธรรม",
+      "exampleEn": "The country sent humanitarian aid.",
+      "exampleTh": "ประเทศนั้นส่งความช่วยเหลือด้านมนุษยธรรม",
+      "verified": false
+    },
+    "5000-humanity-n": {
+      "thai": "มนุษยชาติ, ความมีมนุษยธรรม, ความเป็นมนุษย์",
+      "exampleEn": "The discovery will benefit humanity.",
+      "exampleTh": "การค้นพบนี้จะเป็นประโยชน์ต่อมนุษยชาติ",
+      "verified": false
+    },
+    "5000-humble-adj": {
+      "thai": "ถ่อมตัว, ต่ำต้อยเรียบง่าย",
+      "exampleEn": "He is a very humble man.",
+      "exampleTh": "เขาเป็นคนถ่อมตัวมาก",
+      "verified": false
+    },
+    "5000-hybrid-adj": {
+      "thai": "ลูกผสม, แบบผสม",
+      "exampleEn": "My father drives a hybrid car.",
+      "exampleTh": "พ่อฉันขับรถไฮบริด",
+      "verified": false
+    },
+    "5000-hybrid-n": {
+      "thai": "พันธุ์ผสม, รถไฮบริด, สิ่งที่ผสมผสานกัน",
+      "exampleEn": "This flower is a hybrid.",
+      "exampleTh": "ดอกไม้นี้เป็นพันธุ์ผสม",
+      "verified": false
+    },
+    "5000-hydrogen-n": {
+      "thai": "ไฮโดรเจน",
+      "exampleEn": "Water contains hydrogen and oxygen.",
+      "exampleTh": "น้ำประกอบด้วยไฮโดรเจนและออกซิเจน",
+      "verified": false
+    },
+    "5000-identification-n": {
+      "thai": "การระบุตัว, หลักฐานแสดงตน",
+      "exampleEn": "Please bring some identification.",
+      "exampleTh": "กรุณานำหลักฐานแสดงตนมาด้วย",
+      "verified": false
+    },
+    "5000-ideology-n": {
+      "thai": "อุดมการณ์",
+      "exampleEn": "The two parties have different ideologies.",
+      "exampleTh": "สองพรรคมีอุดมการณ์ต่างกัน",
+      "verified": false
+    },
+    "5000-ignorance-n": {
+      "thai": "ความไม่รู้, ความเขลา",
+      "exampleEn": "He showed complete ignorance of the subject.",
+      "exampleTh": "เขาแสดงให้เห็นว่าไม่รู้เรื่องนี้เลย",
+      "verified": false
+    },
+    "5000-imagery-n": {
+      "thai": "การใช้ภาษาสร้างภาพพจน์, ภาพถ่าย",
+      "exampleEn": "The poem is full of nature imagery.",
+      "exampleTh": "บทกวีนี้เต็มไปด้วยภาพพจน์จากธรรมชาติ",
+      "verified": false
+    },
+    "5000-immense-adj": {
+      "thai": "มหาศาล, ใหญ่โตมาก",
+      "exampleEn": "The project needs an immense amount of money.",
+      "exampleTh": "โครงการนี้ต้องใช้เงินมหาศาล",
+      "verified": false
+    },
+    "5000-imminent-adj": {
+      "thai": "จวนจะเกิดขึ้น",
+      "exampleEn": "The building is in imminent danger of falling.",
+      "exampleTh": "อาคารใกล้จะพังลงแล้ว",
+      "verified": false
+    },
+    "5000-immunity-n": {
+      "thai": "ภูมิคุ้มกัน, ความคุ้มกันทางกฎหมาย",
+      "exampleEn": "Vaccines give you immunity to some diseases.",
+      "exampleTh": "วัคซีนทำให้มีภูมิคุ้มกันต่อบางโรค",
+      "verified": false
+    },
+    "5000-implementation-n": {
+      "thai": "การนำไปปฏิบัติ, การดำเนินการตามแผน",
+      "exampleEn": "The implementation of the plan took a year.",
+      "exampleTh": "การนำแผนไปปฏิบัติใช้เวลาหนึ่งปี",
+      "verified": false
+    },
+    "5000-inability-n": {
+      "thai": "การไม่สามารถ",
+      "exampleEn": "His inability to sleep worried him.",
+      "exampleTh": "การนอนไม่หลับทำให้เขากังวล",
+      "verified": false
+    },
+    "5000-inadequate-adj": {
+      "thai": "ไม่เพียงพอ, ไม่ดีพอ",
+      "exampleEn": "The food supply is inadequate.",
+      "exampleTh": "อาหารที่ส่งให้มีไม่เพียงพอ",
+      "verified": false
+    },
+    "5000-inappropriate-adj": {
+      "thai": "ไม่เหมาะสม",
+      "exampleEn": "His comments were inappropriate.",
+      "exampleTh": "ความเห็นของเขาไม่เหมาะสม",
+      "verified": false
+    },
+    "5000-incarcerate-v": {
+      "thai": "จำคุก, คุมขัง",
+      "exampleEn": "He was incarcerated for ten years.",
+      "exampleTh": "เขาถูกจำคุกสิบปี",
+      "verified": false
+    },
+    "5000-incarceration-n": {
+      "thai": "การจำคุก, การคุมขัง",
+      "exampleEn": "The country has a high rate of incarceration.",
+      "exampleTh": "ประเทศนี้มีอัตราการจำคุกสูง",
+      "verified": false
+    },
+    "5000-incidence-n": {
+      "thai": "อัตราการเกิด",
+      "exampleEn": "There is a high incidence of heart disease.",
+      "exampleTh": "มีอัตราการเกิดโรคหัวใจสูง",
+      "verified": false
+    },
+    "5000-inclined-adj": {
+      "thai": "มีแนวโน้ม, โน้มเอียงที่จะ, ลาดเอียง",
+      "exampleEn": "I am inclined to agree with you.",
+      "exampleTh": "ฉันค่อนข้างจะเห็นด้วยกับคุณ",
+      "verified": false
+    },
+    "5000-inclusion-n": {
+      "thai": "การรวมเข้าไว้, การให้มีส่วนร่วม",
+      "exampleEn": "His inclusion in the team surprised everyone.",
+      "exampleTh": "การที่เขาได้อยู่ในทีมทำให้ทุกคนแปลกใจ",
+      "verified": false
+    },
+    "5000-inclusive-adj": {
+      "thai": "เปิดรับทุกคน, รวมทุกอย่างแล้ว",
+      "exampleEn": "The school has an inclusive policy.",
+      "exampleTh": "โรงเรียนมีนโยบายเปิดรับเด็กทุกกลุ่ม",
+      "verified": false
+    },
+    "5000-incur-v": {
+      "thai": "ทำให้ตัวเองต้องเสียค่าใช้จ่าย, ต้องแบกรับ",
+      "exampleEn": "You will incur extra costs.",
+      "exampleTh": "คุณจะต้องเสียค่าใช้จ่ายเพิ่ม",
+      "verified": false
+    },
+    "5000-indicator-n": {
+      "thai": "ตัวบ่งชี้, ไฟเลี้ยว",
+      "exampleEn": "Price is not always an indicator of quality.",
+      "exampleTh": "ราคาไม่ใช่ตัวบ่งชี้คุณภาพเสมอไป",
+      "verified": false
+    },
+    "5000-indictment-n": {
+      "thai": "คำฟ้องคดีอาญา, สิ่งที่สะท้อนความล้มเหลว",
+      "exampleEn": "He is under indictment for fraud.",
+      "exampleTh": "เขาถูกฟ้องในข้อหาฉ้อโกง",
+      "verified": false
+    },
+    "5000-indigenous-adj": {
+      "thai": "พื้นเมืองดั้งเดิม",
+      "exampleEn": "These plants are indigenous to Asia.",
+      "exampleTh": "พืชเหล่านี้เป็นพืชพื้นเมืองของเอเชีย",
+      "verified": false
+    },
+    "5000-induce-v": {
+      "thai": "ชักจูง, ทำให้เกิด, เร่งคลอด",
+      "exampleEn": "This medicine may induce sleep.",
+      "exampleTh": "ยานี้อาจทำให้ง่วงนอน",
+      "verified": false
+    },
+    "5000-indulge-v": {
+      "thai": "ตามใจตัวเอง, ตามใจ",
+      "exampleEn": "On holiday, I indulge in ice cream.",
+      "exampleTh": "ช่วงวันหยุดฉันตามใจตัวเองกินไอศกรีม",
+      "verified": false
+    },
+    "5000-inequality-n": {
+      "thai": "ความไม่เสมอภาค, ความเหลื่อมล้ำ",
+      "exampleEn": "Income inequality is growing.",
+      "exampleTh": "ความเหลื่อมล้ำทางรายได้กำลังเพิ่มขึ้น",
+      "verified": false
+    },
+    "5000-infamous-adj": {
+      "thai": "ฉาวโฉ่, มีชื่อเสียในทางลบ",
+      "exampleEn": "The area is infamous for crime.",
+      "exampleTh": "ย่านนี้ขึ้นชื่อฉาวเรื่องอาชญากรรม",
+      "verified": false
+    },
+    "5000-infant-n": {
+      "thai": "ทารก",
+      "exampleEn": "The infant was sleeping.",
+      "exampleTh": "ทารกกำลังนอนหลับ",
+      "verified": false
+    },
+    "5000-infect-v": {
+      "thai": "ทำให้ติดเชื้อ, แพร่เชื้อใส่",
+      "exampleEn": "Many people were infected with the virus.",
+      "exampleTh": "หลายคนติดเชื้อไวรัส",
+      "verified": false
+    },
+    "5000-infectious-adj": {
+      "thai": "ติดต่อได้, ที่ส่งต่อถึงกันง่าย",
+      "exampleEn": "Flu is highly infectious.",
+      "exampleTh": "ไข้หวัดใหญ่ติดต่อกันได้ง่ายมาก",
+      "verified": false
+    },
+    "5000-inflict-v": {
+      "thai": "ก่อความเสียหายหรือความเจ็บปวดให้",
+      "exampleEn": "The storm inflicted great damage.",
+      "exampleTh": "พายุสร้างความเสียหายอย่างมาก",
+      "verified": false
+    },
+    "5000-influential-adj": {
+      "thai": "มีอิทธิพล",
+      "exampleEn": "She is an influential writer.",
+      "exampleTh": "เธอเป็นนักเขียนที่มีอิทธิพล",
+      "verified": false
+    },
+    "5000-inherent-adj": {
+      "thai": "ที่มีอยู่ในตัวเองโดยธรรมชาติ",
+      "exampleEn": "There is an inherent risk in mountain climbing.",
+      "exampleTh": "การปีนเขามีความเสี่ยงอยู่ในตัว",
+      "verified": false
+    },
+    "5000-inhibit-v": {
+      "thai": "ยับยั้ง, ขัดขวาง",
+      "exampleEn": "Cold weather inhibits plant growth.",
+      "exampleTh": "อากาศหนาวยับยั้งการเติบโตของพืช",
+      "verified": false
+    },
+    "5000-initiate-v": {
+      "thai": "ริเริ่ม, เริ่มดำเนินการ",
+      "exampleEn": "The school initiated a new reading project.",
+      "exampleTh": "โรงเรียนริเริ่มโครงการอ่านใหม่",
+      "verified": false
+    },
+    "5000-inject-v": {
+      "thai": "ฉีด, อัดฉีด",
+      "exampleEn": "The nurse injected the medicine into his arm.",
+      "exampleTh": "พยาบาลฉีดยาเข้าที่แขนเขา",
+      "verified": false
+    },
+    "5000-injection-n": {
+      "thai": "การฉีดยา, การอัดฉีดเงิน",
+      "exampleEn": "The doctor gave me an injection.",
+      "exampleTh": "หมอฉีดยาให้ฉันหนึ่งเข็ม",
+      "verified": false
+    },
+    "5000-injustice-n": {
+      "thai": "ความอยุติธรรม",
+      "exampleEn": "They fought against injustice.",
+      "exampleTh": "พวกเขาต่อสู้กับความอยุติธรรม",
+      "verified": false
+    },
+    "5000-inmate-n": {
+      "thai": "ผู้ต้องขัง, ผู้ป่วยในสถานพักรักษา",
+      "exampleEn": "The prison has two thousand inmates.",
+      "exampleTh": "เรือนจำแห่งนี้มีผู้ต้องขังสองพันคน",
+      "verified": false
+    },
+    "5000-inquire-v": {
+      "thai": "สอบถาม, ไต่สวน",
+      "exampleEn": "I inquired about the price.",
+      "exampleTh": "ฉันสอบถามเรื่องราคา",
+      "verified": false
+    },
+    "5000-insider-n": {
+      "thai": "คนวงใน",
+      "exampleEn": "An insider told us about the deal.",
+      "exampleTh": "คนวงในบอกเราเรื่องข้อตกลงนี้",
+      "verified": false
+    },
+    "5000-inspect-v": {
+      "thai": "ตรวจสอบ, ตรวจตรา",
+      "exampleEn": "Officials inspected the factory.",
+      "exampleTh": "เจ้าหน้าที่เข้าตรวจโรงงาน",
+      "verified": false
+    },
+    "5000-inspection-n": {
+      "thai": "การตรวจสอบ, การตรวจเยี่ยม",
+      "exampleEn": "The restaurant passed the inspection.",
+      "exampleTh": "ร้านอาหารผ่านการตรวจ",
+      "verified": false
+    },
+    "5000-inspiration-n": {
+      "thai": "แรงบันดาลใจ",
+      "exampleEn": "Her life is an inspiration to us all.",
+      "exampleTh": "ชีวิตของเธอเป็นแรงบันดาลใจให้พวกเราทุกคน",
+      "verified": false
+    },
+    "5000-instinct-n": {
+      "thai": "สัญชาตญาณ",
+      "exampleEn": "Birds build nests by instinct.",
+      "exampleTh": "นกสร้างรังตามสัญชาตญาณ",
+      "verified": false
+    },
+    "5000-institutional-adj": {
+      "thai": "เกี่ยวกับสถาบันหรือองค์กร",
+      "exampleEn": "The system needs institutional reform.",
+      "exampleTh": "ระบบนี้ต้องมีการปฏิรูปเชิงสถาบัน",
+      "verified": false
+    },
+    "5000-instruct-v": {
+      "thai": "สั่ง, สอน",
+      "exampleEn": "The teacher instructed us to sit down.",
+      "exampleTh": "ครูสั่งให้เรานั่งลง",
+      "verified": false
+    },
+    "5000-instrumental-adj": {
+      "thai": "มีบทบาทสำคัญ, เป็นดนตรีบรรเลง",
+      "exampleEn": "She was instrumental in starting the club.",
+      "exampleTh": "เธอมีบทบาทสำคัญในการก่อตั้งชมรม",
+      "verified": false
+    },
+    "5000-insufficient-adj": {
+      "thai": "ไม่เพียงพอ",
+      "exampleEn": "We have insufficient evidence.",
+      "exampleTh": "เรามีหลักฐานไม่เพียงพอ",
+      "verified": false
+    },
+    "5000-insult-n": {
+      "thai": "คำดูถูก, การสบประมาท",
+      "exampleEn": "He shouted insults at the driver.",
+      "exampleTh": "เขาตะโกนด่าดูถูกคนขับ",
+      "verified": false
+    },
+    "5000-insult-v": {
+      "thai": "ดูถูก, สบประมาท",
+      "exampleEn": "I didn't mean to insult you.",
+      "exampleTh": "ฉันไม่ได้ตั้งใจดูถูกคุณ",
+      "verified": false
+    },
+    "5000-intact-adj": {
+      "thai": "ไม่เสียหาย, ครบสมบูรณ์",
+      "exampleEn": "The old house remains intact.",
+      "exampleTh": "บ้านเก่าหลังนี้ยังอยู่ในสภาพสมบูรณ์",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
