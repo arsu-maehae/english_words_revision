@@ -32976,9 +32976,9 @@
     "verified": false
   },
   "5000-serial-adj": {
-    "thai": "ที่ทำซ้ำต่อเนื่อง, เรียงตามลำดับ",
+    "thai": "เรียงตามลำดับ, ที่ทำซ้ำต่อเนื่อง",
     "exampleEn": "Write down the serial number.",
-    "exampleTh": "จดหมายเลขลำดับเครื่องไว้",
+    "exampleTh": "บันทึกหมายเลขเครื่องไว้",
     "verified": false
   },
   "5000-settlement-n": {
