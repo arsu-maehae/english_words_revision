@@ -29741,6 +29741,18 @@
     "exampleTh": "โรคนี้แสดงอาการได้หลายแบบ",
     "verified": false
   },
+  "5000-manipulate-v": {
+    "thai": "ชักใย, บงการ, จัดการใช้งานอย่างชำนาญ",
+    "exampleEn": "He knows how to manipulate people.",
+    "exampleTh": "เขารู้วิธีชักใยคนอื่น",
+    "verified": false
+  },
+  "5000-manipulation-n": {
+    "thai": "การชักใยบงการ, การปรับแต่งข้อมูล",
+    "exampleEn": "The report revealed manipulation of the figures.",
+    "exampleTh": "รายงานเปิดเผยว่ามีการตกแต่งตัวเลข",
+    "verified": false
+  },
   "5000-manufacture-v": {
     "thai": "ผลิต (ในโรงงาน)",
     "exampleEn": "The company manufactures car parts.",
@@ -29759,16 +29771,58 @@
     "exampleTh": "เธอวิ่งมาราธอนครั้งแรกเมื่อปีที่แล้ว",
     "verified": false
   },
+  "5000-march-n": {
+    "thai": "การเดินขบวน, การเดินแถว",
+    "exampleEn": "Thousands joined the march for peace.",
+    "exampleTh": "คนหลายพันเข้าร่วมเดินขบวนเพื่อสันติภาพ",
+    "verified": false
+  },
+  "5000-march-v": {
+    "thai": "เดินแถว, เดินขบวน",
+    "exampleEn": "The soldiers marched past the palace.",
+    "exampleTh": "ทหารเดินแถวผ่านพระราชวัง",
+    "verified": false
+  },
   "5000-margin-n": {
     "thai": "ขอบกระดาษ, ส่วนต่าง, กำไรส่วนต่าง",
     "exampleEn": "I wrote a note in the margin.",
     "exampleTh": "ฉันเขียนหมายเหตุไว้ที่ขอบกระดาษ",
     "verified": false
   },
+  "5000-marginal-adj": {
+    "thai": "เล็กน้อยมาก, ชายขอบ",
+    "exampleEn": "There was only a marginal improvement.",
+    "exampleTh": "ดีขึ้นเพียงเล็กน้อยมาก",
+    "verified": false
+  },
+  "5000-marine-adj": {
+    "thai": "เกี่ยวกับทะเล, ทางทะเล",
+    "exampleEn": "Plastic harms marine life.",
+    "exampleTh": "พลาสติกเป็นอันตรายต่อสิ่งมีชีวิตในทะเล",
+    "verified": false
+  },
   "5000-marker-n": {
     "thai": "ปากกาเมจิก, เครื่องหมายบอกตำแหน่ง",
     "exampleEn": "Write your name with a marker.",
     "exampleTh": "เขียนชื่อคุณด้วยปากกาเมจิก",
+    "verified": false
+  },
+  "5000-marketplace-n": {
+    "thai": "ตลาดการค้า, ลานตลาด",
+    "exampleEn": "Firms compete in the global marketplace.",
+    "exampleTh": "บริษัทต่าง ๆ แข่งขันกันในตลาดโลก",
+    "verified": false
+  },
+  "5000-mask-n": {
+    "thai": "หน้ากาก, ผ้าปิดปาก",
+    "exampleEn": "You must wear a mask here.",
+    "exampleTh": "ที่นี่ต้องสวมหน้ากาก",
+    "verified": false
+  },
+  "5000-massacre-n": {
+    "thai": "การสังหารหมู่",
+    "exampleEn": "Hundreds died in the massacre.",
+    "exampleTh": "มีผู้เสียชีวิตหลายร้อยคนในการสังหารหมู่",
     "verified": false
   },
   "5000-mate-n": {
@@ -29781,6 +29835,42 @@
     "thai": "ผสมพันธุ์",
     "exampleEn": "These birds mate in spring.",
     "exampleTh": "นกพวกนี้ผสมพันธุ์ในฤดูใบไม้ผลิ",
+    "verified": false
+  },
+  "5000-mathematical-adj": {
+    "thai": "ทางคณิตศาสตร์",
+    "exampleEn": "He has great mathematical ability.",
+    "exampleTh": "เขามีความสามารถทางคณิตศาสตร์สูง",
+    "verified": false
+  },
+  "5000-mature-adj": {
+    "thai": "เป็นผู้ใหญ่, โตเต็มที่",
+    "exampleEn": "She is very mature for her age.",
+    "exampleTh": "เธอเป็นผู้ใหญ่เกินวัยมาก",
+    "verified": false
+  },
+  "5000-mature-v": {
+    "thai": "เติบโตเป็นผู้ใหญ่, ครบกำหนด",
+    "exampleEn": "He has matured a lot this year.",
+    "exampleTh": "ปีนี้เขาเป็นผู้ใหญ่ขึ้นมาก",
+    "verified": false
+  },
+  "5000-maximize-v": {
+    "thai": "ทำให้ได้มากที่สุด",
+    "exampleEn": "We want to maximize profits.",
+    "exampleTh": "เราต้องการทำกำไรให้ได้มากที่สุด",
+    "verified": false
+  },
+  "5000-meaningful-adj": {
+    "thai": "มีความหมาย, มีคุณค่า",
+    "exampleEn": "We had a meaningful conversation.",
+    "exampleTh": "เราได้คุยกันอย่างมีความหมาย",
+    "verified": false
+  },
+  "5000-meantime-n": {
+    "thai": "ระหว่างนั้น",
+    "exampleEn": "Dinner is soon; in the meantime, have a drink.",
+    "exampleTh": "ใกล้ถึงมื้อเย็นแล้ว ระหว่างนี้ดื่มอะไรก่อน",
     "verified": false
   },
   "5000-mechanic-n": {
@@ -29813,10 +29903,40 @@
     "exampleTh": "คุณกำลังกินยาอะไรอยู่ไหม",
     "verified": false
   },
+  "5000-medieval-adj": {
+    "thai": "สมัยกลาง",
+    "exampleEn": "We visited a medieval castle.",
+    "exampleTh": "เราไปชมปราสาทสมัยกลาง",
+    "verified": false
+  },
+  "5000-meditation-n": {
+    "thai": "การทำสมาธิ, การเจริญภาวนา",
+    "exampleEn": "Meditation helps me relax.",
+    "exampleTh": "การทำสมาธิช่วยให้ฉันผ่อนคลาย",
+    "verified": false
+  },
+  "5000-melody-n": {
+    "thai": "ทำนองเพลง",
+    "exampleEn": "This song has a beautiful melody.",
+    "exampleTh": "เพลงนี้ทำนองไพเราะ",
+    "verified": false
+  },
   "5000-membership-n": {
     "thai": "การเป็นสมาชิก, จำนวนสมาชิก",
     "exampleEn": "I pay for my gym membership monthly.",
     "exampleTh": "ฉันจ่ายค่าสมาชิกฟิตเนสรายเดือน",
+    "verified": false
+  },
+  "5000-memo-n": {
+    "thai": "บันทึกข้อความภายใน",
+    "exampleEn": "The manager sent a memo to all staff.",
+    "exampleTh": "ผู้จัดการส่งบันทึกข้อความถึงพนักงานทุกคน",
+    "verified": false
+  },
+  "5000-memoir-n": {
+    "thai": "บันทึกความทรงจำ",
+    "exampleEn": "The former minister wrote a memoir.",
+    "exampleTh": "อดีตรัฐมนตรีเขียนบันทึกความทรงจำ",
     "verified": false
   },
   "5000-memorable-adj": {
@@ -29825,10 +29945,124 @@
     "exampleTh": "เป็นการเดินทางที่น่าจดจำ",
     "verified": false
   },
+  "5000-memorial-n": {
+    "thai": "อนุสรณ์สถาน, สิ่งระลึก",
+    "exampleEn": "They built a memorial to the victims.",
+    "exampleTh": "พวกเขาสร้างอนุสรณ์ให้แก่เหยื่อ",
+    "verified": false
+  },
+  "5000-mentor-n": {
+    "thai": "พี่เลี้ยงผู้ให้คำแนะนำ",
+    "exampleEn": "My mentor helped me a lot.",
+    "exampleTh": "พี่เลี้ยงของฉันช่วยฉันได้มาก",
+    "verified": false
+  },
+  "5000-merchant-n": {
+    "thai": "พ่อค้า",
+    "exampleEn": "His father was a wine merchant.",
+    "exampleTh": "พ่อของเขาเป็นพ่อค้าไวน์",
+    "verified": false
+  },
+  "5000-mercy-n": {
+    "thai": "ความเมตตา, ความปรานี",
+    "exampleEn": "The prisoner begged for mercy.",
+    "exampleTh": "นักโทษร้องขอความเมตตา",
+    "verified": false
+  },
+  "5000-mere-adj": {
+    "thai": "เพียงแค่",
+    "exampleEn": "It took a mere two minutes.",
+    "exampleTh": "ใช้เวลาเพียงแค่สองนาที",
+    "verified": false
+  },
+  "5000-merely-adv": {
+    "thai": "เพียงแต่, แค่",
+    "exampleEn": "I was merely asking a question.",
+    "exampleTh": "ฉันแค่ถามคำถามเท่านั้น",
+    "verified": false
+  },
+  "5000-merge-v": {
+    "thai": "ควบรวม, หลอมรวมกัน",
+    "exampleEn": "The two banks will merge next year.",
+    "exampleTh": "สองธนาคารจะควบรวมกันปีหน้า",
+    "verified": false
+  },
+  "5000-merger-n": {
+    "thai": "การควบรวมกิจการ",
+    "exampleEn": "The merger created a huge company.",
+    "exampleTh": "การควบรวมทำให้เกิดบริษัทขนาดใหญ่มาก",
+    "verified": false
+  },
+  "5000-merit-n": {
+    "thai": "คุณความดี, ข้อดี, ความสามารถ",
+    "exampleEn": "Each plan has its merits.",
+    "exampleTh": "แผนแต่ละแผนมีข้อดีของมัน",
+    "verified": false
+  },
   "5000-metaphor-n": {
     "thai": "อุปลักษณ์, คำเปรียบเปรย",
     "exampleEn": "The poem uses the sea as a metaphor.",
     "exampleTh": "บทกวีใช้ทะเลเป็นคำเปรียบเปรย",
+    "verified": false
+  },
+  "5000-methodology-n": {
+    "thai": "ระเบียบวิธีวิจัย, วิธีการ",
+    "exampleEn": "The report explains the research methodology.",
+    "exampleTh": "รายงานอธิบายระเบียบวิธีวิจัย",
+    "verified": false
+  },
+  "5000-midst-n": {
+    "thai": "ท่ามกลาง",
+    "exampleEn": "The country is in the midst of a crisis.",
+    "exampleTh": "ประเทศกำลังอยู่ท่ามกลางวิกฤต",
+    "verified": false
+  },
+  "5000-migrant-adj": {
+    "thai": "อพยพย้ายถิ่น",
+    "exampleEn": "Migrant workers build many of these houses.",
+    "exampleTh": "แรงงานต่างถิ่นสร้างบ้านเหล่านี้จำนวนมาก",
+    "verified": false
+  },
+  "5000-migrant-n": {
+    "thai": "ผู้ย้ายถิ่น",
+    "exampleEn": "The boat was carrying migrants.",
+    "exampleTh": "เรือลำนั้นบรรทุกผู้อพยพ",
+    "verified": false
+  },
+  "5000-migration-n": {
+    "thai": "การย้ายถิ่น, การอพยพ",
+    "exampleEn": "We studied the migration of birds.",
+    "exampleTh": "เราศึกษาการอพยพของนก",
+    "verified": false
+  },
+  "5000-militant-adj": {
+    "thai": "หัวรุนแรง, พร้อมใช้กำลังต่อสู้",
+    "exampleEn": "A militant group claimed the attack.",
+    "exampleTh": "กลุ่มติดอาวุธหัวรุนแรงอ้างว่าเป็นผู้โจมตี",
+    "verified": false
+  },
+  "5000-militant-n": {
+    "thai": "ผู้ก่อความรุนแรงเพื่ออุดมการณ์",
+    "exampleEn": "Militants attacked the village.",
+    "exampleTh": "กลุ่มติดอาวุธโจมตีหมู่บ้าน",
+    "verified": false
+  },
+  "5000-militia-n": {
+    "thai": "กองกำลังอาสาติดอาวุธ",
+    "exampleEn": "The town was defended by a local militia.",
+    "exampleTh": "เมืองนี้มีกองกำลังอาสาท้องถิ่นคอยป้องกัน",
+    "verified": false
+  },
+  "5000-mill-n": {
+    "thai": "โรงสี, โรงงาน, เครื่องบด",
+    "exampleEn": "The farmers take their rice to the mill.",
+    "exampleTh": "ชาวนาเอาข้าวไปที่โรงสี",
+    "verified": false
+  },
+  "5000-mindset-n": {
+    "thai": "กรอบความคิด, ทัศนคติ",
+    "exampleEn": "We need to change our mindset.",
+    "exampleTh": "เราต้องเปลี่ยนกรอบความคิด",
     "verified": false
   },
   "5000-miner-n": {
@@ -29837,10 +30071,88 @@
     "exampleTh": "คนงานเหมืองติดอยู่ใต้ดิน",
     "verified": false
   },
+  "5000-minimal-adj": {
+    "thai": "น้อยที่สุด",
+    "exampleEn": "The damage was minimal.",
+    "exampleTh": "ความเสียหายมีน้อยมาก",
+    "verified": false
+  },
+  "5000-minimize-v": {
+    "thai": "ลดให้เหลือน้อยที่สุด, ย่อหน้าต่าง",
+    "exampleEn": "We must minimize the risk.",
+    "exampleTh": "เราต้องลดความเสี่ยงให้เหลือน้อยที่สุด",
+    "verified": false
+  },
+  "5000-mining-n": {
+    "thai": "การทำเหมืองแร่",
+    "exampleEn": "Coal mining is dangerous work.",
+    "exampleTh": "การทำเหมืองถ่านหินเป็นงานอันตราย",
+    "verified": false
+  },
+  "5000-ministry-n": {
+    "thai": "กระทรวง",
+    "exampleEn": "She works for the Ministry of Education.",
+    "exampleTh": "เธอทำงานที่กระทรวงศึกษาธิการ",
+    "verified": false
+  },
+  "5000-minute-adj": {
+    "thai": "เล็กจิ๋ว, ละเอียดลออ",
+    "exampleEn": "There were minute amounts of poison.",
+    "exampleTh": "มีสารพิษปริมาณน้อยมาก",
+    "verified": false
+  },
+  "5000-miracle-n": {
+    "thai": "ปาฏิหาริย์",
+    "exampleEn": "It's a miracle that he survived.",
+    "exampleTh": "การที่เขารอดมาได้เป็นปาฏิหาริย์",
+    "verified": false
+  },
   "5000-miserable-adj": {
     "thai": "ทุกข์ใจ, น่าหดหู่, น่าสมเพช",
     "exampleEn": "He felt miserable with his cold.",
     "exampleTh": "เขารู้สึกแย่มากเพราะเป็นหวัด",
+    "verified": false
+  },
+  "5000-misery-n": {
+    "thai": "ความทุกข์ยาก",
+    "exampleEn": "War brings misery to many people.",
+    "exampleTh": "สงครามนำความทุกข์ยากมาสู่ผู้คนมากมาย",
+    "verified": false
+  },
+  "5000-misleading-adj": {
+    "thai": "ที่ทำให้เข้าใจผิด",
+    "exampleEn": "The advertisement was misleading.",
+    "exampleTh": "โฆษณานั้นทำให้เข้าใจผิด",
+    "verified": false
+  },
+  "5000-missile-n": {
+    "thai": "ขีปนาวุธ",
+    "exampleEn": "The country tested a new missile.",
+    "exampleTh": "ประเทศนั้นทดสอบขีปนาวุธรุ่นใหม่",
+    "verified": false
+  },
+  "5000-mitigate-v": {
+    "thai": "บรรเทา, ลดผลกระทบ",
+    "exampleEn": "Trees can mitigate the effects of floods.",
+    "exampleTh": "ต้นไม้ช่วยบรรเทาผลกระทบจากน้ำท่วมได้",
+    "verified": false
+  },
+  "5000-mob-n": {
+    "thai": "ฝูงชนที่ก่อความวุ่นวาย, แก๊งอาชญากร",
+    "exampleEn": "An angry mob surrounded the car.",
+    "exampleTh": "ฝูงชนที่โกรธแค้นล้อมรถไว้",
+    "verified": false
+  },
+  "5000-mobility-n": {
+    "thai": "ความสามารถในการเคลื่อนไหว, การเลื่อนฐานะทางสังคม",
+    "exampleEn": "The injury limited his mobility.",
+    "exampleTh": "อาการบาดเจ็บทำให้เขาเคลื่อนไหวได้จำกัด",
+    "verified": false
+  },
+  "5000-mobilize-v": {
+    "thai": "ระดมกำลัง",
+    "exampleEn": "The government mobilized the army to help.",
+    "exampleTh": "รัฐบาลระดมกองทัพมาช่วย",
     "verified": false
   },
   "5000-mode-n": {
@@ -29849,10 +30161,40 @@
     "exampleTh": "ปรับโทรศัพท์เป็นโหมดเงียบ",
     "verified": false
   },
+  "5000-moderate-adj": {
+    "thai": "ปานกลาง, ไม่สุดโต่ง",
+    "exampleEn": "Cook it over a moderate heat.",
+    "exampleTh": "ปรุงด้วยไฟปานกลาง",
+    "verified": false
+  },
   "5000-modest-adj": {
     "thai": "ถ่อมตัว, พอประมาณ, ไม่มาก",
     "exampleEn": "She is very modest about her success.",
     "exampleTh": "เธอถ่อมตัวมากเรื่องความสำเร็จของตน",
+    "verified": false
+  },
+  "5000-modification-n": {
+    "thai": "การดัดแปลงแก้ไข",
+    "exampleEn": "We made a few modifications to the design.",
+    "exampleTh": "เราแก้ไขแบบเล็กน้อย",
+    "verified": false
+  },
+  "5000-module-n": {
+    "thai": "หน่วยการเรียน, ชิ้นส่วนประกอบสำเร็จ",
+    "exampleEn": "The course has six modules.",
+    "exampleTh": "หลักสูตรนี้มีหกหน่วยการเรียน",
+    "verified": false
+  },
+  "5000-momentum-n": {
+    "thai": "แรงเหวี่ยง, แรงขับเคลื่อนต่อเนื่อง",
+    "exampleEn": "The campaign is gaining momentum.",
+    "exampleTh": "การรณรงค์กำลังมีแรงขับเคลื่อนมากขึ้น",
+    "verified": false
+  },
+  "5000-monopoly-n": {
+    "thai": "การผูกขาด",
+    "exampleEn": "The company has a monopoly on electricity.",
+    "exampleTh": "บริษัทนี้ผูกขาดไฟฟ้า",
     "verified": false
   },
   "5000-monster-n": {
@@ -29915,10 +30257,28 @@
     "exampleTh": "เขาขาดแรงจูงใจในการเรียน",
     "verified": false
   },
+  "5000-motive-n": {
+    "thai": "แรงจูงใจ, มูลเหตุ",
+    "exampleEn": "The police don't know the motive for the murder.",
+    "exampleTh": "ตำรวจยังไม่รู้มูลเหตุของการฆาตกรรม",
+    "verified": false
+  },
   "5000-moving-adj": {
     "thai": "ซาบซึ้งกินใจ, เคลื่อนที่ได้",
     "exampleEn": "It was a very moving story.",
     "exampleTh": "เป็นเรื่องราวที่ซาบซึ้งกินใจมาก",
+    "verified": false
+  },
+  "5000-municipal-adj": {
+    "thai": "ของเทศบาล",
+    "exampleEn": "The municipal library is free to use.",
+    "exampleTh": "ห้องสมุดเทศบาลเข้าใช้ได้ฟรี",
+    "verified": false
+  },
+  "5000-mutual-adj": {
+    "thai": "ซึ่งกันและกัน, ร่วมกัน",
+    "exampleEn": "Our friendship is based on mutual trust.",
+    "exampleTh": "มิตรภาพของเราตั้งอยู่บนความไว้ใจซึ่งกันและกัน",
     "verified": false
   },
   "5000-myth-n": {
@@ -29933,10 +30293,22 @@
     "exampleTh": "ทารกนอนตัวเปล่าอยู่บนผ้าขนหนู",
     "verified": false
   },
+  "5000-namely-adv": {
+    "thai": "กล่าวคือ, ได้แก่",
+    "exampleEn": "There is one problem, namely money.",
+    "exampleTh": "มีปัญหาอยู่ข้อเดียว คือเรื่องเงิน",
+    "verified": false
+  },
   "5000-nasty-adj": {
     "thai": "น่ารังเกียจ, ใจร้าย, ร้ายแรง",
     "exampleEn": "There is a nasty smell in the fridge.",
     "exampleTh": "ในตู้เย็นมีกลิ่นเหม็นน่ารังเกียจ",
+    "verified": false
+  },
+  "5000-nationwide-adj": {
+    "thai": "ทั่วประเทศ",
+    "exampleEn": "The police started a nationwide search.",
+    "exampleTh": "ตำรวจเริ่มค้นหาทั่วประเทศ",
     "verified": false
   },
   "5000-navigate-v": {
@@ -29969,6 +30341,18 @@
     "exampleTh": "น้ำเป็นสิ่งจำเป็นพื้นฐาน",
     "verified": false
   },
+  "5000-neglect-n": {
+    "thai": "การละเลยไม่ดูแล",
+    "exampleEn": "The house suffered years of neglect.",
+    "exampleTh": "บ้านหลังนี้ถูกปล่อยปละละเลยมาหลายปี",
+    "verified": false
+  },
+  "5000-neglect-v": {
+    "thai": "ละเลย, ทอดทิ้ง",
+    "exampleEn": "Don't neglect your health.",
+    "exampleTh": "อย่าละเลยสุขภาพตัวเอง",
+    "verified": false
+  },
   "5000-negotiate-v": {
     "thai": "เจรจาต่อรอง",
     "exampleEn": "The union is negotiating with the company.",
@@ -29979,6 +30363,24 @@
     "thai": "การเจรจาต่อรอง",
     "exampleEn": "The negotiations lasted all night.",
     "exampleTh": "การเจรจาดำเนินไปตลอดทั้งคืน",
+    "verified": false
+  },
+  "5000-neighboring-adj": {
+    "thai": "ใกล้เคียง, ที่อยู่ติดกัน",
+    "exampleEn": "People came from neighboring villages.",
+    "exampleTh": "ผู้คนมาจากหมู่บ้านใกล้เคียง",
+    "verified": false
+  },
+  "5000-nest-n": {
+    "thai": "รัง",
+    "exampleEn": "The bird built a nest in our tree.",
+    "exampleTh": "นกทำรังบนต้นไม้ของเรา",
+    "verified": false
+  },
+  "5000-net-adj": {
+    "thai": "สุทธิ",
+    "exampleEn": "His net income is much lower.",
+    "exampleTh": "รายได้สุทธิของเขาน้อยกว่ามาก",
     "verified": false
   },
   "5000-neutral-adj": {
@@ -29993,10 +30395,70 @@
     "exampleTh": "พวกเขาอยู่บ้านที่เพิ่งสร้างใหม่",
     "verified": false
   },
+  "5000-newsletter-n": {
+    "thai": "จดหมายข่าว",
+    "exampleEn": "The club sends a monthly newsletter.",
+    "exampleTh": "ชมรมส่งจดหมายข่าวรายเดือน",
+    "verified": false
+  },
+  "5000-niche-n": {
+    "thai": "ตลาดเฉพาะกลุ่ม, ที่ที่เหมาะกับตน",
+    "exampleEn": "She found a niche in the market.",
+    "exampleTh": "เธอเจอช่องว่างเฉพาะกลุ่มในตลาด",
+    "verified": false
+  },
   "5000-nickel-n": {
     "thai": "นิกเกิล, เหรียญห้าเซนต์",
     "exampleEn": "The coin contains nickel and copper.",
     "exampleTh": "เหรียญนี้มีส่วนผสมของนิกเกิลกับทองแดง",
+    "verified": false
+  },
+  "5000-nod-v": {
+    "thai": "พยักหน้า",
+    "exampleEn": "He nodded in agreement.",
+    "exampleTh": "เขาพยักหน้าเห็นด้วย",
+    "verified": false
+  },
+  "5000-nominate-v": {
+    "thai": "เสนอชื่อ, แต่งตั้ง",
+    "exampleEn": "She was nominated for an award.",
+    "exampleTh": "เธอได้รับการเสนอชื่อเข้าชิงรางวัล",
+    "verified": false
+  },
+  "5000-nomination-n": {
+    "thai": "การเสนอชื่อ",
+    "exampleEn": "The film received five nominations.",
+    "exampleTh": "ภาพยนตร์ได้รับการเสนอชื่อเข้าชิงห้ารางวัล",
+    "verified": false
+  },
+  "5000-nominee-n": {
+    "thai": "ผู้ได้รับการเสนอชื่อ",
+    "exampleEn": "The nominees will be announced tomorrow.",
+    "exampleTh": "จะประกาศรายชื่อผู้เข้าชิงพรุ่งนี้",
+    "verified": false
+  },
+  "5000-nonetheless-adv": {
+    "thai": "อย่างไรก็ตาม, ถึงกระนั้น",
+    "exampleEn": "It was raining; nonetheless, we went out.",
+    "exampleTh": "ฝนตกอยู่ แต่ถึงกระนั้นเราก็ออกไป",
+    "verified": false
+  },
+  "5000-nonprofit-adj": {
+    "thai": "ไม่แสวงหากำไร",
+    "exampleEn": "She works for a nonprofit organization.",
+    "exampleTh": "เธอทำงานให้องค์กรไม่แสวงหากำไร",
+    "verified": false
+  },
+  "5000-nonsense-n": {
+    "thai": "เรื่องไร้สาระ, คำพูดเหลวไหล",
+    "exampleEn": "Don't talk nonsense.",
+    "exampleTh": "อย่าพูดเหลวไหล",
+    "verified": false
+  },
+  "5000-noon-n": {
+    "thai": "เที่ยงวัน",
+    "exampleEn": "We will meet at noon.",
+    "exampleTh": "เราจะเจอกันตอนเที่ยง",
     "verified": false
   },
   "5000-norm-n": {
@@ -30005,10 +30467,46 @@
     "exampleTh": "การทำงานจากบ้านกลายเป็นเรื่องปกติไปแล้ว",
     "verified": false
   },
+  "5000-notable-adj": {
+    "thai": "โดดเด่น, น่าสังเกต",
+    "exampleEn": "The town is notable for its old temples.",
+    "exampleTh": "เมืองนี้โดดเด่นเรื่องวัดเก่าแก่",
+    "verified": false
+  },
+  "5000-notably-adv": {
+    "thai": "โดยเฉพาะ, อย่างเห็นได้ชัด",
+    "exampleEn": "Many countries, notably Japan, face this problem.",
+    "exampleTh": "หลายประเทศ โดยเฉพาะญี่ปุ่น เจอปัญหานี้",
+    "verified": false
+  },
   "5000-notebook-n": {
     "thai": "สมุดจด, คอมพิวเตอร์โน้ตบุ๊ก",
     "exampleEn": "I wrote the address in my notebook.",
     "exampleTh": "ฉันจดที่อยู่ไว้ในสมุด",
+    "verified": false
+  },
+  "5000-notification-n": {
+    "thai": "การแจ้งเตือน, การแจ้งให้ทราบ",
+    "exampleEn": "I turned off the app notifications.",
+    "exampleTh": "ฉันปิดการแจ้งเตือนของแอป",
+    "verified": false
+  },
+  "5000-notify-v": {
+    "thai": "แจ้งให้ทราบ",
+    "exampleEn": "We will notify you by email.",
+    "exampleTh": "เราจะแจ้งให้คุณทราบทางอีเมล",
+    "verified": false
+  },
+  "5000-notorious-adj": {
+    "thai": "ฉาวโฉ่, ขึ้นชื่อในทางไม่ดี",
+    "exampleEn": "This road is notorious for accidents.",
+    "exampleTh": "ถนนสายนี้ขึ้นชื่อเรื่องอุบัติเหตุ",
+    "verified": false
+  },
+  "5000-novel-adj": {
+    "thai": "แปลกใหม่",
+    "exampleEn": "He suggested a novel solution.",
+    "exampleTh": "เขาเสนอทางแก้ที่แปลกใหม่",
     "verified": false
   },
   "5000-novelist-n": {
@@ -30021,6 +30519,12 @@
     "thai": "ทุกวันนี้, ปัจจุบันนี้",
     "exampleEn": "Nowadays, most people have phones.",
     "exampleTh": "ทุกวันนี้คนส่วนใหญ่มีโทรศัพท์",
+    "verified": false
+  },
+  "5000-nursery-n": {
+    "thai": "สถานรับเลี้ยงเด็ก, เรือนเพาะชำ",
+    "exampleEn": "Our daughter goes to a nursery.",
+    "exampleTh": "ลูกสาวเราไปสถานรับเลี้ยงเด็ก",
     "verified": false
   },
   "5000-nursing-adj": {
@@ -30041,16 +30545,46 @@
     "exampleTh": "โรคอ้วนทำให้เกิดปัญหาสุขภาพได้",
     "verified": false
   },
+  "5000-objection-n": {
+    "thai": "การคัดค้าน, ข้อคัดค้าน",
+    "exampleEn": "I have no objection to the plan.",
+    "exampleTh": "ฉันไม่คัดค้านแผนนี้",
+    "verified": false
+  },
+  "5000-oblige-v": {
+    "thai": "บังคับให้ต้อง, ช่วยเหลือตามคำขอ",
+    "exampleEn": "The law obliges parents to send children to school.",
+    "exampleTh": "กฎหมายบังคับให้พ่อแม่ส่งลูกเข้าเรียน",
+    "verified": false
+  },
   "5000-observer-n": {
     "thai": "ผู้สังเกตการณ์",
     "exampleEn": "Foreign observers watched the election.",
     "exampleTh": "ผู้สังเกตการณ์ต่างชาติเฝ้าดูการเลือกตั้ง",
     "verified": false
   },
+  "5000-obsess-v": {
+    "thai": "หมกมุ่น, ครอบงำความคิด",
+    "exampleEn": "She is obsessed with her weight.",
+    "exampleTh": "เธอหมกมุ่นเรื่องน้ำหนักตัว",
+    "verified": false
+  },
+  "5000-obsession-n": {
+    "thai": "ความหมกมุ่น",
+    "exampleEn": "Football is his obsession.",
+    "exampleTh": "เขาหมกมุ่นอยู่กับฟุตบอล",
+    "verified": false
+  },
   "5000-obstacle-n": {
     "thai": "อุปสรรค, สิ่งกีดขวาง",
     "exampleEn": "Money is the main obstacle.",
     "exampleTh": "เงินเป็นอุปสรรคสำคัญ",
+    "verified": false
+  },
+  "5000-occasional-adj": {
+    "thai": "เป็นครั้งคราว",
+    "exampleEn": "We get the occasional visitor.",
+    "exampleTh": "มีคนมาเยี่ยมเราบ้างเป็นครั้งคราว",
     "verified": false
   },
   "5000-occupation-n": {
@@ -30065,10 +30599,40 @@
     "exampleTh": "เตียงกินพื้นที่เกือบทั้งห้อง",
     "verified": false
   },
+  "5000-occurrence-n": {
+    "thai": "เหตุการณ์ที่เกิดขึ้น, การเกิดขึ้น",
+    "exampleEn": "Floods are a common occurrence here.",
+    "exampleTh": "น้ำท่วมเกิดขึ้นที่นี่เป็นประจำ",
+    "verified": false
+  },
+  "5000-odds-n": {
+    "thai": "โอกาสความน่าจะเป็น, อัตราต่อรอง",
+    "exampleEn": "The odds are that he will win.",
+    "exampleTh": "มีโอกาสสูงที่เขาจะชนะ",
+    "verified": false
+  },
   "5000-offender-n": {
     "thai": "ผู้กระทำผิด",
     "exampleEn": "Young offenders need help, not just punishment.",
     "exampleTh": "ผู้กระทำผิดที่เป็นเยาวชนต้องการความช่วยเหลือ ไม่ใช่แค่การลงโทษ",
+    "verified": false
+  },
+  "5000-offering-n": {
+    "thai": "สิ่งที่นำเสนอ, ของถวาย",
+    "exampleEn": "People placed offerings at the temple.",
+    "exampleTh": "ผู้คนวางเครื่องสักการะที่วัด",
+    "verified": false
+  },
+  "5000-offset-v": {
+    "thai": "หักล้าง, ชดเชย",
+    "exampleEn": "The extra cost is offset by higher sales.",
+    "exampleTh": "ต้นทุนที่เพิ่มขึ้นถูกชดเชยด้วยยอดขายที่สูงขึ้น",
+    "verified": false
+  },
+  "5000-offshore-adj": {
+    "thai": "นอกชายฝั่ง, ในต่างประเทศเพื่อเลี่ยงภาษี",
+    "exampleEn": "He works on an offshore oil platform.",
+    "exampleTh": "เขาทำงานบนแท่นขุดเจาะน้ำมันนอกชายฝั่ง",
     "verified": false
   },
   "5000-ongoing-adj": {
@@ -30089,16 +30653,46 @@
     "exampleTh": "เมื่อคืนเราไปดูโอเปร่า",
     "verified": false
   },
+  "5000-operational-adj": {
+    "thai": "ด้านการปฏิบัติงาน, พร้อมใช้งาน",
+    "exampleEn": "The company cut its operational costs.",
+    "exampleTh": "บริษัทลดต้นทุนการดำเนินงาน",
+    "verified": false
+  },
   "5000-operator-n": {
     "thai": "ผู้ควบคุมเครื่อง, พนักงานรับโทรศัพท์, ผู้ประกอบการ",
     "exampleEn": "He works as a machine operator.",
     "exampleTh": "เขาทำงานเป็นผู้ควบคุมเครื่องจักร",
     "verified": false
   },
+  "5000-opt-v": {
+    "thai": "เลือก",
+    "exampleEn": "Many students opt to study online.",
+    "exampleTh": "นักเรียนหลายคนเลือกเรียนออนไลน์",
+    "verified": false
+  },
+  "5000-optical-adj": {
+    "thai": "เกี่ยวกับการมองเห็นหรือแสง",
+    "exampleEn": "The shop sells optical equipment.",
+    "exampleTh": "ร้านนี้ขายอุปกรณ์เกี่ยวกับสายตาและแสง",
+    "verified": false
+  },
+  "5000-optimism-n": {
+    "thai": "การมองโลกในแง่ดี",
+    "exampleEn": "There is optimism about the economy.",
+    "exampleTh": "ผู้คนมองเศรษฐกิจในแง่ดี",
+    "verified": false
+  },
   "5000-optimistic-adj": {
     "thai": "มองโลกในแง่ดี",
     "exampleEn": "She is optimistic about the future.",
     "exampleTh": "เธอมองอนาคตในแง่ดี",
+    "verified": false
+  },
+  "5000-oral-adj": {
+    "thai": "ด้วยปากเปล่า, เกี่ยวกับช่องปาก",
+    "exampleEn": "I have an oral exam tomorrow.",
+    "exampleTh": "พรุ่งนี้ฉันมีสอบปากเปล่า",
     "verified": false
   },
   "5000-orchestra-n": {
@@ -30111,6 +30705,12 @@
     "thai": "อินทรีย์, ปลอดสารเคมี",
     "exampleEn": "We buy organic vegetables.",
     "exampleTh": "เราซื้อผักอินทรีย์",
+    "verified": false
+  },
+  "5000-organizational-adj": {
+    "thai": "เกี่ยวกับการจัดการหรือองค์กร",
+    "exampleEn": "She has good organizational skills.",
+    "exampleTh": "เธอมีทักษะการจัดการที่ดี",
     "verified": false
   },
   "5000-outfit-n": {
