@@ -1,0 +1,606 @@
+{
+  "batch": "044",
+  "entries": {
+    "5000-questionnaire-n": {
+      "thai": "แบบสอบถาม",
+      "exampleEn": "Please fill in this questionnaire.",
+      "exampleTh": "กรุณากรอกแบบสอบถามนี้",
+      "verified": false
+    },
+    "5000-racial-adj": {
+      "thai": "ทางเชื้อชาติ",
+      "exampleEn": "The law bans racial discrimination.",
+      "exampleTh": "กฎหมายห้ามการเลือกปฏิบัติทางเชื้อชาติ",
+      "verified": false
+    },
+    "5000-racism-n": {
+      "thai": "การเหยียดเชื้อชาติ",
+      "exampleEn": "The report examines racism in schools.",
+      "exampleTh": "รายงานศึกษาปัญหาการเหยียดเชื้อชาติในโรงเรียน",
+      "verified": false
+    },
+    "5000-racist-adj": {
+      "thai": "ที่เหยียดเชื้อชาติ",
+      "exampleEn": "The man was fined for racist comments.",
+      "exampleTh": "ชายคนนั้นถูกปรับเพราะพูดจาเหยียดเชื้อชาติ",
+      "verified": false
+    },
+    "5000-racist-n": {
+      "thai": "คนเหยียดเชื้อชาติ",
+      "exampleEn": "The club banned the racist for life.",
+      "exampleTh": "สโมสรสั่งห้ามคนเหยียดเชื้อชาติรายนั้นเข้าสนามตลอดชีวิต",
+      "verified": false
+    },
+    "5000-radiation-n": {
+      "thai": "รังสี, การแผ่รังสี",
+      "exampleEn": "High levels of radiation are dangerous.",
+      "exampleTh": "รังสีระดับสูงเป็นอันตราย",
+      "verified": false
+    },
+    "5000-rail-n": {
+      "thai": "รถไฟ, ราว, รางรถไฟ",
+      "exampleEn": "We travelled across the country by rail.",
+      "exampleTh": "เราเดินทางข้ามประเทศด้วยรถไฟ",
+      "verified": false
+    },
+    "5000-random-adj": {
+      "thai": "โดยสุ่ม, ไม่มีแบบแผน",
+      "exampleEn": "The winners are chosen in a random way.",
+      "exampleTh": "ผู้ชนะถูกเลือกด้วยวิธีสุ่ม",
+      "verified": false
+    },
+    "5000-rat-n": {
+      "thai": "หนู (ตัวใหญ่)",
+      "exampleEn": "There is a rat in the kitchen.",
+      "exampleTh": "มีหนูอยู่ในครัว",
+      "verified": false
+    },
+    "5000-rating-n": {
+      "thai": "คะแนนความนิยม, การจัดอันดับ",
+      "exampleEn": "The hotel has a high rating online.",
+      "exampleTh": "โรงแรมนี้ได้คะแนนสูงบนออนไลน์",
+      "verified": false
+    },
+    "5000-reasonably-adv": {
+      "thai": "ค่อนข้าง, พอสมควร, อย่างมีเหตุผล",
+      "exampleEn": "The food was reasonably good.",
+      "exampleTh": "อาหารอร่อยใช้ได้",
+      "verified": false
+    },
+    "5000-rebuild-v": {
+      "thai": "สร้างใหม่, ฟื้นฟู",
+      "exampleEn": "They had to rebuild the house after the fire.",
+      "exampleTh": "พวกเขาต้องสร้างบ้านใหม่หลังไฟไหม้",
+      "verified": false
+    },
+    "5000-receiver-n": {
+      "thai": "หูโทรศัพท์, เครื่องรับ, ผู้รับ",
+      "exampleEn": "She picked up the receiver and dialled.",
+      "exampleTh": "เธอยกหูโทรศัพท์แล้วกดหมายเลข",
+      "verified": false
+    },
+    "5000-recession-n": {
+      "thai": "ภาวะเศรษฐกิจถดถอย",
+      "exampleEn": "Many firms closed during the recession.",
+      "exampleTh": "บริษัทหลายแห่งปิดตัวในช่วงเศรษฐกิจถดถอย",
+      "verified": false
+    },
+    "5000-reckon-v": {
+      "thai": "คิดว่า, คาดว่า",
+      "exampleEn": "I reckon it will rain.",
+      "exampleTh": "ฉันว่าฝนจะตก",
+      "verified": false
+    },
+    "5000-recognition-n": {
+      "thai": "การยอมรับ, การยกย่อง, การจำได้",
+      "exampleEn": "Her work finally received recognition.",
+      "exampleTh": "ในที่สุดผลงานของเธอก็ได้รับการยอมรับ",
+      "verified": false
+    },
+    "5000-recovery-n": {
+      "thai": "การฟื้นตัว, การได้คืน",
+      "exampleEn": "He made a quick recovery after the operation.",
+      "exampleTh": "เขาฟื้นตัวเร็วหลังการผ่าตัด",
+      "verified": false
+    },
+    "5000-recruit-n": {
+      "thai": "สมาชิกใหม่, ทหารเกณฑ์ใหม่",
+      "exampleEn": "The new recruits start training today.",
+      "exampleTh": "พนักงานใหม่เริ่มฝึกงานวันนี้",
+      "verified": false
+    },
+    "5000-recruit-v": {
+      "thai": "รับสมัคร, เกณฑ์เข้า",
+      "exampleEn": "The company plans to recruit more staff.",
+      "exampleTh": "บริษัทวางแผนรับพนักงานเพิ่ม",
+      "verified": false
+    },
+    "5000-referee-n": {
+      "thai": "กรรมการผู้ตัดสิน, ผู้รับรอง",
+      "exampleEn": "The referee stopped the match.",
+      "exampleTh": "กรรมการสั่งหยุดการแข่งขัน",
+      "verified": false
+    },
+    "5000-refugee-n": {
+      "thai": "ผู้ลี้ภัย",
+      "exampleEn": "Thousands of refugees crossed the border.",
+      "exampleTh": "ผู้ลี้ภัยหลายพันคนข้ามพรมแดน",
+      "verified": false
+    },
+    "5000-refund-n": {
+      "thai": "การคืนเงิน, เงินคืน",
+      "exampleEn": "I asked for a refund.",
+      "exampleTh": "ฉันขอเงินคืน",
+      "verified": false
+    },
+    "5000-refund-v": {
+      "thai": "คืนเงิน",
+      "exampleEn": "The shop will refund your money.",
+      "exampleTh": "ร้านจะคืนเงินให้คุณ",
+      "verified": false
+    },
+    "5000-registration-n": {
+      "thai": "การลงทะเบียน, การจดทะเบียน",
+      "exampleEn": "Registration for the course starts today.",
+      "exampleTh": "การลงทะเบียนเรียนหลักสูตรเริ่มวันนี้",
+      "verified": false
+    },
+    "5000-regulate-v": {
+      "thai": "กำกับดูแล, ควบคุม",
+      "exampleEn": "The government regulates the price of fuel.",
+      "exampleTh": "รัฐบาลกำกับดูแลราคาน้ำมัน",
+      "verified": false
+    },
+    "5000-reinforce-v": {
+      "thai": "เสริมกำลัง, ตอกย้ำ, เสริมให้แข็งแรง",
+      "exampleEn": "The news reinforced my fears.",
+      "exampleTh": "ข่าวนั้นตอกย้ำความกลัวของฉัน",
+      "verified": false
+    },
+    "5000-relieve-v": {
+      "thai": "บรรเทา, ทำให้คลาย",
+      "exampleEn": "This medicine will relieve the pain.",
+      "exampleTh": "ยานี้จะช่วยบรรเทาความเจ็บปวด",
+      "verified": false
+    },
+    "5000-relieved-adj": {
+      "thai": "โล่งใจ",
+      "exampleEn": "I was relieved to hear you were safe.",
+      "exampleTh": "ฉันโล่งใจที่ได้ยินว่าคุณปลอดภัย",
+      "verified": false
+    },
+    "5000-remarkable-adj": {
+      "thai": "โดดเด่น, น่าทึ่ง",
+      "exampleEn": "She has made remarkable progress.",
+      "exampleTh": "เธอก้าวหน้าอย่างน่าทึ่ง",
+      "verified": false
+    },
+    "5000-rental-n": {
+      "thai": "ค่าเช่า, การเช่า",
+      "exampleEn": "The price includes car rental.",
+      "exampleTh": "ราคานี้รวมค่าเช่ารถแล้ว",
+      "verified": false
+    },
+    "5000-reporting-n": {
+      "thai": "การรายงานข่าว",
+      "exampleEn": "The newspaper is known for accurate reporting.",
+      "exampleTh": "หนังสือพิมพ์ฉบับนี้ขึ้นชื่อเรื่องการรายงานข่าวที่ถูกต้อง",
+      "verified": false
+    },
+    "5000-resign-v": {
+      "thai": "ลาออก",
+      "exampleEn": "The minister was forced to resign.",
+      "exampleTh": "รัฐมนตรีถูกบีบให้ลาออก",
+      "verified": false
+    },
+    "5000-resolution-n": {
+      "thai": "มติ, ความตั้งใจแน่วแน่, การแก้ไขปัญหา",
+      "exampleEn": "My New Year's resolution is to exercise more.",
+      "exampleTh": "ปณิธานปีใหม่ของฉันคือจะออกกำลังกายให้มากขึ้น",
+      "verified": false
+    },
+    "5000-restore-v": {
+      "thai": "ฟื้นฟู, บูรณะ, คืนสภาพ",
+      "exampleEn": "They are restoring the old temple.",
+      "exampleTh": "พวกเขากำลังบูรณะวัดเก่า",
+      "verified": false
+    },
+    "5000-restrict-v": {
+      "thai": "จำกัด",
+      "exampleEn": "The club restricts membership to adults.",
+      "exampleTh": "ชมรมจำกัดการเป็นสมาชิกเฉพาะผู้ใหญ่",
+      "verified": false
+    },
+    "5000-restriction-n": {
+      "thai": "ข้อจำกัด, การจำกัด",
+      "exampleEn": "There are restrictions on parking here.",
+      "exampleTh": "ที่นี่มีข้อจำกัดเรื่องการจอดรถ",
+      "verified": false
+    },
+    "5000-resume-n": {
+      "thai": "ประวัติย่อสำหรับสมัครงาน",
+      "exampleEn": "Please send your resume by email.",
+      "exampleTh": "กรุณาส่งประวัติย่อทางอีเมล",
+      "verified": false
+    },
+    "5000-retail-n": {
+      "thai": "การค้าปลีก",
+      "exampleEn": "She works in retail.",
+      "exampleTh": "เธอทำงานด้านค้าปลีก",
+      "verified": false
+    },
+    "5000-retirement-n": {
+      "thai": "การเกษียณอายุ, วัยเกษียณ",
+      "exampleEn": "He is saving for his retirement.",
+      "exampleTh": "เขากำลังเก็บเงินไว้ใช้ยามเกษียณ",
+      "verified": false
+    },
+    "5000-revenue-n": {
+      "thai": "รายได้, รายรับ",
+      "exampleEn": "The company's revenue rose last year.",
+      "exampleTh": "รายได้ของบริษัทเพิ่มขึ้นเมื่อปีที่แล้ว",
+      "verified": false
+    },
+    "5000-revision-n": {
+      "thai": "การแก้ไขปรับปรุง, การทบทวนบทเรียน",
+      "exampleEn": "The plan needs some revision.",
+      "exampleTh": "แผนนี้ต้องปรับแก้บางส่วน",
+      "verified": false
+    },
+    "5000-ridiculous-adj": {
+      "thai": "น่าขัน, ไร้สาระสิ้นดี",
+      "exampleEn": "That is a ridiculous idea.",
+      "exampleTh": "นั่นเป็นความคิดที่ไร้สาระมาก",
+      "verified": false
+    },
+    "5000-risky-adj": {
+      "thai": "เสี่ยง",
+      "exampleEn": "It's too risky to drive in this storm.",
+      "exampleTh": "การขับรถกลางพายุแบบนี้เสี่ยงเกินไป",
+      "verified": false
+    },
+    "5000-rival-adj": {
+      "thai": "ที่เป็นคู่แข่ง",
+      "exampleEn": "A rival company offered him a job.",
+      "exampleTh": "บริษัทคู่แข่งเสนองานให้เขา",
+      "verified": false
+    },
+    "5000-rival-n": {
+      "thai": "คู่แข่ง",
+      "exampleEn": "The two teams are old rivals.",
+      "exampleTh": "สองทีมนี้เป็นคู่ปรับเก่ากัน",
+      "verified": false
+    },
+    "5000-rob-v": {
+      "thai": "ปล้น, ชิงทรัพย์",
+      "exampleEn": "Two men robbed the bank.",
+      "exampleTh": "ชายสองคนปล้นธนาคาร",
+      "verified": false
+    },
+    "5000-robbery-n": {
+      "thai": "การปล้น",
+      "exampleEn": "The police are investigating the robbery.",
+      "exampleTh": "ตำรวจกำลังสืบสวนคดีปล้น",
+      "verified": false
+    },
+    "5000-rocket-n": {
+      "thai": "จรวด, พลุ",
+      "exampleEn": "The rocket was launched into space.",
+      "exampleTh": "จรวดถูกปล่อยขึ้นสู่อวกาศ",
+      "verified": false
+    },
+    "5000-romance-n": {
+      "thai": "ความรักโรแมนติก, เรื่องรัก",
+      "exampleEn": "Their romance began at university.",
+      "exampleTh": "ความรักของพวกเขาเริ่มขึ้นที่มหาวิทยาลัย",
+      "verified": false
+    },
+    "5000-rose-n": {
+      "thai": "ดอกกุหลาบ",
+      "exampleEn": "He gave her a red rose.",
+      "exampleTh": "เขาให้ดอกกุหลาบแดงกับเธอ",
+      "verified": false
+    },
+    "5000-roughly-adv": {
+      "thai": "ประมาณ, คร่าว ๆ, อย่างหยาบคาย",
+      "exampleEn": "The journey takes roughly two hours.",
+      "exampleTh": "การเดินทางใช้เวลาประมาณสองชั่วโมง",
+      "verified": false
+    },
+    "5000-ruin-n": {
+      "thai": "ซากปรักหักพัง, ความหายนะ",
+      "exampleEn": "We visited the ruins of an old temple.",
+      "exampleTh": "เราไปชมซากปรักหักพังของวัดเก่า",
+      "verified": false
+    },
+    "5000-ruin-v": {
+      "thai": "ทำลาย, ทำให้พัง",
+      "exampleEn": "The rain ruined our picnic.",
+      "exampleTh": "ฝนทำให้ปิกนิกของเราล่ม",
+      "verified": false
+    },
+    "5000-satisfaction-n": {
+      "thai": "ความพึงพอใจ",
+      "exampleEn": "She gets satisfaction from helping others.",
+      "exampleTh": "เธอมีความพึงพอใจจากการช่วยเหลือผู้อื่น",
+      "verified": false
+    },
+    "5000-scandal-n": {
+      "thai": "เรื่องอื้อฉาว",
+      "exampleEn": "The minister resigned after the scandal.",
+      "exampleTh": "รัฐมนตรีลาออกหลังเกิดเรื่องอื้อฉาว",
+      "verified": false
+    },
+    "5000-scare-n": {
+      "thai": "ความตื่นตกใจ, ความหวาดวิตก",
+      "exampleEn": "You gave me a real scare.",
+      "exampleTh": "คุณทำฉันตกใจแทบแย่",
+      "verified": false
+    },
+    "5000-scare-v": {
+      "thai": "ทำให้กลัว, ทำให้ตกใจ",
+      "exampleEn": "Loud noises scare my dog.",
+      "exampleTh": "เสียงดังทำให้หมาของฉันกลัว",
+      "verified": false
+    },
+    "5000-scenario-n": {
+      "thai": "สถานการณ์สมมติ, เค้าโครงเรื่อง",
+      "exampleEn": "In the worst scenario, we lose everything.",
+      "exampleTh": "ในกรณีเลวร้ายที่สุด เราจะสูญเสียทุกอย่าง",
+      "verified": false
+    },
+    "5000-scholar-n": {
+      "thai": "นักวิชาการ, ผู้คงแก่เรียน",
+      "exampleEn": "He is a scholar of Thai history.",
+      "exampleTh": "เขาเป็นนักวิชาการด้านประวัติศาสตร์ไทย",
+      "verified": false
+    },
+    "5000-scholarship-n": {
+      "thai": "ทุนการศึกษา",
+      "exampleEn": "She won a scholarship to study in Japan.",
+      "exampleTh": "เธอได้ทุนไปเรียนที่ญี่ปุ่น",
+      "verified": false
+    },
+    "5000-scratch-n": {
+      "thai": "รอยขีดข่วน, การเกา",
+      "exampleEn": "There is a scratch on the car door.",
+      "exampleTh": "ประตูรถมีรอยขีดข่วน",
+      "verified": false
+    },
+    "5000-scratch-v": {
+      "thai": "เกา, ข่วน, ขูดขีด",
+      "exampleEn": "The cat scratched my arm.",
+      "exampleTh": "แมวข่วนแขนฉัน",
+      "verified": false
+    },
+    "5000-screening-n": {
+      "thai": "การตรวจคัดกรอง, การฉายภาพยนตร์",
+      "exampleEn": "The hospital offers free cancer screening.",
+      "exampleTh": "โรงพยาบาลมีบริการตรวจคัดกรองมะเร็งฟรี",
+      "verified": false
+    },
+    "5000-seeker-n": {
+      "thai": "ผู้แสวงหา",
+      "exampleEn": "The office helps job seekers.",
+      "exampleTh": "สำนักงานนี้ช่วยเหลือผู้หางาน",
+      "verified": false
+    },
+    "5000-seminar-n": {
+      "thai": "การสัมมนา",
+      "exampleEn": "I attended a seminar on marketing.",
+      "exampleTh": "ฉันเข้าร่วมการสัมมนาเรื่องการตลาด",
+      "verified": false
+    },
+    "5000-sensor-n": {
+      "thai": "เครื่องตรวจจับ, เซนเซอร์",
+      "exampleEn": "A sensor turns the light on.",
+      "exampleTh": "เซนเซอร์เป็นตัวเปิดไฟ",
+      "verified": false
+    },
+    "5000-settler-n": {
+      "thai": "ผู้บุกเบิกตั้งถิ่นฐาน",
+      "exampleEn": "The first settlers arrived by sea.",
+      "exampleTh": "ผู้ตั้งถิ่นฐานกลุ่มแรกเดินทางมาทางทะเล",
+      "verified": false
+    },
+    "5000-severely-adv": {
+      "thai": "อย่างรุนแรง, อย่างหนัก",
+      "exampleEn": "The building was severely damaged.",
+      "exampleTh": "อาคารเสียหายอย่างหนัก",
+      "verified": false
+    },
+    "5000-sexy-adj": {
+      "thai": "เซ็กซี่, มีเสน่ห์ดึงดูดทางเพศ",
+      "exampleEn": "The magazine called the actor sexy.",
+      "exampleTh": "นิตยสารยกให้นักแสดงคนนั้นว่าเซ็กซี่",
+      "verified": false
+    },
+    "5000-shaped-adj": {
+      "thai": "มีรูปร่าง, เป็นรูป",
+      "exampleEn": "She wore a heart-shaped necklace.",
+      "exampleTh": "เธอใส่สร้อยคอรูปหัวใจ",
+      "verified": false
+    },
+    "5000-shocking-adj": {
+      "thai": "น่าตกใจ, น่าสะเทือนใจ",
+      "exampleEn": "The news was shocking.",
+      "exampleTh": "ข่าวนั้นน่าตกใจมาก",
+      "verified": false
+    },
+    "5000-shore-n": {
+      "thai": "ชายฝั่ง, ฝั่ง",
+      "exampleEn": "We swam back to the shore.",
+      "exampleTh": "เราว่ายน้ำกลับเข้าฝั่ง",
+      "verified": false
+    },
+    "5000-short-term-adj": {
+      "thai": "ระยะสั้น",
+      "exampleEn": "This is only a short-term solution.",
+      "exampleTh": "นี่เป็นแค่วิธีแก้ปัญหาระยะสั้น",
+      "verified": false
+    },
+    "5000-shortage-n": {
+      "thai": "การขาดแคลน",
+      "exampleEn": "There is a shortage of nurses.",
+      "exampleTh": "ขาดแคลนพยาบาล",
+      "verified": false
+    },
+    "5000-shortly-adv": {
+      "thai": "ในไม่ช้า, ไม่นาน",
+      "exampleEn": "The manager will see you shortly.",
+      "exampleTh": "ผู้จัดการจะพบคุณในไม่ช้า",
+      "verified": false
+    },
+    "5000-sibling-n": {
+      "thai": "พี่น้อง",
+      "exampleEn": "I have two siblings.",
+      "exampleTh": "ฉันมีพี่น้องสองคน",
+      "verified": false
+    },
+    "5000-sidewalk-n": {
+      "thai": "ทางเท้า, ฟุตบาท",
+      "exampleEn": "Children were playing on the sidewalk.",
+      "exampleTh": "เด็ก ๆ เล่นกันอยู่บนทางเท้า",
+      "verified": false
+    },
+    "5000-signature-n": {
+      "thai": "ลายเซ็น, ลายมือชื่อ",
+      "exampleEn": "We need your signature on this form.",
+      "exampleTh": "เราต้องการลายเซ็นของคุณในแบบฟอร์มนี้",
+      "verified": false
+    },
+    "5000-significance-n": {
+      "thai": "ความสำคัญ, นัยสำคัญ",
+      "exampleEn": "What is the significance of this date?",
+      "exampleTh": "วันที่นี้มีความสำคัญอย่างไร",
+      "verified": false
+    },
+    "5000-skilled-adj": {
+      "thai": "มีทักษะ, ชำนาญ",
+      "exampleEn": "The factory needs skilled workers.",
+      "exampleTh": "โรงงานต้องการแรงงานมีฝีมือ",
+      "verified": false
+    },
+    "5000-skull-n": {
+      "thai": "กะโหลกศีรษะ",
+      "exampleEn": "The helmet protects your skull.",
+      "exampleTh": "หมวกกันน็อกช่วยปกป้องกะโหลกศีรษะ",
+      "verified": false
+    },
+    "5000-slogan-n": {
+      "thai": "คำขวัญ, สโลแกน",
+      "exampleEn": "The company has a new slogan.",
+      "exampleTh": "บริษัทมีสโลแกนใหม่",
+      "verified": false
+    },
+    "5000-so-called-adj": {
+      "thai": "ที่เรียกกันว่า, ที่อ้างว่าเป็น",
+      "exampleEn": "His so-called friends did not help him.",
+      "exampleTh": "คนที่เรียกตัวเองว่าเพื่อนไม่ได้ช่วยเขาเลย",
+      "verified": false
+    },
+    "5000-somehow-adv": {
+      "thai": "ด้วยวิธีใดวิธีหนึ่ง, ไม่รู้ทำไม",
+      "exampleEn": "We must stop him somehow.",
+      "exampleTh": "เราต้องหยุดเขาให้ได้ไม่ว่าทางใด",
+      "verified": false
+    },
+    "5000-sometime-adv": {
+      "thai": "สักวันหนึ่ง, เมื่อใดเมื่อหนึ่ง",
+      "exampleEn": "Come and see us sometime.",
+      "exampleTh": "วันหลังแวะมาหาเราบ้างนะ",
+      "verified": false
+    },
+    "5000-sophisticated-adj": {
+      "thai": "ซับซ้อนทันสมัย, มีรสนิยม",
+      "exampleEn": "The plane has sophisticated equipment.",
+      "exampleTh": "เครื่องบินมีอุปกรณ์ที่ซับซ้อนทันสมัย",
+      "verified": false
+    },
+    "5000-spare-adj": {
+      "thai": "สำรอง, เหลือใช้, ว่าง",
+      "exampleEn": "Do you have a spare key?",
+      "exampleTh": "คุณมีกุญแจสำรองไหม",
+      "verified": false
+    },
+    "5000-specify-v": {
+      "thai": "ระบุ, กำหนดชัดเจน",
+      "exampleEn": "The form asks you to specify your size.",
+      "exampleTh": "แบบฟอร์มให้ระบุขนาดของคุณ",
+      "verified": false
+    },
+    "5000-spectacular-adj": {
+      "thai": "ตระการตา, น่าตื่นตา",
+      "exampleEn": "The view from the top is spectacular.",
+      "exampleTh": "วิวจากยอดเขาตระการตามาก",
+      "verified": false
+    },
+    "5000-spectator-n": {
+      "thai": "ผู้ชม (กีฬาหรือเหตุการณ์)",
+      "exampleEn": "The match attracted 40,000 spectators.",
+      "exampleTh": "การแข่งขันมีผู้ชมสี่หมื่นคน",
+      "verified": false
+    },
+    "5000-speculate-v": {
+      "thai": "คาดเดา, เก็งกำไร",
+      "exampleEn": "The police refused to speculate on the cause.",
+      "exampleTh": "ตำรวจไม่ยอมคาดเดาถึงสาเหตุ",
+      "verified": false
+    },
+    "5000-speculation-n": {
+      "thai": "การคาดเดา, การเก็งกำไร",
+      "exampleEn": "There is speculation that he will resign.",
+      "exampleTh": "มีการคาดเดาว่าเขาจะลาออก",
+      "verified": false
+    },
+    "5000-spice-n": {
+      "thai": "เครื่องเทศ",
+      "exampleEn": "Thai food uses many spices.",
+      "exampleTh": "อาหารไทยใช้เครื่องเทศหลายชนิด",
+      "verified": false
+    },
+    "5000-spill-v": {
+      "thai": "ทำหก, หก",
+      "exampleEn": "I spilled coffee on my shirt.",
+      "exampleTh": "ฉันทำกาแฟหกใส่เสื้อ",
+      "verified": false
+    },
+    "5000-spite-n": {
+      "thai": "ความอาฆาต, ความตั้งใจกลั่นแกล้ง",
+      "exampleEn": "He broke my toy out of spite.",
+      "exampleTh": "เขาทำของเล่นฉันพังเพราะอยากแกล้ง",
+      "verified": false
+    },
+    "5000-spoil-v": {
+      "thai": "ทำให้เสีย, ตามใจจนเสียนิสัย, เน่าเสีย",
+      "exampleEn": "The rain spoiled our holiday.",
+      "exampleTh": "ฝนทำให้วันหยุดของเราเสียอารมณ์",
+      "verified": false
+    },
+    "5000-spokesman-n": {
+      "thai": "โฆษก (ชาย)",
+      "exampleEn": "A police spokesman gave the details.",
+      "exampleTh": "โฆษกตำรวจให้รายละเอียด",
+      "verified": false
+    },
+    "5000-spokesperson-n": {
+      "thai": "โฆษก",
+      "exampleEn": "A company spokesperson refused to comment.",
+      "exampleTh": "โฆษกบริษัทปฏิเสธที่จะให้ความเห็น",
+      "verified": false
+    },
+    "5000-spokeswoman-n": {
+      "thai": "โฆษกหญิง",
+      "exampleEn": "A hospital spokeswoman confirmed the news.",
+      "exampleTh": "โฆษกหญิงของโรงพยาบาลยืนยันข่าวนี้",
+      "verified": false
+    },
+    "5000-sponsorship-n": {
+      "thai": "การให้เงินสนับสนุน, การเป็นสปอนเซอร์",
+      "exampleEn": "The team is looking for sponsorship.",
+      "exampleTh": "ทีมกำลังหาเงินสนับสนุน",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
