@@ -35321,10 +35321,34 @@
     "exampleTh": "โรงเรียนใส่ใจสวัสดิภาพของนักเรียน",
     "verified": false
   },
+  "5000-well-n": {
+    "thai": "บ่อน้ำ, บ่อน้ำมัน",
+    "exampleEn": "The villagers get water from a well.",
+    "exampleTh": "ชาวบ้านตักน้ำจากบ่อ",
+    "verified": false
+  },
+  "5000-whatsoever-adv": {
+    "thai": "แม้แต่น้อย",
+    "exampleEn": "I have no doubt whatsoever.",
+    "exampleTh": "ฉันไม่สงสัยเลยแม้แต่น้อย",
+    "verified": false
+  },
   "5000-wheat-n": {
     "thai": "ข้าวสาลี",
     "exampleEn": "Bread is made from wheat.",
     "exampleTh": "ขนมปังทำจากข้าวสาลี",
+    "verified": false
+  },
+  "5000-whereby-adv": {
+    "thai": "โดยวิธีการที่, ซึ่งโดยสิ่งนั้น",
+    "exampleEn": "We have a system whereby staff share cars.",
+    "exampleTh": "เรามีระบบที่ให้พนักงานใช้รถร่วมกัน",
+    "verified": false
+  },
+  "5000-whip-v": {
+    "thai": "เฆี่ยน, ตีครีมให้ฟู",
+    "exampleEn": "The rider whipped the horse.",
+    "exampleTh": "คนขี่ใช้แส้เฆี่ยนม้า",
     "verified": false
   },
   "5000-whisper-n": {
@@ -35345,10 +35369,52 @@
     "exampleTh": "ใครอยากมาก็ยินดีต้อนรับ",
     "verified": false
   },
+  "5000-wholly-adv": {
+    "thai": "ทั้งหมด, อย่างสิ้นเชิง",
+    "exampleEn": "The claim is wholly false.",
+    "exampleTh": "คำกล่าวอ้างนี้เป็นเท็จทั้งหมด",
+    "verified": false
+  },
+  "5000-widen-v": {
+    "thai": "ขยายให้กว้างขึ้น, กว้างขึ้น",
+    "exampleEn": "They are going to widen the road.",
+    "exampleTh": "พวกเขาจะขยายถนน",
+    "verified": false
+  },
   "5000-widespread-adj": {
     "thai": "แพร่หลาย, เป็นวงกว้าง",
     "exampleEn": "The storm caused widespread damage.",
     "exampleTh": "พายุทำให้เกิดความเสียหายเป็นวงกว้าง",
+    "verified": false
+  },
+  "5000-widow-n": {
+    "thai": "หญิงม่าย",
+    "exampleEn": "The widow lives alone.",
+    "exampleTh": "หญิงม่ายอาศัยอยู่คนเดียว",
+    "verified": false
+  },
+  "5000-width-n": {
+    "thai": "ความกว้าง",
+    "exampleEn": "Measure the width of the window.",
+    "exampleTh": "วัดความกว้างของหน้าต่าง",
+    "verified": false
+  },
+  "5000-wildfire-n": {
+    "thai": "ไฟป่า",
+    "exampleEn": "The wildfire destroyed many homes.",
+    "exampleTh": "ไฟป่าเผาบ้านเรือนไปหลายหลัง",
+    "verified": false
+  },
+  "5000-willingness-n": {
+    "thai": "ความเต็มใจ",
+    "exampleEn": "She showed a willingness to learn.",
+    "exampleTh": "เธอแสดงให้เห็นว่าเต็มใจเรียนรู้",
+    "verified": false
+  },
+  "5000-wipe-v": {
+    "thai": "เช็ด, ลบทิ้ง",
+    "exampleEn": "Please wipe the table.",
+    "exampleTh": "ช่วยเช็ดโต๊ะหน่อย",
     "verified": false
   },
   "5000-wisdom-n": {
@@ -35357,10 +35423,22 @@
     "exampleTh": "สติปัญญามักมาพร้อมกับอายุ",
     "verified": false
   },
+  "5000-wit-n": {
+    "thai": "ไหวพริบ, อารมณ์ขันเฉียบคม",
+    "exampleEn": "He is known for his quick wit.",
+    "exampleTh": "เขาขึ้นชื่อเรื่องไหวพริบเร็ว",
+    "verified": false
+  },
   "5000-withdraw-v": {
     "thai": "ถอน, ถอนตัว, ดึงออก",
     "exampleEn": "I withdrew some money from the bank.",
     "exampleTh": "ฉันถอนเงินจากธนาคาร",
+    "verified": false
+  },
+  "5000-withdrawal-n": {
+    "thai": "การถอนเงิน, การถอนตัว, อาการลงแดง",
+    "exampleEn": "I made a withdrawal from my account.",
+    "exampleTh": "ฉันถอนเงินจากบัญชี",
     "verified": false
   },
   "5000-wolf-n": {
@@ -35373,6 +35451,12 @@
     "thai": "กำลังแรงงาน, พนักงานทั้งหมด",
     "exampleEn": "Half of the workforce are women.",
     "exampleTh": "กำลังแรงงานครึ่งหนึ่งเป็นผู้หญิง",
+    "verified": false
+  },
+  "5000-workout-n": {
+    "thai": "การออกกำลังกาย",
+    "exampleEn": "I had a hard workout at the gym.",
+    "exampleTh": "ฉันออกกำลังกายอย่างหนักที่ยิม",
     "verified": false
   },
   "5000-workplace-n": {
@@ -35393,10 +35477,52 @@
     "exampleTh": "นกกำลังกินหนอน",
     "verified": false
   },
+  "5000-worship-n": {
+    "thai": "การสักการบูชา, การนมัสการ",
+    "exampleEn": "The church is a place of worship.",
+    "exampleTh": "โบสถ์เป็นสถานที่สักการะ",
+    "verified": false
+  },
+  "5000-worship-v": {
+    "thai": "สักการบูชา, เทิดทูน",
+    "exampleEn": "They worship at the temple.",
+    "exampleTh": "พวกเขาไปสักการะที่วัด",
+    "verified": false
+  },
+  "5000-worthwhile-adj": {
+    "thai": "คุ้มค่า",
+    "exampleEn": "The trip was worthwhile.",
+    "exampleTh": "การเดินทางครั้งนี้คุ้มค่า",
+    "verified": false
+  },
+  "5000-worthy-adj": {
+    "thai": "คู่ควร, สมควรได้รับ",
+    "exampleEn": "She is a worthy winner.",
+    "exampleTh": "เธอเป็นผู้ชนะที่คู่ควร",
+    "verified": false
+  },
   "5000-wrist-n": {
     "thai": "ข้อมือ",
     "exampleEn": "She wears a watch on her left wrist.",
     "exampleTh": "เธอใส่นาฬิกาที่ข้อมือซ้าย",
+    "verified": false
+  },
+  "5000-yell-v": {
+    "thai": "ตะโกน",
+    "exampleEn": "Don't yell at me.",
+    "exampleTh": "อย่าตะโกนใส่ฉัน",
+    "verified": false
+  },
+  "5000-yield-n": {
+    "thai": "ผลผลิต, ผลตอบแทน",
+    "exampleEn": "This year the rice yield is high.",
+    "exampleTh": "ปีนี้ผลผลิตข้าวสูง",
+    "verified": false
+  },
+  "5000-yield-v": {
+    "thai": "ให้ผลผลิต, ยอมตาม",
+    "exampleEn": "The farm yields good crops.",
+    "exampleTh": "ไร่นี้ให้ผลผลิตดี",
     "verified": false
   }
 }
