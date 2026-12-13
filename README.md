@@ -119,7 +119,7 @@ Every entry has a readable, stable id such as `3000-cat-n`. Your progress is sto
 
 The Thai meanings and example sentences were written with AI assistance (Claude), in batches of 100 words, following [written guidelines](data/translations/GUIDELINES.md). A script validates each batch and reports entries worth a second look.
 
-**Coverage as of 12 December 2026:** 2,100 of 5,921 entries (35.5%), from 21 of 60 batches: all of Oxford 3000 A1 and A2, and the first 60 words of B1. Words without a translation are not offered for study yet. See the [translations report](data/reports/translations-report.md).
+**Coverage as of 13 December 2026:** all 5,921 entries (100%), from 60 batches. See the [translations report](data/reports/translations-report.md).
 
 Each translation has a `verified` flag, and every generated one is `false`. To review them:
 
@@ -186,7 +186,7 @@ The **Thai translations and example sentences** are AI-assisted original content
 
 - **No sync between devices.** A backup file is the only way to move your progress.
 - **Your browser holds the only copy.** The app asks the browser to keep its storage, but clearing site data erases it. Export a backup now and then.
-- **Translations are unfinished and unverified.** No B2 or C1 words can be studied yet.
+- **Translations are unverified.** Every word has one, but none has been checked by a person yet.
 - **The Thai interface text has been reviewed by one person at most** and may read unnaturally in places.
 - **You cannot add your own words**, only group and edit the listed ones.
 - **Pronunciation depends on the voices your device has**, and some need a connection.

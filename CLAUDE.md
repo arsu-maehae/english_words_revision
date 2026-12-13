@@ -4,7 +4,7 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 
 ## Roadmap (source of truth for phase numbers)
 
-0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅
+0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations ✅ | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅
 
 ## Architecture
 
