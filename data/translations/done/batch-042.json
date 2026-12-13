@@ -1,0 +1,606 @@
+{
+  "batch": "042",
+  "entries": {
+    "5000-hunger-n": {
+      "thai": "ความหิว, ความอดอยาก, ความกระหายใคร่ได้",
+      "exampleEn": "Many children in the world die of hunger.",
+      "exampleTh": "เด็กจำนวนมากในโลกเสียชีวิตเพราะความอดอยาก",
+      "verified": false
+    },
+    "5000-hypothesis-n": {
+      "thai": "สมมติฐาน",
+      "exampleEn": "The experiment supports our hypothesis.",
+      "exampleTh": "การทดลองสนับสนุนสมมติฐานของเรา",
+      "verified": false
+    },
+    "5000-icon-n": {
+      "thai": "ไอคอน, บุคคลหรือสิ่งที่เป็นสัญลักษณ์",
+      "exampleEn": "Click on the icon to open the program.",
+      "exampleTh": "คลิกที่ไอคอนเพื่อเปิดโปรแกรม",
+      "verified": false
+    },
+    "5000-id-n": {
+      "thai": "บัตรประจำตัว, หลักฐานแสดงตน",
+      "exampleEn": "You must show your ID at the door.",
+      "exampleTh": "คุณต้องแสดงบัตรประจำตัวที่ประตู",
+      "verified": false
+    },
+    "5000-identical-adj": {
+      "thai": "เหมือนกันทุกประการ",
+      "exampleEn": "The two houses are identical.",
+      "exampleTh": "บ้านสองหลังนี้เหมือนกันทุกประการ",
+      "verified": false
+    },
+    "5000-illusion-n": {
+      "thai": "ภาพลวงตา, ความเข้าใจผิด",
+      "exampleEn": "The mirror creates an illusion of space.",
+      "exampleTh": "กระจกทำให้เกิดภาพลวงตาว่าห้องกว้าง",
+      "verified": false
+    },
+    "5000-immigration-n": {
+      "thai": "การอพยพเข้าเมือง, การตรวจคนเข้าเมือง",
+      "exampleEn": "The government wants to control immigration.",
+      "exampleTh": "รัฐบาลต้องการควบคุมการอพยพเข้าเมือง",
+      "verified": false
+    },
+    "5000-immune-adj": {
+      "thai": "มีภูมิคุ้มกัน, ได้รับการยกเว้น",
+      "exampleEn": "Most adults are immune to this disease.",
+      "exampleTh": "ผู้ใหญ่ส่วนใหญ่มีภูมิคุ้มกันโรคนี้",
+      "verified": false
+    },
+    "5000-implement-v": {
+      "thai": "นำไปปฏิบัติ, ดำเนินการ",
+      "exampleEn": "The school will implement the new plan.",
+      "exampleTh": "โรงเรียนจะนำแผนใหม่ไปปฏิบัติ",
+      "verified": false
+    },
+    "5000-implication-n": {
+      "thai": "ผลที่อาจตามมา, นัยแฝง",
+      "exampleEn": "The decision has serious implications for farmers.",
+      "exampleTh": "การตัดสินใจนี้อาจส่งผลร้ายแรงต่อเกษตรกร",
+      "verified": false
+    },
+    "5000-incentive-n": {
+      "thai": "สิ่งจูงใจ, แรงจูงใจ",
+      "exampleEn": "The bonus is an incentive to work harder.",
+      "exampleTh": "โบนัสเป็นสิ่งจูงใจให้ทำงานหนักขึ้น",
+      "verified": false
+    },
+    "5000-incorporate-v": {
+      "thai": "รวมเข้าไว้, ผนวก",
+      "exampleEn": "We incorporated your ideas into the plan.",
+      "exampleTh": "เรานำความคิดของคุณรวมเข้าไว้ในแผน",
+      "verified": false
+    },
+    "5000-incorrect-adj": {
+      "thai": "ไม่ถูกต้อง",
+      "exampleEn": "The address you gave is incorrect.",
+      "exampleTh": "ที่อยู่ที่คุณให้ไม่ถูกต้อง",
+      "verified": false
+    },
+    "5000-independence-n": {
+      "thai": "เอกราช, ความเป็นอิสระ, การพึ่งตนเอง",
+      "exampleEn": "The country won its independence in 1947.",
+      "exampleTh": "ประเทศนี้ได้รับเอกราชเมื่อปี ค.ศ. 1947",
+      "verified": false
+    },
+    "5000-index-n": {
+      "thai": "ดัชนี, ดรรชนีท้ายเล่ม",
+      "exampleEn": "Look up the word in the index.",
+      "exampleTh": "ค้นหาคำนี้ในดัชนีท้ายเล่ม",
+      "verified": false
+    },
+    "5000-indication-n": {
+      "thai": "สิ่งบ่งชี้, สัญญาณ",
+      "exampleEn": "There is no indication that he is ill.",
+      "exampleTh": "ไม่มีสิ่งบ่งชี้ว่าเขาป่วย",
+      "verified": false
+    },
+    "5000-inevitable-adj": {
+      "thai": "หลีกเลี่ยงไม่ได้",
+      "exampleEn": "Change is inevitable.",
+      "exampleTh": "การเปลี่ยนแปลงเป็นสิ่งที่หลีกเลี่ยงไม่ได้",
+      "verified": false
+    },
+    "5000-inevitably-adv": {
+      "thai": "อย่างหลีกเลี่ยงไม่ได้",
+      "exampleEn": "Prices will inevitably rise.",
+      "exampleTh": "ราคาจะต้องสูงขึ้นอย่างหลีกเลี่ยงไม่ได้",
+      "verified": false
+    },
+    "5000-infer-v": {
+      "thai": "อนุมาน, สรุปความจากหลักฐาน",
+      "exampleEn": "What can we infer from these results?",
+      "exampleTh": "เราอนุมานอะไรได้จากผลเหล่านี้",
+      "verified": false
+    },
+    "5000-inflation-n": {
+      "thai": "เงินเฟ้อ",
+      "exampleEn": "Inflation has pushed up food prices.",
+      "exampleTh": "เงินเฟ้อทำให้ราคาอาหารสูงขึ้น",
+      "verified": false
+    },
+    "5000-info-n": {
+      "thai": "ข้อมูล (ภาษาปาก)",
+      "exampleEn": "Can you send me more info?",
+      "exampleTh": "ส่งข้อมูลเพิ่มเติมให้ฉันได้ไหม",
+      "verified": false
+    },
+    "5000-infrastructure-n": {
+      "thai": "โครงสร้างพื้นฐาน",
+      "exampleEn": "The country needs better infrastructure.",
+      "exampleTh": "ประเทศต้องการโครงสร้างพื้นฐานที่ดีกว่านี้",
+      "verified": false
+    },
+    "5000-inhabitant-n": {
+      "thai": "ผู้อยู่อาศัย, ประชากร",
+      "exampleEn": "The town has 5,000 inhabitants.",
+      "exampleTh": "เมืองนี้มีประชากรห้าพันคน",
+      "verified": false
+    },
+    "5000-inherit-v": {
+      "thai": "รับมรดก, สืบทอดทางพันธุกรรม",
+      "exampleEn": "He inherited the house from his aunt.",
+      "exampleTh": "เขาได้รับบ้านเป็นมรดกจากป้า",
+      "verified": false
+    },
+    "5000-ink-n": {
+      "thai": "หมึก",
+      "exampleEn": "The letter was written in black ink.",
+      "exampleTh": "จดหมายเขียนด้วยหมึกสีดำ",
+      "verified": false
+    },
+    "5000-innovation-n": {
+      "thai": "นวัตกรรม, การคิดค้นสิ่งใหม่",
+      "exampleEn": "The company is known for innovation.",
+      "exampleTh": "บริษัทนี้ขึ้นชื่อเรื่องนวัตกรรม",
+      "verified": false
+    },
+    "5000-innovative-adj": {
+      "thai": "ที่เป็นนวัตกรรม, สร้างสรรค์สิ่งใหม่",
+      "exampleEn": "She has an innovative approach to teaching.",
+      "exampleTh": "เธอมีวิธีสอนที่สร้างสรรค์แปลกใหม่",
+      "verified": false
+    },
+    "5000-input-n": {
+      "thai": "ข้อคิดเห็นหรือความช่วยเหลือ, ข้อมูลนำเข้า, ปัจจัยนำเข้า",
+      "exampleEn": "We value your input on this project.",
+      "exampleTh": "เราให้คุณค่ากับความคิดเห็นของคุณในโครงการนี้",
+      "verified": false
+    },
+    "5000-insert-v": {
+      "thai": "ใส่, สอด, แทรก",
+      "exampleEn": "Insert the card into the machine.",
+      "exampleTh": "สอดบัตรเข้าไปในเครื่อง",
+      "verified": false
+    },
+    "5000-inspector-n": {
+      "thai": "ผู้ตรวจการ, สารวัตร",
+      "exampleEn": "The inspector checked our tickets.",
+      "exampleTh": "นายตรวจตรวจตั๋วของเรา",
+      "verified": false
+    },
+    "5000-installation-n": {
+      "thai": "การติดตั้ง",
+      "exampleEn": "Installation of the software takes five minutes.",
+      "exampleTh": "การติดตั้งซอฟต์แวร์ใช้เวลาห้านาที",
+      "verified": false
+    },
+    "5000-instant-adj": {
+      "thai": "ทันที, กึ่งสำเร็จรูป",
+      "exampleEn": "The film was an instant success.",
+      "exampleTh": "ภาพยนตร์ประสบความสำเร็จในทันที",
+      "verified": false
+    },
+    "5000-instantly-adv": {
+      "thai": "ทันทีทันใด",
+      "exampleEn": "I recognized her instantly.",
+      "exampleTh": "ฉันจำเธอได้ทันที",
+      "verified": false
+    },
+    "5000-integrate-v": {
+      "thai": "บูรณาการ, รวมเข้าด้วยกัน, ปรับตัวเข้ากับสังคม",
+      "exampleEn": "The course integrates theory and practice.",
+      "exampleTh": "หลักสูตรนี้บูรณาการทฤษฎีกับการปฏิบัติ",
+      "verified": false
+    },
+    "5000-intellectual-adj": {
+      "thai": "ทางปัญญา, ใช้สติปัญญา",
+      "exampleEn": "Chess is an intellectual game.",
+      "exampleTh": "หมากรุกเป็นเกมที่ใช้สติปัญญา",
+      "verified": false
+    },
+    "5000-interact-v": {
+      "thai": "มีปฏิสัมพันธ์, โต้ตอบกัน",
+      "exampleEn": "The teacher watches how the children interact.",
+      "exampleTh": "ครูสังเกตว่าเด็ก ๆ มีปฏิสัมพันธ์กันอย่างไร",
+      "verified": false
+    },
+    "5000-interaction-n": {
+      "thai": "ปฏิสัมพันธ์, การโต้ตอบ",
+      "exampleEn": "There is little interaction between the two groups.",
+      "exampleTh": "สองกลุ่มนี้แทบไม่มีปฏิสัมพันธ์กัน",
+      "verified": false
+    },
+    "5000-interpretation-n": {
+      "thai": "การตีความ, การแปลความหมาย",
+      "exampleEn": "This is one interpretation of the poem.",
+      "exampleTh": "นี่คือการตีความบทกวีแบบหนึ่ง",
+      "verified": false
+    },
+    "5000-interval-n": {
+      "thai": "ช่วงเวลา, ระยะห่าง, พักครึ่งการแสดง",
+      "exampleEn": "The bell rings at regular intervals.",
+      "exampleTh": "ระฆังดังเป็นช่วง ๆ อย่างสม่ำเสมอ",
+      "verified": false
+    },
+    "5000-invade-v": {
+      "thai": "บุกรุก, รุกราน",
+      "exampleEn": "The army invaded the country in spring.",
+      "exampleTh": "กองทัพรุกรานประเทศนั้นในฤดูใบไม้ผลิ",
+      "verified": false
+    },
+    "5000-invasion-n": {
+      "thai": "การรุกราน, การบุกรุก",
+      "exampleEn": "The invasion began at dawn.",
+      "exampleTh": "การรุกรานเริ่มขึ้นตอนรุ่งสาง",
+      "verified": false
+    },
+    "5000-investor-n": {
+      "thai": "นักลงทุน",
+      "exampleEn": "The company is looking for investors.",
+      "exampleTh": "บริษัทกำลังหานักลงทุน",
+      "verified": false
+    },
+    "5000-isolate-v": {
+      "thai": "แยกตัวออก, กักแยก, ตัดขาด",
+      "exampleEn": "Doctors isolated the sick patient.",
+      "exampleTh": "หมอแยกผู้ป่วยรายนั้นออกจากคนอื่น",
+      "verified": false
+    },
+    "5000-isolated-adj": {
+      "thai": "โดดเดี่ยว, ห่างไกล, เกิดขึ้นเฉพาะราย",
+      "exampleEn": "He lives on an isolated farm.",
+      "exampleTh": "เขาอาศัยอยู่ที่ฟาร์มห่างไกลผู้คน",
+      "verified": false
+    },
+    "5000-jail-n": {
+      "thai": "คุก, เรือนจำ",
+      "exampleEn": "He spent two years in jail.",
+      "exampleTh": "เขาติดคุกสองปี",
+      "verified": false
+    },
+    "5000-jail-v": {
+      "thai": "จำคุก",
+      "exampleEn": "The man was jailed for theft.",
+      "exampleTh": "ชายคนนั้นถูกจำคุกข้อหาลักทรัพย์",
+      "verified": false
+    },
+    "5000-jet-n": {
+      "thai": "เครื่องบินไอพ่น, สายของของเหลวที่พุ่งแรง",
+      "exampleEn": "The president travelled by private jet.",
+      "exampleTh": "ประธานาธิบดีเดินทางด้วยเครื่องบินไอพ่นส่วนตัว",
+      "verified": false
+    },
+    "5000-journalism-n": {
+      "thai": "วารสารศาสตร์, งานข่าว",
+      "exampleEn": "She studied journalism at university.",
+      "exampleTh": "เธอเรียนวารสารศาสตร์ที่มหาวิทยาลัย",
+      "verified": false
+    },
+    "5000-jury-n": {
+      "thai": "คณะลูกขุน, คณะกรรมการตัดสิน",
+      "exampleEn": "The jury found him not guilty.",
+      "exampleTh": "คณะลูกขุนตัดสินว่าเขาไม่มีความผิด",
+      "verified": false
+    },
+    "5000-kindergarten-n": {
+      "thai": "โรงเรียนอนุบาล",
+      "exampleEn": "My daughter goes to kindergarten.",
+      "exampleTh": "ลูกสาวของฉันเรียนอนุบาล",
+      "verified": false
+    },
+    "5000-kit-n": {
+      "thai": "ชุดอุปกรณ์, ชุดกีฬา",
+      "exampleEn": "Keep a first aid kit in the car.",
+      "exampleTh": "ควรมีชุดปฐมพยาบาลติดรถไว้",
+      "verified": false
+    },
+    "5000-ladder-n": {
+      "thai": "บันไดพาด, บันไดลิง",
+      "exampleEn": "He climbed a ladder to reach the roof.",
+      "exampleTh": "เขาปีนบันไดขึ้นไปบนหลังคา",
+      "verified": false
+    },
+    "5000-landing-n": {
+      "thai": "การลงจอด, การขึ้นฝั่ง, ชานพักบันได",
+      "exampleEn": "The pilot made a safe landing.",
+      "exampleTh": "นักบินนำเครื่องลงจอดอย่างปลอดภัย",
+      "verified": false
+    },
+    "5000-lane-n": {
+      "thai": "ช่องจราจร, ตรอก, ลู่วิ่งหรือลู่ว่ายน้ำ",
+      "exampleEn": "The driver moved into the left lane.",
+      "exampleTh": "คนขับเปลี่ยนไปช่องทางซ้าย",
+      "verified": false
+    },
+    "5000-lately-adv": {
+      "thai": "ช่วงนี้, เมื่อเร็ว ๆ นี้",
+      "exampleEn": "I haven't seen him lately.",
+      "exampleTh": "ช่วงนี้ฉันไม่ได้เจอเขาเลย",
+      "verified": false
+    },
+    "5000-legend-n": {
+      "thai": "ตำนาน, บุคคลระดับตำนาน",
+      "exampleEn": "This is an old Thai legend.",
+      "exampleTh": "นี่คือตำนานไทยโบราณ",
+      "verified": false
+    },
+    "5000-lens-n": {
+      "thai": "เลนส์",
+      "exampleEn": "The camera has a new lens.",
+      "exampleTh": "กล้องตัวนี้มีเลนส์ใหม่",
+      "verified": false
+    },
+    "5000-lifetime-n": {
+      "thai": "ช่วงชีวิต, อายุการใช้งาน",
+      "exampleEn": "I've seen many changes in my lifetime.",
+      "exampleTh": "ฉันเห็นความเปลี่ยนแปลงมากมายในชั่วชีวิตนี้",
+      "verified": false
+    },
+    "5000-lighting-n": {
+      "thai": "การจัดแสง, ระบบแสงสว่าง",
+      "exampleEn": "The lighting in this room is poor.",
+      "exampleTh": "แสงสว่างในห้องนี้ไม่ดี",
+      "verified": false
+    },
+    "5000-likewise-adv": {
+      "thai": "เช่นเดียวกัน, ในทำนองเดียวกัน",
+      "exampleEn": "She sat down and told me to do likewise.",
+      "exampleTh": "เธอนั่งลงและบอกให้ฉันทำตามเช่นกัน",
+      "verified": false
+    },
+    "5000-limitation-n": {
+      "thai": "ข้อจำกัด, การจำกัด",
+      "exampleEn": "The study has several limitations.",
+      "exampleTh": "งานวิจัยนี้มีข้อจำกัดหลายประการ",
+      "verified": false
+    },
+    "5000-literally-adv": {
+      "thai": "ตามตัวอักษร, จริง ๆ",
+      "exampleEn": "The word literally means \"good morning\".",
+      "exampleTh": "คำนี้แปลตามตัวอักษรว่า \"อรุณสวัสดิ์\"",
+      "verified": false
+    },
+    "5000-literary-adj": {
+      "thai": "ทางวรรณกรรม, ทางวรรณคดี",
+      "exampleEn": "She won a literary prize.",
+      "exampleTh": "เธอได้รับรางวัลวรรณกรรม",
+      "verified": false
+    },
+    "5000-litter-n": {
+      "thai": "ขยะที่ทิ้งเกลื่อน, ครอกลูกสัตว์",
+      "exampleEn": "The park is full of litter.",
+      "exampleTh": "สวนสาธารณะเต็มไปด้วยขยะ",
+      "verified": false
+    },
+    "5000-logo-n": {
+      "thai": "โลโก้, ตราสัญลักษณ์",
+      "exampleEn": "The company has a new logo.",
+      "exampleTh": "บริษัทมีโลโก้ใหม่",
+      "verified": false
+    },
+    "5000-lottery-n": {
+      "thai": "สลากกินแบ่ง, ลอตเตอรี่, เรื่องของโชค",
+      "exampleEn": "He won a million in the lottery.",
+      "exampleTh": "เขาถูกลอตเตอรี่หนึ่งล้าน",
+      "verified": false
+    },
+    "5000-loyal-adj": {
+      "thai": "จงรักภักดี, ซื่อสัตย์",
+      "exampleEn": "Dogs are very loyal animals.",
+      "exampleTh": "หมาเป็นสัตว์ที่ซื่อสัตย์มาก",
+      "verified": false
+    },
+    "5000-lyric-n": {
+      "thai": "เนื้อเพลง",
+      "exampleEn": "I don't know the lyrics to this song.",
+      "exampleTh": "ฉันไม่รู้เนื้อเพลงนี้",
+      "verified": false
+    },
+    "5000-magnificent-adj": {
+      "thai": "งดงามตระการตา, ยอดเยี่ยม",
+      "exampleEn": "The palace is magnificent.",
+      "exampleTh": "พระราชวังงดงามตระการตา",
+      "verified": false
+    },
+    "5000-makeup-n": {
+      "thai": "เครื่องสำอาง, องค์ประกอบ, อุปนิสัย",
+      "exampleEn": "She doesn't wear much makeup.",
+      "exampleTh": "เธอไม่ค่อยแต่งหน้า",
+      "verified": false
+    },
+    "5000-making-n": {
+      "thai": "การทำ, การสร้าง",
+      "exampleEn": "The film is about the making of bread.",
+      "exampleTh": "ภาพยนตร์เรื่องนี้ว่าด้วยการทำขนมปัง",
+      "verified": false
+    },
+    "5000-manufacture-v": {
+      "thai": "ผลิต (ในโรงงาน)",
+      "exampleEn": "The company manufactures car parts.",
+      "exampleTh": "บริษัทนี้ผลิตชิ้นส่วนรถยนต์",
+      "verified": false
+    },
+    "5000-manufacturing-n": {
+      "thai": "อุตสาหกรรมการผลิต",
+      "exampleEn": "Many jobs in manufacturing have gone.",
+      "exampleTh": "งานในอุตสาหกรรมการผลิตหายไปจำนวนมาก",
+      "verified": false
+    },
+    "5000-marathon-n": {
+      "thai": "การวิ่งมาราธอน",
+      "exampleEn": "She ran her first marathon last year.",
+      "exampleTh": "เธอวิ่งมาราธอนครั้งแรกเมื่อปีที่แล้ว",
+      "verified": false
+    },
+    "5000-margin-n": {
+      "thai": "ขอบกระดาษ, ส่วนต่าง, กำไรส่วนต่าง",
+      "exampleEn": "I wrote a note in the margin.",
+      "exampleTh": "ฉันเขียนหมายเหตุไว้ที่ขอบกระดาษ",
+      "verified": false
+    },
+    "5000-marker-n": {
+      "thai": "ปากกาเมจิก, เครื่องหมายบอกตำแหน่ง",
+      "exampleEn": "Write your name with a marker.",
+      "exampleTh": "เขียนชื่อคุณด้วยปากกาเมจิก",
+      "verified": false
+    },
+    "5000-mate-n": {
+      "thai": "เพื่อน, คู่ผสมพันธุ์",
+      "exampleEn": "He went fishing with his mates.",
+      "exampleTh": "เขาไปตกปลากับเพื่อน ๆ",
+      "verified": false
+    },
+    "5000-mate-v": {
+      "thai": "ผสมพันธุ์",
+      "exampleEn": "These birds mate in spring.",
+      "exampleTh": "นกพวกนี้ผสมพันธุ์ในฤดูใบไม้ผลิ",
+      "verified": false
+    },
+    "5000-mechanic-n": {
+      "thai": "ช่างเครื่อง, ช่างซ่อมรถ",
+      "exampleEn": "The mechanic repaired my car.",
+      "exampleTh": "ช่างซ่อมรถของฉันแล้ว",
+      "verified": false
+    },
+    "5000-mechanical-adj": {
+      "thai": "เกี่ยวกับเครื่องจักรกล, ทำโดยไม่คิด",
+      "exampleEn": "The flight was delayed by a mechanical problem.",
+      "exampleTh": "เที่ยวบินล่าช้าเพราะเครื่องยนต์ขัดข้อง",
+      "verified": false
+    },
+    "5000-mechanism-n": {
+      "thai": "กลไก",
+      "exampleEn": "The lock has a simple mechanism.",
+      "exampleTh": "แม่กุญแจนี้มีกลไกง่าย ๆ",
+      "verified": false
+    },
+    "5000-medal-n": {
+      "thai": "เหรียญรางวัล, เหรียญเกียรติยศ",
+      "exampleEn": "She won a gold medal.",
+      "exampleTh": "เธอได้เหรียญทอง",
+      "verified": false
+    },
+    "5000-medication-n": {
+      "thai": "ยารักษาโรค",
+      "exampleEn": "Are you taking any medication?",
+      "exampleTh": "คุณกำลังกินยาอะไรอยู่ไหม",
+      "verified": false
+    },
+    "5000-membership-n": {
+      "thai": "การเป็นสมาชิก, จำนวนสมาชิก",
+      "exampleEn": "I pay for my gym membership monthly.",
+      "exampleTh": "ฉันจ่ายค่าสมาชิกฟิตเนสรายเดือน",
+      "verified": false
+    },
+    "5000-memorable-adj": {
+      "thai": "น่าจดจำ",
+      "exampleEn": "It was a memorable trip.",
+      "exampleTh": "เป็นการเดินทางที่น่าจดจำ",
+      "verified": false
+    },
+    "5000-metaphor-n": {
+      "thai": "อุปลักษณ์, คำเปรียบเปรย",
+      "exampleEn": "The poem uses the sea as a metaphor.",
+      "exampleTh": "บทกวีใช้ทะเลเป็นคำเปรียบเปรย",
+      "verified": false
+    },
+    "5000-miner-n": {
+      "thai": "คนงานเหมือง",
+      "exampleEn": "The miners were trapped underground.",
+      "exampleTh": "คนงานเหมืองติดอยู่ใต้ดิน",
+      "verified": false
+    },
+    "5000-miserable-adj": {
+      "thai": "ทุกข์ใจ, น่าหดหู่, น่าสมเพช",
+      "exampleEn": "He felt miserable with his cold.",
+      "exampleTh": "เขารู้สึกแย่มากเพราะเป็นหวัด",
+      "verified": false
+    },
+    "5000-mode-n": {
+      "thai": "โหมด, รูปแบบ, วิธี",
+      "exampleEn": "Switch your phone to silent mode.",
+      "exampleTh": "ปรับโทรศัพท์เป็นโหมดเงียบ",
+      "verified": false
+    },
+    "5000-modest-adj": {
+      "thai": "ถ่อมตัว, พอประมาณ, ไม่มาก",
+      "exampleEn": "She is very modest about her success.",
+      "exampleTh": "เธอถ่อมตัวมากเรื่องความสำเร็จของตน",
+      "verified": false
+    },
+    "5000-monster-n": {
+      "thai": "สัตว์ประหลาด, ปีศาจ",
+      "exampleEn": "The child is afraid of monsters.",
+      "exampleTh": "เด็กกลัวสัตว์ประหลาด",
+      "verified": false
+    },
+    "5000-monthly-adj": {
+      "thai": "รายเดือน, ประจำเดือน",
+      "exampleEn": "We have a monthly meeting.",
+      "exampleTh": "เรามีประชุมประจำเดือน",
+      "verified": false
+    },
+    "5000-monument-n": {
+      "thai": "อนุสาวรีย์, โบราณสถาน",
+      "exampleEn": "The monument honours those who died.",
+      "exampleTh": "อนุสาวรีย์นี้สร้างเพื่อเป็นเกียรติแก่ผู้เสียชีวิต",
+      "verified": false
+    },
+    "5000-moreover-adv": {
+      "thai": "ยิ่งไปกว่านั้น, นอกจากนี้",
+      "exampleEn": "It is cheap; moreover, it is good.",
+      "exampleTh": "มันราคาถูก ยิ่งไปกว่านั้นยังดีด้วย",
+      "verified": false
+    },
+    "5000-mortgage-n": {
+      "thai": "เงินกู้ซื้อบ้าน, การจำนอง",
+      "exampleEn": "They are still paying their mortgage.",
+      "exampleTh": "พวกเขายังผ่อนบ้านอยู่",
+      "verified": false
+    },
+    "5000-mosque-n": {
+      "thai": "มัสยิด, สุเหร่า",
+      "exampleEn": "They pray at the mosque on Fridays.",
+      "exampleTh": "พวกเขาละหมาดที่มัสยิดในวันศุกร์",
+      "verified": false
+    },
+    "5000-mosquito-n": {
+      "thai": "ยุง",
+      "exampleEn": "I was bitten by a mosquito.",
+      "exampleTh": "ฉันโดนยุงกัด",
+      "verified": false
+    },
+    "5000-motion-n": {
+      "thai": "การเคลื่อนไหว, ญัตติ",
+      "exampleEn": "The motion of the boat made me sick.",
+      "exampleTh": "การโคลงของเรือทำให้ฉันคลื่นไส้",
+      "verified": false
+    },
+    "5000-motivate-v": {
+      "thai": "กระตุ้น, สร้างแรงจูงใจ",
+      "exampleEn": "A good teacher motivates students.",
+      "exampleTh": "ครูที่ดีสร้างแรงจูงใจให้นักเรียน",
+      "verified": false
+    },
+    "5000-motivation-n": {
+      "thai": "แรงจูงใจ",
+      "exampleEn": "He lacks the motivation to study.",
+      "exampleTh": "เขาขาดแรงจูงใจในการเรียน",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
