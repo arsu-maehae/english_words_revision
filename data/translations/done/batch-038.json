@@ -1,0 +1,606 @@
+{
+  "batch": "038",
+  "entries": {
+    "3000-temporary-adj": {
+      "thai": "ชั่วคราว",
+      "exampleEn": "She has a temporary job for the summer.",
+      "exampleTh": "เธอได้งานชั่วคราวช่วงฤดูร้อน",
+      "verified": false
+    },
+    "3000-term-v": {
+      "thai": "เรียกว่า, ให้ชื่อว่า",
+      "exampleEn": "The period is often termed the golden age.",
+      "exampleTh": "ช่วงเวลานั้นมักถูกเรียกว่ายุคทอง",
+      "verified": false
+    },
+    "3000-therapy-n": {
+      "thai": "การบำบัด, การรักษา",
+      "exampleEn": "He is having therapy for his back.",
+      "exampleTh": "เขากำลังรับการบำบัดรักษาหลัง",
+      "verified": false
+    },
+    "3000-threat-n": {
+      "thai": "ภัยคุกคาม, คำขู่",
+      "exampleEn": "Pollution is a threat to our health.",
+      "exampleTh": "มลพิษเป็นภัยคุกคามต่อสุขภาพ",
+      "verified": false
+    },
+    "3000-threaten-v": {
+      "thai": "ขู่, คุกคาม",
+      "exampleEn": "He threatened to call the police.",
+      "exampleTh": "เขาขู่ว่าจะเรียกตำรวจ",
+      "verified": false
+    },
+    "3000-thus-adv": {
+      "thai": "ดังนั้น, ด้วยเหตุนี้, เช่นนี้",
+      "exampleEn": "The roads were closed; thus, we stayed home.",
+      "exampleTh": "ถนนปิด ดังนั้นเราจึงอยู่บ้าน",
+      "verified": false
+    },
+    "3000-time-v": {
+      "thai": "กำหนดเวลา, จับเวลา",
+      "exampleEn": "You timed your visit perfectly.",
+      "exampleTh": "คุณมาได้จังหวะพอดีเลย",
+      "verified": false
+    },
+    "3000-title-v": {
+      "thai": "ตั้งชื่อเรื่อง",
+      "exampleEn": "His first novel was titled \"Home\".",
+      "exampleTh": "นวนิยายเล่มแรกของเขาใช้ชื่อว่า \"บ้าน\"",
+      "verified": false
+    },
+    "3000-tone-n": {
+      "thai": "น้ำเสียง, โทน, ท่วงทำนอง",
+      "exampleEn": "Don't speak to me in that tone.",
+      "exampleTh": "อย่าพูดกับฉันด้วยน้ำเสียงแบบนั้น",
+      "verified": false
+    },
+    "3000-tough-adj": {
+      "thai": "ยาก, แข็งแกร่ง, เหนียว",
+      "exampleEn": "It was a tough decision.",
+      "exampleTh": "เป็นการตัดสินใจที่ยาก",
+      "verified": false
+    },
+    "3000-track-v": {
+      "thai": "ติดตาม, ตามรอย",
+      "exampleEn": "You can track your package online.",
+      "exampleTh": "คุณติดตามพัสดุทางออนไลน์ได้",
+      "verified": false
+    },
+    "3000-transfer-n": {
+      "thai": "การโอนย้าย, การโอนเงิน, การเปลี่ยนสายการเดินทาง",
+      "exampleEn": "You can pay by bank transfer.",
+      "exampleTh": "คุณชำระด้วยการโอนเงินผ่านธนาคารได้",
+      "verified": false
+    },
+    "3000-transfer-v": {
+      "thai": "โอน, ย้าย",
+      "exampleEn": "I transferred the money to his account.",
+      "exampleTh": "ฉันโอนเงินเข้าบัญชีของเขา",
+      "verified": false
+    },
+    "3000-transform-v": {
+      "thai": "เปลี่ยนแปลงรูปแบบ, พลิกโฉม",
+      "exampleEn": "The new paint transformed the room.",
+      "exampleTh": "สีใหม่พลิกโฉมห้องนี้ไปเลย",
+      "verified": false
+    },
+    "3000-transition-n": {
+      "thai": "การเปลี่ยนผ่าน",
+      "exampleEn": "The transition to the new system was smooth.",
+      "exampleTh": "การเปลี่ยนผ่านสู่ระบบใหม่เป็นไปอย่างราบรื่น",
+      "verified": false
+    },
+    "3000-trial-n": {
+      "thai": "การพิจารณาคดี, การทดลอง, การทดลองใช้",
+      "exampleEn": "He is on trial for theft.",
+      "exampleTh": "เขากำลังถูกพิจารณาคดีลักทรัพย์",
+      "verified": false
+    },
+    "3000-trip-v": {
+      "thai": "สะดุด, ทำให้สะดุด",
+      "exampleEn": "She tripped over a bag.",
+      "exampleTh": "เธอสะดุดกระเป๋า",
+      "verified": false
+    },
+    "3000-tropical-adj": {
+      "thai": "เขตร้อน",
+      "exampleEn": "Thailand has a tropical climate.",
+      "exampleTh": "ประเทศไทยมีภูมิอากาศแบบเขตร้อน",
+      "verified": false
+    },
+    "3000-trouble-v": {
+      "thai": "ทำให้กังวล, รบกวน",
+      "exampleEn": "What's troubling you?",
+      "exampleTh": "มีเรื่องอะไรทำให้คุณกังวลใจ",
+      "verified": false
+    },
+    "3000-truly-adv": {
+      "thai": "อย่างแท้จริง, จริง ๆ",
+      "exampleEn": "I'm truly sorry for your loss.",
+      "exampleTh": "ฉันเสียใจด้วยจริง ๆ กับการสูญเสียของคุณ",
+      "verified": false
+    },
+    "3000-trust-n": {
+      "thai": "ความไว้วางใจ, ความเชื่อใจ, ทรัสต์",
+      "exampleEn": "A good marriage is based on trust.",
+      "exampleTh": "ชีวิตคู่ที่ดีตั้งอยู่บนความไว้วางใจ",
+      "verified": false
+    },
+    "3000-trust-v": {
+      "thai": "ไว้ใจ, เชื่อใจ",
+      "exampleEn": "You can trust him with your money.",
+      "exampleTh": "คุณฝากเงินไว้กับเขาได้อย่างไว้ใจ",
+      "verified": false
+    },
+    "3000-try-n": {
+      "thai": "ความพยายาม, การลอง",
+      "exampleEn": "It's worth a try.",
+      "exampleTh": "มันคุ้มที่จะลอง",
+      "verified": false
+    },
+    "3000-tune-n": {
+      "thai": "ทำนองเพลง",
+      "exampleEn": "I know that tune.",
+      "exampleTh": "ฉันคุ้นทำนองเพลงนี้",
+      "verified": false
+    },
+    "3000-tunnel-n": {
+      "thai": "อุโมงค์",
+      "exampleEn": "The train goes through a long tunnel.",
+      "exampleTh": "รถไฟลอดผ่านอุโมงค์ยาว",
+      "verified": false
+    },
+    "3000-ultimately-adv": {
+      "thai": "ในท้ายที่สุด, โดยพื้นฐานแล้ว",
+      "exampleEn": "Ultimately, the decision is yours.",
+      "exampleTh": "ท้ายที่สุดแล้วคุณเป็นคนตัดสินใจ",
+      "verified": false
+    },
+    "3000-unconscious-adj": {
+      "thai": "หมดสติ, ไม่รู้ตัว",
+      "exampleEn": "He was found unconscious on the floor.",
+      "exampleTh": "มีคนพบเขานอนหมดสติอยู่บนพื้น",
+      "verified": false
+    },
+    "3000-unexpected-adj": {
+      "thai": "ไม่คาดคิด",
+      "exampleEn": "We had an unexpected visitor.",
+      "exampleTh": "เรามีแขกที่มาโดยไม่คาดคิด",
+      "verified": false
+    },
+    "3000-unique-adj": {
+      "thai": "มีเอกลักษณ์, ไม่เหมือนใคร",
+      "exampleEn": "Every person's fingerprints are unique.",
+      "exampleTh": "ลายนิ้วมือของแต่ละคนไม่ซ้ำกัน",
+      "verified": false
+    },
+    "3000-universe-n": {
+      "thai": "จักรวาล, เอกภพ",
+      "exampleEn": "Are we alone in the universe?",
+      "exampleTh": "มีแค่เราในจักรวาลนี้หรือเปล่า",
+      "verified": false
+    },
+    "3000-unknown-adj": {
+      "thai": "ไม่เป็นที่รู้จัก, ไม่ทราบ",
+      "exampleEn": "The cause of the fire is unknown.",
+      "exampleTh": "ยังไม่ทราบสาเหตุของเพลิงไหม้",
+      "verified": false
+    },
+    "3000-upon-prep": {
+      "thai": "บน, เมื่อ (ใช้ในภาษาทางการ)",
+      "exampleEn": "Upon arrival, please report to reception.",
+      "exampleTh": "เมื่อมาถึง กรุณาแจ้งที่ฝ่ายต้อนรับ",
+      "verified": false
+    },
+    "3000-upper-adj": {
+      "thai": "ส่วนบน, ด้านบน",
+      "exampleEn": "He has a cut on his upper lip.",
+      "exampleTh": "เขามีแผลที่ริมฝีปากบน",
+      "verified": false
+    },
+    "3000-upwards-adv": {
+      "thai": "ขึ้นข้างบน, สูงขึ้น",
+      "exampleEn": "The balloon floated upwards.",
+      "exampleTh": "ลูกโป่งลอยขึ้นสู่ด้านบน",
+      "verified": false
+    },
+    "3000-urban-adj": {
+      "thai": "ในเมือง, เกี่ยวกับเมือง",
+      "exampleEn": "More people now live in urban areas.",
+      "exampleTh": "ปัจจุบันมีคนอาศัยในเขตเมืองมากขึ้น",
+      "verified": false
+    },
+    "3000-urge-v": {
+      "thai": "เร่งเร้า, กระตุ้นเตือน, เรียกร้อง",
+      "exampleEn": "I urge you to think again.",
+      "exampleTh": "ฉันขอให้คุณคิดทบทวนอีกครั้ง",
+      "verified": false
+    },
+    "3000-vaccine-n": {
+      "thai": "วัคซีน",
+      "exampleEn": "The vaccine protects children from the disease.",
+      "exampleTh": "วัคซีนช่วยป้องกันเด็กจากโรคนี้",
+      "verified": false
+    },
+    "3000-value-v": {
+      "thai": "ให้คุณค่า, ตีราคา",
+      "exampleEn": "I value your friendship.",
+      "exampleTh": "ฉันเห็นคุณค่าในมิตรภาพของคุณ",
+      "verified": false
+    },
+    "3000-vary-v": {
+      "thai": "แตกต่างกันไป, ผันแปร",
+      "exampleEn": "Prices vary from shop to shop.",
+      "exampleTh": "ราคาแตกต่างกันไปในแต่ละร้าน",
+      "verified": false
+    },
+    "3000-vast-adj": {
+      "thai": "กว้างใหญ่ไพศาล, มหาศาล",
+      "exampleEn": "The desert covers a vast area.",
+      "exampleTh": "ทะเลทรายครอบคลุมพื้นที่กว้างใหญ่ไพศาล",
+      "verified": false
+    },
+    "3000-venue-n": {
+      "thai": "สถานที่จัดงาน",
+      "exampleEn": "The venue for the concert has changed.",
+      "exampleTh": "สถานที่จัดคอนเสิร์ตเปลี่ยนแล้ว",
+      "verified": false
+    },
+    "3000-very-adj": {
+      "thai": "นั้นเอง, อันแท้จริง (ใช้เน้นคำนาม)",
+      "exampleEn": "You are the very person I need.",
+      "exampleTh": "คุณคือคนที่ฉันต้องการพอดีเลย",
+      "verified": false
+    },
+    "3000-via-prep": {
+      "thai": "โดยผ่านทาง, ผ่าน",
+      "exampleEn": "We flew to London via Dubai.",
+      "exampleTh": "เราบินไปลอนดอนโดยแวะผ่านดูไบ",
+      "verified": false
+    },
+    "3000-victory-n": {
+      "thai": "ชัยชนะ",
+      "exampleEn": "The team celebrated their victory.",
+      "exampleTh": "ทีมเฉลิมฉลองชัยชนะ",
+      "verified": false
+    },
+    "3000-violence-n": {
+      "thai": "ความรุนแรง",
+      "exampleEn": "The protest ended in violence.",
+      "exampleTh": "การประท้วงจบลงด้วยความรุนแรง",
+      "verified": false
+    },
+    "3000-virtual-adj": {
+      "thai": "เสมือนจริง, ออนไลน์, แทบจะ",
+      "exampleEn": "We joined a virtual tour of the museum.",
+      "exampleTh": "เราเข้าชมพิพิธภัณฑ์แบบเสมือนจริง",
+      "verified": false
+    },
+    "3000-vision-n": {
+      "thai": "การมองเห็น, สายตา, วิสัยทัศน์",
+      "exampleEn": "She has poor vision in one eye.",
+      "exampleTh": "ตาข้างหนึ่งของเธอมองเห็นไม่ชัด",
+      "verified": false
+    },
+    "3000-visual-adj": {
+      "thai": "ทางการมองเห็น, ทางสายตา",
+      "exampleEn": "The film has amazing visual effects.",
+      "exampleTh": "ภาพยนตร์มีเทคนิคพิเศษด้านภาพที่น่าทึ่ง",
+      "verified": false
+    },
+    "3000-vital-adj": {
+      "thai": "สำคัญยิ่ง, จำเป็นต่อชีวิต",
+      "exampleEn": "Sleep is vital for good health.",
+      "exampleTh": "การนอนหลับสำคัญยิ่งต่อสุขภาพที่ดี",
+      "verified": false
+    },
+    "3000-vitamin-n": {
+      "thai": "วิตามิน",
+      "exampleEn": "Oranges contain a lot of vitamin C.",
+      "exampleTh": "ส้มมีวิตามินซีสูง",
+      "verified": false
+    },
+    "3000-volume-n": {
+      "thai": "ระดับเสียง, ปริมาตร, หนังสือเล่มในชุด",
+      "exampleEn": "Can you turn down the volume?",
+      "exampleTh": "ช่วยเบาเสียงลงหน่อยได้ไหม",
+      "verified": false
+    },
+    "3000-wage-n": {
+      "thai": "ค่าจ้าง",
+      "exampleEn": "The workers are paid a low wage.",
+      "exampleTh": "คนงานได้ค่าจ้างต่ำ",
+      "verified": false
+    },
+    "3000-way-adv": {
+      "thai": "ไกล, มาก",
+      "exampleEn": "This jacket is way too big.",
+      "exampleTh": "เสื้อแจ็กเก็ตตัวนี้ใหญ่เกินไปมาก",
+      "verified": false
+    },
+    "3000-weakness-n": {
+      "thai": "ความอ่อนแอ, จุดอ่อน",
+      "exampleEn": "Everyone has strengths and weaknesses.",
+      "exampleTh": "ทุกคนมีจุดแข็งและจุดอ่อน",
+      "verified": false
+    },
+    "3000-wealth-n": {
+      "thai": "ความมั่งคั่ง, ทรัพย์สมบัติ",
+      "exampleEn": "The country's wealth comes from oil.",
+      "exampleTh": "ความมั่งคั่งของประเทศมาจากน้ำมัน",
+      "verified": false
+    },
+    "3000-wealthy-adj": {
+      "thai": "มั่งคั่ง, ร่ำรวย",
+      "exampleEn": "He comes from a wealthy family.",
+      "exampleTh": "เขามาจากครอบครัวที่ร่ำรวย",
+      "verified": false
+    },
+    "3000-well-being-n": {
+      "thai": "สุขภาวะ, ความเป็นอยู่ที่ดี",
+      "exampleEn": "Exercise improves your physical and mental well-being.",
+      "exampleTh": "การออกกำลังกายช่วยให้สุขภาวะทั้งกายและใจดีขึ้น",
+      "verified": false
+    },
+    "3000-whereas-conj": {
+      "thai": "ในขณะที่, แต่",
+      "exampleEn": "He likes tea, whereas she prefers coffee.",
+      "exampleTh": "เขาชอบชา ในขณะที่เธอชอบกาแฟมากกว่า",
+      "verified": false
+    },
+    "3000-wherever-conj": {
+      "thai": "ที่ไหนก็ตาม, ทุกที่ที่",
+      "exampleEn": "Sit wherever you like.",
+      "exampleTh": "นั่งตรงไหนก็ได้ตามสบาย",
+      "verified": false
+    },
+    "3000-whom-pron": {
+      "thai": "ผู้ซึ่ง, ใคร (ใช้เป็นกรรมของประโยค)",
+      "exampleEn": "To whom am I speaking?",
+      "exampleTh": "ขอทราบว่ากำลังเรียนสายกับใคร",
+      "verified": false
+    },
+    "3000-widely-adv": {
+      "thai": "อย่างกว้างขวาง, โดยทั่วไป",
+      "exampleEn": "English is widely spoken here.",
+      "exampleTh": "ที่นี่พูดภาษาอังกฤษกันอย่างแพร่หลาย",
+      "verified": false
+    },
+    "3000-wildlife-n": {
+      "thai": "สัตว์ป่า, พืชและสัตว์ตามธรรมชาติ",
+      "exampleEn": "The park is rich in wildlife.",
+      "exampleTh": "อุทยานนี้อุดมไปด้วยสัตว์ป่า",
+      "verified": false
+    },
+    "3000-willing-adj": {
+      "thai": "เต็มใจ, ยินดี",
+      "exampleEn": "Are you willing to help us?",
+      "exampleTh": "คุณเต็มใจช่วยเราไหม",
+      "verified": false
+    },
+    "3000-wind-v": {
+      "thai": "คดเคี้ยว, พัน, ไขลาน",
+      "exampleEn": "The road winds through the mountains.",
+      "exampleTh": "ถนนคดเคี้ยวผ่านเทือกเขา",
+      "verified": false
+    },
+    "3000-wire-n": {
+      "thai": "ลวด, สายไฟ",
+      "exampleEn": "The birds are sitting on the wire.",
+      "exampleTh": "นกเกาะอยู่บนสายไฟ",
+      "verified": false
+    },
+    "3000-wise-adj": {
+      "thai": "ฉลาด, มีปัญญา, รอบคอบ",
+      "exampleEn": "It was a wise decision.",
+      "exampleTh": "เป็นการตัดสินใจที่ชาญฉลาด",
+      "verified": false
+    },
+    "3000-witness-n": {
+      "thai": "พยาน, ผู้เห็นเหตุการณ์",
+      "exampleEn": "The police are looking for witnesses.",
+      "exampleTh": "ตำรวจกำลังตามหาพยาน",
+      "verified": false
+    },
+    "3000-witness-v": {
+      "thai": "เห็นเหตุการณ์, เป็นพยาน",
+      "exampleEn": "Several people witnessed the accident.",
+      "exampleTh": "มีหลายคนเห็นอุบัติเหตุครั้งนั้น",
+      "verified": false
+    },
+    "3000-worse-n": {
+      "thai": "สิ่งที่แย่กว่า",
+      "exampleEn": "I have seen worse.",
+      "exampleTh": "ฉันเคยเจอแย่กว่านี้มาแล้ว",
+      "verified": false
+    },
+    "3000-worst-n": {
+      "thai": "สิ่งที่แย่ที่สุด",
+      "exampleEn": "Be prepared for the worst.",
+      "exampleTh": "เตรียมใจรับสิ่งที่เลวร้ายที่สุดไว้",
+      "verified": false
+    },
+    "3000-worth-n": {
+      "thai": "คุณค่า, มูลค่า",
+      "exampleEn": "She has proved her worth to the team.",
+      "exampleTh": "เธอพิสูจน์คุณค่าของตนต่อทีมแล้ว",
+      "verified": false
+    },
+    "3000-wound-n": {
+      "thai": "บาดแผล",
+      "exampleEn": "The nurse cleaned the wound.",
+      "exampleTh": "พยาบาลล้างแผล",
+      "verified": false
+    },
+    "3000-wound-v": {
+      "thai": "ทำให้บาดเจ็บ",
+      "exampleEn": "Two soldiers were wounded in the attack.",
+      "exampleTh": "ทหารสองนายได้รับบาดเจ็บจากการโจมตี",
+      "verified": false
+    },
+    "3000-wrap-v": {
+      "thai": "ห่อ",
+      "exampleEn": "She wrapped the present in red paper.",
+      "exampleTh": "เธอห่อของขวัญด้วยกระดาษสีแดง",
+      "verified": false
+    },
+    "3000-wrong-n": {
+      "thai": "ความผิด, สิ่งที่ผิด",
+      "exampleEn": "Children should know right from wrong.",
+      "exampleTh": "เด็กควรรู้จักแยกแยะถูกผิด",
+      "verified": false
+    },
+    "3000-yet-conj": {
+      "thai": "แต่กระนั้น, ถึงกระนั้น",
+      "exampleEn": "He is small, yet very strong.",
+      "exampleTh": "เขาตัวเล็ก แต่กลับแข็งแรงมาก",
+      "verified": false
+    },
+    "3000-zone-n": {
+      "thai": "เขต, โซน",
+      "exampleEn": "This is a no-parking zone.",
+      "exampleTh": "บริเวณนี้เป็นเขตห้ามจอดรถ",
+      "verified": false
+    },
+    "5000-specialize-v": {
+      "thai": "เชี่ยวชาญเฉพาะด้าน",
+      "exampleEn": "The shop specializes in old books.",
+      "exampleTh": "ร้านนี้เชี่ยวชาญเรื่องหนังสือเก่าโดยเฉพาะ",
+      "verified": false
+    },
+    "5000-absorb-v": {
+      "thai": "ดูดซับ, ซึมซับ, ดึงความสนใจ",
+      "exampleEn": "Plants absorb water through their roots.",
+      "exampleTh": "พืชดูดซึมน้ำทางราก",
+      "verified": false
+    },
+    "5000-abstract-adj": {
+      "thai": "เป็นนามธรรม, แนวนามธรรม",
+      "exampleEn": "Love and freedom are abstract ideas.",
+      "exampleTh": "ความรักและเสรีภาพเป็นแนวคิดเชิงนามธรรม",
+      "verified": false
+    },
+    "5000-accent-n": {
+      "thai": "สำเนียง",
+      "exampleEn": "She speaks English with a French accent.",
+      "exampleTh": "เธอพูดภาษาอังกฤษสำเนียงฝรั่งเศส",
+      "verified": false
+    },
+    "5000-accidentally-adv": {
+      "thai": "โดยบังเอิญ, โดยไม่ได้ตั้งใจ",
+      "exampleEn": "I accidentally deleted the file.",
+      "exampleTh": "ฉันเผลอลบไฟล์ไปโดยไม่ได้ตั้งใจ",
+      "verified": false
+    },
+    "5000-accommodate-v": {
+      "thai": "จัดที่พักให้, รองรับ, จุ",
+      "exampleEn": "The hotel can accommodate 500 guests.",
+      "exampleTh": "โรงแรมรองรับแขกได้ห้าร้อยคน",
+      "verified": false
+    },
+    "5000-accomplish-v": {
+      "thai": "ทำสำเร็จ, บรรลุ",
+      "exampleEn": "We accomplished our goal.",
+      "exampleTh": "เราบรรลุเป้าหมายแล้ว",
+      "verified": false
+    },
+    "5000-accountant-n": {
+      "thai": "นักบัญชี",
+      "exampleEn": "My mother works as an accountant.",
+      "exampleTh": "แม่ของฉันทำงานเป็นนักบัญชี",
+      "verified": false
+    },
+    "5000-accuracy-n": {
+      "thai": "ความถูกต้องแม่นยำ",
+      "exampleEn": "Please check the accuracy of these figures.",
+      "exampleTh": "กรุณาตรวจสอบความถูกต้องของตัวเลขเหล่านี้",
+      "verified": false
+    },
+    "5000-accurately-adv": {
+      "thai": "อย่างถูกต้องแม่นยำ",
+      "exampleEn": "The map shows the area accurately.",
+      "exampleTh": "แผนที่แสดงพื้นที่ได้อย่างแม่นยำ",
+      "verified": false
+    },
+    "5000-acid-n": {
+      "thai": "กรด",
+      "exampleEn": "This acid can burn your skin.",
+      "exampleTh": "กรดชนิดนี้กัดผิวหนังได้",
+      "verified": false
+    },
+    "5000-acre-n": {
+      "thai": "เอเคอร์ (หน่วยวัดพื้นที่)",
+      "exampleEn": "The farm covers 200 acres.",
+      "exampleTh": "ฟาร์มมีพื้นที่สองร้อยเอเคอร์",
+      "verified": false
+    },
+    "5000-activate-v": {
+      "thai": "เปิดใช้งาน, กระตุ้นให้ทำงาน",
+      "exampleEn": "You need to activate your new card.",
+      "exampleTh": "คุณต้องเปิดใช้งานบัตรใบใหม่",
+      "verified": false
+    },
+    "5000-addiction-n": {
+      "thai": "การเสพติด",
+      "exampleEn": "He is fighting his addiction to alcohol.",
+      "exampleTh": "เขากำลังต่อสู้กับอาการติดสุรา",
+      "verified": false
+    },
+    "5000-additionally-adv": {
+      "thai": "นอกจากนี้",
+      "exampleEn": "Additionally, breakfast is included.",
+      "exampleTh": "นอกจากนี้ยังรวมอาหารเช้าด้วย",
+      "verified": false
+    },
+    "5000-adequate-adj": {
+      "thai": "เพียงพอ, พอใช้ได้",
+      "exampleEn": "The food was adequate for everyone.",
+      "exampleTh": "อาหารมีเพียงพอสำหรับทุกคน",
+      "verified": false
+    },
+    "5000-adjust-v": {
+      "thai": "ปรับ, ปรับตัว",
+      "exampleEn": "You can adjust the height of the chair.",
+      "exampleTh": "คุณปรับความสูงของเก้าอี้ได้",
+      "verified": false
+    },
+    "5000-affordable-adj": {
+      "thai": "ราคาที่ซื้อหาได้, ราคาไม่แพง",
+      "exampleEn": "We are looking for affordable housing.",
+      "exampleTh": "เรากำลังหาที่อยู่อาศัยราคาไม่แพง",
+      "verified": false
+    },
+    "5000-agriculture-n": {
+      "thai": "เกษตรกรรม, การเกษตร",
+      "exampleEn": "Many people here work in agriculture.",
+      "exampleTh": "คนจำนวนมากที่นี่ทำงานภาคการเกษตร",
+      "verified": false
+    },
+    "5000-alien-n": {
+      "thai": "มนุษย์ต่างดาว, คนต่างด้าว",
+      "exampleEn": "The film is about aliens from Mars.",
+      "exampleTh": "ภาพยนตร์เรื่องนี้เกี่ยวกับมนุษย์ต่างดาวจากดาวอังคาร",
+      "verified": false
+    },
+    "5000-alongside-prep": {
+      "thai": "เคียงข้าง, ข้าง ๆ, ควบคู่กับ",
+      "exampleEn": "He worked alongside his father.",
+      "exampleTh": "เขาทำงานเคียงข้างพ่อ",
+      "verified": false
+    },
+    "5000-altogether-adv": {
+      "thai": "โดยสิ้นเชิง, ทั้งหมดรวมกัน, โดยรวมแล้ว",
+      "exampleEn": "The bus stopped altogether.",
+      "exampleTh": "รถเมล์หยุดสนิท",
+      "verified": false
+    },
+    "5000-ambulance-n": {
+      "thai": "รถพยาบาล",
+      "exampleEn": "Call an ambulance right now.",
+      "exampleTh": "เรียกรถพยาบาลเดี๋ยวนี้",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
