@@ -1,0 +1,606 @@
+{
+  "batch": "033",
+  "entries": {
+    "3000-elect-v": {
+      "thai": "เลือกตั้ง, เลือก",
+      "exampleEn": "They elected her as their leader.",
+      "exampleTh": "พวกเขาเลือกเธอเป็นผู้นำ",
+      "verified": false
+    },
+    "3000-elsewhere-adv": {
+      "thai": "ที่อื่น",
+      "exampleEn": "The shop is closed, so look elsewhere.",
+      "exampleTh": "ร้านปิดแล้ว ลองไปหาที่อื่นเถอะ",
+      "verified": false
+    },
+    "3000-emerge-v": {
+      "thai": "ปรากฏออกมา, โผล่ขึ้น, เป็นที่รู้กัน",
+      "exampleEn": "The sun emerged from behind the clouds.",
+      "exampleTh": "ดวงอาทิตย์โผล่ออกมาจากหลังเมฆ",
+      "verified": false
+    },
+    "3000-emotional-adj": {
+      "thai": "ทางอารมณ์, สะเทือนอารมณ์, อ่อนไหว",
+      "exampleEn": "It was an emotional moment for everyone.",
+      "exampleTh": "มันเป็นช่วงเวลาที่สะเทือนใจสำหรับทุกคน",
+      "verified": false
+    },
+    "3000-emphasis-n": {
+      "thai": "การเน้น, การให้ความสำคัญ",
+      "exampleEn": "The school puts emphasis on reading.",
+      "exampleTh": "โรงเรียนให้ความสำคัญกับการอ่าน",
+      "verified": false
+    },
+    "3000-emphasize-v": {
+      "thai": "เน้นย้ำ",
+      "exampleEn": "The doctor emphasized the need for exercise.",
+      "exampleTh": "หมอเน้นย้ำว่าจำเป็นต้องออกกำลังกาย",
+      "verified": false
+    },
+    "3000-enable-v": {
+      "thai": "ทำให้สามารถ, เปิดทางให้",
+      "exampleEn": "The money enabled him to study abroad.",
+      "exampleTh": "เงินก้อนนั้นทำให้เขาได้ไปเรียนต่างประเทศ",
+      "verified": false
+    },
+    "3000-encounter-n": {
+      "thai": "การพบกันโดยบังเอิญ, การเผชิญหน้า",
+      "exampleEn": "I had a strange encounter with a stranger.",
+      "exampleTh": "ฉันได้เจอคนแปลกหน้าอย่างแปลกประหลาด",
+      "verified": false
+    },
+    "3000-encounter-v": {
+      "thai": "เผชิญ, ประสบ, พบโดยบังเอิญ",
+      "exampleEn": "We encountered some problems on the way.",
+      "exampleTh": "เราเจอปัญหาบางอย่างระหว่างทาง",
+      "verified": false
+    },
+    "3000-engage-v": {
+      "thai": "ดึงดูดความสนใจ, มีส่วนร่วม, ว่าจ้าง",
+      "exampleEn": "The teacher engaged the students with a game.",
+      "exampleTh": "ครูดึงความสนใจของนักเรียนด้วยเกม",
+      "verified": false
+    },
+    "3000-enhance-v": {
+      "thai": "เสริม, เพิ่มพูน, ยกระดับ",
+      "exampleEn": "Good lighting can enhance a room.",
+      "exampleTh": "แสงไฟที่ดีช่วยให้ห้องดูดีขึ้นได้",
+      "verified": false
+    },
+    "3000-enquiry-n": {
+      "thai": "การสอบถาม, การสอบสวน",
+      "exampleEn": "We received many enquiries about the course.",
+      "exampleTh": "เรามีผู้สอบถามเรื่องหลักสูตรนี้จำนวนมาก",
+      "verified": false
+    },
+    "3000-ensure-v": {
+      "thai": "ทำให้แน่ใจ, รับประกันว่า",
+      "exampleEn": "Please ensure that the door is locked.",
+      "exampleTh": "กรุณาตรวจให้แน่ใจว่าล็อกประตูแล้ว",
+      "verified": false
+    },
+    "3000-enthusiasm-n": {
+      "thai": "ความกระตือรือร้น",
+      "exampleEn": "She started the job with great enthusiasm.",
+      "exampleTh": "เธอเริ่มงานด้วยความกระตือรือร้นอย่างมาก",
+      "verified": false
+    },
+    "3000-enthusiastic-adj": {
+      "thai": "กระตือรือร้น",
+      "exampleEn": "The children were enthusiastic about the trip.",
+      "exampleTh": "เด็ก ๆ ตื่นเต้นกับการเดินทางมาก",
+      "verified": false
+    },
+    "3000-entire-adj": {
+      "thai": "ทั้งหมด, ทั้ง",
+      "exampleEn": "He spent the entire day in bed.",
+      "exampleTh": "เขานอนอยู่บนเตียงทั้งวัน",
+      "verified": false
+    },
+    "3000-entirely-adv": {
+      "thai": "โดยสิ้นเชิง, ทั้งหมด",
+      "exampleEn": "I agree with you entirely.",
+      "exampleTh": "ฉันเห็นด้วยกับคุณทุกประการ",
+      "verified": false
+    },
+    "3000-equal-n": {
+      "thai": "ผู้ที่เท่าเทียมกัน",
+      "exampleEn": "He treats his staff as equals.",
+      "exampleTh": "เขาปฏิบัติต่อลูกน้องอย่างเท่าเทียมกับตน",
+      "verified": false
+    },
+    "3000-establish-v": {
+      "thai": "ก่อตั้ง, สร้าง, พิสูจน์ให้แน่ชัด",
+      "exampleEn": "The company was established in 1990.",
+      "exampleTh": "บริษัทก่อตั้งเมื่อปี ค.ศ. 1990",
+      "verified": false
+    },
+    "3000-estate-n": {
+      "thai": "ที่ดินผืนใหญ่, หมู่บ้านจัดสรร, กองมรดก",
+      "exampleEn": "They live on a new housing estate.",
+      "exampleTh": "พวกเขาอาศัยอยู่ในหมู่บ้านจัดสรรแห่งใหม่",
+      "verified": false
+    },
+    "3000-estimate-n": {
+      "thai": "การประมาณ, ราคาประเมิน",
+      "exampleEn": "Can you give me a rough estimate?",
+      "exampleTh": "ช่วยประเมินคร่าว ๆ ให้ฉันได้ไหม",
+      "verified": false
+    },
+    "3000-estimate-v": {
+      "thai": "ประมาณ, ประเมิน",
+      "exampleEn": "They estimate the cost at two million baht.",
+      "exampleTh": "พวกเขาประเมินค่าใช้จ่ายไว้สองล้านบาท",
+      "verified": false
+    },
+    "3000-ethical-adj": {
+      "thai": "ทางจริยธรรม, ถูกต้องตามศีลธรรม",
+      "exampleEn": "The research raises ethical questions.",
+      "exampleTh": "งานวิจัยนี้ก่อให้เกิดคำถามด้านจริยธรรม",
+      "verified": false
+    },
+    "3000-evaluate-v": {
+      "thai": "ประเมินผล, ประเมินค่า",
+      "exampleEn": "We need to evaluate the results carefully.",
+      "exampleTh": "เราต้องประเมินผลอย่างรอบคอบ",
+      "verified": false
+    },
+    "3000-even-adj": {
+      "thai": "เป็นจำนวนคู่, เรียบ, สม่ำเสมอ",
+      "exampleEn": "Two, four and six are even numbers.",
+      "exampleTh": "สอง สี่ และหกเป็นเลขคู่",
+      "verified": false
+    },
+    "3000-evil-adj": {
+      "thai": "ชั่วร้าย",
+      "exampleEn": "The story is about an evil queen.",
+      "exampleTh": "นิทานเรื่องนี้เกี่ยวกับราชินีใจร้าย",
+      "verified": false
+    },
+    "3000-evil-n": {
+      "thai": "ความชั่วร้าย, สิ่งเลวร้าย",
+      "exampleEn": "The film is about good and evil.",
+      "exampleTh": "ภาพยนตร์เรื่องนี้ว่าด้วยความดีกับความชั่ว",
+      "verified": false
+    },
+    "3000-examination-n": {
+      "thai": "การสอบ, การตรวจสอบ, การตรวจร่างกาย",
+      "exampleEn": "The doctor gave him a full examination.",
+      "exampleTh": "หมอตรวจร่างกายเขาอย่างละเอียด",
+      "verified": false
+    },
+    "3000-excuse-n": {
+      "thai": "ข้อแก้ตัว, ข้ออ้าง",
+      "exampleEn": "He always has an excuse for being late.",
+      "exampleTh": "เขามีข้อแก้ตัวเรื่องมาสายเสมอ",
+      "verified": false
+    },
+    "3000-excuse-v": {
+      "thai": "ให้อภัย, ยกเว้นให้",
+      "exampleEn": "Please excuse me for being late.",
+      "exampleTh": "ขอโทษที่มาสายนะ",
+      "verified": false
+    },
+    "3000-executive-adj": {
+      "thai": "ระดับบริหาร",
+      "exampleEn": "He has executive powers in the company.",
+      "exampleTh": "เขามีอำนาจบริหารในบริษัท",
+      "verified": false
+    },
+    "3000-executive-n": {
+      "thai": "ผู้บริหาร",
+      "exampleEn": "She is a senior executive at a bank.",
+      "exampleTh": "เธอเป็นผู้บริหารระดับสูงของธนาคาร",
+      "verified": false
+    },
+    "3000-existence-n": {
+      "thai": "การมีอยู่, การดำรงอยู่",
+      "exampleEn": "Do you believe in the existence of ghosts?",
+      "exampleTh": "คุณเชื่อว่าผีมีอยู่จริงไหม",
+      "verified": false
+    },
+    "3000-expectation-n": {
+      "thai": "ความคาดหวัง",
+      "exampleEn": "The film did not meet our expectations.",
+      "exampleTh": "ภาพยนตร์ไม่เป็นไปตามที่เราคาดหวัง",
+      "verified": false
+    },
+    "3000-expense-n": {
+      "thai": "ค่าใช้จ่าย",
+      "exampleEn": "Travel expenses will be paid by the company.",
+      "exampleTh": "บริษัทจะออกค่าใช้จ่ายในการเดินทางให้",
+      "verified": false
+    },
+    "3000-exploration-n": {
+      "thai": "การสำรวจ",
+      "exampleEn": "The exploration of space costs a lot.",
+      "exampleTh": "การสำรวจอวกาศใช้เงินมหาศาล",
+      "verified": false
+    },
+    "3000-expose-v": {
+      "thai": "เปิดโปง, เปิดเผยให้เห็น, ทำให้สัมผัสกับ",
+      "exampleEn": "The newspaper exposed the truth.",
+      "exampleTh": "หนังสือพิมพ์เปิดโปงความจริง",
+      "verified": false
+    },
+    "3000-extend-v": {
+      "thai": "ขยาย, ต่ออายุ, ทอดยาว",
+      "exampleEn": "We decided to extend our holiday.",
+      "exampleTh": "เราตัดสินใจขยายเวลาพักร้อน",
+      "verified": false
+    },
+    "3000-extent-n": {
+      "thai": "ขอบเขต, ระดับ, ขนาด",
+      "exampleEn": "We don't know the extent of the damage.",
+      "exampleTh": "เรายังไม่รู้ว่าเสียหายมากแค่ไหน",
+      "verified": false
+    },
+    "3000-external-adj": {
+      "thai": "ภายนอก",
+      "exampleEn": "This cream is for external use only.",
+      "exampleTh": "ครีมนี้ใช้ภายนอกเท่านั้น",
+      "verified": false
+    },
+    "3000-extraordinary-adj": {
+      "thai": "พิเศษเหนือธรรมดา, น่าอัศจรรย์",
+      "exampleEn": "She has an extraordinary memory.",
+      "exampleTh": "เธอมีความจำที่น่าอัศจรรย์",
+      "verified": false
+    },
+    "3000-extreme-n": {
+      "thai": "ความสุดโต่ง, ขีดสุด",
+      "exampleEn": "The desert has extremes of heat and cold.",
+      "exampleTh": "ทะเลทรายมีทั้งร้อนจัดและหนาวจัด",
+      "verified": false
+    },
+    "3000-facility-n": {
+      "thai": "สิ่งอำนวยความสะดวก, สถานที่ให้บริการ",
+      "exampleEn": "The hotel has excellent sports facilities.",
+      "exampleTh": "โรงแรมมีสิ่งอำนวยความสะดวกด้านกีฬายอดเยี่ยม",
+      "verified": false
+    },
+    "3000-failure-n": {
+      "thai": "ความล้มเหลว, การขัดข้อง",
+      "exampleEn": "The plan ended in failure.",
+      "exampleTh": "แผนนั้นจบลงด้วยความล้มเหลว",
+      "verified": false
+    },
+    "3000-faith-n": {
+      "thai": "ความศรัทธา, ความเชื่อมั่น, ศาสนา",
+      "exampleEn": "I have faith in your ability.",
+      "exampleTh": "ฉันเชื่อมั่นในความสามารถของคุณ",
+      "verified": false
+    },
+    "3000-fault-n": {
+      "thai": "ความผิด, ข้อบกพร่อง",
+      "exampleEn": "It's not my fault that we're late.",
+      "exampleTh": "ที่เรามาสายไม่ใช่ความผิดของฉัน",
+      "verified": false
+    },
+    "3000-favour-v": {
+      "thai": "เห็นชอบกับ, สนับสนุน, ลำเอียงเข้าข้าง",
+      "exampleEn": "Most people favour the new plan.",
+      "exampleTh": "คนส่วนใหญ่เห็นชอบกับแผนใหม่",
+      "verified": false
+    },
+    "3000-feather-n": {
+      "thai": "ขนนก",
+      "exampleEn": "I found a blue feather in the garden.",
+      "exampleTh": "ฉันเจอขนนกสีฟ้าในสวน",
+      "verified": false
+    },
+    "3000-fee-n": {
+      "thai": "ค่าธรรมเนียม, ค่าเล่าเรียน, ค่าบริการวิชาชีพ",
+      "exampleEn": "There is a small entrance fee.",
+      "exampleTh": "มีค่าธรรมเนียมเข้าชมเล็กน้อย",
+      "verified": false
+    },
+    "3000-feed-n": {
+      "thai": "อาหารสัตว์, ฟีดข้อมูล",
+      "exampleEn": "The farmer bought feed for the chickens.",
+      "exampleTh": "ชาวนาซื้ออาหารไก่",
+      "verified": false
+    },
+    "3000-feedback-n": {
+      "thai": "ข้อเสนอแนะ, ผลตอบรับ",
+      "exampleEn": "The teacher gave us useful feedback.",
+      "exampleTh": "ครูให้ข้อเสนอแนะที่มีประโยชน์กับเรา",
+      "verified": false
+    },
+    "3000-feel-n": {
+      "thai": "สัมผัส, ความรู้สึก, บรรยากาศ",
+      "exampleEn": "I love the feel of this cloth.",
+      "exampleTh": "ฉันชอบสัมผัสของผ้านี้",
+      "verified": false
+    },
+    "3000-fellow-adj": {
+      "thai": "(ใช้หน้านาม หมายถึงผู้ร่วมอาชีพ สถานะ หรือกลุ่มเดียวกัน)",
+      "exampleEn": "He chatted with his fellow passengers.",
+      "exampleTh": "เขาคุยกับผู้โดยสารที่ร่วมเดินทางมาด้วย",
+      "verified": false
+    },
+    "3000-figure-v": {
+      "thai": "คิดว่า, คาดว่า, ปรากฏเป็นส่วนสำคัญ",
+      "exampleEn": "I figured you would be hungry.",
+      "exampleTh": "ฉันคิดไว้แล้วว่าคุณคงหิว",
+      "verified": false
+    },
+    "3000-file-v": {
+      "thai": "เก็บเข้าแฟ้ม, ยื่นเอกสาร",
+      "exampleEn": "Please file these letters.",
+      "exampleTh": "กรุณาเก็บจดหมายเหล่านี้เข้าแฟ้ม",
+      "verified": false
+    },
+    "3000-finance-n": {
+      "thai": "การเงิน, เงินทุน",
+      "exampleEn": "He is the minister of finance.",
+      "exampleTh": "เขาเป็นรัฐมนตรีว่าการกระทรวงการคลัง",
+      "verified": false
+    },
+    "3000-finance-v": {
+      "thai": "ให้เงินทุนสนับสนุน",
+      "exampleEn": "The bank will finance the project.",
+      "exampleTh": "ธนาคารจะให้เงินทุนแก่โครงการ",
+      "verified": false
+    },
+    "3000-finding-n": {
+      "thai": "ผลการค้นพบ, ผลการวิจัย",
+      "exampleEn": "The findings were published last month.",
+      "exampleTh": "ผลการวิจัยตีพิมพ์เมื่อเดือนที่แล้ว",
+      "verified": false
+    },
+    "3000-firm-n": {
+      "thai": "บริษัท, ห้างหุ้นส่วน",
+      "exampleEn": "She works for a law firm.",
+      "exampleTh": "เธอทำงานที่สำนักงานกฎหมาย",
+      "verified": false
+    },
+    "3000-fix-n": {
+      "thai": "วิธีแก้แบบเร็ว, การแก้ไข",
+      "exampleEn": "There is no quick fix for this problem.",
+      "exampleTh": "ปัญหานี้ไม่มีวิธีแก้แบบง่าย ๆ เร็ว ๆ",
+      "verified": false
+    },
+    "3000-flame-n": {
+      "thai": "เปลวไฟ",
+      "exampleEn": "The house was in flames.",
+      "exampleTh": "บ้านถูกเปลวไฟลุกท่วม",
+      "verified": false
+    },
+    "3000-flash-n": {
+      "thai": "แสงวาบ, แฟลช",
+      "exampleEn": "There was a flash of lightning.",
+      "exampleTh": "มีแสงฟ้าแลบวาบขึ้น",
+      "verified": false
+    },
+    "3000-flash-v": {
+      "thai": "ส่องแสงวาบ, กะพริบ",
+      "exampleEn": "The lights flashed on and off.",
+      "exampleTh": "ไฟกะพริบติด ๆ ดับ ๆ",
+      "verified": false
+    },
+    "3000-flexible-adj": {
+      "thai": "ยืดหยุ่น",
+      "exampleEn": "We have flexible working hours.",
+      "exampleTh": "เรามีเวลาทำงานที่ยืดหยุ่น",
+      "verified": false
+    },
+    "3000-float-v": {
+      "thai": "ลอย",
+      "exampleEn": "Wood floats on water.",
+      "exampleTh": "ไม้ลอยน้ำได้",
+      "verified": false
+    },
+    "3000-fold-n": {
+      "thai": "รอยพับ, รอยจีบ",
+      "exampleEn": "She smoothed the folds of her dress.",
+      "exampleTh": "เธอรีดรอยยับจีบบนชุดด้วยมือให้เรียบ",
+      "verified": false
+    },
+    "3000-folding-adj": {
+      "thai": "พับได้",
+      "exampleEn": "We took folding chairs to the beach.",
+      "exampleTh": "เราเอาเก้าอี้พับไปที่ชายหาด",
+      "verified": false
+    },
+    "3000-following-prep": {
+      "thai": "หลังจาก, ภายหลัง",
+      "exampleEn": "Following the meeting, we had lunch.",
+      "exampleTh": "หลังประชุมเสร็จ เราก็กินข้าวเที่ยง",
+      "verified": false
+    },
+    "3000-forgive-v": {
+      "thai": "ให้อภัย, ยกโทษ",
+      "exampleEn": "Please forgive me for shouting.",
+      "exampleTh": "ยกโทษให้ฉันด้วยที่ตะคอก",
+      "verified": false
+    },
+    "3000-former-adj": {
+      "thai": "อดีต, ก่อนหน้า",
+      "exampleEn": "He is a former prime minister.",
+      "exampleTh": "เขาเป็นอดีตนายกรัฐมนตรี",
+      "verified": false
+    },
+    "3000-fortune-n": {
+      "thai": "ทรัพย์สมบัติมหาศาล, โชคชะตา",
+      "exampleEn": "He made a fortune selling cars.",
+      "exampleTh": "เขาร่ำรวยมหาศาลจากการขายรถ",
+      "verified": false
+    },
+    "3000-forward-adj": {
+      "thai": "ไปข้างหน้า",
+      "exampleEn": "The army made a forward movement.",
+      "exampleTh": "กองทัพเคลื่อนที่ไปข้างหน้า",
+      "verified": false
+    },
+    "3000-found-v": {
+      "thai": "ก่อตั้ง",
+      "exampleEn": "Her grandfather founded the company.",
+      "exampleTh": "ปู่ของเธอเป็นผู้ก่อตั้งบริษัท",
+      "verified": false
+    },
+    "3000-free-v": {
+      "thai": "ปล่อยให้เป็นอิสระ, ปลดปล่อย",
+      "exampleEn": "They freed the bird from the net.",
+      "exampleTh": "พวกเขาปล่อยนกออกจากตาข่าย",
+      "verified": false
+    },
+    "3000-freedom-n": {
+      "thai": "เสรีภาพ, อิสรภาพ",
+      "exampleEn": "Everyone should have freedom of speech.",
+      "exampleTh": "ทุกคนควรมีเสรีภาพในการพูด",
+      "verified": false
+    },
+    "3000-frequency-n": {
+      "thai": "ความถี่",
+      "exampleEn": "The frequency of floods has increased.",
+      "exampleTh": "น้ำท่วมเกิดถี่ขึ้น",
+      "verified": false
+    },
+    "3000-fuel-v": {
+      "thai": "เติมเชื้อเพลิง, กระตุ้นให้รุนแรงขึ้น",
+      "exampleEn": "The news fuelled public anger.",
+      "exampleTh": "ข่าวนั้นโหมความโกรธของประชาชน",
+      "verified": false
+    },
+    "3000-fully-adv": {
+      "thai": "อย่างเต็มที่, ครบถ้วน",
+      "exampleEn": "I fully understand your problem.",
+      "exampleTh": "ฉันเข้าใจปัญหาของคุณอย่างดี",
+      "verified": false
+    },
+    "3000-function-v": {
+      "thai": "ทำงาน, ทำหน้าที่",
+      "exampleEn": "The machine is not functioning properly.",
+      "exampleTh": "เครื่องทำงานไม่ปกติ",
+      "verified": false
+    },
+    "3000-fund-n": {
+      "thai": "กองทุน, เงินทุน",
+      "exampleEn": "They set up a fund for the victims.",
+      "exampleTh": "พวกเขาตั้งกองทุนช่วยเหลือผู้ประสบภัย",
+      "verified": false
+    },
+    "3000-fund-v": {
+      "thai": "ให้ทุนสนับสนุน",
+      "exampleEn": "The government funds the research.",
+      "exampleTh": "รัฐบาลให้ทุนสนับสนุนงานวิจัย",
+      "verified": false
+    },
+    "3000-fundamental-adj": {
+      "thai": "พื้นฐาน, สำคัญยิ่ง",
+      "exampleEn": "There is a fundamental difference between them.",
+      "exampleTh": "ทั้งสองมีความแตกต่างกันในระดับพื้นฐาน",
+      "verified": false
+    },
+    "3000-funding-n": {
+      "thai": "เงินทุนสนับสนุน",
+      "exampleEn": "The project needs more funding.",
+      "exampleTh": "โครงการต้องการเงินทุนเพิ่ม",
+      "verified": false
+    },
+    "3000-furthermore-adv": {
+      "thai": "ยิ่งไปกว่านั้น, นอกจากนี้",
+      "exampleEn": "It is small; furthermore, it is expensive.",
+      "exampleTh": "มันเล็ก ยิ่งกว่านั้นยังแพงด้วย",
+      "verified": false
+    },
+    "3000-gain-n": {
+      "thai": "การเพิ่มขึ้น, ผลกำไร, ประโยชน์ที่ได้",
+      "exampleEn": "Regular exercise can prevent weight gain.",
+      "exampleTh": "การออกกำลังกายสม่ำเสมอช่วยป้องกันน้ำหนักขึ้น",
+      "verified": false
+    },
+    "3000-gain-v": {
+      "thai": "ได้รับ, เพิ่มขึ้น",
+      "exampleEn": "She gained a lot of experience there.",
+      "exampleTh": "เธอได้ประสบการณ์มากมายจากที่นั่น",
+      "verified": false
+    },
+    "3000-gang-n": {
+      "thai": "แก๊ง, กลุ่ม",
+      "exampleEn": "The police arrested the whole gang.",
+      "exampleTh": "ตำรวจจับกุมคนร้ายได้ทั้งแก๊ง",
+      "verified": false
+    },
+    "3000-gender-n": {
+      "thai": "เพศ, เพศสภาพ",
+      "exampleEn": "The job is open to people of any gender.",
+      "exampleTh": "งานนี้เปิดรับทุกเพศ",
+      "verified": false
+    },
+    "3000-generate-v": {
+      "thai": "ก่อให้เกิด, ผลิต",
+      "exampleEn": "Wind can be used to generate electricity.",
+      "exampleTh": "ลมใช้ผลิตไฟฟ้าได้",
+      "verified": false
+    },
+    "3000-genre-n": {
+      "thai": "แนว, ประเภทของศิลปะหรือวรรณกรรม",
+      "exampleEn": "What genre of music do you like?",
+      "exampleTh": "คุณชอบเพลงแนวไหน",
+      "verified": false
+    },
+    "3000-govern-v": {
+      "thai": "ปกครอง, บริหารประเทศ, ควบคุม",
+      "exampleEn": "The party has governed for eight years.",
+      "exampleTh": "พรรคนี้บริหารประเทศมาแปดปีแล้ว",
+      "verified": false
+    },
+    "3000-grab-v": {
+      "thai": "คว้า, ฉวย",
+      "exampleEn": "He grabbed my bag and ran.",
+      "exampleTh": "เขาคว้ากระเป๋าฉันแล้ววิ่งหนีไป",
+      "verified": false
+    },
+    "3000-grade-v": {
+      "thai": "จัดระดับ, ให้คะแนน",
+      "exampleEn": "The eggs are graded by size.",
+      "exampleTh": "ไข่ถูกคัดแยกตามขนาด",
+      "verified": false
+    },
+    "3000-gradually-adv": {
+      "thai": "ทีละน้อย, ค่อย ๆ",
+      "exampleEn": "The weather gradually became warmer.",
+      "exampleTh": "อากาศค่อย ๆ อุ่นขึ้น",
+      "verified": false
+    },
+    "3000-grand-adj": {
+      "thai": "ยิ่งใหญ่, โอ่อ่า",
+      "exampleEn": "They live in a grand old house.",
+      "exampleTh": "พวกเขาอาศัยอยู่ในบ้านเก่าหลังโอ่อ่า",
+      "verified": false
+    },
+    "3000-grant-n": {
+      "thai": "เงินอุดหนุน, ทุน",
+      "exampleEn": "She got a grant to study art.",
+      "exampleTh": "เธอได้ทุนเรียนศิลปะ",
+      "verified": false
+    },
+    "3000-grant-v": {
+      "thai": "อนุญาต, ให้, มอบ",
+      "exampleEn": "The government granted him a visa.",
+      "exampleTh": "รัฐบาลออกวีซ่าให้เขา",
+      "verified": false
+    },
+    "3000-guarantee-n": {
+      "thai": "การรับประกัน, หลักประกัน",
+      "exampleEn": "The watch has a two-year guarantee.",
+      "exampleTh": "นาฬิกาเรือนนี้รับประกันสองปี",
+      "verified": false
+    },
+    "3000-guarantee-v": {
+      "thai": "รับประกัน, ค้ำประกัน",
+      "exampleEn": "We cannot guarantee that it will work.",
+      "exampleTh": "เรารับประกันไม่ได้ว่ามันจะได้ผล",
+      "verified": false
+    },
+    "3000-handle-n": {
+      "thai": "ด้ามจับ, มือจับ",
+      "exampleEn": "The handle of the cup is broken.",
+      "exampleTh": "หูถ้วยแตก",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
