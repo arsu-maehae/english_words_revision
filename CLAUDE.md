@@ -4,11 +4,12 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 
 ## Roadmap (source of truth for phase numbers)
 
-0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations ✅ | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅
+0 Setup ✅ | 1 Data pipeline ✅ | 2 Database + app shell ✅ | 3 Thai translations ✅ | 4 Review screen (+ i18n, day boundary, schema v2) ✅ | 5 Decks, browse, word editing ✅ | 6 Stats + settings + backup ✅ | 7 Deploy, PWA, README ✅ | 9 Cloud sync: A logic ✅, B sign-in and UI
 
 ## Architecture
 
-- **Local-first.** All user data lives in IndexedDB via Dexie. No backend, no accounts.
+- **Local-first.** All user data lives in IndexedDB via Dexie, which is the source of truth: reads never wait for the network and the app works fully without an account.
+- **Cloud sync is optional** (`docs/sync.md`): Supabase, only when `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are set. Reach it only through `loadSync()`, never a static import, so unconfigured and signed-out users load nothing. No server code of our own, and only public keys in the client and the repo. A schema change on the server is a new file in `supabase/migrations/`, and a new record kind also needs `SYNC_KINDS`, the SQL check and a cursor reset.
 - **Spaced repetition uses `ts-fsrs`.** Never write a custom scheduling algorithm.
 - **Pages other than Home are lazy-loaded** (`App.tsx`), each behind `PageBoundary`. Keep heavy code out of what Home imports.
 - **The app runs on a hash data router** (`createAppRouter` in `src/router.tsx`), because the word panel uses `useBlocker` to guard unsaved edits. Tests that render such pages use `TestRouter` (`src/test-router.tsx`), not `MemoryRouter`.
@@ -117,7 +118,7 @@ Adding an optional field to a stored row needs no schema version when the field 
 
 ## Backup
 
-- A backup file (`src/lib/backup/format.ts`) holds every row of every table. Restore replaces everything in one transaction after `parseBackup` has checked every row; review log ids are kept.
+- A backup file (`src/lib/backup/format.ts`) holds every row of every table. After `parseBackup` has checked every row, restore works in one transaction: signed out it replaces everything (review log ids are kept); signed in it merges with the current data.
 - The sync bookkeeping tables are the one exception: they describe this device, so they are never in a backup.
 - **A new table or stored field must be added to `BackupData`, `validateBackup.ts`, `backupRepo` and the round-trip test.** A change to the file layout raises `BACKUP_VERSION`. A backup from a newer schema or file version is refused.
 

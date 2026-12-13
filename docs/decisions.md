@@ -65,3 +65,35 @@ Short records of the choices that shape this app: what we faced, what we chose, 
 **Decision.** New-card and review limits apply to the whole day across all decks.
 
 **Trade-off.** The setting means what it says. The numbers shown on each deck can't be added together, which Home has to explain.
+
+## 9. Supabase for optional sync
+
+**Context.** Progress should follow a signed-in user between devices, without a server of our own to write, host and keep secure.
+
+**Decision.** Supabase (Postgres and Auth), reached only through supabase-js, with Row Level Security as the protection. One table of records, so that the schema rarely changes. The engine sees it through a two-method interface.
+
+**Trade-off.** Nothing to run, and the provider can be swapped by writing another adapter. The free tier pauses idle projects, the library is large (about 57 kB compressed, loaded only on demand), and data is not encrypted end to end.
+
+## 10. Local-first, and merge rather than replace
+
+**Context.** The app works offline and without an account, and a device may already hold months of progress when its owner first signs in.
+
+**Decision.** IndexedDB stays the source of truth and sync is background work. Devices merge record by record; there is no mode that replaces one side with the other. An outbox table records what to send.
+
+**Trade-off.** Nothing is lost by signing in, and no screen waits for a network. In exchange the app has to handle conflicts, keep tombstones for deletions, and can end up with two decks of the same name.
+
+## 11. Review logs are keyed by card and time
+
+**Context.** A log's id is a local counter, and a backup restored on a second device carries the same review there.
+
+**Decision.** `syncId = cardId@reviewedAt`, so a review has one key everywhere and logs can be united without duplicates.
+
+**Trade-off.** Two answers to one card in the same millisecond would count as one, which a person cannot produce.
+
+## 12. Last writer wins
+
+**Context.** Two devices can change the same record while apart.
+
+**Decision.** The version written later stays, with fixed tie-breaks. FSRS state is never combined or recalculated from the two histories.
+
+**Trade-off.** Simple and the same on every device. A card reviewed on two offline devices follows only the later schedule, and the result depends on device clocks. Replaying both histories through FSRS would be more faithful; the logs are all kept, so it remains possible.

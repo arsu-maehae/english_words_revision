@@ -39,6 +39,7 @@ _The statistics screenshot uses generated sample data, not anyone's real history
 **Your data**
 
 - Everything stays in this browser: no account, no server, no tracking
+- Optional sync between devices with your own [Supabase project](supabase/README.md) is **in progress**: the groundwork is in, the sign-in screens are not, so the app does not sync yet
 - Full backup to a JSON file, and restore that checks every row before replacing anything
 - English and Thai interface, light and dark theme
 
@@ -73,7 +74,7 @@ flowchart LR
   app <--> idb[("IndexedDB<br/>your data only")]
 ```
 
-The static files are built ahead of time, committed, and fetched by the app. IndexedDB holds only what belongs to you: cards, review logs, custom decks, settings, your word edits and ignored words. The reasons behind the main choices are in [docs/decisions.md](docs/decisions.md).
+The static files are built ahead of time, committed, and fetched by the app. IndexedDB holds only what belongs to you: cards, review logs, custom decks, settings, your word edits and ignored words (plus the bookkeeping for [sync](docs/sync.md)). The reasons behind the main choices are in [docs/decisions.md](docs/decisions.md).
 
 | Folder               | What is in it                                                           |
 | -------------------- | ----------------------------------------------------------------------- |
@@ -101,6 +102,7 @@ The static files are built ahead of time, committed, and fetched by the app. Ind
 | React Router with hash routing                  | GitHub Pages serves every page without redirect tricks                                                                                         |
 | vite-plugin-pwa (Workbox)                       | Offline support and installation from a few lines of configuration                                                                             |
 | Vitest, React Testing Library, fake-indexeddb   | Fast tests that use the real database code, in memory                                                                                          |
+| Supabase (optional, in progress)                | Accounts and a Postgres table guarded by Row Level Security, with no server code of our own                                                    |
 
 ## Data pipeline
 
@@ -133,7 +135,7 @@ Each translation has a `verified` flag, and every generated one is `false`. To r
 npm test
 ```
 
-1006 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1153 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
@@ -184,7 +186,7 @@ The **Thai translations and example sentences** are AI-assisted original content
 
 ## Known limitations and future improvements
 
-- **No sync between devices.** A backup file is the only way to move your progress.
+- **No sync between devices yet.** It is [being built](docs/sync.md); until then a backup file is the only way to move your progress.
 - **Your browser holds the only copy.** The app asks the browser to keep its storage, but clearing site data erases it. Export a backup now and then.
 - **Translations are unverified.** Every word has one, but none has been checked by a person yet.
 - **The Thai interface text has been reviewed by one person at most** and may read unnaturally in places.
