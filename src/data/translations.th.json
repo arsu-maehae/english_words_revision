@@ -24239,6 +24239,12 @@
     "exampleTh": "หนังสือเล่มนี้วิจารณ์ระบบทุนนิยม",
     "verified": false
   },
+  "5000-capitalist-adj": {
+    "thai": "แบบทุนนิยม",
+    "exampleEn": "The country has a capitalist economy.",
+    "exampleTh": "ประเทศนี้มีระบบเศรษฐกิจแบบทุนนิยม",
+    "verified": false
+  },
   "5000-caption-n": {
     "thai": "คำบรรยายภาพ",
     "exampleEn": "The caption under the photo is wrong.",
@@ -24257,16 +24263,88 @@
     "exampleTh": "เราต้องลดการปล่อยคาร์บอน",
     "verified": false
   },
+  "5000-cargo-n": {
+    "thai": "สินค้าบรรทุก, ระวางสินค้า",
+    "exampleEn": "The ship was carrying a cargo of rice.",
+    "exampleTh": "เรือกำลังบรรทุกข้าว",
+    "verified": false
+  },
+  "5000-carriage-n": {
+    "thai": "ตู้รถไฟ, รถม้า, ค่าขนส่ง",
+    "exampleEn": "Our seats are in the next carriage.",
+    "exampleTh": "ที่นั่งของเราอยู่ตู้ถัดไป",
+    "verified": false
+  },
+  "5000-carve-v": {
+    "thai": "แกะสลัก, เฉือนเนื้อเป็นชิ้น",
+    "exampleEn": "He carved a bird from wood.",
+    "exampleTh": "เขาแกะสลักนกจากไม้",
+    "verified": false
+  },
+  "5000-casino-n": {
+    "thai": "บ่อนกาสิโน, คาสิโน",
+    "exampleEn": "He lost money at the casino.",
+    "exampleTh": "เขาเสียเงินที่คาสิโน",
+    "verified": false
+  },
   "5000-casual-adj": {
     "thai": "ลำลอง, สบาย ๆ, ไม่ใส่ใจจริงจัง",
     "exampleEn": "You can wear casual clothes to work.",
     "exampleTh": "คุณใส่ชุดลำลองมาทำงานได้",
     "verified": false
   },
+  "5000-casualty-n": {
+    "thai": "ผู้บาดเจ็บล้มตาย, ผู้ประสบเหตุ, เหยื่อ",
+    "exampleEn": "There were many casualties in the war.",
+    "exampleTh": "สงครามครั้งนั้นมีผู้บาดเจ็บล้มตายจำนวนมาก",
+    "verified": false
+  },
+  "5000-catalog-n": {
+    "thai": "แค็ตตาล็อก, บัญชีรายการ",
+    "exampleEn": "The library has an online catalog.",
+    "exampleTh": "ห้องสมุดมีรายการหนังสือออนไลน์",
+    "verified": false
+  },
+  "5000-cater-v": {
+    "thai": "จัดเลี้ยง, ตอบสนองความต้องการ",
+    "exampleEn": "The hotel caters for families.",
+    "exampleTh": "โรงแรมนี้รองรับความต้องการของครอบครัว",
+    "verified": false
+  },
+  "5000-cattle-n": {
+    "thai": "วัวควาย, ปศุสัตว์จำพวกวัว",
+    "exampleEn": "The farmer keeps cattle.",
+    "exampleTh": "ชาวนาเลี้ยงวัว",
+    "verified": false
+  },
+  "5000-caution-n": {
+    "thai": "ความระมัดระวัง, การตักเตือน",
+    "exampleEn": "Drive with caution on wet roads.",
+    "exampleTh": "ขับรถอย่างระมัดระวังบนถนนเปียก",
+    "verified": false
+  },
+  "5000-cautious-adj": {
+    "thai": "ระมัดระวัง, รอบคอบ",
+    "exampleEn": "She is a cautious driver.",
+    "exampleTh": "เธอเป็นคนขับรถที่ระมัดระวัง",
+    "verified": false
+  },
   "5000-cave-n": {
     "thai": "ถ้ำ",
     "exampleEn": "The boys explored the cave.",
     "exampleTh": "เด็กผู้ชายสำรวจถ้ำ",
+    "verified": false
+  },
+  "5000-cease-v": {
+    "thai": "หยุด, ยุติ",
+    "exampleEn": "The company ceased trading last year.",
+    "exampleTh": "บริษัทหยุดกิจการเมื่อปีที่แล้ว",
+    "verified": false
+  },
+  "5000-cemetery-n": {
+    "thai": "สุสาน, ป่าช้า",
+    "exampleEn": "He is buried in the city cemetery.",
+    "exampleTh": "เขาถูกฝังอยู่ที่สุสานของเมือง",
     "verified": false
   },
   "5000-certainty-n": {
@@ -24287,10 +24365,46 @@
     "exampleTh": "นี่เป็นงานที่ท้าทาย",
     "verified": false
   },
+  "5000-chamber-n": {
+    "thai": "ห้องประชุมสภา, ห้องเฉพาะกิจ, โพรง",
+    "exampleEn": "The council met in the chamber.",
+    "exampleTh": "สภาประชุมกันในห้องประชุมสภา",
+    "verified": false
+  },
   "5000-championship-n": {
     "thai": "การแข่งขันชิงแชมป์, ตำแหน่งชนะเลิศ",
     "exampleEn": "Our school won the football championship.",
     "exampleTh": "โรงเรียนเราชนะการแข่งขันฟุตบอลชิงแชมป์",
+    "verified": false
+  },
+  "5000-chaos-n": {
+    "thai": "ความโกลาหล, ความวุ่นวาย",
+    "exampleEn": "The storm caused chaos on the roads.",
+    "exampleTh": "พายุทำให้การจราจรโกลาหล",
+    "verified": false
+  },
+  "5000-characterize-v": {
+    "thai": "เป็นลักษณะเด่นของ, บรรยายลักษณะ",
+    "exampleEn": "Heavy rain characterizes this season.",
+    "exampleTh": "ฝนตกหนักเป็นลักษณะเด่นของฤดูนี้",
+    "verified": false
+  },
+  "5000-charm-n": {
+    "thai": "เสน่ห์, เครื่องราง",
+    "exampleEn": "The old town has a lot of charm.",
+    "exampleTh": "เมืองเก่ามีเสน่ห์มาก",
+    "verified": false
+  },
+  "5000-charming-adj": {
+    "thai": "มีเสน่ห์, น่ารัก",
+    "exampleEn": "We stayed in a charming little hotel.",
+    "exampleTh": "เราพักที่โรงแรมเล็ก ๆ ที่มีเสน่ห์",
+    "verified": false
+  },
+  "5000-charter-n": {
+    "thai": "กฎบัตร, การเช่าเหมาลำ",
+    "exampleEn": "The rights are listed in the charter.",
+    "exampleTh": "สิทธิต่าง ๆ ระบุไว้ในกฎบัตร",
     "verified": false
   },
   "5000-chase-n": {
@@ -24323,16 +24437,82 @@
     "exampleTh": "แฟน ๆ ส่งเสียงเฮตอนเราทำประตูได้",
     "verified": false
   },
+  "5000-chill-n": {
+    "thai": "ความหนาวเย็น, อาการหนาวสั่น",
+    "exampleEn": "There is a chill in the air.",
+    "exampleTh": "อากาศเริ่มเย็นยะเยือก",
+    "verified": false
+  },
+  "5000-chill-v": {
+    "thai": "แช่เย็น, ทำให้เย็น, พักผ่อนสบาย ๆ",
+    "exampleEn": "Chill the juice before serving.",
+    "exampleTh": "แช่น้ำผลไม้ให้เย็นก่อนเสิร์ฟ",
+    "verified": false
+  },
+  "5000-choir-n": {
+    "thai": "คณะนักร้องประสานเสียง",
+    "exampleEn": "She sings in the school choir.",
+    "exampleTh": "เธอร้องเพลงในคณะประสานเสียงของโรงเรียน",
+    "verified": false
+  },
   "5000-chop-v": {
     "thai": "สับ, หั่น, ตัด",
     "exampleEn": "Chop the onions into small pieces.",
     "exampleTh": "สับหัวหอมเป็นชิ้นเล็ก ๆ",
     "verified": false
   },
+  "5000-chronic-adj": {
+    "thai": "เรื้อรัง",
+    "exampleEn": "He suffers from chronic back pain.",
+    "exampleTh": "เขาปวดหลังเรื้อรัง",
+    "verified": false
+  },
+  "5000-chunk-n": {
+    "thai": "ชิ้นใหญ่, ก้อน",
+    "exampleEn": "He cut a chunk of cheese.",
+    "exampleTh": "เขาตัดชีสก้อนใหญ่",
+    "verified": false
+  },
   "5000-circuit-n": {
     "thai": "วงจรไฟฟ้า, สนามแข่งรถ, รอบวง",
     "exampleEn": "The fault is in the electrical circuit.",
     "exampleTh": "ข้อขัดข้องอยู่ที่วงจรไฟฟ้า",
+    "verified": false
+  },
+  "5000-circulate-v": {
+    "thai": "หมุนเวียน, แพร่กระจาย, ส่งต่อ",
+    "exampleEn": "Blood circulates around the body.",
+    "exampleTh": "เลือดหมุนเวียนไปทั่วร่างกาย",
+    "verified": false
+  },
+  "5000-circulation-n": {
+    "thai": "การไหลเวียน, ยอดจำหน่าย, การหมุนเวียน",
+    "exampleEn": "Exercise improves your circulation.",
+    "exampleTh": "การออกกำลังกายช่วยให้เลือดไหลเวียนดีขึ้น",
+    "verified": false
+  },
+  "5000-citizenship-n": {
+    "thai": "ความเป็นพลเมือง, สัญชาติ",
+    "exampleEn": "She applied for Australian citizenship.",
+    "exampleTh": "เธอยื่นขอสัญชาติออสเตรเลีย",
+    "verified": false
+  },
+  "5000-civic-adj": {
+    "thai": "ของเมือง, เกี่ยวกับหน้าที่พลเมือง",
+    "exampleEn": "Voting is a civic duty.",
+    "exampleTh": "การเลือกตั้งเป็นหน้าที่พลเมือง",
+    "verified": false
+  },
+  "5000-civilian-adj": {
+    "thai": "พลเรือน",
+    "exampleEn": "He returned to civilian life.",
+    "exampleTh": "เขากลับไปใช้ชีวิตพลเรือน",
+    "verified": false
+  },
+  "5000-civilian-n": {
+    "thai": "พลเรือน",
+    "exampleEn": "Many civilians were killed in the war.",
+    "exampleTh": "พลเรือนจำนวนมากเสียชีวิตในสงคราม",
     "verified": false
   },
   "5000-civilization-n": {
@@ -24347,6 +24527,24 @@
     "exampleTh": "ช่วยอธิบายคำถามให้ชัดเจนได้ไหม",
     "verified": false
   },
+  "5000-clarity-n": {
+    "thai": "ความชัดเจน, ความกระจ่าง",
+    "exampleEn": "She explained it with great clarity.",
+    "exampleTh": "เธออธิบายได้ชัดเจนมาก",
+    "verified": false
+  },
+  "5000-clash-n": {
+    "thai": "การปะทะ, ความขัดแย้ง",
+    "exampleEn": "There were clashes between police and protesters.",
+    "exampleTh": "เกิดการปะทะระหว่างตำรวจกับผู้ประท้วง",
+    "verified": false
+  },
+  "5000-classification-n": {
+    "thai": "การจำแนกประเภท, หมวดหมู่",
+    "exampleEn": "The library uses a simple classification.",
+    "exampleTh": "ห้องสมุดใช้การจัดหมวดหมู่แบบง่าย",
+    "verified": false
+  },
   "5000-classify-v": {
     "thai": "จำแนกประเภท, จัดหมวดหมู่",
     "exampleEn": "The books are classified by subject.",
@@ -24359,10 +24557,22 @@
     "exampleTh": "อย่าเข้าไปใกล้ขอบหน้าผา",
     "verified": false
   },
+  "5000-cling-v": {
+    "thai": "เกาะแน่น, ยึดติด",
+    "exampleEn": "The child clung to his mother.",
+    "exampleTh": "เด็กเกาะแม่แน่น",
+    "verified": false
+  },
   "5000-clinic-n": {
     "thai": "คลินิก",
     "exampleEn": "The clinic opens at eight.",
     "exampleTh": "คลินิกเปิดตอนแปดโมง",
+    "verified": false
+  },
+  "5000-clinical-adj": {
+    "thai": "ทางคลินิก, เย็นชาไร้อารมณ์",
+    "exampleEn": "The drug is going through clinical trials.",
+    "exampleTh": "ยานี้กำลังอยู่ในการทดลองทางคลินิก",
     "verified": false
   },
   "5000-clip-n": {
@@ -24371,16 +24581,82 @@
     "exampleTh": "พวกเขาฉายคลิปจากภาพยนตร์",
     "verified": false
   },
+  "5000-closure-n": {
+    "thai": "การปิดกิจการ, การปิด, การได้ข้อยุติทางใจ",
+    "exampleEn": "The factory faces closure.",
+    "exampleTh": "โรงงานกำลังจะถูกปิด",
+    "verified": false
+  },
+  "5000-cluster-n": {
+    "thai": "กลุ่ม, กระจุก",
+    "exampleEn": "There is a cluster of houses by the river.",
+    "exampleTh": "มีบ้านกลุ่มหนึ่งอยู่ริมแม่น้ำ",
+    "verified": false
+  },
+  "5000-coalition-n": {
+    "thai": "รัฐบาลผสม, แนวร่วม",
+    "exampleEn": "The two parties formed a coalition.",
+    "exampleTh": "สองพรรคจัดตั้งรัฐบาลผสม",
+    "verified": false
+  },
+  "5000-coastal-adj": {
+    "thai": "ชายฝั่ง",
+    "exampleEn": "They live in a coastal town.",
+    "exampleTh": "พวกเขาอาศัยอยู่ในเมืองชายฝั่ง",
+    "verified": false
+  },
+  "5000-cocktail-n": {
+    "thai": "ค็อกเทล, ส่วนผสมหลายอย่าง",
+    "exampleEn": "We had cocktails by the pool.",
+    "exampleTh": "เราดื่มค็อกเทลริมสระน้ำ",
+    "verified": false
+  },
+  "5000-cognitive-adj": {
+    "thai": "เกี่ยวกับการรู้คิด",
+    "exampleEn": "Sleep affects cognitive abilities.",
+    "exampleTh": "การนอนมีผลต่อความสามารถในการรู้คิด",
+    "verified": false
+  },
+  "5000-coincide-v": {
+    "thai": "เกิดขึ้นพร้อมกัน, ตรงกัน",
+    "exampleEn": "My holiday coincides with the festival.",
+    "exampleTh": "วันหยุดของฉันตรงกับช่วงเทศกาลพอดี",
+    "verified": false
+  },
   "5000-coincidence-n": {
     "thai": "ความบังเอิญ, เหตุบังเอิญ",
     "exampleEn": "What a coincidence to meet you here!",
     "exampleTh": "บังเอิญจังที่เจอคุณที่นี่",
     "verified": false
   },
+  "5000-collaborate-v": {
+    "thai": "ร่วมมือกันทำงาน",
+    "exampleEn": "Two artists collaborated on the project.",
+    "exampleTh": "ศิลปินสองคนร่วมมือกันทำโครงการนี้",
+    "verified": false
+  },
+  "5000-collaboration-n": {
+    "thai": "ความร่วมมือ, การทำงานร่วมกัน",
+    "exampleEn": "The book was a collaboration between friends.",
+    "exampleTh": "หนังสือเล่มนี้เป็นผลงานร่วมกันของเพื่อน",
+    "verified": false
+  },
+  "5000-collective-adj": {
+    "thai": "ร่วมกัน, ของส่วนรวม",
+    "exampleEn": "It was a collective decision.",
+    "exampleTh": "เป็นการตัดสินใจร่วมกัน",
+    "verified": false
+  },
   "5000-collector-n": {
     "thai": "นักสะสม, ผู้จัดเก็บ",
     "exampleEn": "He is a collector of old coins.",
     "exampleTh": "เขาเป็นนักสะสมเหรียญเก่า",
+    "verified": false
+  },
+  "5000-collision-n": {
+    "thai": "การชนกัน",
+    "exampleEn": "Two cars were in a collision.",
+    "exampleTh": "รถสองคันชนกัน",
     "verified": false
   },
   "5000-colony-n": {
@@ -24393,6 +24669,30 @@
     "thai": "มีสีสัน, สีสันสดใส",
     "exampleEn": "The market is full of colorful fruit.",
     "exampleTh": "ตลาดเต็มไปด้วยผลไม้สีสันสดใส",
+    "verified": false
+  },
+  "5000-columnist-n": {
+    "thai": "คอลัมนิสต์, นักเขียนประจำคอลัมน์",
+    "exampleEn": "She is a newspaper columnist.",
+    "exampleTh": "เธอเป็นคอลัมนิสต์หนังสือพิมพ์",
+    "verified": false
+  },
+  "5000-combat-n": {
+    "thai": "การสู้รบ, การต่อสู้",
+    "exampleEn": "He was killed in combat.",
+    "exampleTh": "เขาเสียชีวิตในการรบ",
+    "verified": false
+  },
+  "5000-combat-v": {
+    "thai": "ต่อสู้กับ, ปราบปราม",
+    "exampleEn": "The government wants to combat corruption.",
+    "exampleTh": "รัฐบาลต้องการปราบปรามการทุจริต",
+    "verified": false
+  },
+  "5000-comeback-n": {
+    "thai": "การกลับมาอีกครั้ง",
+    "exampleEn": "The singer made a successful comeback.",
+    "exampleTh": "นักร้องกลับมาประสบความสำเร็จอีกครั้ง",
     "verified": false
   },
   "5000-comedian-n": {
@@ -24419,16 +24719,148 @@
     "exampleTh": "ผู้บัญชาการออกคำสั่ง",
     "verified": false
   },
+  "5000-commence-v": {
+    "thai": "เริ่มต้น",
+    "exampleEn": "The ceremony will commence at ten.",
+    "exampleTh": "พิธีจะเริ่มตอนสิบโมง",
+    "verified": false
+  },
+  "5000-commentary-n": {
+    "thai": "การบรรยายสด, บทวิจารณ์",
+    "exampleEn": "We listened to the match commentary.",
+    "exampleTh": "เราฟังการบรรยายการแข่งขัน",
+    "verified": false
+  },
+  "5000-commentator-n": {
+    "thai": "ผู้บรรยาย, นักวิจารณ์ข่าว",
+    "exampleEn": "He is a well-known sports commentator.",
+    "exampleTh": "เขาเป็นนักพากย์กีฬาที่มีชื่อเสียง",
+    "verified": false
+  },
+  "5000-commerce-n": {
+    "thai": "การค้า, พาณิชย์",
+    "exampleEn": "The city is a centre of commerce.",
+    "exampleTh": "เมืองนี้เป็นศูนย์กลางการค้า",
+    "verified": false
+  },
+  "5000-commissioner-n": {
+    "thai": "กรรมาธิการ, ผู้บัญชาการ, ข้าหลวง",
+    "exampleEn": "The police commissioner resigned.",
+    "exampleTh": "ผู้บัญชาการตำรวจลาออก",
+    "verified": false
+  },
+  "5000-commodity-n": {
+    "thai": "สินค้าโภคภัณฑ์, ของมีค่า",
+    "exampleEn": "Oil is a valuable commodity.",
+    "exampleTh": "น้ำมันเป็นสินค้าโภคภัณฑ์ที่มีค่า",
+    "verified": false
+  },
+  "5000-communist-adj": {
+    "thai": "คอมมิวนิสต์",
+    "exampleEn": "The country had a communist government.",
+    "exampleTh": "ประเทศนี้เคยมีรัฐบาลคอมมิวนิสต์",
+    "verified": false
+  },
+  "5000-companion-n": {
+    "thai": "เพื่อนร่วมทาง, เพื่อนคู่กาย",
+    "exampleEn": "The dog was his only companion.",
+    "exampleTh": "หมาเป็นเพื่อนคนเดียวของเขา",
+    "verified": false
+  },
+  "5000-comparable-adj": {
+    "thai": "พอเทียบกันได้, ใกล้เคียง",
+    "exampleEn": "The two salaries are comparable.",
+    "exampleTh": "เงินเดือนสองที่นี้ใกล้เคียงกัน",
+    "verified": false
+  },
   "5000-comparative-adj": {
     "thai": "เชิงเปรียบเทียบ, เมื่อเทียบกันแล้ว",
     "exampleEn": "This is a comparative study of two languages.",
     "exampleTh": "นี่เป็นการศึกษาเปรียบเทียบสองภาษา",
     "verified": false
   },
+  "5000-compassion-n": {
+    "thai": "ความเมตตากรุณา, ความเห็นใจ",
+    "exampleEn": "The nurse treated him with compassion.",
+    "exampleTh": "พยาบาลดูแลเขาด้วยความเมตตา",
+    "verified": false
+  },
+  "5000-compel-v": {
+    "thai": "บังคับ, ทำให้จำต้อง",
+    "exampleEn": "The law compels drivers to wear seat belts.",
+    "exampleTh": "กฎหมายบังคับให้ผู้ขับขี่คาดเข็มขัดนิรภัย",
+    "verified": false
+  },
+  "5000-compelling-adj": {
+    "thai": "น่าติดตาม, มีน้ำหนักน่าเชื่อ",
+    "exampleEn": "She made a compelling argument.",
+    "exampleTh": "เธอให้เหตุผลที่มีน้ำหนักมาก",
+    "verified": false
+  },
+  "5000-compensate-v": {
+    "thai": "ชดเชย, ชดใช้ค่าเสียหาย",
+    "exampleEn": "The company will compensate the victims.",
+    "exampleTh": "บริษัทจะชดเชยให้ผู้เสียหาย",
+    "verified": false
+  },
+  "5000-compensation-n": {
+    "thai": "ค่าชดเชย, การชดใช้",
+    "exampleEn": "He received compensation for his injury.",
+    "exampleTh": "เขาได้รับค่าชดเชยจากการบาดเจ็บ",
+    "verified": false
+  },
+  "5000-competence-n": {
+    "thai": "ความสามารถ, สมรรถนะ",
+    "exampleEn": "Nobody doubts her competence.",
+    "exampleTh": "ไม่มีใครสงสัยในความสามารถของเธอ",
+    "verified": false
+  },
+  "5000-competent-adj": {
+    "thai": "มีความสามารถ, ใช้การได้ดี",
+    "exampleEn": "He is a competent driver.",
+    "exampleTh": "เขาเป็นคนขับรถที่มีฝีมือใช้ได้",
+    "verified": false
+  },
+  "5000-compile-v": {
+    "thai": "รวบรวม, เรียบเรียง",
+    "exampleEn": "She compiled a list of names.",
+    "exampleTh": "เธอรวบรวมรายชื่อขึ้นมา",
+    "verified": false
+  },
+  "5000-complement-v": {
+    "thai": "ส่งเสริมกันให้สมบูรณ์",
+    "exampleEn": "The sauce complements the fish.",
+    "exampleTh": "ซอสนี้ช่วยชูรสปลาได้ดี",
+    "verified": false
+  },
   "5000-completion-n": {
     "thai": "การทำให้เสร็จสมบูรณ์, การแล้วเสร็จ",
     "exampleEn": "The bridge is near completion.",
     "exampleTh": "สะพานใกล้จะสร้างเสร็จแล้ว",
+    "verified": false
+  },
+  "5000-complexity-n": {
+    "thai": "ความซับซ้อน",
+    "exampleEn": "I understand the complexity of the problem.",
+    "exampleTh": "ฉันเข้าใจความซับซ้อนของปัญหานี้",
+    "verified": false
+  },
+  "5000-compliance-n": {
+    "thai": "การปฏิบัติตามกฎระเบียบ",
+    "exampleEn": "The factory is in compliance with the law.",
+    "exampleTh": "โรงงานปฏิบัติตามกฎหมาย",
+    "verified": false
+  },
+  "5000-complication-n": {
+    "thai": "ปัญหาแทรกซ้อน, โรคแทรกซ้อน, ความยุ่งยาก",
+    "exampleEn": "She had complications after the operation.",
+    "exampleTh": "เธอมีอาการแทรกซ้อนหลังผ่าตัด",
+    "verified": false
+  },
+  "5000-comply-v": {
+    "thai": "ปฏิบัติตาม, ยินยอมตาม",
+    "exampleEn": "All shops must comply with the rules.",
+    "exampleTh": "ร้านค้าทุกร้านต้องปฏิบัติตามกฎ",
     "verified": false
   },
   "5000-compose-v": {
@@ -24441,6 +24873,12 @@
     "thai": "นักประพันธ์เพลง, คีตกวี",
     "exampleEn": "Mozart is a famous composer.",
     "exampleTh": "โมสาร์ตเป็นคีตกวีที่มีชื่อเสียง",
+    "verified": false
+  },
+  "5000-composition-n": {
+    "thai": "องค์ประกอบ, บทประพันธ์, เรียงความ",
+    "exampleEn": "Scientists studied the composition of the soil.",
+    "exampleTh": "นักวิทยาศาสตร์ศึกษาองค์ประกอบของดิน",
     "verified": false
   },
   "5000-compound-n": {
@@ -24461,10 +24899,46 @@
     "exampleTh": "ทีมประกอบด้วยผู้เล่นหกคน",
     "verified": false
   },
+  "5000-compromise-n": {
+    "thai": "การประนีประนอม",
+    "exampleEn": "The two sides reached a compromise.",
+    "exampleTh": "ทั้งสองฝ่ายประนีประนอมกันได้",
+    "verified": false
+  },
+  "5000-compromise-v": {
+    "thai": "ประนีประนอม, ทำให้เสื่อมเสียหรือด้อยลง",
+    "exampleEn": "She refused to compromise.",
+    "exampleTh": "เธอไม่ยอมประนีประนอม",
+    "verified": false
+  },
   "5000-compulsory-adj": {
     "thai": "ภาคบังคับ",
     "exampleEn": "Maths is a compulsory subject.",
     "exampleTh": "คณิตศาสตร์เป็นวิชาบังคับ",
+    "verified": false
+  },
+  "5000-conceal-v": {
+    "thai": "ปกปิด, ซ่อน",
+    "exampleEn": "He concealed the letter under a book.",
+    "exampleTh": "เขาซ่อนจดหมายไว้ใต้หนังสือ",
+    "verified": false
+  },
+  "5000-concede-v": {
+    "thai": "ยอมรับอย่างไม่เต็มใจ, ยอมแพ้, ยอมให้",
+    "exampleEn": "He conceded that he was wrong.",
+    "exampleTh": "เขายอมรับว่าตนผิด",
+    "verified": false
+  },
+  "5000-conceive-v": {
+    "thai": "คิดขึ้น, นึกภาพ, ตั้งครรภ์",
+    "exampleEn": "I cannot conceive of life without music.",
+    "exampleTh": "ฉันนึกภาพชีวิตที่ไม่มีดนตรีไม่ออก",
+    "verified": false
+  },
+  "5000-concession-n": {
+    "thai": "การยอมอ่อนข้อ, สัมปทาน, ส่วนลดพิเศษ",
+    "exampleEn": "The company made concessions to the workers.",
+    "exampleTh": "บริษัทยอมอ่อนข้อให้คนงาน",
     "verified": false
   },
   "5000-concrete-adj": {
@@ -24479,10 +24953,124 @@
     "exampleTh": "พื้นทำจากคอนกรีต",
     "verified": false
   },
+  "5000-condemn-v": {
+    "thai": "ประณาม, ตัดสินลงโทษ",
+    "exampleEn": "The government condemned the attack.",
+    "exampleTh": "รัฐบาลประณามการโจมตีครั้งนั้น",
+    "verified": false
+  },
+  "5000-confess-v": {
+    "thai": "สารภาพ, ยอมรับ",
+    "exampleEn": "He confessed to the crime.",
+    "exampleTh": "เขาสารภาพว่าก่อคดีนั้น",
+    "verified": false
+  },
+  "5000-confession-n": {
+    "thai": "คำสารภาพ",
+    "exampleEn": "The man made a full confession.",
+    "exampleTh": "ชายคนนั้นสารภาพหมดเปลือก",
+    "verified": false
+  },
+  "5000-configuration-n": {
+    "thai": "การจัดวางโครงสร้าง, การกำหนดค่าระบบ",
+    "exampleEn": "We changed the configuration of the network.",
+    "exampleTh": "เราเปลี่ยนการตั้งค่าเครือข่าย",
+    "verified": false
+  },
+  "5000-confine-v": {
+    "thai": "จำกัดขอบเขต, กักขัง",
+    "exampleEn": "Please confine your comments to the topic.",
+    "exampleTh": "กรุณาแสดงความเห็นเฉพาะในหัวข้อ",
+    "verified": false
+  },
+  "5000-confirmation-n": {
+    "thai": "การยืนยัน, หนังสือยืนยัน",
+    "exampleEn": "You will receive confirmation by email.",
+    "exampleTh": "คุณจะได้รับการยืนยันทางอีเมล",
+    "verified": false
+  },
+  "5000-confront-v": {
+    "thai": "เผชิญหน้า",
+    "exampleEn": "She decided to confront her boss.",
+    "exampleTh": "เธอตัดสินใจเผชิญหน้ากับหัวหน้า",
+    "verified": false
+  },
+  "5000-confrontation-n": {
+    "thai": "การเผชิญหน้า, การปะทะ",
+    "exampleEn": "He always tries to avoid confrontation.",
+    "exampleTh": "เขาพยายามเลี่ยงการเผชิญหน้าเสมอ",
+    "verified": false
+  },
   "5000-confusion-n": {
     "thai": "ความสับสน",
     "exampleEn": "There was some confusion about the time.",
     "exampleTh": "เกิดความสับสนเรื่องเวลา",
+    "verified": false
+  },
+  "5000-congratulate-v": {
+    "thai": "แสดงความยินดี",
+    "exampleEn": "I congratulated her on her new job.",
+    "exampleTh": "ฉันแสดงความยินดีกับงานใหม่ของเธอ",
+    "verified": false
+  },
+  "5000-congregation-n": {
+    "thai": "กลุ่มผู้มาร่วมพิธีในโบสถ์",
+    "exampleEn": "The congregation sang together.",
+    "exampleTh": "ผู้มาร่วมพิธีร้องเพลงพร้อมกัน",
+    "verified": false
+  },
+  "5000-congressional-adj": {
+    "thai": "เกี่ยวกับรัฐสภา (สหรัฐ)",
+    "exampleEn": "A congressional committee is studying the issue.",
+    "exampleTh": "คณะกรรมาธิการรัฐสภากำลังศึกษาเรื่องนี้",
+    "verified": false
+  },
+  "5000-connectivity-n": {
+    "thai": "การเชื่อมต่อ",
+    "exampleEn": "The village has poor internet connectivity.",
+    "exampleTh": "หมู่บ้านนี้มีการเชื่อมต่ออินเทอร์เน็ตไม่ดี",
+    "verified": false
+  },
+  "5000-conquer-v": {
+    "thai": "พิชิต, ยึดครอง, เอาชนะ",
+    "exampleEn": "The army conquered the city.",
+    "exampleTh": "กองทัพยึดเมืองได้",
+    "verified": false
+  },
+  "5000-conscience-n": {
+    "thai": "มโนธรรม, ความรู้สึกผิดชอบชั่วดี",
+    "exampleEn": "My conscience is clear.",
+    "exampleTh": "ฉันไม่มีอะไรต้องละอายใจ",
+    "verified": false
+  },
+  "5000-consciousness-n": {
+    "thai": "ความรู้สึกตัว, สติ, ความตระหนัก",
+    "exampleEn": "He lost consciousness after the fall.",
+    "exampleTh": "เขาหมดสติหลังจากหกล้ม",
+    "verified": false
+  },
+  "5000-consecutive-adj": {
+    "thai": "ติดต่อกัน",
+    "exampleEn": "It rained for five consecutive days.",
+    "exampleTh": "ฝนตกติดต่อกันห้าวัน",
+    "verified": false
+  },
+  "5000-consensus-n": {
+    "thai": "ฉันทามติ, ความเห็นพ้องต้องกัน",
+    "exampleEn": "There is no consensus on this issue.",
+    "exampleTh": "เรื่องนี้ยังไม่มีความเห็นพ้องกัน",
+    "verified": false
+  },
+  "5000-consent-n": {
+    "thai": "ความยินยอม",
+    "exampleEn": "You need your parents' consent.",
+    "exampleTh": "คุณต้องได้รับความยินยอมจากพ่อแม่",
+    "verified": false
+  },
+  "5000-consent-v": {
+    "thai": "ยินยอม",
+    "exampleEn": "The patient consented to the operation.",
+    "exampleTh": "ผู้ป่วยยินยอมให้ผ่าตัด",
     "verified": false
   },
   "5000-consequently-adv": {
@@ -24497,6 +25085,12 @@
     "exampleTh": "เธอทำงานด้านการอนุรักษ์สัตว์ป่า",
     "verified": false
   },
+  "5000-conserve-v": {
+    "thai": "อนุรักษ์, ประหยัด",
+    "exampleEn": "We must conserve water.",
+    "exampleTh": "เราต้องประหยัดน้ำ",
+    "verified": false
+  },
   "5000-considerable-adj": {
     "thai": "จำนวนมาก, พอสมควร",
     "exampleEn": "The project cost a considerable amount of money.",
@@ -24507,6 +25101,12 @@
     "thai": "อย่างมาก",
     "exampleEn": "It is considerably colder today.",
     "exampleTh": "วันนี้อากาศหนาวกว่ามาก",
+    "verified": false
+  },
+  "5000-consistency-n": {
+    "thai": "ความสม่ำเสมอ, ความข้น",
+    "exampleEn": "The team lacks consistency.",
+    "exampleTh": "ทีมนี้ขาดความสม่ำเสมอ",
     "verified": false
   },
   "5000-consistently-adv": {
