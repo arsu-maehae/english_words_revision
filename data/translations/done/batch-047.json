@@ -1,0 +1,606 @@
+{
+  "batch": "047",
+  "entries": {
+    "5000-ash-n": {
+      "thai": "ขี้เถ้า, เถ้าถ่าน, อัฐิ",
+      "exampleEn": "The volcano covered the town in ash.",
+      "exampleTh": "ภูเขาไฟพ่นเถ้าถ่านปกคลุมเมือง",
+      "verified": false
+    },
+    "5000-aspiration-n": {
+      "thai": "ความมุ่งมาดปรารถนา, ความใฝ่ฝัน",
+      "exampleEn": "She has aspirations to be a writer.",
+      "exampleTh": "เธอใฝ่ฝันอยากเป็นนักเขียน",
+      "verified": false
+    },
+    "5000-aspire-v": {
+      "thai": "ใฝ่ฝัน, มุ่งมาดปรารถนา",
+      "exampleEn": "He aspires to run his own business.",
+      "exampleTh": "เขาใฝ่ฝันอยากมีธุรกิจของตัวเอง",
+      "verified": false
+    },
+    "5000-assassination-n": {
+      "thai": "การลอบสังหาร",
+      "exampleEn": "The assassination shocked the world.",
+      "exampleTh": "การลอบสังหารครั้งนั้นทำให้คนทั้งโลกตกตะลึง",
+      "verified": false
+    },
+    "5000-assault-n": {
+      "thai": "การทำร้ายร่างกาย, การจู่โจม",
+      "exampleEn": "He was charged with assault.",
+      "exampleTh": "เขาถูกตั้งข้อหาทำร้ายร่างกาย",
+      "verified": false
+    },
+    "5000-assault-v": {
+      "thai": "ทำร้ายร่างกาย, จู่โจม",
+      "exampleEn": "The guard was assaulted last night.",
+      "exampleTh": "ยามถูกทำร้ายร่างกายเมื่อคืน",
+      "verified": false
+    },
+    "5000-assemble-v": {
+      "thai": "รวมตัวกัน, ประกอบชิ้นส่วน, รวบรวม",
+      "exampleEn": "The students assembled in the hall.",
+      "exampleTh": "นักเรียนมารวมตัวกันในหอประชุม",
+      "verified": false
+    },
+    "5000-assembly-n": {
+      "thai": "การประชุมรวม, สภา, การประกอบชิ้นส่วน",
+      "exampleEn": "The school holds an assembly every Monday.",
+      "exampleTh": "โรงเรียนจัดประชุมรวมทุกวันจันทร์",
+      "verified": false
+    },
+    "5000-assert-v": {
+      "thai": "ยืนยันหนักแน่น, แสดงสิทธิ์หรืออำนาจ",
+      "exampleEn": "He asserted that he was innocent.",
+      "exampleTh": "เขายืนยันหนักแน่นว่าเขาบริสุทธิ์",
+      "verified": false
+    },
+    "5000-assertion-n": {
+      "thai": "การยืนยัน, คำกล่าวอ้าง",
+      "exampleEn": "There is no evidence for his assertion.",
+      "exampleTh": "ไม่มีหลักฐานรองรับคำกล่าวอ้างของเขา",
+      "verified": false
+    },
+    "5000-assurance-n": {
+      "thai": "คำรับรอง, คำมั่น",
+      "exampleEn": "He gave me his assurance that it was safe.",
+      "exampleTh": "เขารับรองกับฉันว่าปลอดภัย",
+      "verified": false
+    },
+    "5000-asylum-n": {
+      "thai": "การลี้ภัย, สถานสงเคราะห์",
+      "exampleEn": "The family asked for political asylum.",
+      "exampleTh": "ครอบครัวนี้ขอลี้ภัยทางการเมือง",
+      "verified": false
+    },
+    "5000-attain-v": {
+      "thai": "บรรลุ, ได้มาซึ่ง",
+      "exampleEn": "She attained the rank of captain.",
+      "exampleTh": "เธอได้เลื่อนขึ้นถึงยศร้อยเอก",
+      "verified": false
+    },
+    "5000-attendance-n": {
+      "thai": "การเข้าร่วม, จำนวนผู้เข้าร่วม",
+      "exampleEn": "Attendance at the meeting was low.",
+      "exampleTh": "มีผู้เข้าประชุมน้อย",
+      "verified": false
+    },
+    "5000-attribute-n": {
+      "thai": "คุณลักษณะ, คุณสมบัติ",
+      "exampleEn": "Patience is an important attribute.",
+      "exampleTh": "ความอดทนเป็นคุณสมบัติสำคัญ",
+      "verified": false
+    },
+    "5000-attribute-v": {
+      "thai": "ถือว่าเป็นผลมาจาก, ระบุว่าเป็นผลงานของ",
+      "exampleEn": "He attributes his success to hard work.",
+      "exampleTh": "เขาบอกว่าความสำเร็จมาจากการทำงานหนัก",
+      "verified": false
+    },
+    "5000-auction-n": {
+      "thai": "การประมูล",
+      "exampleEn": "The house was sold at auction.",
+      "exampleTh": "บ้านหลังนี้ขายโดยการประมูล",
+      "verified": false
+    },
+    "5000-audit-n": {
+      "thai": "การตรวจสอบบัญชี, การตรวจประเมิน",
+      "exampleEn": "The company has an annual audit.",
+      "exampleTh": "บริษัทมีการตรวจสอบบัญชีประจำปี",
+      "verified": false
+    },
+    "5000-authentic-adj": {
+      "thai": "ของแท้, ดั้งเดิม, น่าเชื่อถือ",
+      "exampleEn": "The restaurant serves authentic Thai food.",
+      "exampleTh": "ร้านนี้ขายอาหารไทยต้นตำรับ",
+      "verified": false
+    },
+    "5000-authorize-v": {
+      "thai": "อนุญาต, มอบอำนาจ",
+      "exampleEn": "Who authorized this payment?",
+      "exampleTh": "ใครอนุมัติการจ่ายเงินครั้งนี้",
+      "verified": false
+    },
+    "5000-auto-n": {
+      "thai": "รถยนต์",
+      "exampleEn": "He works in the auto industry.",
+      "exampleTh": "เขาทำงานในอุตสาหกรรมรถยนต์",
+      "verified": false
+    },
+    "5000-autonomy-n": {
+      "thai": "อิสระในการปกครองตนเอง, ความเป็นอิสระในการตัดสินใจ",
+      "exampleEn": "Teachers want more autonomy.",
+      "exampleTh": "ครูต้องการอิสระในการตัดสินใจมากขึ้น",
+      "verified": false
+    },
+    "5000-availability-n": {
+      "thai": "การมีให้ใช้บริการ, ความว่าง",
+      "exampleEn": "Please check the availability of rooms.",
+      "exampleTh": "กรุณาตรวจสอบว่ามีห้องว่างหรือไม่",
+      "verified": false
+    },
+    "5000-await-v": {
+      "thai": "รอคอย",
+      "exampleEn": "Many people are awaiting the results.",
+      "exampleTh": "หลายคนกำลังรอคอยผล",
+      "verified": false
+    },
+    "5000-awkward-adj": {
+      "thai": "น่าอึดอัด, เก้งก้าง, จัดการยาก",
+      "exampleEn": "There was an awkward silence.",
+      "exampleTh": "เกิดความเงียบอันน่าอึดอัด",
+      "verified": false
+    },
+    "5000-backdrop-n": {
+      "thai": "ฉากหลัง, ภูมิหลัง",
+      "exampleEn": "The mountains form a beautiful backdrop.",
+      "exampleTh": "ภูเขาเป็นฉากหลังที่สวยงาม",
+      "verified": false
+    },
+    "5000-backing-n": {
+      "thai": "การสนับสนุน, วัสดุรองหลัง",
+      "exampleEn": "The plan has the backing of the mayor.",
+      "exampleTh": "แผนนี้ได้รับการสนับสนุนจากนายกเทศมนตรี",
+      "verified": false
+    },
+    "5000-backup-n": {
+      "thai": "ข้อมูลสำรอง, กำลังเสริม",
+      "exampleEn": "Make a backup of your files.",
+      "exampleTh": "ทำข้อมูลสำรองของไฟล์คุณไว้",
+      "verified": false
+    },
+    "5000-bail-n": {
+      "thai": "การประกันตัว, เงินประกันตัว",
+      "exampleEn": "He was released on bail.",
+      "exampleTh": "เขาได้รับการประกันตัวออกไป",
+      "verified": false
+    },
+    "5000-ballot-n": {
+      "thai": "การลงคะแนนลับ, บัตรเลือกตั้ง",
+      "exampleEn": "The leader is chosen by secret ballot.",
+      "exampleTh": "ผู้นำได้รับเลือกด้วยการลงคะแนนลับ",
+      "verified": false
+    },
+    "5000-bang-n": {
+      "thai": "เสียงดังปัง, การกระแทก",
+      "exampleEn": "The door shut with a bang.",
+      "exampleTh": "ประตูปิดดังปัง",
+      "verified": false
+    },
+    "5000-bang-v": {
+      "thai": "ทุบ, กระแทก",
+      "exampleEn": "He banged on the door.",
+      "exampleTh": "เขาทุบประตูเสียงดัง",
+      "verified": false
+    },
+    "5000-bankruptcy-n": {
+      "thai": "การล้มละลาย",
+      "exampleEn": "The company is facing bankruptcy.",
+      "exampleTh": "บริษัทกำลังจะล้มละลาย",
+      "verified": false
+    },
+    "5000-banner-n": {
+      "thai": "ป้ายผ้า, แบนเนอร์",
+      "exampleEn": "The fans carried a large banner.",
+      "exampleTh": "แฟน ๆ ถือป้ายผ้าผืนใหญ่",
+      "verified": false
+    },
+    "5000-bare-adj": {
+      "thai": "เปลือยเปล่า, โล่ง, เพียงแค่ขั้นต่ำ",
+      "exampleEn": "The children ran in bare feet.",
+      "exampleTh": "เด็ก ๆ วิ่งเท้าเปล่า",
+      "verified": false
+    },
+    "5000-barrel-n": {
+      "thai": "ถังกลมใหญ่, บาร์เรล, ลำกล้องปืน",
+      "exampleEn": "The price of a barrel of oil fell.",
+      "exampleTh": "ราคาน้ำมันต่อบาร์เรลลดลง",
+      "verified": false
+    },
+    "5000-bass-n": {
+      "thai": "เสียงเบส, กีตาร์เบส, เสียงร้องต่ำ",
+      "exampleEn": "He plays bass in a rock band.",
+      "exampleTh": "เขาเล่นเบสในวงร็อก",
+      "verified": false
+    },
+    "5000-bat-v": {
+      "thai": "ตีลูก (ด้วยไม้)",
+      "exampleEn": "It's your turn to bat.",
+      "exampleTh": "ถึงตาคุณตีแล้ว",
+      "verified": false
+    },
+    "5000-battlefield-n": {
+      "thai": "สนามรบ",
+      "exampleEn": "Many soldiers died on the battlefield.",
+      "exampleTh": "ทหารจำนวนมากเสียชีวิตในสนามรบ",
+      "verified": false
+    },
+    "5000-beam-n": {
+      "thai": "ลำแสง, คาน",
+      "exampleEn": "A beam of light came through the window.",
+      "exampleTh": "ลำแสงส่องลอดหน้าต่างเข้ามา",
+      "verified": false
+    },
+    "5000-beast-n": {
+      "thai": "สัตว์ร้าย, สัตว์ใหญ่",
+      "exampleEn": "The story is about a terrible beast.",
+      "exampleTh": "นิทานเรื่องนี้เกี่ยวกับอสูรร้าย",
+      "verified": false
+    },
+    "5000-behalf-n": {
+      "thai": "ในนามของ, แทน",
+      "exampleEn": "I am writing on behalf of my mother.",
+      "exampleTh": "ฉันเขียนมาในนามของแม่",
+      "verified": false
+    },
+    "5000-behavioral-adj": {
+      "thai": "เกี่ยวกับพฤติกรรม",
+      "exampleEn": "The child has behavioral problems.",
+      "exampleTh": "เด็กคนนี้มีปัญหาด้านพฤติกรรม",
+      "verified": false
+    },
+    "5000-beloved-adj": {
+      "thai": "เป็นที่รักยิ่ง",
+      "exampleEn": "He lost his beloved wife last year.",
+      "exampleTh": "เขาสูญเสียภรรยาสุดที่รักไปเมื่อปีที่แล้ว",
+      "verified": false
+    },
+    "5000-bench-n": {
+      "thai": "ม้านั่งยาว, ที่นั่งตัวสำรอง",
+      "exampleEn": "We sat on a bench in the park.",
+      "exampleTh": "เรานั่งบนม้านั่งในสวนสาธารณะ",
+      "verified": false
+    },
+    "5000-benchmark-n": {
+      "thai": "เกณฑ์มาตรฐานอ้างอิง",
+      "exampleEn": "This result sets a new benchmark.",
+      "exampleTh": "ผลงานนี้สร้างมาตรฐานใหม่",
+      "verified": false
+    },
+    "5000-beneath-prep": {
+      "thai": "ข้างใต้, เบื้องล่าง",
+      "exampleEn": "The boat sank beneath the waves.",
+      "exampleTh": "เรือจมลงใต้เกลียวคลื่น",
+      "verified": false
+    },
+    "5000-beneficiary-n": {
+      "thai": "ผู้ได้รับประโยชน์, ผู้รับผลประโยชน์",
+      "exampleEn": "She is the sole beneficiary of the will.",
+      "exampleTh": "เธอเป็นผู้รับผลประโยชน์ตามพินัยกรรมแต่เพียงผู้เดียว",
+      "verified": false
+    },
+    "5000-betray-v": {
+      "thai": "ทรยศ, หักหลัง, เผยให้เห็น",
+      "exampleEn": "He betrayed his best friend.",
+      "exampleTh": "เขาหักหลังเพื่อนสนิทของตัวเอง",
+      "verified": false
+    },
+    "5000-beverage-n": {
+      "thai": "เครื่องดื่ม",
+      "exampleEn": "Hot beverages are served on the train.",
+      "exampleTh": "บนรถไฟมีเครื่องดื่มร้อนบริการ",
+      "verified": false
+    },
+    "5000-bind-v": {
+      "thai": "มัด, ผูกพัน, ยึดเข้าด้วยกัน",
+      "exampleEn": "They bound his hands with rope.",
+      "exampleTh": "พวกเขาเอาเชือกมัดมือเขา",
+      "verified": false
+    },
+    "5000-biography-n": {
+      "thai": "ชีวประวัติ",
+      "exampleEn": "I am reading a biography of a scientist.",
+      "exampleTh": "ฉันกำลังอ่านชีวประวัติของนักวิทยาศาสตร์คนหนึ่ง",
+      "verified": false
+    },
+    "5000-bishop-n": {
+      "thai": "พระสังฆราช, บิชอป",
+      "exampleEn": "The bishop led the service.",
+      "exampleTh": "บิชอปเป็นผู้นำพิธี",
+      "verified": false
+    },
+    "5000-bizarre-adj": {
+      "thai": "แปลกประหลาดพิสดาร",
+      "exampleEn": "It was a bizarre story.",
+      "exampleTh": "เป็นเรื่องที่แปลกพิสดารมาก",
+      "verified": false
+    },
+    "5000-blade-n": {
+      "thai": "ใบมีด, ใบพัด, ใบหญ้า",
+      "exampleEn": "The blade of this knife is very sharp.",
+      "exampleTh": "ใบมีดเล่มนี้คมมาก",
+      "verified": false
+    },
+    "5000-blast-n": {
+      "thai": "การระเบิด, แรงระเบิด, ลมกระโชก",
+      "exampleEn": "The blast broke all the windows.",
+      "exampleTh": "แรงระเบิดทำให้หน้าต่างแตกทุกบาน",
+      "verified": false
+    },
+    "5000-blast-v": {
+      "thai": "ระเบิด, เปิดเสียงดังลั่น",
+      "exampleEn": "They blasted a tunnel through the rock.",
+      "exampleTh": "พวกเขาระเบิดหินเจาะอุโมงค์",
+      "verified": false
+    },
+    "5000-bleed-v": {
+      "thai": "เลือดออก",
+      "exampleEn": "His nose began to bleed.",
+      "exampleTh": "เลือดกำเดาของเขาเริ่มไหล",
+      "verified": false
+    },
+    "5000-blend-n": {
+      "thai": "ส่วนผสม, การผสมผสาน",
+      "exampleEn": "This coffee is a special blend.",
+      "exampleTh": "กาแฟนี้เป็นสูตรผสมพิเศษ",
+      "verified": false
+    },
+    "5000-blend-v": {
+      "thai": "ผสมให้เข้ากัน, กลมกลืน",
+      "exampleEn": "Blend the fruit with some milk.",
+      "exampleTh": "ปั่นผลไม้กับนมให้เข้ากัน",
+      "verified": false
+    },
+    "5000-bless-v": {
+      "thai": "อวยพร, ให้ศีลให้พร",
+      "exampleEn": "The monk blessed the new house.",
+      "exampleTh": "พระสงฆ์เจิมและให้พรบ้านหลังใหม่",
+      "verified": false
+    },
+    "5000-blessing-n": {
+      "thai": "พร, สิ่งที่โชคดี, ความเห็นชอบ",
+      "exampleEn": "The rain was a blessing for the farmers.",
+      "exampleTh": "ฝนครั้งนี้เป็นพรสำหรับชาวนา",
+      "verified": false
+    },
+    "5000-blow-n": {
+      "thai": "การชก, การกระทบกระเทือนใจ",
+      "exampleEn": "He received a blow to the head.",
+      "exampleTh": "เขาถูกตีที่ศีรษะ",
+      "verified": false
+    },
+    "5000-boast-v": {
+      "thai": "คุยโว, โอ้อวด, ภูมิใจที่มี",
+      "exampleEn": "He likes to boast about his car.",
+      "exampleTh": "เขาชอบคุยโวเรื่องรถของตัวเอง",
+      "verified": false
+    },
+    "5000-bolster-v": {
+      "thai": "เสริม, หนุนให้เข้มแข็งขึ้น",
+      "exampleEn": "The win bolstered the team's confidence.",
+      "exampleTh": "ชัยชนะช่วยเสริมความมั่นใจให้ทีม",
+      "verified": false
+    },
+    "5000-bonus-n": {
+      "thai": "โบนัส, ของแถมที่ดี",
+      "exampleEn": "Staff received a bonus at New Year.",
+      "exampleTh": "พนักงานได้โบนัสตอนปีใหม่",
+      "verified": false
+    },
+    "5000-booking-n": {
+      "thai": "การจอง",
+      "exampleEn": "I made a booking for two nights.",
+      "exampleTh": "ฉันจองไว้สองคืน",
+      "verified": false
+    },
+    "5000-boom-n": {
+      "thai": "ช่วงเฟื่องฟู, เสียงดังกึกก้อง",
+      "exampleEn": "The city saw a building boom.",
+      "exampleTh": "เมืองนี้มีช่วงที่การก่อสร้างเฟื่องฟู",
+      "verified": false
+    },
+    "5000-boost-n": {
+      "thai": "แรงกระตุ้น, การเพิ่มขึ้น",
+      "exampleEn": "The news gave us a real boost.",
+      "exampleTh": "ข่าวนั้นทำให้เรามีกำลังใจขึ้นมาก",
+      "verified": false
+    },
+    "5000-boost-v": {
+      "thai": "กระตุ้น, เพิ่ม",
+      "exampleEn": "Advertising can boost sales.",
+      "exampleTh": "การโฆษณาช่วยเพิ่มยอดขายได้",
+      "verified": false
+    },
+    "5000-bounce-v": {
+      "thai": "เด้ง, กระดอน",
+      "exampleEn": "The ball bounced off the wall.",
+      "exampleTh": "ลูกบอลกระดอนออกจากกำแพง",
+      "verified": false
+    },
+    "5000-boundary-n": {
+      "thai": "เขตแดน, ขอบเขต",
+      "exampleEn": "The river marks the boundary of the farm.",
+      "exampleTh": "แม่น้ำเป็นแนวเขตของฟาร์ม",
+      "verified": false
+    },
+    "5000-bout-n": {
+      "thai": "ช่วงที่ป่วย, ช่วงที่เกิดอาการ, การแข่งขันชกมวย",
+      "exampleEn": "She had a bout of flu.",
+      "exampleTh": "เธอป่วยเป็นไข้หวัดใหญ่อยู่ช่วงหนึ่ง",
+      "verified": false
+    },
+    "5000-bow-n": {
+      "thai": "การโค้งคำนับ, โบว์, คันธนู",
+      "exampleEn": "The actor took a bow.",
+      "exampleTh": "นักแสดงโค้งคำนับ",
+      "verified": false
+    },
+    "5000-bow-v": {
+      "thai": "โค้งคำนับ, ก้มศีรษะ",
+      "exampleEn": "He bowed to the audience.",
+      "exampleTh": "เขาโค้งคำนับผู้ชม",
+      "verified": false
+    },
+    "5000-breach-n": {
+      "thai": "การละเมิด, การฝ่าฝืน, รอยแตก",
+      "exampleEn": "This is a breach of contract.",
+      "exampleTh": "นี่เป็นการผิดสัญญา",
+      "verified": false
+    },
+    "5000-breach-v": {
+      "thai": "ละเมิด, ฝ่าฝืน, ทำให้ทะลุ",
+      "exampleEn": "The company breached safety rules.",
+      "exampleTh": "บริษัทฝ่าฝืนกฎความปลอดภัย",
+      "verified": false
+    },
+    "5000-breakdown-n": {
+      "thai": "การเสีย, การล้มเหลว, การแจกแจงรายละเอียด",
+      "exampleEn": "We had a breakdown on the motorway.",
+      "exampleTh": "รถเราเสียบนทางด่วน",
+      "verified": false
+    },
+    "5000-breakthrough-n": {
+      "thai": "ความก้าวหน้าครั้งสำคัญ",
+      "exampleEn": "Scientists have made a major breakthrough.",
+      "exampleTh": "นักวิทยาศาสตร์ค้นพบความก้าวหน้าครั้งสำคัญ",
+      "verified": false
+    },
+    "5000-breed-n": {
+      "thai": "สายพันธุ์",
+      "exampleEn": "What breed is your dog?",
+      "exampleTh": "หมาของคุณพันธุ์อะไร",
+      "verified": false
+    },
+    "5000-breed-v": {
+      "thai": "ผสมพันธุ์, เพาะพันธุ์, ก่อให้เกิด",
+      "exampleEn": "He breeds horses.",
+      "exampleTh": "เขาเพาะพันธุ์ม้า",
+      "verified": false
+    },
+    "5000-broadband-n": {
+      "thai": "อินเทอร์เน็ตความเร็วสูง, บรอดแบนด์",
+      "exampleEn": "The village now has broadband.",
+      "exampleTh": "ตอนนี้หมู่บ้านมีอินเทอร์เน็ตความเร็วสูงแล้ว",
+      "verified": false
+    },
+    "5000-browser-n": {
+      "thai": "เบราว์เซอร์",
+      "exampleEn": "Open the website in your browser.",
+      "exampleTh": "เปิดเว็บไซต์ในเบราว์เซอร์ของคุณ",
+      "verified": false
+    },
+    "5000-brutal-adj": {
+      "thai": "โหดเหี้ยม, ทารุณ",
+      "exampleEn": "It was a brutal attack.",
+      "exampleTh": "เป็นการทำร้ายที่โหดเหี้ยม",
+      "verified": false
+    },
+    "5000-buddy-n": {
+      "thai": "เพื่อนซี้",
+      "exampleEn": "He went out with his buddies.",
+      "exampleTh": "เขาออกไปเที่ยวกับเพื่อนซี้",
+      "verified": false
+    },
+    "5000-buffer-n": {
+      "thai": "ตัวกันกระแทก, ส่วนเผื่อไว้กันปัญหา, บัฟเฟอร์",
+      "exampleEn": "Savings act as a buffer against hard times.",
+      "exampleTh": "เงินออมเป็นกันชนยามลำบาก",
+      "verified": false
+    },
+    "5000-bulk-n": {
+      "thai": "ส่วนใหญ่, ปริมาณมาก, ขนาดใหญ่",
+      "exampleEn": "The bulk of the work is done.",
+      "exampleTh": "งานส่วนใหญ่เสร็จแล้ว",
+      "verified": false
+    },
+    "5000-bundle-n": {
+      "thai": "มัด, ห่อ, ชุด",
+      "exampleEn": "She carried a bundle of clothes.",
+      "exampleTh": "เธอหอบเสื้อผ้ามาห่อหนึ่ง",
+      "verified": false
+    },
+    "5000-bundle-v": {
+      "thai": "จำหน่ายรวมเป็นชุด, มัดรวม, รีบดันให้เข้าไป",
+      "exampleEn": "The software is bundled with the computer.",
+      "exampleTh": "ซอฟต์แวร์ขายรวมมากับคอมพิวเตอร์",
+      "verified": false
+    },
+    "5000-burden-n": {
+      "thai": "ภาระ",
+      "exampleEn": "I don't want to be a burden to you.",
+      "exampleTh": "ฉันไม่อยากเป็นภาระของคุณ",
+      "verified": false
+    },
+    "5000-burial-n": {
+      "thai": "การฝังศพ, พิธีฝัง",
+      "exampleEn": "The burial took place on Friday.",
+      "exampleTh": "พิธีฝังศพมีขึ้นเมื่อวันศุกร์",
+      "verified": false
+    },
+    "5000-burst-v": {
+      "thai": "แตก, ระเบิดออก, พรวดพราด",
+      "exampleEn": "The balloon burst.",
+      "exampleTh": "ลูกโป่งแตก",
+      "verified": false
+    },
+    "5000-buzz-n": {
+      "thai": "เสียงหึ่ง, ความคึกคักตื่นเต้น",
+      "exampleEn": "I heard the buzz of a bee.",
+      "exampleTh": "ฉันได้ยินเสียงผึ้งบินหึ่ง ๆ",
+      "verified": false
+    },
+    "5000-buzz-v": {
+      "thai": "ส่งเสียงหึ่ง, คึกคัก",
+      "exampleEn": "Flies buzzed around the food.",
+      "exampleTh": "แมลงวันบินหึ่ง ๆ รอบอาหาร",
+      "verified": false
+    },
+    "5000-cabinet-n": {
+      "thai": "ตู้, คณะรัฐมนตรี",
+      "exampleEn": "The cups are in the kitchen cabinet.",
+      "exampleTh": "ถ้วยอยู่ในตู้ครัว",
+      "verified": false
+    },
+    "5000-calculation-n": {
+      "thai": "การคำนวณ",
+      "exampleEn": "According to my calculations, we have enough.",
+      "exampleTh": "ตามที่ฉันคำนวณ เรามีพอ",
+      "verified": false
+    },
+    "5000-cancellation-n": {
+      "thai": "การยกเลิก",
+      "exampleEn": "The storm led to the cancellation of flights.",
+      "exampleTh": "พายุทำให้เที่ยวบินถูกยกเลิก",
+      "verified": false
+    },
+    "5000-canvas-n": {
+      "thai": "ผ้าใบ, ผืนผ้าใบสำหรับวาดภาพ",
+      "exampleEn": "The bag is made of canvas.",
+      "exampleTh": "กระเป๋าใบนี้ทำจากผ้าใบ",
+      "verified": false
+    },
+    "5000-capability-n": {
+      "thai": "ความสามารถ, ขีดความสามารถ",
+      "exampleEn": "The task is beyond my capability.",
+      "exampleTh": "งานนี้เกินความสามารถของฉัน",
+      "verified": false
+    },
+    "5000-capitalism-n": {
+      "thai": "ระบบทุนนิยม",
+      "exampleEn": "The book criticizes capitalism.",
+      "exampleTh": "หนังสือเล่มนี้วิจารณ์ระบบทุนนิยม",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
