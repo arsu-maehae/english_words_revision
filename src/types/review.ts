@@ -24,6 +24,13 @@ export type ReviewLogEntry = Omit<ReviewLog, 'due' | 'review'> & {
    * Not indexed (no schema change).
    */
   durationMs?: number
+  /** `${cardId}@${reviewedAt}`: the same on every device. Set by the repository. */
+  syncId?: string
+  /**
+   * Only on a log that was brought back after being deleted: it has to be newer
+   * than the deletion. Otherwise a log never changes and `reviewedAt` is its time.
+   */
+  updatedAt?: number
 }
 
 /** A review log row before the database assigns its id. */

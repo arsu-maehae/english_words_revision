@@ -18,4 +18,6 @@ export type StoredCard = Omit<Card, 'due' | 'last_review'> & {
   due: number
   /** Epoch ms. Absent until the first review. */
   last_review?: number
+  /** Epoch ms of the last write, for sync. Set by the repository. */
+  updatedAt?: number
 }

@@ -23,7 +23,7 @@ export function toStoredCard(wordId: string, direction: Direction, card: Card): 
 
 /** Stored shape -> ts-fsrs Card (epoch ms become Dates). */
 export function fromStoredCard(stored: StoredCard): Card {
-  const { id, wordId, direction, due, last_review, ...rest } = stored
+  const { id, wordId, direction, due, last_review, updatedAt, ...rest } = stored
   return {
     ...rest,
     due: new Date(due),
@@ -40,6 +40,6 @@ export function toStoredReviewLog(cardId: string, log: ReviewLog): NewReviewLogE
 
 /** Stored review log -> ts-fsrs ReviewLog. */
 export function fromStoredReviewLog(entry: ReviewLogEntry): ReviewLog {
-  const { id, cardId, reviewedAt, due, durationMs, ...rest } = entry
+  const { id, cardId, reviewedAt, due, durationMs, syncId, updatedAt, ...rest } = entry
   return { ...rest, due: new Date(due), review: new Date(reviewedAt) }
 }

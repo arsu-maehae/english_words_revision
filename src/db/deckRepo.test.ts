@@ -35,7 +35,13 @@ describe('deckRepo', () => {
   it('updates name, description and words', async () => {
     const deck = await deckRepo.createDeck({ name: 'Old', wordIds: ['a'] })
     expect(await deckRepo.updateDeck(deck.id, { name: 'New', wordIds: ['a', 'b'] })).toBe(true)
-    expect(await deckRepo.getDeck(deck.id)).toEqual({ ...deck, name: 'New', wordIds: ['a', 'b'] })
+    expect(await deckRepo.getDeck(deck.id)).toEqual({
+      ...deck,
+      name: 'New',
+      wordIds: ['a', 'b'],
+      updatedAt: expect.any(Number) as number,
+    })
+    expect((await deckRepo.getDeck(deck.id))?.updatedAt).toBeGreaterThan(deck.updatedAt ?? 0)
   })
 
   it('reports false when updating a deck that does not exist', async () => {

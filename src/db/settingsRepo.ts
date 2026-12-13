@@ -1,11 +1,14 @@
 import { detectUiLanguage } from '../i18n/translate.ts'
+import { nextStamp } from '../lib/sync/stamp.ts'
 import {
   defaultSettings,
   SETTINGS_KEY,
+  SYNCED_SETTINGS,
   type Settings,
   type StoredSettings,
 } from '../types/settings.ts'
 import { db } from './db.ts'
+import { enqueue, metaTables } from './syncMeta.ts'
 
 /** Defaults, overridden by whatever fields the stored row has. */
 function merge(row: StoredSettings | undefined): Settings {
@@ -50,11 +53,25 @@ export function ensure(): Promise<void> {
   })
 }
 
-/** Change some settings. Returns the full settings after the change. */
+/**
+ * Change some settings. Returns the full settings after the change. Only a
+ * change to a synced setting makes this device's settings newer than others'.
+ */
 export function update(patch: Partial<Settings>): Promise<Settings> {
-  return db.transaction('rw', db.settings, async () => {
-    const next: Settings = { ...merge(await db.settings.get(SETTINGS_KEY)), ...patch }
-    await db.settings.put({ key: SETTINGS_KEY, ...next })
+  return db.transaction('rw', [db.settings, ...metaTables()], async () => {
+    const row = await db.settings.get(SETTINGS_KEY)
+    const current = merge(row)
+    const next: Settings = { ...current, ...patch }
+    const changed = SYNCED_SETTINGS.some(
+      (field) => JSON.stringify(current[field]) !== JSON.stringify(next[field]),
+    )
+    const updatedAt = changed ? nextStamp(Date.now(), row?.updatedAt) : row?.updatedAt
+    await db.settings.put({
+      key: SETTINGS_KEY,
+      ...next,
+      ...(updatedAt === undefined ? {} : { updatedAt }),
+    })
+    if (changed) await enqueue('settings', [SETTINGS_KEY])
     return next
   })
 }

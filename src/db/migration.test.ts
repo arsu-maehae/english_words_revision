@@ -45,15 +45,17 @@ describe('schema v1 -> v2 upgrade', () => {
 
     const v2 = createDatabase(name)
     await v2.open()
-    expect(v2.verno).toBe(3) // opens straight at the latest version
+    expect(v2.verno).toBe(4) // opens straight at the latest version
     expect(await v2.cards.count()).toBe(2)
-    expect(await v2.cards.get(a.card.id)).toEqual(a.card)
-    expect(await v2.cards.get(b.card.id)).toEqual(b.card)
+    // Version 4 added a time to each row; nothing else changed.
+    expect(await v2.cards.get(a.card.id)).toEqual({ ...a.card, updatedAt: a.card.last_review })
+    expect(await v2.cards.get(b.card.id)).toEqual({ ...b.card, updatedAt: b.card.last_review })
     expect(await v2.reviewLogs.count()).toBe(3)
     expect(await v2.settings.get('app')).toEqual({
       key: 'app',
       newCardsPerDay: 7,
       uiLanguage: 'th',
+      updatedAt: 1,
     })
     expect(await v2.customDecks.count()).toBe(1)
     expect((await v2.wordEdits.get('3000-a-n'))?.thai).toBe('ก')
@@ -94,7 +96,17 @@ describe('schema v1 -> v2 upgrade', () => {
     const database = createDatabase(name)
     await database.open()
     expect(database.tables.map((t) => t.name).sort()).toEqual(
-      ['cards', 'customDecks', 'ignoredWords', 'reviewLogs', 'settings', 'wordEdits'].sort(),
+      [
+        'cards',
+        'customDecks',
+        'ignoredWords',
+        'outbox',
+        'reviewLogs',
+        'settings',
+        'syncState',
+        'tombstones',
+        'wordEdits',
+      ].sort(),
     )
     expect(database.reviewLogs.schema.idxByName['[cardId+reviewedAt]']).toBeDefined()
     expect(database.cards.schema.idxByName['[direction+due]']).toBeDefined()
@@ -135,11 +147,15 @@ describe('schema v2 -> v3 upgrade', () => {
 
     const v3 = createDatabase(name)
     await v3.open()
-    expect(v3.verno).toBe(3)
+    expect(v3.verno).toBe(4)
     expect(Object.keys(snapshot)).toHaveLength(5)
     for (const [table, rows] of Object.entries(snapshot)) {
       expect(rows.length).toBeGreaterThan(0)
-      expect(await v3.table(table).toArray()).toEqual(rows)
+      // Without the fields version 4 added, every row is as it was.
+      const now = (await v3.table<Record<string, unknown>>(table).toArray()).map(
+        ({ syncId: _, updatedAt, ...row }) => (table === 'wordEdits' ? { ...row, updatedAt } : row),
+      )
+      expect(now).toEqual(rows)
     }
     v3.close()
     await v3.delete()

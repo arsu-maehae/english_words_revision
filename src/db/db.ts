@@ -1,9 +1,11 @@
-import Dexie, { type EntityTable } from 'dexie'
+import Dexie, { type EntityTable, type Table, type Transaction } from 'dexie'
+import { cardStamp, deckStamp, ignoredStamp, settingsStamp, syncIdOf } from '../lib/sync/stamp.ts'
 import type { StoredCard } from '../types/card.ts'
 import type { CustomDeck } from '../types/deck.ts'
 import type { IgnoredWord } from '../types/ignored.ts'
 import type { ReviewLogEntry } from '../types/review.ts'
 import type { StoredSettings } from '../types/settings.ts'
+import type { OutboxEntry, SyncKind, SyncState, Tombstone } from '../types/sync.ts'
 import type { WordEdit } from '../types/translation.ts'
 
 export const DB_NAME = 'vocab-srs'
@@ -19,6 +21,10 @@ export type VocabSrsDb = Dexie & {
   settings: EntityTable<StoredSettings, 'key'>
   wordEdits: EntityTable<WordEdit, 'wordId'>
   ignoredWords: EntityTable<IgnoredWord, 'wordId'>
+  // Sync bookkeeping, not user data: never in a backup.
+  outbox: Table<OutboxEntry, [SyncKind, string]>
+  tombstones: Table<Tombstone, [SyncKind, string]>
+  syncState: EntityTable<SyncState, 'key'>
 }
 
 /** Index definitions for schema version 1. */
@@ -48,12 +54,61 @@ export const SCHEMA_V3 = {
   ignoredWords: 'wordId',
 } as const
 
+/**
+ * Schema version 4: sync. Every synced row gets `updatedAt`, review logs get the
+ * device-independent `syncId` (indexed), and three bookkeeping tables are added:
+ * what to upload (`outbox`), what was deleted (`tombstones`) and where this
+ * device is up to (`syncState`).
+ */
+export const SCHEMA_V4 = {
+  reviewLogs: '++id, cardId, reviewedAt, [cardId+reviewedAt], syncId',
+  outbox: '[kind+key]',
+  tombstones: '[kind+key]',
+  syncState: 'key',
+} as const
+
+/** Fill in the v4 fields on the rows that are already there. */
+async function upgradeToV4(tx: Transaction): Promise<void> {
+  await tx
+    .table<StoredCard>('cards')
+    .toCollection()
+    .modify((card) => {
+      card.updatedAt = cardStamp(card)
+    })
+  await tx
+    .table<ReviewLogEntry>('reviewLogs')
+    .toCollection()
+    .modify((log) => {
+      log.syncId = syncIdOf(log)
+    })
+  await tx
+    .table<CustomDeck>('customDecks')
+    .toCollection()
+    .modify((deck) => {
+      deck.updatedAt = deckStamp(deck)
+    })
+  await tx
+    .table<IgnoredWord>('ignoredWords')
+    .toCollection()
+    .modify((row) => {
+      row.updatedAt = ignoredStamp(row)
+    })
+  await tx
+    .table<StoredSettings>('settings')
+    .toCollection()
+    .modify((row) => {
+      const updatedAt = settingsStamp(row)
+      if (updatedAt !== undefined) row.updatedAt = updatedAt
+    })
+}
+
 /** Build a database instance. Tests and future migrations can use other names. */
 export function createDatabase(name: string = DB_NAME): VocabSrsDb {
   const database = new Dexie(name) as VocabSrsDb
   database.version(1).stores(SCHEMA_V1)
   database.version(2).stores(SCHEMA_V2)
   database.version(3).stores(SCHEMA_V3)
+  database.version(4).stores(SCHEMA_V4).upgrade(upgradeToV4)
   return database
 }
 

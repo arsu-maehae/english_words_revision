@@ -515,7 +515,7 @@ describe('undo', () => {
     await waitFor(async () => {
       expect(await logs()).toHaveLength(0)
     })
-    expect(await stored()).toEqual([before])
+    expect(await stored()).toEqual([{ ...before, updatedAt: expect.any(Number) as number }])
   })
 
   it('Ctrl+Z and Cmd+Z undo too', async () => {
@@ -697,7 +697,12 @@ describe('queue rebuild and end screens', () => {
     })
 
     it('appears by itself once it is within 20 minutes', async () => {
-      vi.useFakeTimers({ shouldAdvanceTime: true })
+      // Not setImmediate: the fake IndexedDB runs on it, and a fake one runs its
+      // callbacks with no microtasks between, committing transactions too early.
+      vi.useFakeTimers({
+        shouldAdvanceTime: true,
+        toFake: ['Date', 'setTimeout', 'clearTimeout', 'setInterval', 'clearInterval'],
+      })
       await pending(25 * MIN)
       renderReview()
       expect(await screen.findByText('Next card in 25 min')).toBeInTheDocument()

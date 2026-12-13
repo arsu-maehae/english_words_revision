@@ -3,4 +3,6 @@ export interface IgnoredWord {
   wordId: string
   /** Epoch ms. */
   ignoredAt: number
+  /** Epoch ms of the last write, for sync. Set by the repository. */
+  updatedAt?: number
 }

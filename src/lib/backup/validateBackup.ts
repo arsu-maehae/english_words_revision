@@ -70,6 +70,7 @@ const SHAPES: Record<BackupTable, { key: string; shape: Shape }> = {
       reps: count,
       lapses: count,
       last_review: optional(isNumber),
+      updatedAt: optional(isNumber),
     },
   },
   reviewLogs: {
@@ -82,6 +83,8 @@ const SHAPES: Record<BackupTable, { key: string; shape: Shape }> = {
       last_elapsed_days: isNumber,
       reviewedAt: isNumber,
       durationMs: optional(isNumber),
+      syncId: optional(isId),
+      updatedAt: optional(isNumber),
     },
   },
   customDecks: {
@@ -92,6 +95,7 @@ const SHAPES: Record<BackupTable, { key: string; shape: Shape }> = {
       description: isString,
       wordIds: isArrayOf(isString),
       createdAt: isNumber,
+      updatedAt: optional(isNumber),
     },
   },
   settings: {
@@ -112,6 +116,7 @@ const SHAPES: Record<BackupTable, { key: string; shape: Shape }> = {
       lastBackupAt: optional(isNumber),
       backupReminderDismissedAt: optional(isNumber),
       welcomeDismissedAt: optional(isNumber),
+      updatedAt: optional(isNumber),
     },
   },
   wordEdits: {
@@ -127,7 +132,7 @@ const SHAPES: Record<BackupTable, { key: string; shape: Shape }> = {
   },
   ignoredWords: {
     key: 'wordId',
-    shape: { wordId: isId, ignoredAt: isNumber },
+    shape: { wordId: isId, ignoredAt: isNumber, updatedAt: optional(isNumber) },
   },
 }
 

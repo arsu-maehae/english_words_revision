@@ -32,17 +32,19 @@ async function seed() {
       ...(i === 1 ? {} : { durationMs: 1000 + i }),
     })
   }
-  await db.cards.add(toStoredCard('3000-cat', 'en-th', card))
-  await db.cards.add(toStoredCard('gone-word', 'th-en', createEmptyCard(new Date(NOW))))
+  await db.cards.add({ ...toStoredCard('3000-cat', 'en-th', card), updatedAt: NOW })
+  const unseen = toStoredCard('gone-word', 'th-en', createEmptyCard(new Date(NOW)))
+  await db.cards.add({ ...unseen, updatedAt: NOW })
   await db.customDecks.add({
     id: 'deck',
     name: 'Mine',
     description: 'two words',
     wordIds: ['3000-cat', '3000-dog'],
     createdAt: 5,
+    updatedAt: 6,
   })
   await db.wordEdits.add({ wordId: '3000-cat', thai: 'เหมียว', exampleEn: '', updatedAt: 9 })
-  await db.ignoredWords.add({ wordId: '3000-dog', ignoredAt: 11 })
+  await db.ignoredWords.add({ wordId: '3000-dog', ignoredAt: 11, updatedAt: 12 })
 }
 
 async function dump() {
@@ -76,7 +78,7 @@ describe('export and restore', () => {
 
     const backup = await exported()
     const before = await dump()
-    expect(backup.schemaVersion).toBe(3)
+    expect(backup.schemaVersion).toBe(4)
     expect(backup.counts.reviewLogs).toBe(2)
     expect((await settingsRepo.get()).lastBackupAt).toBe(NOW)
 

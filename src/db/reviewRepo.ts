@@ -1,16 +1,22 @@
+import { logStamp, syncIdOf } from '../lib/sync/stamp.ts'
 import type { StoredCard } from '../types/card.ts'
 import type { NewReviewLogEntry } from '../types/review.ts'
+import { writeCard } from './cardRepo.ts'
 import { db } from './db.ts'
+import { writeLog } from './reviewLogRepo.ts'
+import { bury, metaTables } from './syncMeta.ts'
+
+const tables = () => [db.cards, db.reviewLogs, ...metaTables()]
 
 /**
- * Save one answer: the updated card and its review log row, in ONE
- * transaction, so a crash can never leave a card changed without its log (or
- * the other way round). Returns the new log row's id.
+ * Save one answer: the updated card, its review log row and what must be
+ * uploaded, in ONE transaction, so a crash can never leave a card changed
+ * without its log (or the other way round). Returns the new log row's id.
  */
 export function saveReview(card: StoredCard, log: NewReviewLogEntry): Promise<number> {
-  return db.transaction('rw', db.cards, db.reviewLogs, async () => {
-    await db.cards.put(card)
-    return db.reviewLogs.add(log)
+  return db.transaction('rw', tables(), async () => {
+    await writeCard(card, Date.now())
+    return writeLog(log)
   })
 }
 
@@ -24,13 +30,23 @@ export interface UndoTarget {
 }
 
 /**
- * Take back one answer, in ONE transaction: put the previous card back exactly
- * as it was (or delete the card if the answer created it) and delete the log.
+ * Take back one answer, in ONE transaction: put the previous card back (or
+ * delete the card if the answer created it) and delete the log. Both changes
+ * are stamped as new, so that an answer already uploaded is taken back too.
  */
 export function undoReview({ cardId, previousCard, logId }: UndoTarget): Promise<void> {
-  return db.transaction('rw', db.cards, db.reviewLogs, async () => {
-    if (previousCard === undefined) await db.cards.delete(cardId)
-    else await db.cards.put(previousCard)
+  return db.transaction('rw', tables(), async () => {
+    const now = Date.now()
+    if (previousCard === undefined) {
+      const current = await db.cards.get(cardId)
+      await db.cards.delete(cardId)
+      await bury('card', [{ key: cardId, previous: current?.updatedAt }], now)
+    } else {
+      await writeCard(previousCard, now)
+    }
+    const log = await db.reviewLogs.get(logId)
+    if (log === undefined) return
     await db.reviewLogs.delete(logId)
+    await bury('reviewLog', [{ key: log.syncId ?? syncIdOf(log), previous: logStamp(log) }], now)
   })
 }

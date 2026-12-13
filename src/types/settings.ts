@@ -32,8 +32,24 @@ export function defaultSettings(): Settings {
   }
 }
 
+/**
+ * The settings that follow the user between devices. All the others (theme,
+ * language, and when things were dismissed or backed up) belong to the device
+ * and are NEVER synced.
+ */
+export const SYNCED_SETTINGS = [
+  'newCardsPerDay',
+  'maxReviewsPerDay',
+  'desiredRetention',
+  'directions',
+] as const
+
 /** Key of the single settings row. */
 export const SETTINGS_KEY = 'app'
 
 /** The settings row as stored. Missing fields fall back to the defaults. */
-export type StoredSettings = Partial<Settings> & { key: typeof SETTINGS_KEY }
+export type StoredSettings = Partial<Settings> & {
+  key: typeof SETTINGS_KEY
+  /** Epoch ms of the last change to a synced setting. Absent: never changed. */
+  updatedAt?: number
+}

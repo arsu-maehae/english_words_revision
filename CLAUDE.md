@@ -27,7 +27,8 @@ Vocab SRS: an Anki-style flashcard web app for learning English vocabulary (Oxfo
 ## Data architecture
 
 - **Vocabulary is static reference data. It is NEVER copied into IndexedDB.** The app fetches `src/data/vocab.json` at runtime (`loadVocab()` in `src/lib/vocab/`; imported with Vite's `?url`, never as a JSON module, so TypeScript doesn't type a 5,921-entry literal).
-- **IndexedDB stores only user data:** cards (study progress), review logs, custom decks, settings, user edits to words, and ignored words.
+- **IndexedDB stores only user data:** cards (study progress), review logs, custom decks, settings, user edits to words, and ignored words. Beside them are the sync bookkeeping tables (`outbox`, `tombstones`, `syncState`).
+- **Only the repositories in `src/db` write** (lint enforces it): each write stamps `updatedAt` and records what to upload or what was deleted, in the same transaction (`src/db/syncMeta.ts`). A new write path must do the same. A transaction callback must be an `async` function, or Dexie commits under its awaits.
 - **Cards are created lazily**, the first time a word is studied. A word with no card row in a direction counts as "new".
 - **Progress belongs to a word + direction, not to a deck.** The same word in two decks shares one card. Card id = `${wordId}:${direction}`.
 - Built-in decks (`src/lib/decks/builtInDecks.ts`) are derived from the vocabulary by filter and never stored.
@@ -64,6 +65,24 @@ database.version(3).stores(SCHEMA_V3)
 - The upgrade test builds a database from `SCHEMA_V1` + `SCHEMA_V2`, fills all five tables, snapshots them, reopens with `createDatabase()` and asserts every table is unchanged.
 - Ignored words are left out by `buildQueue` (and `getTodaySummary`); their cards and review logs stay, so un-ignoring restores progress and statistics keep their history.
 
+**Worked example: version 4 (Phase 9A, sync).** An index, three tables and a data backfill in one version:
+
+```ts
+export const SCHEMA_V4 = {
+  reviewLogs: '++id, cardId, reviewedAt, [cardId+reviewedAt], syncId',
+  outbox: '[kind+key]',
+  tombstones: '[kind+key]',
+  syncState: 'key',
+} as const
+// in createDatabase(), after version 3:
+database.version(4).stores(SCHEMA_V4).upgrade(upgradeToV4)
+```
+
+- `upgradeToV4` fills `updatedAt` on every synced row and `syncId` on every review log. The values come from the row itself (`src/lib/sync/stamp.ts`), never from the clock, so two devices holding the same old row agree.
+- Those functions are part of the upgrade: changing one changes what version 4 does.
+- The `syncId` index is not unique, so that a duplicated log can never abort the upgrade.
+- `src/db/migrationV4.test.ts` builds a filled v3 database and checks that only the two new fields were added.
+
 - A new index needs no `.upgrade()`: Dexie builds it over the existing rows, and no row changes shape. Add `.upgrade()` only when data must be rewritten.
 - `src/db/migration.test.ts` is the pattern for step 4: create a v1 database with its own name, fill every table, `close()`, then open `createDatabase(sameName)` and assert the rows survived, the old indexes still work, and the new index works on rows written before the upgrade.
 
@@ -99,6 +118,7 @@ Adding an optional field to a stored row needs no schema version when the field 
 ## Backup
 
 - A backup file (`src/lib/backup/format.ts`) holds every row of every table. Restore replaces everything in one transaction after `parseBackup` has checked every row; review log ids are kept.
+- The sync bookkeeping tables are the one exception: they describe this device, so they are never in a backup.
 - **A new table or stored field must be added to `BackupData`, `validateBackup.ts`, `backupRepo` and the round-trip test.** A change to the file layout raises `BACKUP_VERSION`. A backup from a newer schema or file version is refused.
 
 ## UI

@@ -84,7 +84,7 @@ describe('export', () => {
     })
     const [name, data] = vi.mocked(downloadJson).mock.calls[0] ?? []
     expect(name).toMatch(/^vocab-srs-backup-\d{4}-\d{2}-\d{2}\.json$/)
-    expect(data).toMatchObject({ format: 'vocab-srs-backup', version: 1, schemaVersion: 3 })
+    expect(data).toMatchObject({ format: 'vocab-srs-backup', version: 1, schemaVersion: 4 })
     expect((await settingsRepo.get()).lastBackupAt).toBeDefined()
   })
 })

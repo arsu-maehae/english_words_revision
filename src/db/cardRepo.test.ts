@@ -23,7 +23,10 @@ describe('cardRepo', () => {
   it('puts and gets a card by word + direction', async () => {
     const card = reviewed('w1', 'en-th', 1)
     await cardRepo.putCard(card)
-    expect(await cardRepo.getCard('w1', 'en-th')).toEqual(card)
+    expect(await cardRepo.getCard('w1', 'en-th')).toEqual({
+      ...card,
+      updatedAt: expect.any(Number) as number,
+    })
     expect(await cardRepo.getCard('w1', 'th-en')).toBeUndefined()
   })
 

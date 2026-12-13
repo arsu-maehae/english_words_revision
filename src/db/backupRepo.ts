@@ -1,5 +1,6 @@
 /** Reading everything out into a backup, and putting a backup back. */
-import { makeBackup, type Backup } from '../lib/backup/format.ts'
+import { makeBackup, type Backup, type BackupData } from '../lib/backup/format.ts'
+import { cardStamp, deckStamp, ignoredStamp, settingsStamp, syncIdOf } from '../lib/sync/stamp.ts'
 import { db } from './db.ts'
 import { ensure as ensureSettings, update as updateSettings } from './settingsRepo.ts'
 
@@ -28,13 +29,30 @@ export function exportBackup(now: number): Promise<Backup> {
   })
 }
 
+/** Rows from a backup made before schema version 4 lack the sync fields. */
+export function withSyncFields(data: BackupData): BackupData {
+  return {
+    cards: data.cards.map((card) => ({ ...card, updatedAt: cardStamp(card) })),
+    reviewLogs: data.reviewLogs.map((log) => ({ ...log, syncId: log.syncId ?? syncIdOf(log) })),
+    customDecks: data.customDecks.map((deck) => ({ ...deck, updatedAt: deckStamp(deck) })),
+    settings: data.settings.map((row) => {
+      const updatedAt = settingsStamp(row)
+      return updatedAt === undefined ? row : { ...row, updatedAt }
+    }),
+    wordEdits: data.wordEdits,
+    ignoredWords: data.ignoredWords.map((row) => ({ ...row, updatedAt: ignoredStamp(row) })),
+  }
+}
+
 /**
  * Replace everything with the backup's rows, in one transaction: if any row is
  * refused, nothing changes. Review logs keep their ids, and IndexedDB carries
- * on numbering after the highest one.
+ * on numbering after the highest one. The sync bookkeeping is emptied, which
+ * unlinks the device: signing in again merges with the account.
  */
-export function restoreBackup({ data }: Backup): Promise<void> {
+export function restoreBackup(backup: Backup): Promise<void> {
   return db.transaction('rw', db.tables, async () => {
+    const data = withSyncFields(backup.data)
     for (const table of db.tables) await table.clear()
     await db.cards.bulkAdd(data.cards)
     await db.reviewLogs.bulkAdd(data.reviewLogs)

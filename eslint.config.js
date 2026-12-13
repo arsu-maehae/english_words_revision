@@ -32,6 +32,25 @@ export default tseslint.config(
     },
   },
   {
+    // Writes go through the repositories, which keep the sync bookkeeping.
+    files: ['src/**/*.{ts,tsx}'],
+    ignores: ['src/db/**', '**/*.test.{ts,tsx}'],
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            {
+              regex: '/db/(db|index)\\.ts$',
+              importNames: ['db', 'createDatabase'],
+              message: 'Read and write through a repository in src/db.',
+            },
+          ],
+        },
+      ],
+    },
+  },
+  {
     // Config files are plain JS and outside the TS project.
     files: ['**/*.js'],
     extends: [js.configs.recommended],

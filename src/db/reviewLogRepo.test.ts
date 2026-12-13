@@ -25,7 +25,7 @@ describe('reviewLogRepo', () => {
     const entry = logAt(5000, 'x:th-en')
     const id = await reviewLogRepo.add(entry)
     const [stored] = await reviewLogRepo.getByDateRange(0, Number.MAX_SAFE_INTEGER)
-    expect(stored).toEqual({ ...entry, id })
+    expect(stored).toEqual({ ...entry, id, syncId: `x:th-en@${String(entry.reviewedAt)}` })
   })
 
   it('getByDateRange includes `from`, excludes `to`, and is ordered by time', async () => {

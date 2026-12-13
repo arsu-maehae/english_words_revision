@@ -9,6 +9,8 @@ export interface CustomDeck {
   wordIds: string[]
   /** Epoch ms. */
   createdAt: number
+  /** Epoch ms of the last write, for sync. Set by the repository. */
+  updatedAt?: number
 }
 
 /** A deck derived from the vocabulary by a filter. Never stored. */
