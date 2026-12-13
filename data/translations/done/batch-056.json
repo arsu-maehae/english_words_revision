@@ -1,0 +1,606 @@
+{
+  "batch": "056",
+  "entries": {
+    "5000-proposition-n": {
+      "thai": "ข้อเสนอ, ข้อความที่เสนอให้พิจารณา",
+      "exampleEn": "I have a business proposition for you.",
+      "exampleTh": "ฉันมีข้อเสนอทางธุรกิจให้คุณ",
+      "verified": false
+    },
+    "5000-prosecute-v": {
+      "thai": "ฟ้องร้องดำเนินคดี",
+      "exampleEn": "Shoplifters will be prosecuted.",
+      "exampleTh": "ผู้ขโมยของในร้านจะถูกดำเนินคดี",
+      "verified": false
+    },
+    "5000-prosecution-n": {
+      "thai": "การดำเนินคดีอาญา, ฝ่ายโจทก์",
+      "exampleEn": "He faces prosecution for fraud.",
+      "exampleTh": "เขาจะถูกดำเนินคดีฐานฉ้อโกง",
+      "verified": false
+    },
+    "5000-prosecutor-n": {
+      "thai": "อัยการ, พนักงานฟ้องคดี",
+      "exampleEn": "The prosecutor questioned the witness.",
+      "exampleTh": "อัยการซักถามพยาน",
+      "verified": false
+    },
+    "5000-prospective-adj": {
+      "thai": "ที่คาดว่าจะเป็น, ในอนาคต",
+      "exampleEn": "We met with prospective customers.",
+      "exampleTh": "เราไปพบกลุ่มคนที่อาจเป็นลูกค้า",
+      "verified": false
+    },
+    "5000-prosperity-n": {
+      "thai": "ความเจริญรุ่งเรือง",
+      "exampleEn": "The country enjoyed a period of prosperity.",
+      "exampleTh": "ประเทศนั้นเคยมีช่วงที่เจริญรุ่งเรือง",
+      "verified": false
+    },
+    "5000-protective-adj": {
+      "thai": "ที่ใช้ป้องกัน, ปกป้องห่วงใย",
+      "exampleEn": "Workers wear protective clothing.",
+      "exampleTh": "คนงานสวมชุดป้องกัน",
+      "verified": false
+    },
+    "5000-protocol-n": {
+      "thai": "พิธีการ, ระเบียบปฏิบัติ, โพรโทคอลคอมพิวเตอร์",
+      "exampleEn": "Staff must follow safety protocols.",
+      "exampleTh": "พนักงานต้องปฏิบัติตามระเบียบความปลอดภัย",
+      "verified": false
+    },
+    "5000-province-n": {
+      "thai": "จังหวัด, มณฑล",
+      "exampleEn": "Chiang Mai is a province in northern Thailand.",
+      "exampleTh": "เชียงใหม่เป็นจังหวัดในภาคเหนือของไทย",
+      "verified": false
+    },
+    "5000-provincial-adj": {
+      "thai": "ระดับจังหวัด, บ้านนอกคับแคบ",
+      "exampleEn": "He works for the provincial government.",
+      "exampleTh": "เขาทำงานให้หน่วยงานระดับจังหวัด",
+      "verified": false
+    },
+    "5000-provision-n": {
+      "thai": "การจัดหาให้, การเตรียมการไว้, ข้อกำหนดในกฎหมาย",
+      "exampleEn": "The provision of clean water is essential.",
+      "exampleTh": "การจัดหาน้ำสะอาดเป็นสิ่งจำเป็น",
+      "verified": false
+    },
+    "5000-provoke-v": {
+      "thai": "ยั่วยุ, ก่อให้เกิดปฏิกิริยา",
+      "exampleEn": "Don't provoke the dog.",
+      "exampleTh": "อย่าแหย่หมา",
+      "verified": false
+    },
+    "5000-pulse-n": {
+      "thai": "ชีพจร",
+      "exampleEn": "The nurse took my pulse.",
+      "exampleTh": "พยาบาลจับชีพจรฉัน",
+      "verified": false
+    },
+    "5000-pump-n": {
+      "thai": "เครื่องสูบ, ปั๊ม",
+      "exampleEn": "The water pump is broken.",
+      "exampleTh": "ปั๊มน้ำเสีย",
+      "verified": false
+    },
+    "5000-pump-v": {
+      "thai": "สูบ, ปั๊ม",
+      "exampleEn": "They pumped water out of the house.",
+      "exampleTh": "พวกเขาสูบน้ำออกจากบ้าน",
+      "verified": false
+    },
+    "5000-punch-n": {
+      "thai": "หมัด, การชก",
+      "exampleEn": "He received a punch in the stomach.",
+      "exampleTh": "เขาโดนชกเข้าที่ท้อง",
+      "verified": false
+    },
+    "5000-punch-v": {
+      "thai": "ชก, ต่อย",
+      "exampleEn": "He punched the wall in anger.",
+      "exampleTh": "เขาชกกำแพงด้วยความโกรธ",
+      "verified": false
+    },
+    "5000-purely-adv": {
+      "thai": "เพียงอย่างเดียว, ล้วน ๆ",
+      "exampleEn": "I did it purely for fun.",
+      "exampleTh": "ฉันทำเพื่อความสนุกล้วน ๆ",
+      "verified": false
+    },
+    "5000-query-n": {
+      "thai": "ข้อสงสัย, คำถาม",
+      "exampleEn": "Call us if you have any queries.",
+      "exampleTh": "หากมีข้อสงสัยโทรหาเราได้",
+      "verified": false
+    },
+    "5000-quest-n": {
+      "thai": "การแสวงหา",
+      "exampleEn": "He is on a quest for the truth.",
+      "exampleTh": "เขากำลังแสวงหาความจริง",
+      "verified": false
+    },
+    "5000-quota-n": {
+      "thai": "โควตา, ปริมาณที่กำหนด",
+      "exampleEn": "The country has a quota on rice imports.",
+      "exampleTh": "ประเทศนี้กำหนดโควตานำเข้าข้าว",
+      "verified": false
+    },
+    "5000-radar-n": {
+      "thai": "เรดาร์",
+      "exampleEn": "The plane disappeared from radar.",
+      "exampleTh": "เครื่องบินหายไปจากจอเรดาร์",
+      "verified": false
+    },
+    "5000-radical-adj": {
+      "thai": "ถอนรากถอนโคน, หัวรุนแรง",
+      "exampleEn": "The company made radical changes.",
+      "exampleTh": "บริษัทเปลี่ยนแปลงแบบถอนรากถอนโคน",
+      "verified": false
+    },
+    "5000-rage-n": {
+      "thai": "ความโกรธจัด",
+      "exampleEn": "He was shaking with rage.",
+      "exampleTh": "เขาโกรธจนตัวสั่น",
+      "verified": false
+    },
+    "5000-raid-n": {
+      "thai": "การบุกจู่โจม, การบุกตรวจค้น",
+      "exampleEn": "Police made a raid on the house.",
+      "exampleTh": "ตำรวจบุกตรวจค้นบ้านหลังนั้น",
+      "verified": false
+    },
+    "5000-raid-v": {
+      "thai": "บุกตรวจค้น, บุกปล้น",
+      "exampleEn": "Police raided the club last night.",
+      "exampleTh": "ตำรวจบุกตรวจสถานบันเทิงเมื่อคืน",
+      "verified": false
+    },
+    "5000-rally-n": {
+      "thai": "การชุมนุม, การแข่งรถแรลลี่",
+      "exampleEn": "Thousands attended the rally.",
+      "exampleTh": "คนหลายพันมาร่วมชุมนุม",
+      "verified": false
+    },
+    "5000-rally-v": {
+      "thai": "รวมพลังสนับสนุน, ฟื้นตัว",
+      "exampleEn": "Supporters rallied around the leader.",
+      "exampleTh": "ผู้สนับสนุนรวมพลังหนุนผู้นำ",
+      "verified": false
+    },
+    "5000-ranking-n": {
+      "thai": "การจัดอันดับ, อันดับ",
+      "exampleEn": "The school has a high ranking.",
+      "exampleTh": "โรงเรียนนี้ได้อันดับสูง",
+      "verified": false
+    },
+    "5000-rape-n": {
+      "thai": "การข่มขืน",
+      "exampleEn": "He was charged with rape.",
+      "exampleTh": "เขาถูกตั้งข้อหาข่มขืน",
+      "verified": false
+    },
+    "5000-rape-v": {
+      "thai": "ข่มขืน",
+      "exampleEn": "The man was convicted of raping a woman.",
+      "exampleTh": "ชายคนนั้นถูกตัดสินว่ามีความผิดฐานข่มขืนผู้หญิง",
+      "verified": false
+    },
+    "5000-ratio-n": {
+      "thai": "อัตราส่วน",
+      "exampleEn": "The ratio of boys to girls is equal.",
+      "exampleTh": "อัตราส่วนชายต่อหญิงเท่ากัน",
+      "verified": false
+    },
+    "5000-rational-adj": {
+      "thai": "มีเหตุผล",
+      "exampleEn": "There must be a rational explanation.",
+      "exampleTh": "ต้องมีคำอธิบายที่มีเหตุผล",
+      "verified": false
+    },
+    "5000-ray-n": {
+      "thai": "รังสี, ลำแสง",
+      "exampleEn": "The sun's rays are very strong today.",
+      "exampleTh": "วันนี้แสงแดดแรงมาก",
+      "verified": false
+    },
+    "5000-readily-adv": {
+      "thai": "อย่างเต็มใจ, อย่างง่ายดาย",
+      "exampleEn": "She readily agreed to help.",
+      "exampleTh": "เธอตกลงช่วยอย่างเต็มใจ",
+      "verified": false
+    },
+    "5000-realization-n": {
+      "thai": "การตระหนักรู้, การทำให้เป็นจริง",
+      "exampleEn": "The realization that he was wrong hurt.",
+      "exampleTh": "การได้รู้ว่าตนผิดทำให้เขาเจ็บปวด",
+      "verified": false
+    },
+    "5000-realm-n": {
+      "thai": "แวดวง, ขอบเขต, ราชอาณาจักร",
+      "exampleEn": "This is outside the realm of science.",
+      "exampleTh": "เรื่องนี้อยู่นอกขอบเขตของวิทยาศาสตร์",
+      "verified": false
+    },
+    "5000-rear-adj": {
+      "thai": "ด้านหลัง",
+      "exampleEn": "The rear door is locked.",
+      "exampleTh": "ประตูหลังล็อกอยู่",
+      "verified": false
+    },
+    "5000-rear-n": {
+      "thai": "ส่วนหลัง, ด้านหลัง",
+      "exampleEn": "There is a garden at the rear.",
+      "exampleTh": "มีสวนอยู่ด้านหลัง",
+      "verified": false
+    },
+    "5000-reasoning-n": {
+      "thai": "การใช้เหตุผล",
+      "exampleEn": "I don't understand your reasoning.",
+      "exampleTh": "ฉันไม่เข้าใจเหตุผลของคุณ",
+      "verified": false
+    },
+    "5000-reassure-v": {
+      "thai": "ทำให้อุ่นใจ",
+      "exampleEn": "The doctor reassured the patient.",
+      "exampleTh": "หมอพูดให้คนไข้คลายกังวล",
+      "verified": false
+    },
+    "5000-rebel-n": {
+      "thai": "กบฏ, คนหัวขบถ",
+      "exampleEn": "The rebels took control of the town.",
+      "exampleTh": "กลุ่มกบฏยึดเมืองไว้ได้",
+      "verified": false
+    },
+    "5000-rebellion-n": {
+      "thai": "การกบฏ, การต่อต้านอำนาจ",
+      "exampleEn": "The army crushed the rebellion.",
+      "exampleTh": "กองทัพปราบกบฏได้",
+      "verified": false
+    },
+    "5000-recipient-n": {
+      "thai": "ผู้รับ",
+      "exampleEn": "She was the recipient of a prize.",
+      "exampleTh": "เธอเป็นผู้ได้รับรางวัล",
+      "verified": false
+    },
+    "5000-reconstruction-n": {
+      "thai": "การสร้างขึ้นใหม่, การจำลองเหตุการณ์",
+      "exampleEn": "The reconstruction of the city took years.",
+      "exampleTh": "การบูรณะเมืองใช้เวลาหลายปี",
+      "verified": false
+    },
+    "5000-recount-v": {
+      "thai": "เล่าเรื่องที่ประสบมา",
+      "exampleEn": "She recounted her adventures.",
+      "exampleTh": "เธอเล่าการผจญภัยของเธอ",
+      "verified": false
+    },
+    "5000-recruitment-n": {
+      "thai": "การรับสมัครคนเข้าทำงาน",
+      "exampleEn": "The recruitment of new staff begins soon.",
+      "exampleTh": "จะเริ่มรับสมัครพนักงานใหม่เร็ว ๆ นี้",
+      "verified": false
+    },
+    "5000-referendum-n": {
+      "thai": "การลงประชามติ",
+      "exampleEn": "The country held a referendum.",
+      "exampleTh": "ประเทศนั้นจัดการลงประชามติ",
+      "verified": false
+    },
+    "5000-reflection-n": {
+      "thai": "เงาสะท้อน, การไตร่ตรอง",
+      "exampleEn": "She saw her reflection in the water.",
+      "exampleTh": "เธอเห็นเงาตัวเองในน้ำ",
+      "verified": false
+    },
+    "5000-reform-n": {
+      "thai": "การปฏิรูป",
+      "exampleEn": "The country needs education reform.",
+      "exampleTh": "ประเทศต้องปฏิรูปการศึกษา",
+      "verified": false
+    },
+    "5000-reform-v": {
+      "thai": "ปฏิรูป, กลับตัว",
+      "exampleEn": "The government plans to reform the tax system.",
+      "exampleTh": "รัฐบาลมีแผนปฏิรูประบบภาษี",
+      "verified": false
+    },
+    "5000-refuge-n": {
+      "thai": "ที่หลบภัย, การลี้ภัย",
+      "exampleEn": "We took refuge from the storm.",
+      "exampleTh": "เราหลบพายุอยู่ในที่กำบัง",
+      "verified": false
+    },
+    "5000-refusal-n": {
+      "thai": "การปฏิเสธ",
+      "exampleEn": "His refusal to help surprised us.",
+      "exampleTh": "การที่เขาไม่ยอมช่วยทำให้เราแปลกใจ",
+      "verified": false
+    },
+    "5000-regain-v": {
+      "thai": "ได้กลับคืนมา",
+      "exampleEn": "He regained consciousness in hospital.",
+      "exampleTh": "เขาฟื้นคืนสติที่โรงพยาบาล",
+      "verified": false
+    },
+    "5000-regardless-adv": {
+      "thai": "โดยไม่คำนึงถึง, อย่างไรก็จะทำต่อ",
+      "exampleEn": "Everyone can join, regardless of age.",
+      "exampleTh": "ทุกคนเข้าร่วมได้ไม่ว่าอายุเท่าใด",
+      "verified": false
+    },
+    "5000-regime-n": {
+      "thai": "ระบอบการปกครอง, กิจวัตรที่กำหนดเพื่อสุขภาพ",
+      "exampleEn": "The people rose against the regime.",
+      "exampleTh": "ประชาชนลุกขึ้นต่อต้านระบอบการปกครอง",
+      "verified": false
+    },
+    "5000-regulator-n": {
+      "thai": "หน่วยงานกำกับดูแล, เครื่องควบคุม",
+      "exampleEn": "The regulator fined the bank.",
+      "exampleTh": "หน่วยงานกำกับดูแลปรับธนาคาร",
+      "verified": false
+    },
+    "5000-regulatory-adj": {
+      "thai": "ด้านการกำกับดูแล",
+      "exampleEn": "The product needs regulatory approval.",
+      "exampleTh": "สินค้าต้องได้รับอนุมัติจากหน่วยงานกำกับดูแล",
+      "verified": false
+    },
+    "5000-rehabilitation-n": {
+      "thai": "การฟื้นฟูสมรรถภาพ, การฟื้นฟู",
+      "exampleEn": "He is in rehabilitation after the accident.",
+      "exampleTh": "เขากำลังฟื้นฟูร่างกายหลังอุบัติเหตุ",
+      "verified": false
+    },
+    "5000-reign-n": {
+      "thai": "รัชสมัย",
+      "exampleEn": "The temple was built during his reign.",
+      "exampleTh": "วัดแห่งนี้สร้างในรัชสมัยของพระองค์",
+      "verified": false
+    },
+    "5000-reign-v": {
+      "thai": "ครองราชย์, ปกคลุมทั่ว",
+      "exampleEn": "The king reigned for fifty years.",
+      "exampleTh": "กษัตริย์ครองราชย์ห้าสิบปี",
+      "verified": false
+    },
+    "5000-rejection-n": {
+      "thai": "การปฏิเสธ, การถูกปฏิเสธ",
+      "exampleEn": "She received a letter of rejection.",
+      "exampleTh": "เธอได้รับจดหมายปฏิเสธ",
+      "verified": false
+    },
+    "5000-relevance-n": {
+      "thai": "ความเกี่ยวข้อง",
+      "exampleEn": "I don't see the relevance of your question.",
+      "exampleTh": "ฉันไม่เห็นว่าคำถามของคุณเกี่ยวข้องตรงไหน",
+      "verified": false
+    },
+    "5000-reliability-n": {
+      "thai": "ความน่าเชื่อถือ, ความไว้วางใจได้",
+      "exampleEn": "This car is known for its reliability.",
+      "exampleTh": "รถรุ่นนี้ขึ้นชื่อเรื่องความทนทานไว้ใจได้",
+      "verified": false
+    },
+    "5000-reluctant-adj": {
+      "thai": "ไม่เต็มใจ, ลังเล",
+      "exampleEn": "He was reluctant to leave.",
+      "exampleTh": "เขาไม่อยากจากไป",
+      "verified": false
+    },
+    "5000-remainder-n": {
+      "thai": "ส่วนที่เหลือ",
+      "exampleEn": "I spent the remainder of the day reading.",
+      "exampleTh": "ฉันใช้เวลาที่เหลือของวันอ่านหนังสือ",
+      "verified": false
+    },
+    "5000-remains-n": {
+      "thai": "ซากที่หลงเหลือ, ศพ, ของเหลือ",
+      "exampleEn": "They found the remains of an old temple.",
+      "exampleTh": "พวกเขาพบซากวัดเก่า",
+      "verified": false
+    },
+    "5000-remedy-n": {
+      "thai": "วิธีแก้ไข, ยารักษา",
+      "exampleEn": "Honey is a common remedy for a cough.",
+      "exampleTh": "น้ำผึ้งเป็นยาแก้ไอที่ใช้กันทั่วไป",
+      "verified": false
+    },
+    "5000-reminder-n": {
+      "thai": "สิ่งเตือนความจำ, ข้อความเตือน",
+      "exampleEn": "I received a reminder about the bill.",
+      "exampleTh": "ฉันได้รับข้อความเตือนเรื่องบิล",
+      "verified": false
+    },
+    "5000-removal-n": {
+      "thai": "การเอาออก, การกำจัด, การย้ายออก",
+      "exampleEn": "The removal of the tree took all day.",
+      "exampleTh": "การเอาต้นไม้ออกใช้เวลาทั้งวัน",
+      "verified": false
+    },
+    "5000-render-v": {
+      "thai": "ทำให้กลายเป็น, ให้ความช่วยเหลือหรือบริการ",
+      "exampleEn": "The accident rendered him unable to walk.",
+      "exampleTh": "อุบัติเหตุทำให้เขาเดินไม่ได้",
+      "verified": false
+    },
+    "5000-renew-v": {
+      "thai": "ต่ออายุ, เริ่มใหม่",
+      "exampleEn": "I need to renew my passport.",
+      "exampleTh": "ฉันต้องต่ออายุหนังสือเดินทาง",
+      "verified": false
+    },
+    "5000-renowned-adj": {
+      "thai": "มีชื่อเสียงเลื่องลือ",
+      "exampleEn": "The region is renowned for its fruit.",
+      "exampleTh": "ภูมิภาคนี้เลื่องชื่อเรื่องผลไม้",
+      "verified": false
+    },
+    "5000-replacement-n": {
+      "thai": "สิ่งหรือคนที่มาแทน, การแทนที่",
+      "exampleEn": "We need a replacement for the broken chair.",
+      "exampleTh": "เราต้องหาเก้าอี้ใหม่มาแทนตัวที่หัก",
+      "verified": false
+    },
+    "5000-reportedly-adv": {
+      "thai": "ตามรายงานข่าว",
+      "exampleEn": "The minister has reportedly resigned.",
+      "exampleTh": "มีรายงานว่ารัฐมนตรีลาออกแล้ว",
+      "verified": false
+    },
+    "5000-representation-n": {
+      "thai": "การเป็นตัวแทน, ภาพที่แสดงแทน",
+      "exampleEn": "The group wants better representation in parliament.",
+      "exampleTh": "กลุ่มนี้ต้องการมีตัวแทนในสภามากขึ้น",
+      "verified": false
+    },
+    "5000-reproduce-v": {
+      "thai": "ทำซ้ำ, สืบพันธุ์",
+      "exampleEn": "The photo cannot be reproduced without permission.",
+      "exampleTh": "ห้ามทำซ้ำภาพนี้หากไม่ได้รับอนุญาต",
+      "verified": false
+    },
+    "5000-republic-n": {
+      "thai": "สาธารณรัฐ",
+      "exampleEn": "The country became a republic.",
+      "exampleTh": "ประเทศนั้นกลายเป็นสาธารณรัฐ",
+      "verified": false
+    },
+    "5000-resemble-v": {
+      "thai": "คล้ายคลึง, ดูเหมือน",
+      "exampleEn": "She resembles her mother.",
+      "exampleTh": "เธอหน้าคล้ายแม่",
+      "verified": false
+    },
+    "5000-reside-v": {
+      "thai": "พำนักอาศัย",
+      "exampleEn": "He now resides in London.",
+      "exampleTh": "ปัจจุบันเขาพำนักอยู่ที่ลอนดอน",
+      "verified": false
+    },
+    "5000-residence-n": {
+      "thai": "ที่พำนัก, การพำนักอาศัย",
+      "exampleEn": "This is the official residence of the minister.",
+      "exampleTh": "ที่นี่คือบ้านพักประจำตำแหน่งของรัฐมนตรี",
+      "verified": false
+    },
+    "5000-residential-adj": {
+      "thai": "ที่เป็นย่านที่พักอาศัย",
+      "exampleEn": "We live in a residential area.",
+      "exampleTh": "เราอาศัยอยู่ในย่านที่พักอาศัย",
+      "verified": false
+    },
+    "5000-resignation-n": {
+      "thai": "การลาออก, การยอมจำนนต่อสภาพ",
+      "exampleEn": "The manager handed in his resignation.",
+      "exampleTh": "ผู้จัดการยื่นใบลาออก",
+      "verified": false
+    },
+    "5000-resilience-n": {
+      "thai": "ความสามารถในการฟื้นตัว",
+      "exampleEn": "The people showed great resilience after the flood.",
+      "exampleTh": "ผู้คนแสดงให้เห็นว่าฟื้นตัวได้ดีหลังน้ำท่วม",
+      "verified": false
+    },
+    "5000-resistance-n": {
+      "thai": "การต่อต้าน, ความต้านทาน",
+      "exampleEn": "There was strong resistance to the plan.",
+      "exampleTh": "แผนนี้ถูกต่อต้านอย่างหนัก",
+      "verified": false
+    },
+    "5000-respective-adj": {
+      "thai": "ของแต่ละคนหรือแต่ละฝ่าย",
+      "exampleEn": "They returned to their respective homes.",
+      "exampleTh": "พวกเขาแยกย้ายกันกลับบ้านของตน",
+      "verified": false
+    },
+    "5000-respectively-adv": {
+      "thai": "ตามลำดับ",
+      "exampleEn": "Tom and Ann are ten and twelve, respectively.",
+      "exampleTh": "ทอมกับแอนอายุสิบและสิบสองปีตามลำดับ",
+      "verified": false
+    },
+    "5000-restoration-n": {
+      "thai": "การบูรณะ, การฟื้นคืน",
+      "exampleEn": "The temple is closed for restoration.",
+      "exampleTh": "วัดปิดเพื่อบูรณะ",
+      "verified": false
+    },
+    "5000-restraint-n": {
+      "thai": "ความยับยั้งชั่งใจ, ข้อจำกัด",
+      "exampleEn": "The police showed great restraint.",
+      "exampleTh": "ตำรวจใช้ความอดกลั้นอย่างมาก",
+      "verified": false
+    },
+    "5000-resume-v": {
+      "thai": "ดำเนินต่อ, กลับมาเริ่มใหม่",
+      "exampleEn": "The match resumed after the rain.",
+      "exampleTh": "การแข่งขันกลับมาแข่งต่อหลังฝนหยุด",
+      "verified": false
+    },
+    "5000-retreat-n": {
+      "thai": "การถอยทัพ, ที่หลบไปพักสงบ",
+      "exampleEn": "The army was forced into retreat.",
+      "exampleTh": "กองทัพถูกบีบให้ล่าถอย",
+      "verified": false
+    },
+    "5000-retreat-v": {
+      "thai": "ถอย, ล่าถอย",
+      "exampleEn": "The soldiers retreated to the hills.",
+      "exampleTh": "ทหารถอยขึ้นไปบนเนินเขา",
+      "verified": false
+    },
+    "5000-retrieve-v": {
+      "thai": "นำกลับคืนมา, ค้นคืนข้อมูล",
+      "exampleEn": "I retrieved my bag from the car.",
+      "exampleTh": "ฉันกลับไปเอากระเป๋าจากรถ",
+      "verified": false
+    },
+    "5000-revelation-n": {
+      "thai": "การเปิดเผยเรื่องที่น่าตกใจ, ข้อมูลที่เพิ่งถูกเปิดโปง",
+      "exampleEn": "The revelation shocked the public.",
+      "exampleTh": "การเปิดโปงครั้งนั้นทำให้ประชาชนตกใจ",
+      "verified": false
+    },
+    "5000-revenge-n": {
+      "thai": "การแก้แค้น",
+      "exampleEn": "He wanted revenge for his brother.",
+      "exampleTh": "เขาต้องการแก้แค้นให้พี่ชาย",
+      "verified": false
+    },
+    "5000-reverse-adj": {
+      "thai": "กลับกัน, ย้อนกลับ",
+      "exampleEn": "Read the numbers in reverse order.",
+      "exampleTh": "อ่านตัวเลขย้อนลำดับ",
+      "verified": false
+    },
+    "5000-reverse-n": {
+      "thai": "ด้านตรงข้าม, ด้านหลัง, เกียร์ถอยหลัง",
+      "exampleEn": "In fact, the reverse is true.",
+      "exampleTh": "ความจริงแล้วตรงกันข้ามเลย",
+      "verified": false
+    },
+    "5000-reverse-v": {
+      "thai": "กลับทิศ, พลิกคำตัดสิน, ถอยรถ",
+      "exampleEn": "The court reversed the decision.",
+      "exampleTh": "ศาลกลับคำตัดสิน",
+      "verified": false
+    },
+    "5000-revival-n": {
+      "thai": "การฟื้นฟู, การกลับมานิยม",
+      "exampleEn": "The town is enjoying an economic revival.",
+      "exampleTh": "เศรษฐกิจของเมืองกำลังฟื้นตัว",
+      "verified": false
+    },
+    "5000-revive-v": {
+      "thai": "ฟื้นคืนชีพ, ทำให้ฟื้น, นำกลับมาใหม่",
+      "exampleEn": "The doctors managed to revive him.",
+      "exampleTh": "หมอช่วยให้เขาฟื้นขึ้นมาได้",
+      "verified": false
+    }
+  },
+  "uncertain": []
+}
