@@ -17381,6 +17381,12 @@
     "exampleTh": "การประชุมกำหนดไว้วันจันทร์",
     "verified": false
   },
+  "3000-scheme-n": {
+    "thai": "โครงการ, แผนการ, กลโกง",
+    "exampleEn": "The government started a new training scheme.",
+    "exampleTh": "รัฐบาลเริ่มโครงการฝึกอบรมใหม่",
+    "verified": false
+  },
   "3000-school-n": {
     "thai": "โรงเรียน",
     "exampleEn": "I walk to school with my brother.",
@@ -17417,10 +17423,28 @@
     "exampleTh": "เขายิงได้สองประตูในการแข่งขัน",
     "verified": false
   },
+  "3000-scream-n": {
+    "thai": "เสียงกรีดร้อง",
+    "exampleEn": "We heard a scream from upstairs.",
+    "exampleTh": "เราได้ยินเสียงกรีดร้องจากชั้นบน",
+    "verified": false
+  },
+  "3000-scream-v": {
+    "thai": "กรีดร้อง, ตะโกน",
+    "exampleEn": "She screamed when she saw the snake.",
+    "exampleTh": "เธอกรีดร้องตอนเห็นงู",
+    "verified": false
+  },
   "3000-screen-n": {
     "thai": "หน้าจอ, จอ",
     "exampleEn": "The screen on my phone is broken.",
     "exampleTh": "หน้าจอโทรศัพท์ของฉันแตก",
+    "verified": false
+  },
+  "3000-screen-v": {
+    "thai": "ตรวจคัดกรอง, ฉายภาพยนตร์",
+    "exampleEn": "All passengers are screened for weapons.",
+    "exampleTh": "ผู้โดยสารทุกคนถูกตรวจค้นอาวุธ",
     "verified": false
   },
   "3000-script-n": {
@@ -17457,6 +17481,12 @@
     "thai": "ที่นั่ง, เก้าอี้",
     "exampleEn": "Is this seat free?",
     "exampleTh": "ที่นั่งนี้ว่างไหม",
+    "verified": false
+  },
+  "3000-seat-v": {
+    "thai": "จัดให้นั่ง, จุผู้นั่งได้",
+    "exampleEn": "Please be seated.",
+    "exampleTh": "เชิญนั่ง",
     "verified": false
   },
   "3000-second-adv-next-after-the-first": {
@@ -17513,6 +17543,24 @@
     "exampleTh": "อ่านส่วนแรกของบทความ",
     "verified": false
   },
+  "3000-sector-n": {
+    "thai": "ภาคส่วน, ภาคเศรษฐกิจ",
+    "exampleEn": "He works in the private sector.",
+    "exampleTh": "เขาทำงานในภาคเอกชน",
+    "verified": false
+  },
+  "3000-secure-adj": {
+    "thai": "มั่นคง, ปลอดภัย",
+    "exampleEn": "She has a secure job.",
+    "exampleTh": "เธอมีงานที่มั่นคง",
+    "verified": false
+  },
+  "3000-secure-v": {
+    "thai": "ได้มาครอบครอง, ยึดให้แน่น, ทำให้ปลอดภัย",
+    "exampleEn": "The team secured a place in the final.",
+    "exampleTh": "ทีมคว้าสิทธิ์เข้ารอบชิงชนะเลิศได้",
+    "verified": false
+  },
   "3000-security-n": {
     "thai": "ความปลอดภัย, ความมั่นคง",
     "exampleEn": "Security at the airport is very strict.",
@@ -17531,10 +17579,34 @@
     "exampleTh": "หว่านเมล็ดในฤดูใบไม้ผลิ",
     "verified": false
   },
+  "3000-seek-v": {
+    "thai": "แสวงหา, ขอคำแนะนำ",
+    "exampleEn": "You should seek advice from a lawyer.",
+    "exampleTh": "คุณควรขอคำปรึกษาจากทนาย",
+    "verified": false
+  },
   "3000-seem-v": {
     "thai": "ดูเหมือน, ดูเหมือนว่า, ดูท่า",
     "exampleEn": "She seems very happy today.",
     "exampleTh": "วันนี้เธอดูมีความสุขมาก",
+    "verified": false
+  },
+  "3000-select-v": {
+    "thai": "เลือก, คัดสรร",
+    "exampleEn": "Select your size from the list.",
+    "exampleTh": "เลือกขนาดของคุณจากรายการ",
+    "verified": false
+  },
+  "3000-selection-n": {
+    "thai": "การคัดเลือก, ตัวเลือกให้เลือก",
+    "exampleEn": "The shop has a wide selection of cheese.",
+    "exampleTh": "ร้านนี้มีชีสให้เลือกมากมาย",
+    "verified": false
+  },
+  "3000-self-n": {
+    "thai": "ตัวตน, ตนเอง",
+    "exampleEn": "He is back to his old self.",
+    "exampleTh": "เขากลับมาเป็นคนเดิมแล้ว",
     "verified": false
   },
   "3000-sell-v": {
@@ -17549,10 +17621,22 @@
     "exampleTh": "กรุณาส่งรูปให้ฉันด้วย",
     "verified": false
   },
+  "3000-senior-adj": {
+    "thai": "อาวุโส, ระดับสูง",
+    "exampleEn": "She is a senior manager.",
+    "exampleTh": "เธอเป็นผู้จัดการอาวุโส",
+    "verified": false
+  },
   "3000-sense-n": {
     "thai": "ประสาทสัมผัส, ความรู้สึก, ความหมาย",
     "exampleEn": "Smell is one of the five senses.",
     "exampleTh": "การรับกลิ่นเป็นหนึ่งในห้าประสาทสัมผัส",
+    "verified": false
+  },
+  "3000-sense-v": {
+    "thai": "รู้สึกได้, สัมผัสได้",
+    "exampleEn": "I sensed that something was wrong.",
+    "exampleTh": "ฉันรู้สึกได้ว่ามีอะไรผิดปกติ",
     "verified": false
   },
   "3000-sensible-adj": {
@@ -17561,10 +17645,22 @@
     "exampleTh": "นั่นเป็นการตัดสินใจที่มีเหตุผล",
     "verified": false
   },
+  "3000-sensitive-adj": {
+    "thai": "อ่อนไหว, ไวต่อสิ่งกระตุ้น, ละเอียดอ่อน",
+    "exampleEn": "She is very sensitive about her weight.",
+    "exampleTh": "เธออ่อนไหวมากเรื่องน้ำหนักตัว",
+    "verified": false
+  },
   "3000-sentence-n": {
     "thai": "ประโยค",
     "exampleEn": "Write a sentence with this word.",
     "exampleTh": "เขียนประโยคโดยใช้คำนี้",
+    "verified": false
+  },
+  "3000-sentence-v": {
+    "thai": "ตัดสินลงโทษ",
+    "exampleEn": "He was sentenced to two years in prison.",
+    "exampleTh": "เขาถูกตัดสินจำคุกสองปี",
     "verified": false
   },
   "3000-separate-adj": {
@@ -17583,6 +17679,12 @@
     "thai": "กันยายน",
     "exampleEn": "School begins in September.",
     "exampleTh": "โรงเรียนเปิดเทอมในเดือนกันยายน",
+    "verified": false
+  },
+  "3000-sequence-n": {
+    "thai": "ลำดับ, ชุดที่ต่อเนื่องกัน",
+    "exampleEn": "Put the pictures in the correct sequence.",
+    "exampleTh": "เรียงรูปภาพให้ถูกลำดับ",
     "verified": false
   },
   "3000-series-n": {
@@ -17621,6 +17723,12 @@
     "exampleTh": "บริการของโรงแรมนี้ยอดเยี่ยม",
     "verified": false
   },
+  "3000-session-n": {
+    "thai": "ช่วงเวลาทำกิจกรรม, การประชุม, คาบ",
+    "exampleEn": "We have a training session on Friday.",
+    "exampleTh": "เรามีการฝึกซ้อมวันศุกร์",
+    "verified": false
+  },
   "3000-set-n-group": {
     "thai": "ชุด, เซต",
     "exampleEn": "He gave me a set of tools.",
@@ -17637,6 +17745,12 @@
     "thai": "สภาพแวดล้อม, ฉาก, การตั้งค่า",
     "exampleEn": "The hotel is in a beautiful setting.",
     "exampleTh": "โรงแรมตั้งอยู่ในบรรยากาศที่สวยงาม",
+    "verified": false
+  },
+  "3000-settle-v": {
+    "thai": "ตั้งถิ่นฐาน, ยุติข้อพิพาท, นั่งพักให้สบาย",
+    "exampleEn": "His family settled in Canada.",
+    "exampleTh": "ครอบครัวของเขาไปตั้งรกรากที่แคนาดา",
     "verified": false
   },
   "3000-seven-number": {
@@ -17663,6 +17777,12 @@
     "exampleTh": "มีหลายคนรออยู่ข้างนอก",
     "verified": false
   },
+  "3000-severe-adj": {
+    "thai": "รุนแรง, ร้ายแรง",
+    "exampleEn": "The town suffered severe flooding.",
+    "exampleTh": "เมืองประสบน้ำท่วมรุนแรง",
+    "verified": false
+  },
   "3000-sex-n": {
     "thai": "เพศ, เพศสัมพันธ์",
     "exampleEn": "The form asks for your age and sex.",
@@ -17673,6 +17793,18 @@
     "thai": "ทางเพศ",
     "exampleEn": "The company does not accept sexual harassment.",
     "exampleTh": "บริษัทไม่ยอมรับการล่วงละเมิดทางเพศ",
+    "verified": false
+  },
+  "3000-shade-n": {
+    "thai": "ร่มเงา, เฉดสี",
+    "exampleEn": "Let's sit in the shade.",
+    "exampleTh": "ไปนั่งในที่ร่มกันเถอะ",
+    "verified": false
+  },
+  "3000-shadow-n": {
+    "thai": "เงา",
+    "exampleEn": "The tree casts a shadow on the wall.",
+    "exampleTh": "ต้นไม้ทอดเงาลงบนผนัง",
     "verified": false
   },
   "3000-shake-n": {
@@ -17693,10 +17825,28 @@
     "exampleTh": "เราไปกันตอนนี้เลยไหม",
     "verified": false
   },
+  "3000-shallow-adj": {
+    "thai": "ตื้น, ผิวเผิน",
+    "exampleEn": "The water is shallow here.",
+    "exampleTh": "น้ำตรงนี้ตื้น",
+    "verified": false
+  },
+  "3000-shame-n": {
+    "thai": "ความละอาย, เรื่องน่าเสียดาย",
+    "exampleEn": "It's a shame you can't come.",
+    "exampleTh": "น่าเสียดายที่คุณมาไม่ได้",
+    "verified": false
+  },
   "3000-shape-n": {
     "thai": "รูปร่าง, รูปทรง, สภาพ",
     "exampleEn": "The cake is in the shape of a heart.",
     "exampleTh": "เค้กนี้มีรูปทรงเป็นหัวใจ",
+    "verified": false
+  },
+  "3000-shape-v": {
+    "thai": "ปั้นให้เป็นรูปร่าง, กำหนดทิศทาง",
+    "exampleEn": "His childhood shaped his character.",
+    "exampleTh": "วัยเด็กหล่อหลอมอุปนิสัยของเขา",
     "verified": false
   },
   "3000-share-n": {
@@ -17747,10 +17897,28 @@
     "exampleTh": "เราเก็บเปลือกหอยบนชายหาด",
     "verified": false
   },
+  "3000-shelter-n": {
+    "thai": "ที่หลบภัย, ที่กำบัง, ที่พักพิง",
+    "exampleEn": "We found shelter from the rain.",
+    "exampleTh": "เราหาที่หลบฝนได้",
+    "verified": false
+  },
+  "3000-shelter-v": {
+    "thai": "หลบภัย, ให้ที่พักพิง",
+    "exampleEn": "We sheltered under a tree.",
+    "exampleTh": "เราหลบอยู่ใต้ต้นไม้",
+    "verified": false
+  },
   "3000-shift-n": {
     "thai": "กะทำงาน, การเปลี่ยนแปลง",
     "exampleEn": "He works the night shift.",
     "exampleTh": "เขาทำงานกะกลางคืน",
+    "verified": false
+  },
+  "3000-shift-v": {
+    "thai": "ย้าย, เปลี่ยน, ขยับ",
+    "exampleEn": "She shifted in her chair.",
+    "exampleTh": "เธอขยับตัวบนเก้าอี้",
     "verified": false
   },
   "3000-shine-v": {
@@ -17771,10 +17939,34 @@
     "exampleTh": "เรือออกตอนเที่ยง",
     "verified": false
   },
+  "3000-ship-v": {
+    "thai": "ส่งสินค้า, ขนส่งทางเรือ",
+    "exampleEn": "The company ships goods all over the world.",
+    "exampleTh": "บริษัทจัดส่งสินค้าไปทั่วโลก",
+    "verified": false
+  },
   "3000-shirt-n": {
     "thai": "เสื้อเชิ้ต, เสื้อ",
     "exampleEn": "He wore a white shirt.",
     "exampleTh": "เขาสวมเสื้อเชิ้ตสีขาว",
+    "verified": false
+  },
+  "3000-shock-n": {
+    "thai": "ความตกใจ, การสะเทือน, ไฟดูด",
+    "exampleEn": "The news came as a shock to us.",
+    "exampleTh": "ข่าวนั้นทำให้เราตกใจ",
+    "verified": false
+  },
+  "3000-shock-v": {
+    "thai": "ทำให้ตกใจ, ทำให้สะเทือนใจ",
+    "exampleEn": "The photos shocked the public.",
+    "exampleTh": "ภาพถ่ายเหล่านั้นทำให้ประชาชนตกตะลึง",
+    "verified": false
+  },
+  "3000-shocked-adj": {
+    "thai": "ตกใจ, ตกตะลึง",
+    "exampleEn": "She was shocked by the news.",
+    "exampleTh": "เธอตกใจกับข่าวนั้น",
     "verified": false
   },
   "3000-shoe-n": {
@@ -17787,6 +17979,12 @@
     "thai": "ยิง, ถ่ายทำ",
     "exampleEn": "The hunter shot a deer.",
     "exampleTh": "นายพรานยิงกวางตัวหนึ่ง",
+    "verified": false
+  },
+  "3000-shooting-n": {
+    "thai": "การยิง, การถ่ายทำภาพยนตร์",
+    "exampleEn": "Police are investigating the shooting.",
+    "exampleTh": "ตำรวจกำลังสืบสวนเหตุยิงกัน",
     "verified": false
   },
   "3000-shop-n": {
@@ -17811,6 +18009,12 @@
     "thai": "สั้น, เตี้ย",
     "exampleEn": "She has short hair.",
     "exampleTh": "เธอมีผมสั้น",
+    "verified": false
+  },
+  "3000-shot-n": {
+    "thai": "การยิง, เสียงปืน, การถ่ายภาพ",
+    "exampleEn": "The police officer fired a warning shot.",
+    "exampleTh": "ตำรวจยิงปืนเตือนหนึ่งนัด",
     "verified": false
   },
   "3000-should-modal-v": {
@@ -17915,10 +18119,34 @@
     "exampleTh": "คนขับให้สัญญาณก่อนเลี้ยวซ้าย",
     "verified": false
   },
+  "3000-significant-adj": {
+    "thai": "สำคัญ, มีนัยสำคัญ",
+    "exampleEn": "There has been a significant increase in sales.",
+    "exampleTh": "ยอดขายเพิ่มขึ้นอย่างมีนัยสำคัญ",
+    "verified": false
+  },
+  "3000-significantly-adv": {
+    "thai": "อย่างมีนัยสำคัญ, อย่างมาก",
+    "exampleEn": "Prices have risen significantly.",
+    "exampleTh": "ราคาสูงขึ้นอย่างมาก",
+    "verified": false
+  },
+  "3000-silence-n": {
+    "thai": "ความเงียบ",
+    "exampleEn": "There was silence in the room.",
+    "exampleTh": "ในห้องเงียบสงัด",
+    "verified": false
+  },
   "3000-silent-adj": {
     "thai": "เงียบ, ไม่พูดจา",
     "exampleEn": "The streets were silent at night.",
     "exampleTh": "ถนนเงียบสงัดตอนกลางคืน",
+    "verified": false
+  },
+  "3000-silk-n": {
+    "thai": "ผ้าไหม, ไหม",
+    "exampleEn": "She bought a silk scarf.",
+    "exampleTh": "เธอซื้อผ้าพันคอไหม",
     "verified": false
   },
   "3000-silly-adj": {
@@ -17985,6 +18213,12 @@
     "thai": "ตั้งแต่",
     "exampleEn": "She has been ill since Monday.",
     "exampleTh": "เธอป่วยมาตั้งแต่วันจันทร์",
+    "verified": false
+  },
+  "3000-sincere-adj": {
+    "thai": "จริงใจ",
+    "exampleEn": "Please accept my sincere thanks.",
+    "exampleTh": "โปรดรับคำขอบคุณจากใจจริงของฉัน",
     "verified": false
   },
   "3000-sing-v": {
@@ -18149,10 +18383,46 @@
     "exampleTh": "หั่นหัวหอมเป็นแว่นบาง ๆ",
     "verified": false
   },
+  "3000-slide-n": {
+    "thai": "สไลด์, กระดานลื่น, การลื่นไถล",
+    "exampleEn": "The next slide shows our results.",
+    "exampleTh": "สไลด์ถัดไปแสดงผลงานของเรา",
+    "verified": false
+  },
+  "3000-slide-v": {
+    "thai": "เลื่อน, ลื่นไถล",
+    "exampleEn": "The children slid on the ice.",
+    "exampleTh": "เด็ก ๆ ไถลเล่นบนน้ำแข็ง",
+    "verified": false
+  },
+  "3000-slight-adj": {
+    "thai": "เล็กน้อย, บอบบาง",
+    "exampleEn": "There is a slight problem.",
+    "exampleTh": "มีปัญหาเล็กน้อย",
+    "verified": false
+  },
   "3000-slightly-adv": {
     "thai": "เล็กน้อย, นิดหน่อย",
     "exampleEn": "She is slightly taller than me.",
     "exampleTh": "เธอสูงกว่าฉันเล็กน้อย",
+    "verified": false
+  },
+  "3000-slip-v": {
+    "thai": "ลื่น, เลื่อนหลุด, แอบไป",
+    "exampleEn": "He slipped on the wet floor.",
+    "exampleTh": "เขาลื่นบนพื้นเปียก",
+    "verified": false
+  },
+  "3000-slope-n": {
+    "thai": "ทางลาด, เนินลาด, ความชัน",
+    "exampleEn": "The house is built on a slope.",
+    "exampleTh": "บ้านสร้างอยู่บนเนินลาด",
+    "verified": false
+  },
+  "3000-slope-v": {
+    "thai": "ลาดเอียง",
+    "exampleEn": "The garden slopes down to the river.",
+    "exampleTh": "สวนลาดลงไปสู่แม่น้ำ",
     "verified": false
   },
   "3000-slow-adj": {
@@ -18317,6 +18587,12 @@
     "exampleTh": "ดินที่นี่เหมาะกับการปลูกข้าวมาก",
     "verified": false
   },
+  "3000-solar-adj": {
+    "thai": "เกี่ยวกับแสงอาทิตย์, สุริยะ",
+    "exampleEn": "They installed solar panels on the roof.",
+    "exampleTh": "พวกเขาติดตั้งแผงโซลาร์เซลล์บนหลังคา",
+    "verified": false
+  },
   "3000-soldier-n": {
     "thai": "ทหาร, พลทหาร",
     "exampleEn": "The soldier stood at the gate.",
@@ -18383,6 +18659,12 @@
     "exampleTh": "บางครั้งฉันเดินไปทำงาน",
     "verified": false
   },
+  "3000-somewhat-adv": {
+    "thai": "ค่อนข้าง, อยู่บ้าง",
+    "exampleEn": "The price was somewhat higher than expected.",
+    "exampleTh": "ราคาค่อนข้างสูงกว่าที่คาดไว้",
+    "verified": false
+  },
   "3000-somewhere-adv": {
     "thai": "ที่ไหนสักแห่ง, บางที่",
     "exampleEn": "I left my bag somewhere.",
@@ -18435,6 +18717,12 @@
     "thai": "จัดเรียง, คัดแยก",
     "exampleEn": "We sort the rubbish before recycling it.",
     "exampleTh": "เราคัดแยกขยะก่อนนำไปรีไซเคิล",
+    "verified": false
+  },
+  "3000-soul-n": {
+    "thai": "วิญญาณ, จิตวิญญาณ",
+    "exampleEn": "Some people believe the soul never dies.",
+    "exampleTh": "บางคนเชื่อว่าวิญญาณไม่มีวันตาย",
     "verified": false
   },
   "3000-sound-n": {
@@ -18509,6 +18797,24 @@
     "exampleTh": "วันนี้เป็นวันพิเศษ",
     "verified": false
   },
+  "3000-specialist-adj": {
+    "thai": "เฉพาะทาง",
+    "exampleEn": "You need specialist advice.",
+    "exampleTh": "คุณต้องได้รับคำแนะนำจากผู้เชี่ยวชาญเฉพาะทาง",
+    "verified": false
+  },
+  "3000-specialist-n": {
+    "thai": "ผู้เชี่ยวชาญ, แพทย์เฉพาะทาง",
+    "exampleEn": "The doctor sent me to a heart specialist.",
+    "exampleTh": "หมอส่งฉันไปพบแพทย์เฉพาะทางโรคหัวใจ",
+    "verified": false
+  },
+  "3000-species-n": {
+    "thai": "ชนิดพันธุ์, สปีชีส์",
+    "exampleEn": "This species of bird is very rare.",
+    "exampleTh": "นกชนิดพันธุ์นี้หายากมาก",
+    "verified": false
+  },
   "3000-specific-adj": {
     "thai": "เฉพาะเจาะจง, เฉพาะ, ชัดเจน",
     "exampleEn": "Can you give me a specific example?",
@@ -18531,6 +18837,12 @@
     "thai": "ความเร็ว, อัตราความเร็ว",
     "exampleEn": "The car was travelling at high speed.",
     "exampleTh": "รถคันนั้นวิ่งด้วยความเร็วสูง",
+    "verified": false
+  },
+  "3000-speed-v": {
+    "thai": "แล่นอย่างเร็ว, ขับเร็วเกินกำหนด, เร่ง",
+    "exampleEn": "The car sped away into the night.",
+    "exampleTh": "รถแล่นหนีหายไปในความมืด",
     "verified": false
   },
   "3000-spell-v": {
@@ -18575,10 +18887,40 @@
     "exampleTh": "ทีมเล่นด้วยใจสู้เต็มเปี่ยม",
     "verified": false
   },
+  "3000-spiritual-adj": {
+    "thai": "ทางจิตวิญญาณ, ทางศาสนา",
+    "exampleEn": "He is a spiritual leader.",
+    "exampleTh": "เขาเป็นผู้นำทางจิตวิญญาณ",
+    "verified": false
+  },
+  "3000-split-n": {
+    "thai": "การแตกแยก, รอยแตก, รอยปริ",
+    "exampleEn": "There is a split in the party.",
+    "exampleTh": "พรรคเกิดความแตกแยก",
+    "verified": false
+  },
+  "3000-split-v": {
+    "thai": "แบ่ง, แยก, ผ่า",
+    "exampleEn": "Let's split the bill.",
+    "exampleTh": "เราหารค่าอาหารกันเถอะ",
+    "verified": false
+  },
   "3000-spoken-adj": {
     "thai": "ที่ใช้พูด, ภาษาพูด",
     "exampleEn": "Spoken English is different from written English.",
     "exampleTh": "ภาษาอังกฤษที่ใช้พูดต่างจากภาษาเขียน",
+    "verified": false
+  },
+  "3000-sponsor-n": {
+    "thai": "ผู้สนับสนุน, สปอนเซอร์",
+    "exampleEn": "The team is looking for a new sponsor.",
+    "exampleTh": "ทีมกำลังหาผู้สนับสนุนรายใหม่",
+    "verified": false
+  },
+  "3000-sponsor-v": {
+    "thai": "สนับสนุนเงินทุน, เป็นสปอนเซอร์",
+    "exampleEn": "A local bank sponsors the race.",
+    "exampleTh": "ธนาคารในท้องถิ่นเป็นผู้สนับสนุนการแข่งขัน",
     "verified": false
   },
   "3000-spoon-n": {
@@ -18597,6 +18939,18 @@
     "thai": "จุด, สถานที่, สิว",
     "exampleEn": "This is a nice spot for a picnic.",
     "exampleTh": "ตรงนี้เป็นจุดปิกนิกที่ดี",
+    "verified": false
+  },
+  "3000-spot-v": {
+    "thai": "มองเห็น, สังเกตเห็น",
+    "exampleEn": "I spotted my friend in the crowd.",
+    "exampleTh": "ฉันมองเห็นเพื่อนอยู่ในฝูงชน",
+    "verified": false
+  },
+  "3000-spread-n": {
+    "thai": "การแพร่กระจาย",
+    "exampleEn": "We must stop the spread of the disease.",
+    "exampleTh": "เราต้องหยุดการแพร่ของโรค",
     "verified": false
   },
   "3000-spread-v": {
@@ -18629,6 +18983,12 @@
     "exampleTh": "เรานัดพบกันที่จัตุรัสกลางเมือง",
     "verified": false
   },
+  "3000-stable-adj": {
+    "thai": "มั่นคง, คงที่, เสถียร",
+    "exampleEn": "The patient is in a stable condition.",
+    "exampleTh": "ผู้ป่วยมีอาการคงที่",
+    "verified": false
+  },
   "3000-stadium-n": {
     "thai": "สนามกีฬา",
     "exampleEn": "Thousands of fans filled the stadium.",
@@ -18647,6 +19007,12 @@
     "exampleTh": "นักร้องเดินขึ้นเวที",
     "verified": false
   },
+  "3000-stage-v": {
+    "thai": "จัดแสดง, จัดงาน",
+    "exampleEn": "The school will stage a play.",
+    "exampleTh": "โรงเรียนจะจัดแสดงละคร",
+    "verified": false
+  },
   "3000-stair-n": {
     "thai": "บันได, ขั้นบันได",
     "exampleEn": "She slowly walked up the stairs.",
@@ -18657,6 +19023,12 @@
     "thai": "แสตมป์, ตราประทับ",
     "exampleEn": "I need a stamp for this letter.",
     "exampleTh": "ฉันต้องการแสตมป์สำหรับจดหมายฉบับนี้",
+    "verified": false
+  },
+  "3000-stand-n": {
+    "thai": "แผงขายของ, อัฒจันทร์, จุดยืน",
+    "exampleEn": "She bought a drink at a fruit stand.",
+    "exampleTh": "เธอซื้อเครื่องดื่มที่แผงขายผลไม้",
     "verified": false
   },
   "3000-stand-v": {
@@ -18687,6 +19059,12 @@
     "thai": "แสดงนำ, เป็นตัวเอก",
     "exampleEn": "She stars in a new film.",
     "exampleTh": "เธอแสดงนำในภาพยนตร์เรื่องใหม่",
+    "verified": false
+  },
+  "3000-stare-v": {
+    "thai": "จ้องมอง",
+    "exampleEn": "He stared at the screen for hours.",
+    "exampleTh": "เขาจ้องหน้าจออยู่หลายชั่วโมง",
     "verified": false
   },
   "3000-start-n": {
@@ -18743,6 +19121,12 @@
     "exampleTh": "มีรูปปั้นอยู่กลางจัตุรัส",
     "verified": false
   },
+  "3000-status-n": {
+    "thai": "สถานะ, สถานภาพทางสังคม",
+    "exampleEn": "What is the status of my application?",
+    "exampleTh": "ใบสมัครของฉันอยู่ในสถานะใด",
+    "verified": false
+  },
   "3000-stay-n": {
     "thai": "การพัก, การอยู่, ช่วงเวลาที่พัก",
     "exampleEn": "Enjoy your stay in Thailand!",
@@ -18755,16 +19139,40 @@
     "exampleTh": "เราพักที่โรงแรมเล็ก ๆ",
     "verified": false
   },
+  "3000-steady-adj": {
+    "thai": "สม่ำเสมอ, มั่นคง, นิ่ง",
+    "exampleEn": "He has made steady progress.",
+    "exampleTh": "เขาก้าวหน้าอย่างสม่ำเสมอ",
+    "verified": false
+  },
   "3000-steal-v": {
     "thai": "ขโมย, ลักขโมย",
     "exampleEn": "Someone stole my bike last night.",
     "exampleTh": "เมื่อคืนมีคนขโมยจักรยานของฉัน",
     "verified": false
   },
+  "3000-steel-n": {
+    "thai": "เหล็กกล้า",
+    "exampleEn": "The bridge is made of steel.",
+    "exampleTh": "สะพานสร้างจากเหล็กกล้า",
+    "verified": false
+  },
+  "3000-steep-adj": {
+    "thai": "ชัน, ฮวบฮาบ",
+    "exampleEn": "The path up the hill is very steep.",
+    "exampleTh": "ทางขึ้นเนินชันมาก",
+    "verified": false
+  },
   "3000-step-n": {
     "thai": "ก้าว, ขั้นตอน, ขั้นบันได",
     "exampleEn": "Take one step forward.",
     "exampleTh": "ก้าวไปข้างหน้าหนึ่งก้าว",
+    "verified": false
+  },
+  "3000-step-v": {
+    "thai": "ก้าว, เหยียบ",
+    "exampleEn": "Be careful not to step on the glass.",
+    "exampleTh": "ระวังอย่าเหยียบเศษแก้ว",
     "verified": false
   },
   "3000-stick-n-piece-of-wood": {
@@ -18779,6 +19187,12 @@
     "exampleTh": "ติดแสตมป์บนซองจดหมาย",
     "verified": false
   },
+  "3000-sticky-adj": {
+    "thai": "เหนียว, เหนอะหนะ",
+    "exampleEn": "My fingers are sticky with honey.",
+    "exampleTh": "นิ้วฉันเหนียวเพราะน้ำผึ้ง",
+    "verified": false
+  },
   "3000-still-adj": {
     "thai": "นิ่ง, สงบ",
     "exampleEn": "Please keep still while I cut your hair.",
@@ -18789,6 +19203,12 @@
     "thai": "ยังคง, ยัง",
     "exampleEn": "She is still sleeping.",
     "exampleTh": "เธอยังนอนอยู่",
+    "verified": false
+  },
+  "3000-stock-n": {
+    "thai": "สินค้าในคลัง, สต็อก, หุ้น",
+    "exampleEn": "We have no blue shirts in stock.",
+    "exampleTh": "เราไม่มีเสื้อสีฟ้าในสต็อก",
     "verified": false
   },
   "3000-stomach-n": {
@@ -18869,6 +19289,12 @@
     "exampleTh": "บริษัทมีกลยุทธ์ใหม่",
     "verified": false
   },
+  "3000-stream-n": {
+    "thai": "ลำธาร, กระแสที่ต่อเนื่อง",
+    "exampleEn": "We walked beside a small stream.",
+    "exampleTh": "เราเดินเลียบลำธารเล็ก ๆ",
+    "verified": false
+  },
   "3000-street-n": {
     "thai": "ถนน, ซอย",
     "exampleEn": "They live on a quiet street.",
@@ -18893,6 +19319,36 @@
     "exampleTh": "ครูเน้นย้ำความสำคัญของการนอนหลับ",
     "verified": false
   },
+  "3000-stretch-n": {
+    "thai": "ช่วงถนนหรือเวลา, การยืดเส้น",
+    "exampleEn": "This stretch of road is dangerous.",
+    "exampleTh": "ถนนช่วงนี้อันตราย",
+    "verified": false
+  },
+  "3000-stretch-v": {
+    "thai": "ยืด, เหยียด, ทอดยาว",
+    "exampleEn": "He stretched his arms above his head.",
+    "exampleTh": "เขายืดแขนขึ้นเหนือศีรษะ",
+    "verified": false
+  },
+  "3000-strict-adj": {
+    "thai": "เข้มงวด, เคร่งครัด",
+    "exampleEn": "My parents were very strict.",
+    "exampleTh": "พ่อแม่ของฉันเข้มงวดมาก",
+    "verified": false
+  },
+  "3000-strike-n": {
+    "thai": "การนัดหยุดงาน, การโจมตี",
+    "exampleEn": "The drivers are on strike.",
+    "exampleTh": "คนขับรถกำลังนัดหยุดงาน",
+    "verified": false
+  },
+  "3000-strike-v": {
+    "thai": "ตี, กระทบ, นัดหยุดงาน",
+    "exampleEn": "The clock struck twelve.",
+    "exampleTh": "นาฬิกาตีบอกเวลาสิบสองนาฬิกา",
+    "verified": false
+  },
   "3000-string-n": {
     "thai": "เชือก, สาย (เครื่องดนตรี)",
     "exampleEn": "I tied the box with string.",
@@ -18915,6 +19371,24 @@
     "thai": "โครงสร้าง, สิ่งก่อสร้าง, ระบบ",
     "exampleEn": "The structure of the building is strong.",
     "exampleTh": "โครงสร้างของอาคารนี้แข็งแรง",
+    "verified": false
+  },
+  "3000-structure-v": {
+    "thai": "จัดโครงสร้าง, วางโครง",
+    "exampleEn": "You need to structure your essay carefully.",
+    "exampleTh": "คุณต้องวางโครงเรียงความอย่างรอบคอบ",
+    "verified": false
+  },
+  "3000-struggle-n": {
+    "thai": "การดิ้นรน, การต่อสู้",
+    "exampleEn": "Learning to read was a struggle for him.",
+    "exampleTh": "การหัดอ่านเป็นเรื่องยากลำบากสำหรับเขา",
+    "verified": false
+  },
+  "3000-struggle-v": {
+    "thai": "ดิ้นรน, ต่อสู้ฝ่าฟัน",
+    "exampleEn": "She is struggling to pay the rent.",
+    "exampleTh": "เธอกำลังดิ้นรนหาเงินจ่ายค่าเช่า",
     "verified": false
   },
   "3000-student-n": {
@@ -18947,6 +19421,12 @@
     "exampleTh": "เอาข้าวของของคุณใส่ในรถ",
     "verified": false
   },
+  "3000-stuff-v": {
+    "thai": "ยัด, อัดใส่",
+    "exampleEn": "He stuffed the clothes into the bag.",
+    "exampleTh": "เขายัดเสื้อผ้าใส่กระเป๋า",
+    "verified": false
+  },
   "3000-stupid-adj": {
     "thai": "โง่, ไม่ฉลาด, เขลา (เป็นคำที่ค่อนข้างแรง)",
     "exampleEn": "That was a stupid mistake.",
@@ -18959,10 +19439,22 @@
     "exampleTh": "ฉันชอบสไตล์การแต่งตัวของเธอ",
     "verified": false
   },
+  "3000-subject-adj": {
+    "thai": "ขึ้นอยู่กับ, อาจได้รับผลกระทบ",
+    "exampleEn": "All prices are subject to change.",
+    "exampleTh": "ราคาทั้งหมดอาจเปลี่ยนแปลงได้",
+    "verified": false
+  },
   "3000-subject-n": {
     "thai": "วิชา, หัวข้อ, เรื่อง",
     "exampleEn": "Maths is my favourite subject.",
     "exampleTh": "คณิตศาสตร์เป็นวิชาที่ฉันชอบที่สุด",
+    "verified": false
+  },
+  "3000-submit-v": {
+    "thai": "ส่ง, ยื่น, ยอมจำนน",
+    "exampleEn": "Please submit your report by Friday.",
+    "exampleTh": "กรุณาส่งรายงานภายในวันศุกร์",
     "verified": false
   },
   "3000-substance-n": {
@@ -19053,6 +19545,18 @@
     "thai": "เหมาะสม",
     "exampleEn": "This film is not suitable for children.",
     "exampleTh": "ภาพยนตร์เรื่องนี้ไม่เหมาะสำหรับเด็ก",
+    "verified": false
+  },
+  "3000-sum-n": {
+    "thai": "จำนวนเงิน, ผลบวก, ผลรวม",
+    "exampleEn": "He spent a large sum of money.",
+    "exampleTh": "เขาใช้เงินไปจำนวนมาก",
+    "verified": false
+  },
+  "3000-sum-v": {
+    "thai": "สรุป, รวมยอด",
+    "exampleEn": "To sum up, the trip was a success.",
+    "exampleTh": "สรุปแล้วการเดินทางครั้งนี้ประสบความสำเร็จ",
     "verified": false
   },
   "3000-summarize-v": {
@@ -19157,6 +19661,12 @@
     "exampleTh": "ผิวถนนเปียก",
     "verified": false
   },
+  "3000-surgery-n": {
+    "thai": "การผ่าตัด, คลินิกแพทย์",
+    "exampleEn": "She needs surgery on her knee.",
+    "exampleTh": "เธอต้องผ่าตัดหัวเข่า",
+    "verified": false
+  },
   "3000-surprise-n": {
     "thai": "ความประหลาดใจ, เซอร์ไพรส์, ความตกใจ",
     "exampleEn": "The party was a big surprise.",
@@ -19181,10 +19691,28 @@
     "exampleTh": "น่าแปลกใจที่เขามาสาย",
     "verified": false
   },
+  "3000-surround-v": {
+    "thai": "ล้อมรอบ",
+    "exampleEn": "Trees surround the house.",
+    "exampleTh": "ต้นไม้ล้อมรอบบ้าน",
+    "verified": false
+  },
+  "3000-surrounding-adj": {
+    "thai": "โดยรอบ, รอบ ๆ",
+    "exampleEn": "We explored the surrounding countryside.",
+    "exampleTh": "เราออกสำรวจชนบทโดยรอบ",
+    "verified": false
+  },
   "3000-survey-n": {
     "thai": "การสำรวจ, แบบสำรวจ, การสอบถาม",
     "exampleEn": "We did a survey of students.",
     "exampleTh": "เราทำการสำรวจนักเรียน",
+    "verified": false
+  },
+  "3000-survey-v": {
+    "thai": "สำรวจความคิดเห็น, สำรวจตรวจดู",
+    "exampleEn": "We surveyed one hundred students.",
+    "exampleTh": "เราสำรวจความคิดเห็นนักเรียนหนึ่งร้อยคน",
     "verified": false
   },
   "3000-survive-v": {
@@ -19193,10 +19721,34 @@
     "exampleTh": "มีเพียงสองคนที่รอดชีวิตจากอุบัติเหตุ",
     "verified": false
   },
+  "3000-suspect-n": {
+    "thai": "ผู้ต้องสงสัย",
+    "exampleEn": "The police have arrested a suspect.",
+    "exampleTh": "ตำรวจจับกุมผู้ต้องสงสัยได้แล้ว",
+    "verified": false
+  },
+  "3000-suspect-v": {
+    "thai": "สงสัยว่า",
+    "exampleEn": "I suspect that he is lying.",
+    "exampleTh": "ฉันสงสัยว่าเขาโกหก",
+    "verified": false
+  },
+  "3000-swear-v": {
+    "thai": "สบถ, สาบาน",
+    "exampleEn": "He swore when he dropped the hammer.",
+    "exampleTh": "เขาสบถออกมาตอนทำค้อนหล่น",
+    "verified": false
+  },
   "3000-sweater-n": {
     "thai": "เสื้อสเวตเตอร์, เสื้อไหมพรม",
     "exampleEn": "She wore a warm sweater.",
     "exampleTh": "เธอสวมเสื้อสเวตเตอร์อุ่น ๆ",
+    "verified": false
+  },
+  "3000-sweep-v": {
+    "thai": "กวาด, พัดพาไป",
+    "exampleEn": "She swept the floor.",
+    "exampleTh": "เธอกวาดพื้น",
     "verified": false
   },
   "3000-sweet-adj": {
@@ -19229,6 +19781,12 @@
     "exampleTh": "การว่ายน้ำเป็นการออกกำลังกายที่ดี",
     "verified": false
   },
+  "3000-switch-n": {
+    "thai": "สวิตช์, การเปลี่ยน",
+    "exampleEn": "Where is the light switch?",
+    "exampleTh": "สวิตช์ไฟอยู่ไหน",
+    "verified": false
+  },
   "3000-switch-v": {
     "thai": "เปลี่ยน, สลับ",
     "exampleEn": "He switched to a new job.",
@@ -19239,6 +19797,12 @@
     "thai": "สัญลักษณ์, เครื่องหมาย",
     "exampleEn": "The dove is a symbol of peace.",
     "exampleTh": "นกพิราบเป็นสัญลักษณ์ของสันติภาพ",
+    "verified": false
+  },
+  "3000-sympathy-n": {
+    "thai": "ความเห็นอกเห็นใจ",
+    "exampleEn": "I have a lot of sympathy for her.",
+    "exampleTh": "ฉันเห็นใจเธอมาก",
     "verified": false
   },
   "3000-symptom-n": {
@@ -19283,6 +19847,12 @@
     "exampleTh": "เดินไปที่นั่นใช้เวลาสิบนาที",
     "verified": false
   },
+  "3000-tale-n": {
+    "thai": "นิทาน, เรื่องเล่า",
+    "exampleEn": "The old man told us a strange tale.",
+    "exampleTh": "ชายชราเล่าเรื่องประหลาดให้เราฟัง",
+    "verified": false
+  },
   "3000-talent-n": {
     "thai": "พรสวรรค์, ความสามารถพิเศษ",
     "exampleEn": "She has a talent for drawing.",
@@ -19313,10 +19883,22 @@
     "exampleTh": "พี่ชายของฉันสูงมาก",
     "verified": false
   },
+  "3000-tank-n": {
+    "thai": "ถัง, แท็งก์, รถถัง",
+    "exampleEn": "The fuel tank is almost empty.",
+    "exampleTh": "ถังน้ำมันใกล้หมดแล้ว",
+    "verified": false
+  },
   "3000-target-n": {
     "thai": "เป้าหมาย, เป้า, กลุ่มเป้าหมาย",
     "exampleEn": "Our target is to sell a thousand books.",
     "exampleTh": "เป้าหมายของเราคือขายหนังสือให้ได้หนึ่งพันเล่ม",
+    "verified": false
+  },
+  "3000-target-v": {
+    "thai": "ตั้งเป้าไปที่, มุ่งเป้า",
+    "exampleEn": "The advertisement targets young adults.",
+    "exampleTh": "โฆษณานี้มุ่งเป้าไปที่คนวัยหนุ่มสาว",
     "verified": false
   },
   "3000-task-n": {
@@ -19383,6 +19965,24 @@
     "thai": "ทีม, กลุ่ม",
     "exampleEn": "Our team won the game.",
     "exampleTh": "ทีมของเราชนะการแข่งขัน",
+    "verified": false
+  },
+  "3000-tear-n-from-the-eye": {
+    "thai": "น้ำตา",
+    "exampleEn": "She had tears in her eyes.",
+    "exampleTh": "เธอมีน้ำตาคลอเบ้า",
+    "verified": false
+  },
+  "3000-tear-n-rip-hole": {
+    "thai": "รอยฉีกขาด",
+    "exampleEn": "There is a tear in your shirt.",
+    "exampleTh": "เสื้อคุณมีรอยขาด",
+    "verified": false
+  },
+  "3000-tear-v": {
+    "thai": "ฉีก, ฉีกขาด",
+    "exampleEn": "Be careful not to tear the paper.",
+    "exampleTh": "ระวังอย่าทำกระดาษขาด",
     "verified": false
   },
   "3000-technical-adj": {
