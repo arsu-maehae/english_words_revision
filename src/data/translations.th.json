@@ -22661,6 +22661,30 @@
     "exampleTh": "บริเวณนี้เป็นเขตห้ามจอดรถ",
     "verified": false
   },
+  "5000-abolish-v": {
+    "thai": "ยกเลิก, ล้มเลิก",
+    "exampleEn": "The government abolished the old tax.",
+    "exampleTh": "รัฐบาลยกเลิกภาษีเก่า",
+    "verified": false
+  },
+  "5000-abortion-n": {
+    "thai": "การทำแท้ง",
+    "exampleEn": "The court ruled on the abortion law.",
+    "exampleTh": "ศาลมีคำวินิจฉัยเรื่องกฎหมายการทำแท้ง",
+    "verified": false
+  },
+  "5000-absence-n": {
+    "thai": "การไม่อยู่, การขาดงานหรือเรียน, การขาดแคลน",
+    "exampleEn": "No one noticed his absence.",
+    "exampleTh": "ไม่มีใครสังเกตว่าเขาไม่อยู่",
+    "verified": false
+  },
+  "5000-absent-adj": {
+    "thai": "ไม่อยู่, ขาดเรียนหรือขาดงาน",
+    "exampleEn": "Three students are absent today.",
+    "exampleTh": "วันนี้นักเรียนขาดสามคน",
+    "verified": false
+  },
   "5000-absorb-v": {
     "thai": "ดูดซับ, ซึมซับ, ดึงความสนใจ",
     "exampleEn": "Plants absorb water through their roots.",
@@ -22673,10 +22697,58 @@
     "exampleTh": "ความรักและเสรีภาพเป็นแนวคิดเชิงนามธรรม",
     "verified": false
   },
+  "5000-absurd-adj": {
+    "thai": "ไร้สาระ, เหลวไหล",
+    "exampleEn": "It is absurd to blame the dog.",
+    "exampleTh": "การโทษหมาเป็นเรื่องเหลวไหล",
+    "verified": false
+  },
+  "5000-abuse-n": {
+    "thai": "การทารุณกรรม, การใช้ในทางที่ผิด, การด่าทอ",
+    "exampleEn": "The report deals with child abuse.",
+    "exampleTh": "รายงานฉบับนี้ว่าด้วยการทารุณกรรมเด็ก",
+    "verified": false
+  },
+  "5000-abuse-v": {
+    "thai": "ทารุณกรรม, ใช้ในทางที่ผิด, ด่าทอ",
+    "exampleEn": "The official abused his power.",
+    "exampleTh": "เจ้าหน้าที่คนนั้นใช้อำนาจในทางมิชอบ",
+    "verified": false
+  },
+  "5000-academy-n": {
+    "thai": "สถาบันเฉพาะทาง, โรงเรียน, บัณฑิตยสถาน",
+    "exampleEn": "He studied at a military academy.",
+    "exampleTh": "เขาเรียนที่โรงเรียนทหาร",
+    "verified": false
+  },
+  "5000-accelerate-v": {
+    "thai": "เร่งความเร็ว, เร่งให้เร็วขึ้น",
+    "exampleEn": "The car accelerated down the road.",
+    "exampleTh": "รถเร่งความเร็วไปตามถนน",
+    "verified": false
+  },
   "5000-accent-n": {
     "thai": "สำเนียง",
     "exampleEn": "She speaks English with a French accent.",
     "exampleTh": "เธอพูดภาษาอังกฤษสำเนียงฝรั่งเศส",
+    "verified": false
+  },
+  "5000-acceptance-n": {
+    "thai": "การตอบรับ, การยอมรับ",
+    "exampleEn": "She received a letter of acceptance.",
+    "exampleTh": "เธอได้รับจดหมายตอบรับ",
+    "verified": false
+  },
+  "5000-accessible-adj": {
+    "thai": "เข้าถึงได้, เข้าใจง่าย",
+    "exampleEn": "The beach is accessible only by boat.",
+    "exampleTh": "ชายหาดนี้ไปได้ทางเรือเท่านั้น",
+    "verified": false
+  },
+  "5000-accessory-n": {
+    "thai": "เครื่องประดับ, อุปกรณ์เสริม",
+    "exampleEn": "The shop sells bags and other accessories.",
+    "exampleTh": "ร้านนี้ขายกระเป๋าและเครื่องประดับอื่น ๆ",
     "verified": false
   },
   "5000-accidentally-adv": {
@@ -22697,10 +22769,46 @@
     "exampleTh": "เราบรรลุเป้าหมายแล้ว",
     "verified": false
   },
+  "5000-accomplishment-n": {
+    "thai": "ความสำเร็จ, ผลงาน",
+    "exampleEn": "Finishing the race was a great accomplishment.",
+    "exampleTh": "การวิ่งจนจบเป็นความสำเร็จครั้งใหญ่",
+    "verified": false
+  },
+  "5000-accordingly-adv": {
+    "thai": "ตามนั้น, ดังนั้น",
+    "exampleEn": "Check the weather and dress accordingly.",
+    "exampleTh": "ดูสภาพอากาศแล้วแต่งตัวให้เหมาะสม",
+    "verified": false
+  },
+  "5000-accountability-n": {
+    "thai": "ความรับผิดชอบที่ตรวจสอบได้",
+    "exampleEn": "Voters want more accountability from politicians.",
+    "exampleTh": "ผู้มีสิทธิเลือกตั้งต้องการให้นักการเมืองรับผิดชอบมากขึ้น",
+    "verified": false
+  },
+  "5000-accountable-adj": {
+    "thai": "ต้องรับผิดชอบ",
+    "exampleEn": "Managers are accountable for their decisions.",
+    "exampleTh": "ผู้จัดการต้องรับผิดชอบต่อการตัดสินใจของตน",
+    "verified": false
+  },
   "5000-accountant-n": {
     "thai": "นักบัญชี",
     "exampleEn": "My mother works as an accountant.",
     "exampleTh": "แม่ของฉันทำงานเป็นนักบัญชี",
+    "verified": false
+  },
+  "5000-accumulate-v": {
+    "thai": "สะสม, พอกพูน",
+    "exampleEn": "Dust quickly accumulates on the shelves.",
+    "exampleTh": "ฝุ่นสะสมบนชั้นวางของอย่างรวดเร็ว",
+    "verified": false
+  },
+  "5000-accumulation-n": {
+    "thai": "การสะสม, สิ่งที่สะสม",
+    "exampleEn": "The accumulation of snow closed the road.",
+    "exampleTh": "หิมะที่ทับถมทำให้ถนนปิด",
     "verified": false
   },
   "5000-accuracy-n": {
@@ -22715,10 +22823,34 @@
     "exampleTh": "แผนที่แสดงพื้นที่ได้อย่างแม่นยำ",
     "verified": false
   },
+  "5000-accusation-n": {
+    "thai": "ข้อกล่าวหา",
+    "exampleEn": "He denied the accusation.",
+    "exampleTh": "เขาปฏิเสธข้อกล่าวหา",
+    "verified": false
+  },
+  "5000-accused-n": {
+    "thai": "จำเลย, ผู้ถูกกล่าวหา",
+    "exampleEn": "The accused appeared in court today.",
+    "exampleTh": "จำเลยมาปรากฏตัวต่อศาลวันนี้",
+    "verified": false
+  },
+  "5000-acid-adj": {
+    "thai": "เป็นกรด, มีรสเปรี้ยว, เสียดสี",
+    "exampleEn": "These plants grow well in acid soil.",
+    "exampleTh": "พืชเหล่านี้เติบโตได้ดีในดินเป็นกรด",
+    "verified": false
+  },
   "5000-acid-n": {
     "thai": "กรด",
     "exampleEn": "This acid can burn your skin.",
     "exampleTh": "กรดชนิดนี้กัดผิวหนังได้",
+    "verified": false
+  },
+  "5000-acquisition-n": {
+    "thai": "การได้มา, การเข้าซื้อกิจการ, สิ่งที่ได้มา",
+    "exampleEn": "The study looks at language acquisition.",
+    "exampleTh": "งานวิจัยนี้ศึกษาการเรียนรู้ภาษา",
     "verified": false
   },
   "5000-acre-n": {
@@ -22731,6 +22863,30 @@
     "thai": "เปิดใช้งาน, กระตุ้นให้ทำงาน",
     "exampleEn": "You need to activate your new card.",
     "exampleTh": "คุณต้องเปิดใช้งานบัตรใบใหม่",
+    "verified": false
+  },
+  "5000-activation-n": {
+    "thai": "การเปิดใช้งาน, การกระตุ้น",
+    "exampleEn": "Activation of the card takes one day.",
+    "exampleTh": "การเปิดใช้งานบัตรใช้เวลาหนึ่งวัน",
+    "verified": false
+  },
+  "5000-activist-n": {
+    "thai": "นักเคลื่อนไหว",
+    "exampleEn": "She is an environmental activist.",
+    "exampleTh": "เธอเป็นนักเคลื่อนไหวด้านสิ่งแวดล้อม",
+    "verified": false
+  },
+  "5000-acute-adj": {
+    "thai": "รุนแรงเฉียบพลัน, เฉียบคม, เป็นมุมแหลม",
+    "exampleEn": "There is an acute shortage of water.",
+    "exampleTh": "เกิดการขาดแคลนน้ำอย่างรุนแรง",
+    "verified": false
+  },
+  "5000-adaptation-n": {
+    "thai": "การดัดแปลง, การปรับตัว",
+    "exampleEn": "The film is an adaptation of a novel.",
+    "exampleTh": "ภาพยนตร์เรื่องนี้ดัดแปลงจากนวนิยาย",
     "verified": false
   },
   "5000-addiction-n": {
@@ -22751,10 +22907,94 @@
     "exampleTh": "อาหารมีเพียงพอสำหรับทุกคน",
     "verified": false
   },
+  "5000-adhere-v": {
+    "thai": "ยึดมั่นปฏิบัติตาม, ติดแน่น",
+    "exampleEn": "All members must adhere to the rules.",
+    "exampleTh": "สมาชิกทุกคนต้องปฏิบัติตามกฎอย่างเคร่งครัด",
+    "verified": false
+  },
+  "5000-adjacent-adj": {
+    "thai": "ติดกัน, ประชิด",
+    "exampleEn": "The hotel is adjacent to the station.",
+    "exampleTh": "โรงแรมอยู่ติดกับสถานี",
+    "verified": false
+  },
   "5000-adjust-v": {
     "thai": "ปรับ, ปรับตัว",
     "exampleEn": "You can adjust the height of the chair.",
     "exampleTh": "คุณปรับความสูงของเก้าอี้ได้",
+    "verified": false
+  },
+  "5000-adjustment-n": {
+    "thai": "การปรับ, การปรับตัว",
+    "exampleEn": "I made a small adjustment to the plan.",
+    "exampleTh": "ฉันปรับแผนเล็กน้อย",
+    "verified": false
+  },
+  "5000-administer-v": {
+    "thai": "บริหารจัดการ, ให้ยา, ดำเนินการ",
+    "exampleEn": "The nurse administered the medicine.",
+    "exampleTh": "พยาบาลให้ยาแก่ผู้ป่วย",
+    "verified": false
+  },
+  "5000-administrative-adj": {
+    "thai": "ด้านการบริหาร, ด้านธุรการ",
+    "exampleEn": "She does administrative work.",
+    "exampleTh": "เธอทำงานธุรการ",
+    "verified": false
+  },
+  "5000-administrator-n": {
+    "thai": "ผู้บริหารจัดการ, เจ้าหน้าที่ธุรการ, ผู้ดูแลระบบ",
+    "exampleEn": "Ask the system administrator for a password.",
+    "exampleTh": "ขอรหัสผ่านจากผู้ดูแลระบบ",
+    "verified": false
+  },
+  "5000-admission-n": {
+    "thai": "การรับเข้า, ค่าเข้าชม, การยอมรับ",
+    "exampleEn": "Admission to the museum is free.",
+    "exampleTh": "เข้าชมพิพิธภัณฑ์ฟรี",
+    "verified": false
+  },
+  "5000-adolescent-n": {
+    "thai": "วัยรุ่น",
+    "exampleEn": "Adolescents need a lot of sleep.",
+    "exampleTh": "วัยรุ่นต้องการการนอนมาก",
+    "verified": false
+  },
+  "5000-adoption-n": {
+    "thai": "การรับเป็นบุตรบุญธรรม, การนำมาใช้",
+    "exampleEn": "The couple are considering adoption.",
+    "exampleTh": "สามีภรรยาคู่นั้นกำลังคิดเรื่องรับบุตรบุญธรรม",
+    "verified": false
+  },
+  "5000-adverse-adj": {
+    "thai": "ในทางลบ, ไม่เอื้ออำนวย",
+    "exampleEn": "The match was cancelled due to adverse weather.",
+    "exampleTh": "การแข่งขันถูกยกเลิกเพราะสภาพอากาศไม่อำนวย",
+    "verified": false
+  },
+  "5000-advocate-n": {
+    "thai": "ผู้สนับสนุน, ทนายความแก้ต่าง",
+    "exampleEn": "She is an advocate of free education.",
+    "exampleTh": "เธอเป็นผู้สนับสนุนการศึกษาแบบไม่เสียค่าใช้จ่าย",
+    "verified": false
+  },
+  "5000-advocate-v": {
+    "thai": "สนับสนุน, เรียกร้องอย่างเปิดเผย",
+    "exampleEn": "The group advocates a ban on plastic bags.",
+    "exampleTh": "กลุ่มนี้เรียกร้องให้ห้ามใช้ถุงพลาสติก",
+    "verified": false
+  },
+  "5000-aesthetic-adj": {
+    "thai": "ทางสุนทรียะ, เกี่ยวกับความงาม",
+    "exampleEn": "The design has great aesthetic appeal.",
+    "exampleTh": "งานออกแบบนี้มีเสน่ห์ด้านความงามมาก",
+    "verified": false
+  },
+  "5000-affection-n": {
+    "thai": "ความรักใคร่เอ็นดู",
+    "exampleEn": "She has great affection for her students.",
+    "exampleTh": "เธอรักและเอ็นดูลูกศิษย์มาก",
     "verified": false
   },
   "5000-affordable-adj": {
@@ -22763,16 +23003,148 @@
     "exampleTh": "เรากำลังหาที่อยู่อาศัยราคาไม่แพง",
     "verified": false
   },
+  "5000-aftermath-n": {
+    "thai": "ผลพวงหลังเหตุการณ์ร้าย",
+    "exampleEn": "Many people lost homes in the aftermath.",
+    "exampleTh": "หลายคนไร้บ้านในช่วงหลังเหตุการณ์",
+    "verified": false
+  },
+  "5000-aggression-n": {
+    "thai": "ความก้าวร้าว, การรุกราน",
+    "exampleEn": "The dog showed no aggression.",
+    "exampleTh": "หมาตัวนั้นไม่แสดงความก้าวร้าวเลย",
+    "verified": false
+  },
+  "5000-agricultural-adj": {
+    "thai": "ทางการเกษตร",
+    "exampleEn": "This is an agricultural area.",
+    "exampleTh": "นี่เป็นพื้นที่เกษตรกรรม",
+    "verified": false
+  },
   "5000-agriculture-n": {
     "thai": "เกษตรกรรม, การเกษตร",
     "exampleEn": "Many people here work in agriculture.",
     "exampleTh": "คนจำนวนมากที่นี่ทำงานภาคการเกษตร",
     "verified": false
   },
+  "5000-aide-n": {
+    "thai": "ผู้ช่วย, ที่ปรึกษาคนสนิท",
+    "exampleEn": "A presidential aide confirmed the visit.",
+    "exampleTh": "ผู้ช่วยประธานาธิบดียืนยันการเยือน",
+    "verified": false
+  },
+  "5000-alert-adj": {
+    "thai": "ตื่นตัว, ระแวดระวัง",
+    "exampleEn": "Drivers must stay alert.",
+    "exampleTh": "ผู้ขับขี่ต้องตื่นตัวอยู่เสมอ",
+    "verified": false
+  },
+  "5000-alert-n": {
+    "thai": "สัญญาณเตือน, การเตือนภัย",
+    "exampleEn": "The city issued a flood alert.",
+    "exampleTh": "เมืองประกาศเตือนภัยน้ำท่วม",
+    "verified": false
+  },
+  "5000-alert-v": {
+    "thai": "แจ้งเตือน",
+    "exampleEn": "A neighbour alerted the police.",
+    "exampleTh": "เพื่อนบ้านแจ้งเตือนตำรวจ",
+    "verified": false
+  },
+  "5000-algorithm-n": {
+    "thai": "อัลกอริทึม, ขั้นตอนวิธี",
+    "exampleEn": "The website uses an algorithm to suggest videos.",
+    "exampleTh": "เว็บไซต์ใช้อัลกอริทึมแนะนำวิดีโอ",
+    "verified": false
+  },
+  "5000-alien-adj": {
+    "thai": "แปลกประหลาดไม่คุ้นเคย, ต่างด้าว, จากต่างดาว",
+    "exampleEn": "The city felt alien to me.",
+    "exampleTh": "ฉันรู้สึกว่าเมืองนี้แปลกและไม่คุ้นเคย",
+    "verified": false
+  },
   "5000-alien-n": {
     "thai": "มนุษย์ต่างดาว, คนต่างด้าว",
     "exampleEn": "The film is about aliens from Mars.",
     "exampleTh": "ภาพยนตร์เรื่องนี้เกี่ยวกับมนุษย์ต่างดาวจากดาวอังคาร",
+    "verified": false
+  },
+  "5000-align-v": {
+    "thai": "จัดให้อยู่ในแนวเดียวกัน, ปรับให้สอดคล้อง",
+    "exampleEn": "Align the text to the left.",
+    "exampleTh": "จัดข้อความให้ชิดซ้าย",
+    "verified": false
+  },
+  "5000-alignment-n": {
+    "thai": "การจัดให้ตรงแนว, การวางแนว, การเข้าเป็นฝ่ายเดียวกัน",
+    "exampleEn": "Check the alignment of the wheels.",
+    "exampleTh": "ตรวจศูนย์ล้อรถ",
+    "verified": false
+  },
+  "5000-alike-adj": {
+    "thai": "คล้ายกัน, เหมือนกัน",
+    "exampleEn": "The two sisters look alike.",
+    "exampleTh": "พี่น้องสองคนนี้หน้าตาคล้ายกัน",
+    "verified": false
+  },
+  "5000-alike-adv": {
+    "thai": "เหมือน ๆ กัน, เช่นเดียวกัน",
+    "exampleEn": "The rules apply to men and women alike.",
+    "exampleTh": "กฎนี้ใช้กับทั้งชายและหญิงเหมือนกัน",
+    "verified": false
+  },
+  "5000-all-time-adj": {
+    "thai": "ตลอดกาล",
+    "exampleEn": "This is my all-time favourite song.",
+    "exampleTh": "นี่คือเพลงโปรดตลอดกาลของฉัน",
+    "verified": false
+  },
+  "5000-allegation-n": {
+    "thai": "ข้อกล่าวหา (ที่ยังไม่พิสูจน์)",
+    "exampleEn": "He denies the allegations of fraud.",
+    "exampleTh": "เขาปฏิเสธข้อกล่าวหาฉ้อโกง",
+    "verified": false
+  },
+  "5000-allege-v": {
+    "thai": "กล่าวหา, อ้างว่า (โดยยังไม่พิสูจน์)",
+    "exampleEn": "The man alleges that police beat him.",
+    "exampleTh": "ชายคนนั้นกล่าวหาว่าตำรวจทุบตีเขา",
+    "verified": false
+  },
+  "5000-allegedly-adv": {
+    "thai": "ตามที่ถูกกล่าวหา, ตามที่มีการอ้าง",
+    "exampleEn": "He allegedly stole the money.",
+    "exampleTh": "เขาถูกกล่าวหาว่าขโมยเงินไป",
+    "verified": false
+  },
+  "5000-alliance-n": {
+    "thai": "พันธมิตร, การเป็นพันธมิตร",
+    "exampleEn": "The two parties formed an alliance.",
+    "exampleTh": "สองพรรคจับมือเป็นพันธมิตรกัน",
+    "verified": false
+  },
+  "5000-allocate-v": {
+    "thai": "จัดสรร, แบ่งให้",
+    "exampleEn": "The city allocated money for new schools.",
+    "exampleTh": "เมืองจัดสรรงบสำหรับโรงเรียนใหม่",
+    "verified": false
+  },
+  "5000-allocation-n": {
+    "thai": "การจัดสรร, ส่วนที่ได้รับจัดสรร",
+    "exampleEn": "The allocation of seats was unfair.",
+    "exampleTh": "การจัดสรรที่นั่งไม่ยุติธรรม",
+    "verified": false
+  },
+  "5000-allowance-n": {
+    "thai": "เงินช่วยเหลือ, เบี้ยเลี้ยง, ปริมาณที่อนุญาต",
+    "exampleEn": "The job includes a travel allowance.",
+    "exampleTh": "งานนี้มีเบี้ยเลี้ยงเดินทาง",
+    "verified": false
+  },
+  "5000-ally-n": {
+    "thai": "พันธมิตร, ผู้ให้การสนับสนุน",
+    "exampleEn": "The two countries are close allies.",
+    "exampleTh": "สองประเทศนี้เป็นพันธมิตรใกล้ชิดกัน",
     "verified": false
   },
   "5000-alongside-prep": {
@@ -22787,10 +23159,52 @@
     "exampleTh": "รถเมล์หยุดสนิท",
     "verified": false
   },
+  "5000-aluminum-n": {
+    "thai": "อะลูมิเนียม",
+    "exampleEn": "The can is made of aluminum.",
+    "exampleTh": "กระป๋องทำจากอะลูมิเนียม",
+    "verified": false
+  },
+  "5000-amateur-adj": {
+    "thai": "สมัครเล่น",
+    "exampleEn": "He is an amateur photographer.",
+    "exampleTh": "เขาเป็นช่างภาพสมัครเล่น",
+    "verified": false
+  },
+  "5000-amateur-n": {
+    "thai": "มือสมัครเล่น",
+    "exampleEn": "The competition is open to amateurs.",
+    "exampleTh": "การแข่งขันเปิดรับมือสมัครเล่น",
+    "verified": false
+  },
+  "5000-ambassador-n": {
+    "thai": "เอกอัครราชทูต, ทูต",
+    "exampleEn": "She is the Thai ambassador to Japan.",
+    "exampleTh": "เธอเป็นเอกอัครราชทูตไทยประจำญี่ปุ่น",
+    "verified": false
+  },
   "5000-ambulance-n": {
     "thai": "รถพยาบาล",
     "exampleEn": "Call an ambulance right now.",
     "exampleTh": "เรียกรถพยาบาลเดี๋ยวนี้",
+    "verified": false
+  },
+  "5000-amend-v": {
+    "thai": "แก้ไขเพิ่มเติม",
+    "exampleEn": "Parliament voted to amend the law.",
+    "exampleTh": "รัฐสภาลงมติแก้ไขกฎหมาย",
+    "verified": false
+  },
+  "5000-amendment-n": {
+    "thai": "การแก้ไขเพิ่มเติม, ข้อแก้ไข",
+    "exampleEn": "They proposed an amendment to the bill.",
+    "exampleTh": "พวกเขาเสนอข้อแก้ไขร่างกฎหมาย",
+    "verified": false
+  },
+  "5000-amid-prep": {
+    "thai": "ท่ามกลาง",
+    "exampleEn": "The shop closed amid rising costs.",
+    "exampleTh": "ร้านปิดตัวท่ามกลางต้นทุนที่สูงขึ้น",
     "verified": false
   },
   "5000-amusing-adj": {
@@ -22799,16 +23213,40 @@
     "exampleTh": "เธอเล่าเรื่องน่าขำเกี่ยวกับแมวของเธอ",
     "verified": false
   },
+  "5000-analogy-n": {
+    "thai": "การเปรียบเทียบให้เห็นความคล้าย, อุปมาอุปไมย",
+    "exampleEn": "The teacher used an analogy to explain it.",
+    "exampleTh": "ครูใช้การเปรียบเทียบเพื่ออธิบายเรื่องนี้",
+    "verified": false
+  },
   "5000-analyst-n": {
     "thai": "นักวิเคราะห์",
     "exampleEn": "He works as a financial analyst.",
     "exampleTh": "เขาทำงานเป็นนักวิเคราะห์การเงิน",
     "verified": false
   },
+  "5000-analytics-n": {
+    "thai": "การวิเคราะห์ข้อมูล, ผลการวิเคราะห์",
+    "exampleEn": "We use analytics to study website visitors.",
+    "exampleTh": "เราใช้การวิเคราะห์ข้อมูลศึกษาผู้เข้าเว็บไซต์",
+    "verified": false
+  },
   "5000-ancestor-n": {
     "thai": "บรรพบุรุษ",
     "exampleEn": "My ancestors came from China.",
     "exampleTh": "บรรพบุรุษของฉันมาจากประเทศจีน",
+    "verified": false
+  },
+  "5000-anchor-n": {
+    "thai": "สมอเรือ, ผู้ประกาศข่าวหลัก, ที่ยึดเหนี่ยว",
+    "exampleEn": "The ship dropped anchor near the island.",
+    "exampleTh": "เรือทอดสมอใกล้เกาะ",
+    "verified": false
+  },
+  "5000-angel-n": {
+    "thai": "นางฟ้า, เทวดา",
+    "exampleEn": "The child is dressed as an angel.",
+    "exampleTh": "เด็กแต่งตัวเป็นนางฟ้า",
     "verified": false
   },
   "5000-animation-n": {
@@ -22821,6 +23259,12 @@
     "thai": "ทุกปี, เป็นประจำทุกปี",
     "exampleEn": "The festival is held annually.",
     "exampleTh": "เทศกาลนี้จัดขึ้นทุกปี",
+    "verified": false
+  },
+  "5000-anonymous-adj": {
+    "thai": "ไม่เปิดเผยชื่อ, นิรนาม",
+    "exampleEn": "The money came from an anonymous donor.",
+    "exampleTh": "เงินก้อนนี้มาจากผู้บริจาคที่ไม่ประสงค์ออกนาม",
     "verified": false
   },
   "5000-anticipate-v": {
@@ -22841,16 +23285,94 @@
     "exampleTh": "โปรดรับคำขอโทษของฉันด้วย",
     "verified": false
   },
+  "5000-apparel-n": {
+    "thai": "เครื่องแต่งกาย, เสื้อผ้า",
+    "exampleEn": "The company sells sports apparel.",
+    "exampleTh": "บริษัทนี้จำหน่ายเครื่องแต่งกายกีฬา",
+    "verified": false
+  },
+  "5000-appealing-adj": {
+    "thai": "น่าดึงดูดใจ",
+    "exampleEn": "The idea of a holiday is very appealing.",
+    "exampleTh": "ความคิดเรื่องไปพักร้อนน่าสนใจมาก",
+    "verified": false
+  },
+  "5000-appetite-n": {
+    "thai": "ความอยากอาหาร, ความกระหายใคร่ได้",
+    "exampleEn": "The walk gave me a big appetite.",
+    "exampleTh": "การเดินทำให้ฉันหิวมาก",
+    "verified": false
+  },
+  "5000-applaud-v": {
+    "thai": "ปรบมือ, ชื่นชม",
+    "exampleEn": "The audience applauded the singer.",
+    "exampleTh": "ผู้ชมปรบมือให้นักร้อง",
+    "verified": false
+  },
+  "5000-applicable-adj": {
+    "thai": "ใช้บังคับได้, เกี่ยวข้อง",
+    "exampleEn": "This rule is applicable to all students.",
+    "exampleTh": "กฎนี้ใช้กับนักเรียนทุกคน",
+    "verified": false
+  },
   "5000-applicant-n": {
     "thai": "ผู้สมัคร",
     "exampleEn": "There were fifty applicants for the job.",
     "exampleTh": "มีผู้สมัครงานนี้ห้าสิบคน",
     "verified": false
   },
+  "5000-appoint-v": {
+    "thai": "แต่งตั้ง, นัดหมาย",
+    "exampleEn": "The company appointed a new manager.",
+    "exampleTh": "บริษัทแต่งตั้งผู้จัดการคนใหม่",
+    "verified": false
+  },
+  "5000-appreciation-n": {
+    "thai": "ความซาบซึ้ง, ความเข้าใจคุณค่า, การเพิ่มค่า",
+    "exampleEn": "He gave her flowers to show his appreciation.",
+    "exampleTh": "เขาให้ดอกไม้เธอเพื่อแสดงความขอบคุณ",
+    "verified": false
+  },
+  "5000-architectural-adj": {
+    "thai": "ทางสถาปัตยกรรม",
+    "exampleEn": "The building has architectural importance.",
+    "exampleTh": "อาคารนี้มีความสำคัญทางสถาปัตยกรรม",
+    "verified": false
+  },
+  "5000-archive-n": {
+    "thai": "จดหมายเหตุ, คลังเอกสารเก่า",
+    "exampleEn": "The photos are kept in the national archive.",
+    "exampleTh": "ภาพถ่ายเก็บอยู่ที่หอจดหมายเหตุแห่งชาติ",
+    "verified": false
+  },
+  "5000-arena-n": {
+    "thai": "สนามกีฬาในร่ม, เวทีการแข่งขัน",
+    "exampleEn": "The concert was held in a large arena.",
+    "exampleTh": "คอนเสิร์ตจัดในสนามกีฬาในร่มขนาดใหญ่",
+    "verified": false
+  },
+  "5000-arm-v": {
+    "thai": "ติดอาวุธให้",
+    "exampleEn": "The government armed the border guards.",
+    "exampleTh": "รัฐบาลติดอาวุธให้เจ้าหน้าที่ชายแดน",
+    "verified": false
+  },
+  "5000-array-n": {
+    "thai": "จำนวนมากหลากหลาย, การจัดเรียง",
+    "exampleEn": "The shop has a wide array of products.",
+    "exampleTh": "ร้านนี้มีสินค้าหลากหลายมากมาย",
+    "verified": false
+  },
   "5000-arrow-n": {
     "thai": "ลูกศร, ลูกธนู",
     "exampleEn": "Follow the arrows to the exit.",
     "exampleTh": "เดินตามลูกศรไปที่ทางออก",
+    "verified": false
+  },
+  "5000-articulate-v": {
+    "thai": "พูดแสดงความคิดได้ชัดเจน, ออกเสียงชัด",
+    "exampleEn": "He struggled to articulate his feelings.",
+    "exampleTh": "เขาพยายามอย่างยากลำบากที่จะบอกความรู้สึก",
     "verified": false
   },
   "5000-artwork-n": {
@@ -26997,6 +27519,84 @@
     "thai": "สวัสดิภาพ, สวัสดิการ",
     "exampleEn": "The school cares about the welfare of students.",
     "exampleTh": "โรงเรียนใส่ใจสวัสดิภาพของนักเรียน",
+    "verified": false
+  },
+  "5000-wheat-n": {
+    "thai": "ข้าวสาลี",
+    "exampleEn": "Bread is made from wheat.",
+    "exampleTh": "ขนมปังทำจากข้าวสาลี",
+    "verified": false
+  },
+  "5000-whisper-n": {
+    "thai": "เสียงกระซิบ",
+    "exampleEn": "She spoke in a whisper.",
+    "exampleTh": "เธอพูดเสียงกระซิบ",
+    "verified": false
+  },
+  "5000-whisper-v": {
+    "thai": "กระซิบ",
+    "exampleEn": "He whispered the answer to me.",
+    "exampleTh": "เขากระซิบคำตอบให้ฉัน",
+    "verified": false
+  },
+  "5000-whoever-pron": {
+    "thai": "ใครก็ตาม, ผู้ใดก็ตาม",
+    "exampleEn": "Whoever wants to come is welcome.",
+    "exampleTh": "ใครอยากมาก็ยินดีต้อนรับ",
+    "verified": false
+  },
+  "5000-widespread-adj": {
+    "thai": "แพร่หลาย, เป็นวงกว้าง",
+    "exampleEn": "The storm caused widespread damage.",
+    "exampleTh": "พายุทำให้เกิดความเสียหายเป็นวงกว้าง",
+    "verified": false
+  },
+  "5000-wisdom-n": {
+    "thai": "สติปัญญา, ภูมิปัญญา",
+    "exampleEn": "Wisdom often comes with age.",
+    "exampleTh": "สติปัญญามักมาพร้อมกับอายุ",
+    "verified": false
+  },
+  "5000-withdraw-v": {
+    "thai": "ถอน, ถอนตัว, ดึงออก",
+    "exampleEn": "I withdrew some money from the bank.",
+    "exampleTh": "ฉันถอนเงินจากธนาคาร",
+    "verified": false
+  },
+  "5000-wolf-n": {
+    "thai": "หมาป่า",
+    "exampleEn": "We heard a wolf in the night.",
+    "exampleTh": "เราได้ยินเสียงหมาป่าตอนกลางคืน",
+    "verified": false
+  },
+  "5000-workforce-n": {
+    "thai": "กำลังแรงงาน, พนักงานทั้งหมด",
+    "exampleEn": "Half of the workforce are women.",
+    "exampleTh": "กำลังแรงงานครึ่งหนึ่งเป็นผู้หญิง",
+    "verified": false
+  },
+  "5000-workplace-n": {
+    "thai": "สถานที่ทำงาน",
+    "exampleEn": "Safety in the workplace is important.",
+    "exampleTh": "ความปลอดภัยในที่ทำงานเป็นสิ่งสำคัญ",
+    "verified": false
+  },
+  "5000-workshop-n": {
+    "thai": "การอบรมเชิงปฏิบัติการ, โรงงานช่าง",
+    "exampleEn": "She attended a writing workshop.",
+    "exampleTh": "เธอเข้าร่วมการอบรมเชิงปฏิบัติการด้านการเขียน",
+    "verified": false
+  },
+  "5000-worm-n": {
+    "thai": "หนอน, ไส้เดือน",
+    "exampleEn": "The bird is eating a worm.",
+    "exampleTh": "นกกำลังกินหนอน",
+    "verified": false
+  },
+  "5000-wrist-n": {
+    "thai": "ข้อมือ",
+    "exampleEn": "She wears a watch on her left wrist.",
+    "exampleTh": "เธอใส่นาฬิกาที่ข้อมือซ้าย",
     "verified": false
   }
 }
