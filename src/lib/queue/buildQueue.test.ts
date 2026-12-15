@@ -412,6 +412,13 @@ describe('buildQueue: review limit', () => {
 })
 
 describe('buildQueue: new card limit', () => {
+  it('can introduce 2000 new cards in a day', () => {
+    const { input } = setup(2100, { settings: withSettings({ newCardsPerDay: 2000 }) })
+    const result = buildQueue(input)
+    expect(result.counts.new).toBe(2000)
+    expect(result.heldBack.newCards).toBe(100)
+  })
+
   it('shows at most newCardsPerDay', () => {
     const { input } = setup(30, { settings: withSettings({ newCardsPerDay: 7 }) })
     const result = buildQueue(input)

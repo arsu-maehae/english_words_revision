@@ -152,7 +152,7 @@ No review recorded yet.
 npm test
 ```
 
-1269 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1277 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 

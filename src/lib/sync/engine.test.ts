@@ -157,6 +157,13 @@ describe('two devices', () => {
     expect(Object.keys(sent?.data ?? {}).sort()).toEqual([...SYNCED_SETTINGS].sort())
   })
 
+  it('share a daily limit of new cards up to 2000', async () => {
+    const [a, b] = [await newDevice(), await newDevice()]
+    await on(a, () => settingsRepo.update({ newCardsPerDay: 2000 }))
+    await settle(a, b)
+    expect((await on(b, () => settingsRepo.get())).newCardsPerDay).toBe(2000)
+  })
+
   it('keep both logs of a card reviewed on each offline; the later schedule wins', async () => {
     const [a, b] = [await newDevice(), await newDevice()]
     await on(a, () => answer('cat'))

@@ -5,7 +5,7 @@ export interface Range {
   max: number
 }
 
-export const NEW_CARDS_RANGE: Range = { min: 0, max: 200 }
+export const NEW_CARDS_RANGE: Range = { min: 0, max: 2000 }
 export const MAX_REVIEWS_RANGE: Range = { min: 0, max: 1000 }
 /** Desired retention, in percent. */
 export const RETENTION_RANGE: Range = { min: 70, max: 97 }

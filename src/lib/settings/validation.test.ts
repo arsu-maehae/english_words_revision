@@ -12,12 +12,14 @@ describe('parseLimit', () => {
     ['0', 0],
     ['20', 20],
     [' 200 ', 200],
+    ['201', 201],
+    ['2000', 2000],
     ['007', 7],
   ])('accepts "%s"', (text, value) => {
     expect(parseLimit(text, NEW_CARDS_RANGE)).toBe(value)
   })
 
-  it.each(['', ' ', '-1', '201', '1.5', '1e2', 'ten', '2 0', '+3'])('refuses "%s"', (text) => {
+  it.each(['', ' ', '-1', '2001', '1.5', '1e2', 'ten', '2 0', '+3'])('refuses "%s"', (text) => {
     expect(parseLimit(text, NEW_CARDS_RANGE)).toBeUndefined()
   })
 

@@ -111,7 +111,9 @@ describe('parseBackup', () => {
     ['customDecks', 'wordIds', 'cat'],
     ['customDecks', 'name', 5],
     ['settings', 'key', 'other'],
-    ['settings', 'newCardsPerDay', 500],
+    ['settings', 'newCardsPerDay', 2001],
+    ['settings', 'newCardsPerDay', -1],
+    ['settings', 'newCardsPerDay', '20'],
     ['settings', 'desiredRetention', 0.5],
     ['settings', 'directions', []],
     ['settings', 'theme', 'blue'],
@@ -123,6 +125,10 @@ describe('parseBackup', () => {
       kind: 'invalid',
       where: `data.${table}[0].${field}`,
     })
+  })
+
+  it('accepts the largest daily limit of new cards', () => {
+    expect(parse(broken('settings', { newCardsPerDay: 2000 })).ok).toBe(true)
   })
 
   it.each([

@@ -100,7 +100,7 @@ describe('study settings', () => {
     })
   })
 
-  it.each(['201', '-1', '1.5', ''])('never saves "%s" as new cards', async (text) => {
+  it.each(['2001', '-1', '1.5', ''])('never saves "%s" as new cards', async (text) => {
     const user = userEvent.setup()
     await renderSettings()
     await user.clear(maxReviews())
@@ -111,10 +111,31 @@ describe('study settings', () => {
     fireEvent.change(newCards(), { target: { value: text } })
     await user.tab()
     expect(newCards()).toHaveAttribute('aria-invalid', 'true')
-    expect(screen.getByRole('alert')).toHaveTextContent('Enter a whole number from 0 to 200.')
+    expect(screen.getByRole('alert')).toHaveTextContent('Enter a whole number from 0 to 2000.')
     expect((await stored()).maxReviewsPerDay).toBe(50)
     expect([20, Number(text.slice(0, -1))]).toContain((await stored()).newCardsPerDay)
-    expect((await stored()).newCardsPerDay).toBeLessThanOrEqual(200)
+    expect((await stored()).newCardsPerDay).toBeLessThanOrEqual(2000)
+  })
+
+  it('accepts up to 2000 new cards, keeps them, and leaves progress as it was', async () => {
+    await db.cards.add(newStoredCard('3000-cat', 'en-th', 0))
+    await db.reviewLogs.add({ cardId: '3000-cat:en-th', reviewedAt: 1 } as never)
+    const progress = async () => [await db.cards.toArray(), await db.reviewLogs.toArray()]
+    const before = await progress()
+    const user = userEvent.setup()
+    const view = await renderSettings()
+    expect(newCards()).toHaveValue(20)
+    expect(newCards()).toHaveAttribute('max', '2000')
+    expect(screen.getByText('0 to 2000')).toBeInTheDocument()
+    await user.clear(newCards())
+    await user.type(newCards(), '2000{Enter}')
+    await waitFor(async () => {
+      expect((await stored()).newCardsPerDay).toBe(2000)
+    })
+    view.unmount()
+    await renderSettings()
+    expect(newCards()).toHaveValue(2000)
+    expect(await progress()).toEqual(before)
   })
 
   it('accepts 0 and 1000 reviews, and keeps them after reloading', async () => {
