@@ -90,7 +90,14 @@ export default function HomePage() {
     return {
       builtIn: BUILT_IN_DECKS.map(toRow),
       custom: customDecks.map(toRow),
-      today: getTodaySummary({ cards, settings, todayLogs, ignored, now }),
+      today: getTodaySummary({
+        cards,
+        settings,
+        todayLogs,
+        ignored,
+        isLoaded: (wordId) => vocab.data.byId.has(wordId),
+        now,
+      }),
     }
   }, [vocab, translations, settings, cards, customDecks, edits, ignoredRows, todayLogs, now])
 

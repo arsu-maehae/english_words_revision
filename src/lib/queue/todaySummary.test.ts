@@ -111,3 +111,32 @@ describe('getTodaySummary', () => {
     expect(getTodaySummary({ cards: [], settings: SETTINGS, todayLogs, now: NOW }).studied).toBe(2)
   })
 })
+
+describe('getTodaySummary with words that are not loaded', () => {
+  const cards = [
+    card('here', State.Review, NOW - HOUR),
+    card('here2', State.Learning, NOW - MIN),
+    card('gone', State.Review, NOW - HOUR),
+    card('gone2', State.Learning, NOW - MIN),
+  ]
+  const isLoaded = (wordId: string) => wordId.startsWith('here')
+
+  it('does not count their due cards, which no screen could serve', () => {
+    const base = { settings: SETTINGS, todayLogs: [], now: NOW }
+    expect(getTodaySummary({ ...base, cards }).reviewsDue).toBe(4)
+    expect(getTodaySummary({ ...base, cards, isLoaded }).reviewsDue).toBe(2)
+    expect(getTodaySummary({ ...base, cards: cards.slice(0, 2) })).toEqual(
+      getTodaySummary({ ...base, cards, isLoaded }),
+    )
+  })
+
+  it('still counts what was studied today, whatever the word: it is history', () => {
+    const todayLogs = [
+      log('here', State.New, DAY_START + HOUR),
+      log('gone', State.New, DAY_START + 2 * HOUR),
+    ]
+    const summary = getTodaySummary({ cards, settings: SETTINGS, todayLogs, now: NOW, isLoaded })
+    expect(summary.studied).toBe(2)
+    expect(summary.newLeft).toBe(SETTINGS.newCardsPerDay - 2)
+  })
+})

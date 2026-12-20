@@ -26,6 +26,13 @@ export function getTodaySummary(input: {
   todayLogs: readonly UsageLog[]
   /** Ignored words: not waiting for review. What was studied today still counts. */
   ignored?: ReadonlySet<string>
+  /**
+   * Whether a word is in the loaded vocabulary. A card for a word that is not
+   * (progress synced from a device with an optional data pack this one lacks)
+   * cannot be studied here, so it is not waiting for review. Without it every
+   * card counts. What was studied today counts either way: it is history.
+   */
+  isLoaded?: (wordId: string) => boolean
   now: number
 }): TodaySummary {
   const { cards, settings, todayLogs, now } = input
@@ -37,6 +44,7 @@ export function getTodaySummary(input: {
   for (const card of cards) {
     if (!settings.directions.includes(card.direction)) continue
     if (input.ignored?.has(card.wordId) === true) continue
+    if (input.isLoaded?.(card.wordId) === false) continue
     if (card.state === State.Learning || card.state === State.Relearning) {
       if (card.due <= now) learningDue += 1
     } else if (card.state === State.Review && card.due < nextDayStart) {
