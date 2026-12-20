@@ -111,10 +111,10 @@ export function buildReport(result: BuildResult): string {
   add(
     table(
       ['Part of speech', 'Entries'],
-      PARTS_OF_SPEECH.map((pos) => [
-        pos,
-        String(entries.filter((entry) => entry.pos.includes(pos)).length),
-      ]),
+      // A part of speech that no entry has (the Oxford lists have no "phrase") is left out.
+      PARTS_OF_SPEECH.map((pos) => [pos, entries.filter((entry) => entry.pos.includes(pos)).length])
+        .filter(([, count]) => count !== 0)
+        .map(([pos, count]) => [String(pos), String(count)]),
     ),
   )
 

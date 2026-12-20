@@ -7,6 +7,7 @@ import path from 'node:path'
 import { parseOverrides } from './vocab/applyOverrides.ts'
 import { buildReport } from './vocab/buildReport.ts'
 import { DataError } from './vocab/errors.ts'
+import { buildLocalPacks } from './vocab/localPacks.ts'
 import { buildVocab, serializeVocab, type SourceFile } from './vocab/pipeline.ts'
 
 const root = path.resolve(import.meta.dirname, '..')
@@ -49,6 +50,15 @@ try {
     console.log(
       `vocab:  src/data/vocab.json (${String(result.entries.length)} entries, ` +
         `${String(result.dropped.length)} dropped, ${String(result.overrides.length)} overrides)`,
+    )
+  }
+
+  // Optional private packs: built apart from vocab.json, never committed.
+  const packs = buildLocalPacks(root)
+  if (packs.length === 0) console.log('local packs: none (data/local/ is absent or empty)')
+  for (const pack of packs) {
+    console.log(
+      `local pack: src/data/local/${pack.id}/pack.json (${String(pack.entries)} entries, not committed)`,
     )
   }
 } catch (error) {

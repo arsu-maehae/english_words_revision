@@ -117,6 +117,8 @@ The fixes live in [`data/overrides.json`](data/overrides.json), each with a reas
 
 Every entry has a readable, stable id such as `3000-cat-n`. Your progress is stored against it, so ids never change once released.
 
+**Optional local data.** A private word list can be built on your own machine and studied as a deck of its own, without ever entering the repository or the deployed site. See [docs/local-packs.md](docs/local-packs.md). Without one, the app is exactly what this README describes.
+
 ## Translations
 
 The Thai meanings and example sentences were written with AI assistance (Claude), in batches of 100 words, following [written guidelines](data/translations/GUIDELINES.md). A script validates each batch and reports entries worth a second look.
@@ -152,7 +154,7 @@ No review recorded yet.
 npm test
 ```
 
-1277 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1394 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 

@@ -1,7 +1,9 @@
 import { paginate } from './paginate.ts'
 import { parseBrowseQuery, toSearchParams, type BrowseQuery } from './query.ts'
 
-const parse = (search: string) => parseBrowseQuery(new URLSearchParams(search))
+const LISTS: readonly string[] = ['3000', '5000']
+const parse = (search: string, lists?: readonly string[]) =>
+  parseBrowseQuery(new URLSearchParams(search), lists)
 
 describe('browse query in the URL', () => {
   it('is empty by default, and an empty query adds no parameters', () => {
@@ -20,13 +22,19 @@ describe('browse query in the URL', () => {
   })
 
   it('ignores values it does not know', () => {
-    expect(parse('list=9000&level=Z9&pos=thing&status=nope&page=-2&word=')).toEqual({
+    expect(parse('list=9000&level=Z9&pos=thing&status=nope&page=-2&word=', LISTS)).toEqual({
       q: '',
       filters: {},
       page: 1,
     })
     expect(parse('page=1.5').page).toBe(1)
     expect(parse('page=abc').page).toBe(1)
+  })
+
+  it('takes a word list the vocabulary has, such as a pack’s, and ignores one it has not', () => {
+    expect(parse('list=extra', [...LISTS, 'extra']).filters).toEqual({ list: 'extra' })
+    expect(parse('list=extra', LISTS).filters).toEqual({})
+    expect(parse('list=extra').filters).toEqual({ list: 'extra' }) // lists not known yet
   })
 })
 

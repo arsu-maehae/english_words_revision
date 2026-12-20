@@ -7,14 +7,16 @@ import { formatNumber, useT, useUiLanguage } from '../../i18n/index.ts'
 import { matchesFilters, type BrowseFilters } from '../../lib/browse/filters.ts'
 import { PAGE_SIZE, paginate } from '../../lib/browse/paginate.ts'
 import { buildSearchIndex, searchWords } from '../../lib/browse/search.ts'
-import { BUILT_IN_DECKS, findDeck, isBuiltInDeck } from '../../lib/decks/builtInDecks.ts'
+import { builtInDecksFor, findDeck, isBuiltInDeck } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
 import { downloadJson } from '../../lib/download.ts'
 import { buildDisplayMap } from '../../lib/translations/displayEntry.ts'
 import { buildEditsExport } from '../../lib/translations/wordEdit.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import type { LoadedTranslations } from '../../lib/translations/validateTranslations.ts'
+import { listChoices, listName } from '../../lib/vocab/listName.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
+import { LISTS } from '../../types/vocab.ts'
 import type { LoadedVocab } from '../../lib/vocab/validateVocab.ts'
 import type { CustomDeck } from '../../types/deck.ts'
 import type { WordEdit } from '../../types/translation.ts'
@@ -38,7 +40,9 @@ interface BrowserProps {
 function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserProps) {
   const t = useT()
   const language = useUiLanguage()
-  const { query, update, openWord, showWord, closeWord } = useBrowseQuery()
+  const lists = useMemo(() => listChoices(vocab, LISTS), [vocab])
+  const listIds = useMemo(() => lists.map((list) => list.value), [lists])
+  const { query, update, openWord, showWord, closeWord } = useBrowseQuery(listIds)
   const top = useRef<HTMLDivElement>(null)
 
   const index = useMemo(() => buildSearchIndex(vocab.entries), [vocab])
@@ -47,11 +51,13 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
     () => buildDisplayMap(vocab.entries, { translations, edits: editsById }),
     [vocab, translations, editsById],
   )
-  const decks = useMemo(() => [...BUILT_IN_DECKS, ...customDecks], [customDecks])
+  const builtIn = useMemo(() => builtInDecksFor(vocab), [vocab])
+  const decks = useMemo(() => [...builtIn, ...customDecks], [builtIn, customDecks])
 
   const results = useMemo(() => {
     const { filters } = query
-    const deck = filters.deck === undefined ? undefined : findDeck(filters.deck, customDecks)
+    const deck =
+      filters.deck === undefined ? undefined : findDeck(filters.deck, customDecks, builtIn)
     const context = {
       display,
       edited: new Set(editsById.keys()),
@@ -61,7 +67,7 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
     return searchWords(index, query.q, (id) => display.get(id)?.thai).filter((entry) =>
       matchesFilters(entry, filters, context),
     )
-  }, [index, query, display, editsById, ignored, customDecks, vocab])
+  }, [index, query, display, editsById, ignored, customDecks, vocab, builtIn])
 
   const page = paginate(results, query.page)
 
@@ -111,7 +117,9 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
   const pageIds = page.items.map((word) => word.id)
 
   const filteredDeck =
-    query.filters.deck === undefined ? undefined : findDeck(query.filters.deck, customDecks)
+    query.filters.deck === undefined
+      ? undefined
+      : findDeck(query.filters.deck, customDecks, builtInDecksFor(vocab))
   const removeFromDeck =
     filteredDeck === undefined || isBuiltInDeck(filteredDeck)
       ? undefined
@@ -205,7 +213,7 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
         </button>
       </div>
       <SearchBox value={query.q} onSearch={search} />
-      <FilterPanel filters={query.filters} decks={decks} onChange={filter} />
+      <FilterPanel filters={query.filters} decks={decks} lists={lists} onChange={filter} />
       <p role="status" className="text-sm text-slate-600 dark:text-slate-400">
         {t(results.length === 1 ? 'browse.matchesOne' : 'browse.matches', {
           count: formatNumber(results.length, language),
@@ -289,6 +297,7 @@ function Browser({ vocab, translations, edits, customDecks, ignored }: BrowserPr
           word={open}
           position={position < 0 ? undefined : { index: position, total: order?.ids.length ?? 0 }}
           onStep={step}
+          listLabel={listName(open.list, vocab.packs)}
           entry={display.get(open.id)}
           shipped={translations.getTranslation(open.id)}
           edit={editsById.get(open.id)}

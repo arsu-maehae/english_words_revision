@@ -3,12 +3,15 @@ import { useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { OPENED_PANEL, openedPanel } from '../../lib/browse/panelState.ts'
 import { parseBrowseQuery, toSearchParams, type BrowseQuery } from '../../lib/browse/query.ts'
 
-/** The Browse query as held in the URL, and the ways of changing it. */
-export function useBrowseQuery() {
+/**
+ * The Browse query as held in the URL, and the ways of changing it. `lists` are
+ * the ids of the word lists the vocabulary has; a link to another is ignored.
+ */
+export function useBrowseQuery(lists: readonly string[]) {
   const [params, setParams] = useSearchParams()
   const location = useLocation()
   const navigate = useNavigate()
-  const query = useMemo(() => parseBrowseQuery(params), [params])
+  const query = useMemo(() => parseBrowseQuery(params, lists), [params, lists])
 
   const update = useCallback(
     (next: BrowseQuery, options: { replace?: boolean } = {}) => {

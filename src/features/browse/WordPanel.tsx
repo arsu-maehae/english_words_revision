@@ -15,6 +15,8 @@ import TranslationSection from './TranslationSection.tsx'
 
 interface WordPanelProps {
   word: VocabEntry
+  /** How the word's list is called. */
+  listLabel: string
   /** What is shown for the word; undefined while it awaits translation. */
   entry: DisplayEntry | undefined
   /** The shipped translation, and the user's edit on top of it. */
@@ -58,6 +60,7 @@ export default function WordPanel({
   shipped,
   edit,
   ignored,
+  listLabel,
   position,
   onStep,
   onToggleIgnore,
@@ -253,10 +256,13 @@ export default function WordPanel({
         </section>
 
         <dl className="space-y-2 text-sm">
-          <Field label={t('word.list')} value={`Oxford ${word.list}`} />
+          <Field label={t('word.list')} value={listLabel} />
           <Field label={t('word.level')} value={word.level} />
           <Field label={t('word.pos')} value={posNames.join(' · ')} />
           <Field label={t('word.note')} value={word.note ?? '—'} lang="en" />
+          {word.sense !== undefined && (
+            <Field label={t('word.sense')} value={word.sense} lang="en" />
+          )}
           {word.flags.length > 0 && <Field label={t('word.flags')} value={word.flags.join(', ')} />}
           <Field label={t('word.id')} value={word.id} />
         </dl>

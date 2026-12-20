@@ -1,4 +1,4 @@
-import { LISTS, type ListId } from '../../src/types/vocab.ts'
+import { LISTS } from '../../src/types/vocab.ts'
 import { DataError } from './errors.ts'
 import { FLAG_OVERRIDDEN, withFlag } from './flags.ts'
 import { normalizePos } from './normalizePos.ts'
@@ -77,7 +77,7 @@ export function parseOverrides(json: unknown): Override[] {
 
     return {
       match: {
-        list: list as ListId,
+        list,
         word,
         pos,
         ...(occurrence === undefined ? {} : { occurrence }),

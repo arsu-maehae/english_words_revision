@@ -95,6 +95,23 @@ describe('card front', () => {
     expect(screen.queryByText(/^\(/)).not.toBeInTheDocument()
   })
 
+  it('shows the sense of a word, apart from the note, and both when there are two', async () => {
+    setData([A1('abandon-v', 'abandon', { sense: 'ONE MEANING' })], {
+      '3000-abandon-v': th('ล้มเลิก'),
+    })
+    const first = renderReview()
+    await ready()
+    expect(screen.getByText('(ONE MEANING)')).toBeInTheDocument()
+    first.unmount()
+
+    setData([A1('abandon-v', 'abandon', { note: 'animal', sense: 'ONE MEANING' })], {
+      '3000-abandon-v': th('ล้มเลิก'),
+    })
+    renderReview()
+    await ready()
+    expect(screen.getByText('(animal · ONE MEANING)')).toBeInTheDocument()
+  })
+
   it('th-en: shows the Thai meaning (lang="th"), part of speech and level, and hides the English word', async () => {
     await settingsRepo.update({ directions: ['th-en'] })
     renderReview()

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import StatusMessage from '../../components/StatusMessage.tsx'
 import { useT } from '../../i18n/index.ts'
-import { findDeck } from '../../lib/decks/builtInDecks.ts'
+import { builtInDecksFor, findDeck } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
@@ -48,13 +48,15 @@ export default function ReviewPage() {
     }
   }, [attempt])
 
-  const deck = useMemo(
-    () => (load.status === 'ready' ? findDeck(deckId, load.state.customDecks) : undefined),
-    [load, deckId],
-  )
-
   // The hooks return a fresh object every render, so depend on the loaded data itself.
   const vocabData = vocab.status === 'ready' ? vocab.data : undefined
+  const deck = useMemo(
+    () =>
+      load.status === 'ready' && vocabData !== undefined
+        ? findDeck(deckId, load.state.customDecks, builtInDecksFor(vocabData))
+        : undefined,
+    [load, deckId, vocabData],
+  )
   const translationsData = translations.status === 'ready' ? translations.data : undefined
   const state = load.status === 'ready' ? load.state : undefined
   const data = useMemo<ReviewData | undefined>(() => {

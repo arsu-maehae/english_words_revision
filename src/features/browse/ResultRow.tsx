@@ -2,6 +2,7 @@ import LevelBadge from '../../components/LevelBadge.tsx'
 import { EyeIcon, EyeOffIcon } from '../../components/icons.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import type { DisplayEntry } from '../../lib/translations/displayEntry.ts'
+import { meaningHints } from '../../lib/vocab/listName.ts'
 import type { VocabEntry } from '../../types/vocab.ts'
 import StatusIcons from './StatusIcons.tsx'
 
@@ -28,6 +29,7 @@ export default function ResultRow({
   onOpen,
 }: ResultRowProps) {
   const t = useT()
+  const hints = meaningHints(word)
   const posNames = word.pos.map((pos) => {
     const key: TranslationKey = `pos.${pos}`
     return t(key)
@@ -60,7 +62,7 @@ export default function ResultRow({
           </span>
           <span className="block text-xs text-slate-500 dark:text-slate-400">
             {posNames.join(' · ')}
-            {word.note !== undefined && <span lang="en"> ({word.note})</span>}
+            {hints.length > 0 && <span lang="en"> ({hints.join(' · ')})</span>}
           </span>
         </span>
         <span>

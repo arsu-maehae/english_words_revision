@@ -2,6 +2,7 @@ import LevelBadge from '../../components/LevelBadge.tsx'
 import SpeakerButton from '../../components/SpeakerButton.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import { splitByHeadword } from '../../lib/review/highlight.ts'
+import { meaningHints } from '../../lib/vocab/listName.ts'
 import type { PartOfSpeech } from '../../types/vocab.ts'
 import type { CardView } from './useReviewSession.ts'
 
@@ -49,9 +50,10 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
       <LevelBadge level={word.level} />
     </p>
   )
-  const note = word.note !== undefined && (
+  const hints = meaningHints(word)
+  const note = hints.length > 0 && (
     <p lang="en" className="text-sm text-slate-500 italic dark:text-slate-400">
-      ({word.note})
+      ({hints.join(' · ')})
     </p>
   )
   // The spacer balances the speaker button, so the word itself is centred. It

@@ -1,5 +1,6 @@
 import { ResourceLoadError } from '../resource/fetchJson.ts'
-import { LEVELS, LISTS, PARTS_OF_SPEECH, type VocabEntry } from '../../types/vocab.ts'
+import type { PackInfo } from '../packs/types.ts'
+import { LEVELS, PARTS_OF_SPEECH, type VocabEntry } from '../../types/vocab.ts'
 
 /** The vocabulary file failed validation. */
 export class VocabLoadError extends ResourceLoadError {
@@ -10,6 +11,8 @@ export class VocabLoadError extends ResourceLoadError {
 export interface LoadedVocab {
   entries: VocabEntry[]
   byId: Map<string, VocabEntry>
+  /** The optional local data packs whose entries are included. Usually none. */
+  packs: readonly PackInfo[]
 }
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
@@ -35,8 +38,9 @@ function problemWith(item: unknown): string | undefined {
   }
   if (typeof item.posRaw !== 'string') return 'has no "posRaw" string'
   if (!isOneOf(LEVELS, item.level)) return '"level" is not one of A1-C1'
-  if (!isOneOf(LISTS, item.list)) return '"list" is not "3000" or "5000"'
+  if (!isNonEmptyString(item.list)) return '"list" is not a non-empty string'
   if (item.note !== undefined && typeof item.note !== 'string') return '"note" is not a string'
+  if (item.sense !== undefined && typeof item.sense !== 'string') return '"sense" is not a string'
   if (!Array.isArray(item.flags) || !item.flags.every((f: unknown) => typeof f === 'string')) {
     return '"flags" is not a list of strings'
   }
@@ -66,5 +70,5 @@ export function validateVocab(json: unknown, expectedCount: number): LoadedVocab
     if (byId.has(entry.id)) throw new VocabLoadError(`Duplicate vocabulary id "${entry.id}"`)
     byId.set(entry.id, entry)
   }
-  return { entries: json as VocabEntry[], byId }
+  return { entries: json as VocabEntry[], byId, packs: [] }
 }

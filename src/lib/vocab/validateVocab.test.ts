@@ -31,7 +31,9 @@ describe('validateVocab', () => {
     ['unknown pos', (e) => (e.pos = ['noun', 'thing']), /"pos"/],
     ['missing posRaw', (e) => delete e.posRaw, /"posRaw"/],
     ['bad level', (e) => (e.level = 'D1'), /"level"/],
-    ['bad list', (e) => (e.list = '4000'), /"list"/],
+    ['empty list', (e) => (e.list = ''), /"list"/],
+    ['list that is not a string', (e) => (e.list = 4000), /"list"/],
+    ['non-string sense', (e) => (e.sense = 5), /"sense"/],
     ['non-string note', (e) => (e.note = 5), /"note"/],
     ['flags not an array', (e) => (e.flags = 'x'), /"flags"/],
     ['non-string flag', (e) => (e.flags = [1]), /"flags"/],
@@ -41,6 +43,19 @@ describe('validateVocab', () => {
     mutate(entries[1] ?? {})
     expect(() => validateVocab(entries, 2)).toThrow(message)
     expect(() => validateVocab(entries, 2)).toThrow(/entry 1 /)
+  })
+
+  it('accepts the entry of a local pack: its own list, a sense, and the phrase part of speech', () => {
+    const entry = makeEntry({
+      id: 'extra-0404',
+      word: 'zigzag past sth',
+      pos: ['phrase'],
+      posRaw: '',
+      level: 'C1',
+      list: 'extra',
+      sense: 'SAMPLE SENSE',
+    })
+    expect(validateVocab([entry], 1).byId.get('extra-0404')?.sense).toBe('SAMPLE SENSE')
   })
 
   it('rejects an entry that is not an object', () => {

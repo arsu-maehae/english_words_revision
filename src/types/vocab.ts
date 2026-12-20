@@ -2,9 +2,14 @@
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const
 export type Level = (typeof LEVELS)[number]
 
-/** Which Oxford list an entry comes from. */
+/** The two Oxford lists that ship with the app. */
 export const LISTS = ['3000', '5000'] as const
-export type ListId = (typeof LISTS)[number]
+
+/**
+ * Which word list an entry belongs to: an Oxford list, or the list of an
+ * optional local data pack (see docs/local-packs.md), which brings its own id.
+ */
+export type ListId = string
 
 /** Canonical parts of speech. Raw CSV values are mapped onto this set. */
 export const PARTS_OF_SPEECH = [
@@ -22,6 +27,8 @@ export const PARTS_OF_SPEECH = [
   'auxiliary-verb',
   'article',
   'infinitive-marker',
+  /** A multi-word expression or phrasal verb that the source gives no part of speech. */
+  'phrase',
 ] as const
 export type PartOfSpeech = (typeof PARTS_OF_SPEECH)[number]
 
@@ -39,6 +46,11 @@ export interface VocabEntry {
   list: ListId
   /** Sense note from the CSV, e.g. "money" / "river". */
   note?: string
+  /**
+   * Which meaning of the word the entry is, as its source writes it, for
+   * sources that label senses. Kept apart from `note`.
+   */
+  sense?: string
   /** Data-quality flags, e.g. "duplicate-no-note". */
   flags: string[]
 }

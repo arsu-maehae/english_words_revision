@@ -54,6 +54,8 @@ export default defineConfig(({ command, isPreview }) => ({
           '**/*.{js,css,html,ico,svg,png}',
           'assets/vocab-*.json',
           'assets/translations.th-*.json',
+          // An optional local data pack, when one was built (docs/local-packs.md).
+          'assets/pack-*.json',
           'assets/noto-sans-thai-{thai,latin}-{400,600}-normal-*.woff2',
         ],
         // Only people who sign in need the Supabase library, and signing in

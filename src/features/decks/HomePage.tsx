@@ -11,7 +11,7 @@ import {
   wordEditRepo,
 } from '../../db/index.ts'
 import { useT } from '../../i18n/index.ts'
-import { BUILT_IN_DECKS } from '../../lib/decks/builtInDecks.ts'
+import { builtInDecksFor } from '../../lib/decks/builtInDecks.ts'
 import { getDeckWordIds } from '../../lib/decks/deckWordIds.ts'
 import { buildQueue, type QueueCounts } from '../../lib/queue/buildQueue.ts'
 import { getStudyDayStart } from '../../lib/time/studyDay.ts'
@@ -88,7 +88,7 @@ export default function HomePage() {
       return { deck, total: deckWordIds.length - counts.ignored, today: counts }
     }
     return {
-      builtIn: BUILT_IN_DECKS.map(toRow),
+      builtIn: builtInDecksFor(vocab.data).map(toRow),
       custom: customDecks.map(toRow),
       today: getTodaySummary({
         cards,
@@ -130,7 +130,7 @@ export default function HomePage() {
     return <StatusMessage title={t('common.loading')} />
   }
 
-  const allDecks: Deck[] = [...BUILT_IN_DECKS, ...(customDecks ?? [])]
+  const allDecks: Deck[] = [...rows.builtIn.map((row) => row.deck), ...(customDecks ?? [])]
   // Where focus goes when the welcome card is dismissed. No scrolling: the card
   // is about to disappear, which brings the deck up.
   const focusFirstDeck = () => {

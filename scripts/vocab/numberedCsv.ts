@@ -1,0 +1,341 @@
+/**
+ * The "numbered CSV" format of a local data pack: columns no, word, pos, sense,
+ * thai, level, source (see docs/local-packs.md).
+ *
+ * It has its own small pipeline, apart from the Oxford one, because such a
+ * source numbers its rows, carries its own Thai, and writes parts of speech out
+ * in full. Its entries are never merged with the Oxford ones: the same headword
+ * is a separate entry with a separate card.
+ *
+ * - The id comes from the `no` column, with the pack's prefix: `<prefix>-0001`.
+ *   It does not depend on the word, so a corrected spelling or a reordered file
+ *   keeps every id.
+ * - `sense` stays its own field, as the source writes it.
+ * - Corrections go in the pack's overrides file, each with a reason, matched by
+ *   `no` and word. One that matches nothing fails the build.
+ */
+import Papa from 'papaparse'
+import { hasThaiCharacters } from '../../src/lib/translations/textRules.ts'
+import type { TranslationEntry } from '../../src/types/translation.ts'
+import {
+  LEVELS,
+  PARTS_OF_SPEECH,
+  type Level,
+  type PartOfSpeech,
+  type VocabEntry,
+} from '../../src/types/vocab.ts'
+import { cleanWord } from './cleanWord.ts'
+import { DataError } from './errors.ts'
+import type { InvalidRow } from './types.ts'
+
+export const NUMBERED_CSV_HEADER = [
+  'no',
+  'word',
+  'pos',
+  'sense',
+  'thai',
+  'level',
+  'source',
+] as const
+
+/** What the format needs to know about the pack it reads. */
+export interface NumberedCsvOptions {
+  /** For messages. */
+  fileName: string
+  /** The `list` of every entry. */
+  list: string
+  /** Ids are `${idPrefix}-${no}`, `no` padded to four digits. */
+  idPrefix: string
+}
+
+/** A row of the source file, checked but not yet corrected. */
+export interface NumberedRow {
+  /** The `no` column. */
+  no: number
+  /** 1-based data row (the header is not counted). */
+  row: number
+  word: string
+  pos: string
+  sense: string
+  thai: string
+  level: Level
+  source: string
+}
+
+export interface NumberedOverride {
+  match: { no: number; word: string }
+  set: { pos?: string; sense?: string }
+  reason: string
+}
+
+export interface AppliedOverride {
+  override: NumberedOverride
+  /** The row as it was before the change. */
+  before: Pick<NumberedRow, 'no' | 'word' | 'pos' | 'sense'>
+}
+
+export interface NumberedBuild {
+  entries: VocabEntry[]
+  /** The source's own Thai, by entry id. Never verified. */
+  translations: Record<string, TranslationEntry>
+  invalid: InvalidRow[]
+  applied: AppliedOverride[]
+  rowsRead: number
+  sources: string[]
+}
+
+const isRecord = (value: unknown): value is Record<string, unknown> =>
+  typeof value === 'object' && value !== null && !Array.isArray(value)
+
+const isLevel = (value: string): value is Level => (LEVELS as readonly string[]).includes(value)
+
+/** `<prefix>-0007`: the source's number, four digits or more. */
+export const numberedId = (idPrefix: string, no: number): string =>
+  `${idPrefix}-${String(no).padStart(4, '0')}`
+
+/** Read the file. Invalid rows are collected, never dropped silently. */
+export function parseNumberedCsv(
+  text: string,
+  fileName: string,
+): {
+  rows: NumberedRow[]
+  invalid: InvalidRow[]
+  rowsRead: number
+} {
+  const result = Papa.parse<Record<string, string>>(text.startsWith('﻿') ? text.slice(1) : text, {
+    header: true,
+    skipEmptyLines: 'greedy',
+    transformHeader: (header) => header.trim(),
+    transform: (value) => value.trim(),
+  })
+  const firstError = result.errors[0]
+  if (firstError) {
+    const where = firstError.row === undefined ? '' : ` (data row ${String(firstError.row + 1)})`
+    throw new DataError(`Malformed CSV ${fileName}${where}: ${firstError.message}`)
+  }
+  const fields = result.meta.fields ?? []
+  if (fields.join(',') !== NUMBERED_CSV_HEADER.join(',')) {
+    throw new DataError(
+      `Unexpected header in ${fileName}: got "${fields.join(',')}", expected "${NUMBERED_CSV_HEADER.join(',')}"`,
+    )
+  }
+
+  const rows: NumberedRow[] = []
+  const invalid: InvalidRow[] = []
+  const seenNo = new Set<number>()
+  result.data.forEach((fieldsOfRow, index) => {
+    const row = index + 1
+    const get = (name: (typeof NUMBERED_CSV_HEADER)[number]) => fieldsOfRow[name] ?? ''
+    const no = /^\d+$/.test(get('no')) ? Number(get('no')) : 0
+    const level = get('level')
+
+    let problem: string | undefined
+    if (no < 1) problem = `"no" is not a positive whole number: "${get('no')}"`
+    else if (seenNo.has(no)) problem = `"no" ${String(no)} appears twice`
+    else if (get('word') === '') problem = 'empty word'
+    else if (!isLevel(level)) problem = `invalid level "${level}" (expected ${LEVELS.join('/')})`
+    else if (get('thai') === '') problem = 'empty thai'
+    else if (!hasThaiCharacters(get('thai'))) problem = 'thai has no Thai characters'
+
+    if (problem !== undefined || !isLevel(level)) {
+      invalid.push({ list: '', row, reason: problem ?? 'invalid row', fields: fieldsOfRow })
+      return
+    }
+    seenNo.add(no)
+    rows.push({
+      no,
+      row,
+      word: get('word'),
+      pos: get('pos'),
+      sense: get('sense'),
+      thai: get('thai'),
+      level,
+      source: get('source'),
+    })
+  })
+  return { rows, invalid, rowsRead: result.data.length }
+}
+
+/** Check the shape of a pack's overrides file. */
+export function parseNumberedOverrides(json: unknown): NumberedOverride[] {
+  if (!Array.isArray(json)) throw new DataError('the overrides file must be a list')
+  return json.map((item: unknown, index) => {
+    const where = `overrides[${String(index)}]`
+    if (!isRecord(item) || !isRecord(item.match) || !isRecord(item.set)) {
+      throw new DataError(`${where}: needs "match" and "set"`)
+    }
+    const { match, set, reason } = item
+    if (typeof match.no !== 'number' || typeof match.word !== 'string') {
+      throw new DataError(`${where}: "match" needs a number "no" and a string "word"`)
+    }
+    if (typeof reason !== 'string' || reason.trim() === '') {
+      throw new DataError(`${where}: every override needs a "reason"`)
+    }
+    const keys = Object.keys(set)
+    if (keys.length === 0 || keys.some((key) => key !== 'pos' && key !== 'sense')) {
+      throw new DataError(`${where}: "set" may only change "pos" and "sense"`)
+    }
+    if (Object.values(set).some((value) => typeof value !== 'string')) {
+      throw new DataError(`${where}: "set" values must be strings`)
+    }
+    return {
+      match: { no: match.no, word: match.word },
+      set,
+      reason,
+    }
+  })
+}
+
+/** Apply the corrections. One that finds no row, or changes nothing, fails the build. */
+export function applyNumberedOverrides(
+  rows: readonly NumberedRow[],
+  overrides: readonly NumberedOverride[],
+  fileName = 'the source file',
+): { rows: NumberedRow[]; applied: AppliedOverride[] } {
+  const result = rows.map((row) => ({ ...row }))
+  const applied: AppliedOverride[] = []
+  for (const override of overrides) {
+    const target = result.find((row) => row.no === override.match.no)
+    const label = `override for no ${String(override.match.no)} ("${override.match.word}")`
+    if (target?.word !== override.match.word) {
+      throw new DataError(`${label} matches no row of ${fileName}`)
+    }
+    const before = { no: target.no, word: target.word, pos: target.pos, sense: target.sense }
+    const { pos = target.pos, sense = target.sense } = override.set
+    if (pos === target.pos && sense === target.sense) {
+      throw new DataError(`${label} changes nothing: the source may have been fixed`)
+    }
+    target.pos = pos
+    target.sense = sense
+    applied.push({ override, before })
+  }
+  return { rows: result, applied }
+}
+
+const CANONICAL = PARTS_OF_SPEECH.filter((pos) => pos !== 'phrase')
+const isCanonical = (value: string): value is PartOfSpeech =>
+  (CANONICAL as readonly string[]).includes(value)
+
+/**
+ * "noun" -> ["noun"], "adverb, preposition" -> both. No part of speech on a
+ * multi-word entry means a phrase or phrasal verb. Anything else is an error,
+ * to be corrected in the overrides rather than guessed.
+ */
+export function numberedPos(raw: string, word: string): PartOfSpeech[] | { problem: string } {
+  if (raw === '') {
+    return /\s/.test(word)
+      ? ['phrase']
+      : { problem: 'a single word with no part of speech (add an override)' }
+  }
+  const parts = raw.split(',').map((part) => part.trim().toLowerCase())
+  const unknown = parts.find((part) => !isCanonical(part))
+  if (unknown !== undefined) return { problem: `unknown part of speech "${unknown}"` }
+  return [...new Set(parts as PartOfSpeech[])]
+}
+
+/** The whole pipeline: parse, correct, check parts of speech, number. */
+export function buildNumberedCsv(
+  text: string,
+  overrides: readonly NumberedOverride[],
+  options: NumberedCsvOptions,
+): NumberedBuild {
+  const parsed = parseNumberedCsv(text, options.fileName)
+  const { rows, applied } = applyNumberedOverrides(parsed.rows, overrides, options.fileName)
+  const invalid = [...parsed.invalid]
+  const entries: VocabEntry[] = []
+  const translations: Record<string, TranslationEntry> = {}
+
+  for (const row of [...rows].sort((a, b) => a.no - b.no)) {
+    const word = cleanWord(row.word)
+    const pos = numberedPos(row.pos, word)
+    if ('problem' in pos) {
+      invalid.push({
+        list: options.list,
+        row: row.row,
+        reason: pos.problem,
+        fields: { no: String(row.no), word: row.word, pos: row.pos, sense: row.sense },
+      })
+      continue
+    }
+    const id = numberedId(options.idPrefix, row.no)
+    entries.push({
+      id,
+      word,
+      pos,
+      posRaw: row.pos,
+      level: row.level,
+      list: options.list,
+      ...(row.sense === '' ? {} : { sense: row.sense }),
+      flags: [],
+    })
+    translations[id] = { thai: row.thai, verified: false }
+  }
+
+  return {
+    entries,
+    translations,
+    invalid: invalid.map((row) => ({ ...row, list: options.list })),
+    applied,
+    rowsRead: parsed.rowsRead,
+    sources: [...new Set(rows.map((row) => row.source))].sort(),
+  }
+}
+
+const cell = (value: string) => value.replaceAll('|', '\\|')
+
+/** The report of one pack. Deterministic: no timestamps. */
+export function buildNumberedReport(
+  result: NumberedBuild,
+  options: NumberedCsvOptions & { title: string },
+): string {
+  const out: string[] = [`# Local data pack: ${options.title}`, '']
+  const table = (header: string[], rows: string[][]) => {
+    out.push(
+      `| ${header.join(' | ')} |`,
+      `| ${header.map(() => '---').join(' | ')} |`,
+      ...rows.map((row) => `| ${row.map(cell).join(' | ')} |`),
+      '',
+    )
+  }
+  table(
+    ['File', 'Rows read', 'Invalid rows', 'Entries output', 'With a sense', 'Phrases'],
+    [
+      [
+        options.fileName,
+        String(result.rowsRead),
+        String(result.invalid.length),
+        String(result.entries.length),
+        String(result.entries.filter((entry) => entry.sense !== undefined).length),
+        String(result.entries.filter((entry) => entry.pos.includes('phrase')).length),
+      ],
+    ],
+  )
+  out.push(
+    `Source: ${result.sources.join('; ')}. Ids are \`${options.idPrefix}-<no>\`, from the file's \`no\` column; the Thai comes from the file and is never marked verified.`,
+    '',
+    `## Overrides (${String(result.applied.length)})`,
+    '',
+  )
+  if (result.applied.length === 0) out.push('None.', '')
+  else {
+    table(
+      ['no', 'word', 'pos before', 'sense before', 'set', 'reason'],
+      result.applied.map(({ override, before }) => [
+        String(before.no),
+        before.word,
+        before.pos,
+        before.sense,
+        JSON.stringify(override.set),
+        override.reason,
+      ]),
+    )
+  }
+  if (result.invalid.length > 0) {
+    out.push(`## Invalid rows (${String(result.invalid.length)})`, '')
+    table(
+      ['data row', 'reason', 'fields'],
+      result.invalid.map((row) => [String(row.row), row.reason, JSON.stringify(row.fields)]),
+    )
+  }
+  return out.join('\n')
+}

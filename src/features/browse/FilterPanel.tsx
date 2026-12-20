@@ -2,7 +2,7 @@ import { useId, useState } from 'react'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import { STATUSES, type BrowseFilters } from '../../lib/browse/filters.ts'
 import type { Deck } from '../../types/deck.ts'
-import { LEVELS, LISTS, PARTS_OF_SPEECH } from '../../types/vocab.ts'
+import { LEVELS, PARTS_OF_SPEECH } from '../../types/vocab.ts'
 
 interface Option {
   value: string
@@ -45,11 +45,13 @@ function Select({
 interface FilterPanelProps {
   filters: BrowseFilters
   decks: readonly Deck[]
+  /** The word lists to choose from: only those the vocabulary has. */
+  lists: readonly { value: string; label: string }[]
   onChange: (filters: BrowseFilters) => void
 }
 
 /** The filters: always visible from md up, behind a button on mobile. */
-export default function FilterPanel({ filters, decks, onChange }: FilterPanelProps) {
+export default function FilterPanel({ filters, decks, lists, onChange }: FilterPanelProps) {
   const t = useT()
   const id = useId()
   const [open, setOpen] = useState(false)
@@ -94,7 +96,7 @@ export default function FilterPanel({ filters, decks, onChange }: FilterPanelPro
         <Select
           label={t('browse.filter.list')}
           value={filters.list}
-          options={LISTS.map((list) => ({ value: list, label: `Oxford ${list}` }))}
+          options={[...lists]}
           onChange={(value) => {
             set('list', value)
           }}

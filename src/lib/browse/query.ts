@@ -1,4 +1,4 @@
-import { LEVELS, LISTS, PARTS_OF_SPEECH } from '../../types/vocab.ts'
+import { LEVELS, PARTS_OF_SPEECH } from '../../types/vocab.ts'
 import { STATUSES, type BrowseFilters } from './filters.ts'
 
 /** Everything the Browse URL holds, so that a view can be shared and gone back to. */
@@ -15,9 +15,14 @@ export interface BrowseQuery {
 const oneOf = <T extends string>(options: readonly T[], value: string | null): T | undefined =>
   options.find((option) => option === value)
 
-/** Read the query from URL parameters. Unknown or malformed values are ignored. */
-export function parseBrowseQuery(params: URLSearchParams): BrowseQuery {
-  const list = oneOf(LISTS, params.get('list'))
+/**
+ * Read the query from URL parameters. Unknown or malformed values are ignored.
+ * Word lists are open-ended (an optional data pack brings its own), so pass
+ * the ids of the lists the vocabulary has to have an unknown one ignored too.
+ */
+export function parseBrowseQuery(params: URLSearchParams, lists?: readonly string[]): BrowseQuery {
+  const requested = params.get('list') ?? ''
+  const list = lists === undefined || lists.includes(requested) ? requested : ''
   const level = oneOf(LEVELS, params.get('level'))
   const pos = oneOf(PARTS_OF_SPEECH, params.get('pos'))
   const status = oneOf(STATUSES, params.get('status'))
@@ -27,7 +32,7 @@ export function parseBrowseQuery(params: URLSearchParams): BrowseQuery {
   return {
     q: params.get('q') ?? '',
     filters: {
-      ...(list === undefined ? {} : { list }),
+      ...(list === '' ? {} : { list }),
       ...(level === undefined ? {} : { level }),
       ...(pos === undefined ? {} : { pos }),
       ...(status === undefined ? {} : { status }),

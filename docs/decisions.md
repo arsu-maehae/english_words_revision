@@ -105,3 +105,11 @@ Short records of the choices that shape this app: what we faced, what we chose, 
 **Decision.** The email carries a code that is typed into the app which asked for it. No redirect, and no social providers.
 
 **Trade-off.** One flow that works installed or not. In exchange people switch to their mail and type digits, and the project needs its own SMTP server and two edited templates.
+
+## 14. Private word lists are optional local packs
+
+**Context.** A person wanted a word list beside the Oxford decks that they may not publish. The repository is public, and CI regenerates and compares `vocab.json` and the translations.
+
+**Decision.** The list is a pack: built from ignored local files into an ignored file the app loads when it is there. It is never part of the generated, committed data. The app treats it as extra vocabulary with its own ids, decks and list label. A test fails if a tracked file holds text from such a source.
+
+**Trade-off.** Nothing private can reach the repository or the deployed site by accident, and without a pack the app is unchanged. In exchange the pack is on the machine that built it only, so a phone that opens the public site does not have it, and the code paths for it cannot be exercised by CI against real data (they are, against made-up packs).

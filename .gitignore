@@ -34,3 +34,13 @@ data/translations/todo/
 
 # Working sheets from `npm run translations:sample`
 data/review/
+
+# Optional local data packs: private word lists that are never committed.
+# The sources live in data/local/<pack>/, the built packs in src/data/local/<pack>/,
+# their reports in data/reports/local/. See docs/local-packs.md.
+data/local/
+src/data/local/
+data/reports/local/
+# Safety nets for the file this was first built from, wherever it is dropped.
+**/ielts_c1*
+*.ielts.*

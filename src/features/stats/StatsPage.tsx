@@ -5,7 +5,7 @@ import StatusMessage from '../../components/StatusMessage.tsx'
 import { cardRepo, deckRepo, ignoredRepo, settingsRepo, wordEditRepo } from '../../db/index.ts'
 import { getReviewHistory } from '../../db/statsRepo.ts'
 import { useT } from '../../i18n/index.ts'
-import { BUILT_IN_DECKS } from '../../lib/decks/builtInDecks.ts'
+import { builtInDecksFor } from '../../lib/decks/builtInDecks.ts'
 import { studyDayBegins } from '../../lib/stats/days.ts'
 import { calendarStart } from '../../lib/stats/activity.ts'
 import { buildStats } from '../../lib/stats/overview.ts'
@@ -51,7 +51,7 @@ export default function StatsPage() {
       },
       ignored: new Set(ignoredRows.map((row) => row.wordId)),
       directions: settings.directions,
-      decks: [...customDecks, ...BUILT_IN_DECKS],
+      decks: [...customDecks, ...builtInDecksFor(vocab.data)],
       now,
     })
   }, [vocab, translations, history, settings, cards, customDecks, edits, ignoredRows, now])

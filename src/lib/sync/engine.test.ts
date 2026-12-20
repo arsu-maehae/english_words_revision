@@ -313,6 +313,35 @@ describe('two devices', () => {
     expect((await snapshot(a)).ignored).toHaveLength(1)
   })
 
+  it('takes progress for words this device has no data for, as if they were any others', async () => {
+    // A device with an optional local data pack studies its words; the other has no such pack.
+    // The engine knows no vocabulary: those records are valid, kept, and not counted as problems.
+    const [a, b] = [await newDevice(), await newDevice()]
+    await on(a, async () => {
+      await answer('extra-0001')
+      await answer('extra-0002', Rating.Again)
+      await deckRepo.createDeck({ name: 'Mixed', wordIds: ['cat', 'extra-0001'] })
+      await wordEditRepo.put({ wordId: 'extra-0001', thai: 'ก', updatedAt: Date.now() })
+      await ignoredRepo.ignore(['extra-0002'])
+    })
+    expect((await sync(a)).status).toBe('ok')
+    const received = await sync(b)
+    expect(received).toMatchObject({ status: 'ok', pushed: 0 })
+    expect(received.error).toBeUndefined()
+    // 2 cards, 2 logs, a deck, an edit and an ignored word; the settings record is the device's own.
+    expect(received.pulled).toBeGreaterThanOrEqual(7)
+    const held = await snapshot(b)
+    expect(held).toEqual(await snapshot(a))
+    expect(held.cards).toHaveLength(2)
+    expect(held.logs).toHaveLength(2)
+    expect(held.ignored).toHaveLength(1)
+    // Nothing is sent back, and a later round changes nothing.
+    await settle(a, b)
+    const again = await sync(b)
+    expect(again).toMatchObject({ status: 'ok', pulled: 0, pushed: 0 })
+    expect(await snapshot(b)).toEqual(held)
+  })
+
   it('agree when both write in the same millisecond', async () => {
     const [a, b] = [await newDevice(), await newDevice()]
     for (const [device, thai] of [

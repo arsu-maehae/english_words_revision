@@ -31,6 +31,6 @@ export function makeEntries(list: ListId, level: Level, count: number): VocabEnt
   )
 }
 
-export function makeVocab(entries: VocabEntry[]): LoadedVocab {
-  return { entries, byId: new Map(entries.map((entry) => [entry.id, entry])) }
+export function makeVocab(entries: VocabEntry[], packs: LoadedVocab['packs'] = []): LoadedVocab {
+  return { entries, byId: new Map(entries.map((entry) => [entry.id, entry])), packs }
 }
