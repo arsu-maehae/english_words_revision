@@ -106,10 +106,10 @@ Short records of the choices that shape this app: what we faced, what we chose, 
 
 **Trade-off.** One flow that works installed or not. In exchange people switch to their mail and type digits, and the project needs its own SMTP server and two edited templates.
 
-## 14. Private word lists are optional local packs
+## 14. Extra word lists are packs, private unless published on purpose
 
-**Context.** A person wanted a word list beside the Oxford decks that they may not publish. The repository is public, and CI regenerates and compares `vocab.json` and the translations.
+**Context.** A person wanted a word list beside the Oxford decks. It was first built as private, local-only data, because the repository is public and its licence is not the project's. CI regenerates and compares `vocab.json` and the translations. Later the owner decided to publish the list on the live site and on their phone, and accepted the licence risk.
 
-**Decision.** The list is a pack: built from ignored local files into an ignored file the app loads when it is there. It is never part of the generated, committed data. The app treats it as extra vocabulary with its own ids, decks and list label. A test fails if a tracked file holds text from such a source.
+**Decision.** An extra list is a pack: built by `npm run build:vocab` from a source folder into its own file, which the app loads when it is there. It is never part of the generated Oxford data. A pack is ignored by git by default; the IELTS C1 pack is published on purpose, by an explicit exception in `.gitignore` and `PUBLIC_PACKS` in `scripts/noPrivateData.test.ts`, with its credit and licence notice in the README and in Settings → About. The same test still blocks secrets and every other pack.
 
-**Trade-off.** Nothing private can reach the repository or the deployed site by accident, and without a pack the app is unchanged. In exchange the pack is on the machine that built it only, so a phone that opens the public site does not have it, and the code paths for it cannot be exercised by CI against real data (they are, against made-up packs).
+**Trade-off.** CI builds, checks and deploys the pack, so every device has it and the code is exercised against the real file. In exchange, the repository now carries data that is not under the MIT licence (named as such in the README, and removed on request), and a pack can only become public through a visible, reviewed change.

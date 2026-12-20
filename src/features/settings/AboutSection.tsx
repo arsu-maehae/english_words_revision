@@ -30,6 +30,10 @@ export default function AboutSection() {
     }
   }, [vocab, translations, edits])
 
+  // The deployed site includes the published IELTS pack (docs/local-packs.md),
+  // whose licence differs from the code's, so its notice shows whenever it is loaded.
+  const hasIelts = vocab.status === 'ready' && vocab.data.packs.some((pack) => pack.id === 'ielts')
+
   return (
     <Section title={t('settings.about')}>
       <p className="text-sm">{t('settings.translationNote')}</p>
@@ -44,6 +48,11 @@ export default function AboutSection() {
       </dl>
       {accountAvailable() && <p className="text-sm">{t('settings.about.privacy')}</p>}
       <p className="text-sm text-slate-600 dark:text-slate-400">{t('settings.about.credit')}</p>
+      {hasIelts && (
+        <p className="text-sm text-slate-600 dark:text-slate-400">
+          {t('settings.about.creditIelts')}
+        </p>
+      )}
       <p className="text-sm">
         <a
           href={REPO_URL}

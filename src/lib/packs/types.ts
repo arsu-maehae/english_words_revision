@@ -18,9 +18,9 @@ export interface PackInfo {
 }
 
 /**
- * An optional local data pack: extra vocabulary with its own Thai, built on
- * one machine by `npm run build:vocab` and never committed
- * (docs/local-packs.md). Its file is `src/data/local/<id>/pack.json`.
+ * A data pack: extra vocabulary with its own Thai, built by
+ * `npm run build:vocab` (docs/local-packs.md). Its file is
+ * `src/data/local/<id>/pack.json`; it is committed only if published on purpose.
  */
 export interface LocalPack extends PackInfo {
   format: typeof PACK_FORMAT

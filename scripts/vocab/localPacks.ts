@@ -1,6 +1,6 @@
 /**
- * Optional local data packs: private word lists that are built on one machine
- * and never committed (docs/local-packs.md).
+ * Data packs: extra word lists built from `data/local/<id>/`. A pack is
+ * private (ignored by git) unless it is published on purpose (docs/local-packs.md).
  *
  * A pack is a folder `data/local/<id>/` holding a `pack.json` that says how to
  * read it, and its source files. `npm run build:vocab` builds each into

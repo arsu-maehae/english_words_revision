@@ -291,6 +291,8 @@ export const th: Dictionary = {
   'settings.about.total': 'คำทั้งหมด',
   'settings.about.credit':
     'รายการคำและระดับ CEFR จาก Oxford University Press (OUP) รายการ Oxford 3000 และ Oxford 5000 เป็นของ OUP แอปนี้ไม่มีความเกี่ยวข้องและไม่ได้รับการรับรองจาก OUP',
+  'settings.about.creditIelts':
+    'รายการคำ IELTS C1 (1,000 คำ) เครดิตให้ Interpass (interpass.in.th) และไม่อยู่ภายใต้สัญญาอนุญาต MIT ของโปรเจกต์นี้ คำแปลภาษาไทยสร้างด้วย AI ช่วย และยังไม่มีคนตรวจสอบ จะนำออกทันทีเมื่อมีการร้องขอ',
   'settings.about.source': 'ซอร์สโค้ดบน GitHub',
   'settings.about.version': 'เวอร์ชัน {version}',
   'settings.danger': 'พื้นที่อันตราย',

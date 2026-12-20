@@ -1,20 +1,32 @@
-# Optional local data packs
+# Data packs
 
-A **pack** is a private word list that one person builds on their own machine and studies in the same app, as a deck of its own. It is **never committed, pushed or deployed**. Without a pack the app is exactly the Oxford 3000 and 5000 app.
+A **pack** is an extra word list that is studied in the same app as a deck of its own, with the same scheduling, statistics, backup and sync. It is built from a source file by `npm run build:vocab`, kept apart from the Oxford data, and loaded by the app when it has been built.
 
-Use one when you have a list you may not publish (a course's list, a book's, a teacher's) and want it beside the Oxford decks, with the same scheduling, statistics and backup.
+A pack is **private by default**: it stays on the machine that built it and is never committed, pushed or deployed. A pack becomes **public** only on purpose, by being listed in `PUBLIC_PACKS` in `scripts/noPrivateData.test.ts` and un-ignored in `.gitignore`. One is public today:
 
-## What stays out of the repository
+| Pack    | What                                  | Credit                                  | Licence                             |
+| ------- | ------------------------------------- | --------------------------------------- | ----------------------------------- |
+| `ielts` | The IELTS C1 word list, 1,000 entries | Interpass ([interpass.in.th](https://interpass.in.th)) | **Not covered by the MIT licence** |
 
-| Path                         | What it is                                   | In git |
-| ---------------------------- | -------------------------------------------- | ------ |
-| `data/local/<id>/`           | Your source files and the pack's `pack.json` | no     |
-| `src/data/local/<id>/`       | The built pack the app loads                 | no     |
-| `data/reports/local/<id>.md` | The pack's build report                      | no     |
+Its Thai meanings are AI-assisted and not human-verified, and it is removed on request. The notice is in the README and under Settings → About; the owner of the repository included it at their own risk. Make the same decision, and write the same notices, before you publish any other pack.
 
-All three are in `.gitignore`, together with a few safety-net patterns for the file names such sources tend to have. CI never sees them, so CI builds, tests and deploys the Oxford app only. The generated Oxford files (`vocab.json`, the translations, the reports) never include a pack: the CI check that they are up to date stays valid with or without one.
+## Where a pack lives
 
-`scripts/noPrivateData.test.ts` fails, locally and in CI, if a file that git tracks (or would add with `git add -A`) holds text that only private data holds, or has the name of such a source.
+| Path                         | What it is                                   | Private pack | Public pack (`ielts`) |
+| ---------------------------- | -------------------------------------------- | ------------ | --------------------- |
+| `data/local/<id>/`           | The source files and the pack's `pack.json`  | ignored      | tracked               |
+| `src/data/local/<id>/`       | The built pack the app loads                 | ignored      | tracked               |
+| `data/reports/local/<id>.md` | The pack's build report                      | ignored      | tracked               |
+
+`.gitignore` ignores everything under the three `local/` folders and then un-ignores the public pack's paths, so a new pack is private until someone changes both that file and `PUBLIC_PACKS`.
+
+A public pack is built from tracked sources, so CI rebuilds it and the check `git diff --exit-code -- src/data data/reports` compares the result with what is committed, exactly as for the Oxford data. After changing a pack's source or overrides, run `npm run build:vocab` and commit the rebuilt files. The deployed site is built by CI and includes the pack. The generated Oxford files (`vocab.json`, the translations and their reports) never include a pack.
+
+`scripts/noPrivateData.test.ts` runs locally and in CI over every file that git tracks (or would add with `git add -A`). It fails if:
+
+- a file is, or holds, a secret: `.env` files other than `.env.example`, key files, the local Claude settings, a Supabase service key, a private key block;
+- a pack that is not in `PUBLIC_PACKS` has any file under the three `local/` folders;
+- the README lacks the licence notice of a public pack.
 
 ## Building a pack
 
@@ -36,7 +48,7 @@ All three are in `.gitignore`, together with a few safety-net patterns for the f
 ```
 
 3. Run `npm run build:vocab`. It builds every pack under `data/local/` into `src/data/local/<id>/pack.json` and writes `data/reports/local/<id>.md`. With no `data/local/` it says so and does nothing. A pack that cannot be built fails the command and says why.
-4. Run `npm run dev` or `npm run build` as usual. The app finds the built packs by itself.
+4. Run `npm run dev` or `npm run build` as usual. The app finds the built packs by itself. Until the pack is public it is ignored by git, so it is on your machine only.
 
 ### The `numbered-csv` format
 
@@ -53,7 +65,7 @@ A pack's entries are separate from the Oxford ones even when a word is the same:
 
 ## How the app uses a pack
 
-- The built pack is one JSON file, found with `import.meta.glob` at build time. With no pack built there is nothing to find, and nothing is downloaded or cached.
+- The built pack is one JSON file, found with `import.meta.glob` at build time. With no pack built there is nothing to find, and nothing is downloaded or cached. The deployed site has the public packs, because CI builds them from the repository.
 - It is loaded beside `vocab.json` and the translations. A pack that fails to download or is invalid is skipped, and the Oxford words load as usual. A pack whose ids clash with an Oxford word is left out whole.
 - A pack adds its **deck** to Home, its **list** to the Browse filter, and its words to search. Statistics, backup and sync treat its words like any others.
 - The production build precaches the pack when one was built into it, so it works offline.
@@ -69,10 +81,11 @@ Study progress syncs and restores as ids, and the server knows no vocabulary. A 
 
 `src/features/unknownWords.test.tsx`, `src/lib/packs/unknownWords.test.ts` and the "words this device has no data for" case in `src/lib/sync/engine.test.ts` check each of these.
 
-## Sharing a pack with a second device of your own
+## Using a pack on a second device
 
-Build it there too: copy `data/local/<id>/` over and run `npm run build:vocab`. A phone that opens the public site has no pack, because the deployed site is built by CI from the repository only. To use a pack on a phone, serve your own build to it (`npm run dev -- --host`, on your network).
+- **A public pack** comes with the deployed site: open the site on the phone and it is there after the next update (the app asks before it updates).
+- **A private pack** is built on each machine that needs it: copy `data/local/<id>/` over and run `npm run build:vocab`. A phone that opens the public site has no private pack. To use one there, serve your own build to it (`npm run dev -- --host`, on your network).
 
 ## Licence
 
-You are responsible for the right to use a source. Nothing in `data/local/` is covered by this repository's licence, and it never leaves your machine through this project.
+You are responsible for the right to use a source. Nothing in `data/local/` is covered by this repository's licence. A private pack never leaves your machine through this project; a public one is published with the repository and the site, with the notice above.

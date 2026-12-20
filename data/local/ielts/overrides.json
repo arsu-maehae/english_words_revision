@@ -1,0 +1,86 @@
+[
+  {
+    "match": {
+      "no": 404,
+      "word": "cut across sth"
+    },
+    "set": {
+      "pos": "",
+      "sense": "GROUP"
+    },
+    "reason": "the sense was typed in the pos column (a phrasal verb with no part of speech); moved to sense"
+  },
+  {
+    "match": {
+      "no": 405,
+      "word": "cut out sth or cut sth out"
+    },
+    "set": {
+      "pos": "",
+      "sense": "SHAPE"
+    },
+    "reason": "the sense was typed in the pos column (a phrasal verb with no part of speech); moved to sense"
+  },
+  {
+    "match": {
+      "no": 406,
+      "word": "cut out sth or cut sth out"
+    },
+    "set": {
+      "pos": "",
+      "sense": "STOP EATING"
+    },
+    "reason": "the sense was typed in the pos column (a phrasal verb with no part of speech); moved to sense"
+  },
+  {
+    "match": {
+      "no": 703,
+      "word": "fit in with sth"
+    },
+    "set": {
+      "pos": "",
+      "sense": "SUCCESSFUL PART"
+    },
+    "reason": "the sense was typed in the pos column (a phrasal verb with no part of speech); moved to sense"
+  },
+  {
+    "match": {
+      "no": 5,
+      "word": "Absolutely!"
+    },
+    "set": {
+      "pos": "exclamation"
+    },
+    "reason": "a single word with no part of speech; it is an exclamation (the Thai \"แน่นอน! ใช่เลย!\" is one too)"
+  },
+  {
+    "match": {
+      "no": 108,
+      "word": "arts"
+    },
+    "set": {
+      "pos": "noun"
+    },
+    "reason": "a single word with no part of speech; plural noun"
+  },
+  {
+    "match": {
+      "no": 415,
+      "word": "days"
+    },
+    "set": {
+      "pos": "noun"
+    },
+    "reason": "a single word with no part of speech; plural noun"
+  },
+  {
+    "match": {
+      "no": 544,
+      "word": "dozens"
+    },
+    "set": {
+      "pos": "noun"
+    },
+    "reason": "a single word with no part of speech; plural noun"
+  }
+]

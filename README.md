@@ -7,6 +7,8 @@ A flashcard app for learning English vocabulary with Thai meanings. It runs enti
 
 **Live demo:** <https://tickettriag.me/english_words_revision/>
 
+> **Notice about the IELTS C1 word list.** The 1,000-word IELTS C1 deck is **not covered by the MIT license**. The list is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)), and this project is not affiliated with or endorsed by Interpass. Its Thai meanings are AI-assisted and **not human-verified**. It is included at the repository owner's own risk, and it will be removed on request: please open an issue. See [Data and licensing](#data-and-licensing).
+
 ![The back of a flashcard: the word, its Thai meaning, an example in both languages, and four rating buttons](docs/screenshots/review-card-back.png)
 
 ![The word panel in Browse: translation, editing, and study progress for both directions](docs/screenshots/browse-word-panel.png)
@@ -26,8 +28,8 @@ _The statistics screenshot uses generated sample data, not anyone's real history
 
 **Vocabulary**
 
-- Decks for every level of the Oxford 3000 and Oxford 5000, plus your own decks
-- Search and filter all 5,921 entries by list, level, part of speech and status
+- Decks for every level of the Oxford 3000 and Oxford 5000, a 1,000-word IELTS C1 deck, plus your own decks
+- Search and filter all 6,921 entries (5,921 Oxford and 1,000 IELTS) by list, level, part of speech and status
 - Correct a translation or an example, and export your corrections
 - Ignore words you don't want to study, without losing their history
 
@@ -117,7 +119,7 @@ The fixes live in [`data/overrides.json`](data/overrides.json), each with a reas
 
 Every entry has a readable, stable id such as `3000-cat-n`. Your progress is stored against it, so ids never change once released.
 
-**Optional local data.** A private word list can be built on your own machine and studied as a deck of its own, without ever entering the repository or the deployed site. See [docs/local-packs.md](docs/local-packs.md). Without one, the app is exactly what this README describes.
+**Data packs.** The IELTS C1 list is a _pack_: extra vocabulary with its own ids, deck and list label, built from `data/local/ielts/` by `npm run build:vocab` into `src/data/local/ielts/pack.json`, which CI regenerates and checks like the Oxford data and the app loads next to it. It is kept apart from `vocab.json` and the Oxford counts above, because its licence differs (see below). A pack that is not listed as public stays on the machine that built it. See [docs/local-packs.md](docs/local-packs.md).
 
 ## Translations
 
@@ -154,7 +156,7 @@ No review recorded yet.
 npm test
 ```
 
-1394 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1413 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
@@ -215,7 +217,9 @@ The **code** is under the [MIT license](LICENSE).
 
 The **Oxford 3000 and Oxford 5000 word lists and their CEFR levels are © Oxford University Press**. They are included for educational use. This project is not affiliated with or endorsed by Oxford University Press, and the lists (the files in `data/raw/`, and the words and levels derived from them) are **not** covered by the MIT license. If you hold rights in this data and object to its use here, please open an issue and it will be removed.
 
-The **Thai translations and example sentences** are AI-assisted original content, included under this repository's MIT license. They may contain errors.
+The **IELTS C1 word list** (1,000 words, in `data/local/ielts/`, with the pack and report built from it) is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)) and is **not covered by the MIT license**. This project is not affiliated with or endorsed by Interpass. Its **Thai meanings are AI-assisted and have not been verified by a person**, and may contain errors. The repository owner included it at their own risk, and it **will be removed on request**: please open an issue. The same notice is in the app, under _Settings → About_.
+
+The **Thai translations and example sentences** of the Oxford lists are AI-assisted original content, included under this repository's MIT license. They may contain errors.
 
 ## Known limitations and future improvements
 

@@ -288,7 +288,7 @@ export function buildNumberedReport(
   result: NumberedBuild,
   options: NumberedCsvOptions & { title: string },
 ): string {
-  const out: string[] = [`# Local data pack: ${options.title}`, '']
+  const out: string[] = [`# Data pack: ${options.title}`, '']
   const table = (header: string[], rows: string[][]) => {
     out.push(
       `| ${header.join(' | ')} |`,

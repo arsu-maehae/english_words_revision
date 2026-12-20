@@ -53,12 +53,12 @@ try {
     )
   }
 
-  // Optional private packs: built apart from vocab.json, never committed.
+  // Data packs: built apart from vocab.json (private unless published on purpose).
   const packs = buildLocalPacks(root)
   if (packs.length === 0) console.log('local packs: none (data/local/ is absent or empty)')
   for (const pack of packs) {
     console.log(
-      `local pack: src/data/local/${pack.id}/pack.json (${String(pack.entries)} entries, not committed)`,
+      `local pack: src/data/local/${pack.id}/pack.json (${String(pack.entries)} entries)`,
     )
   }
 } catch (error) {

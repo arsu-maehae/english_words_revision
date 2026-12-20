@@ -8,6 +8,7 @@ import { newStoredCard } from '../../lib/scheduler/scheduler.ts'
 import { THEME_STORAGE_KEY } from '../../lib/theme/theme.ts'
 import { useTranslations } from '../../lib/translations/useTranslations.ts'
 import { createLoadedTranslations } from '../../lib/translations/validateTranslations.ts'
+import { makePack } from '../../lib/packs/testFixtures.ts'
 import { makeEntry, makeVocab } from '../../lib/vocab/testFixtures.ts'
 import { useVocab } from '../../lib/vocab/useVocab.ts'
 import { TestRouter } from '../../test-router.tsx'
@@ -269,6 +270,39 @@ describe('about', () => {
       'href',
       'https://github.com/arsu-maehae/english_words_revision',
     )
+  })
+})
+
+describe('about, the IELTS list notice', () => {
+  it('is not shown on a site without the IELTS pack', async () => {
+    await renderSettings()
+    const about = screen.getByRole('region', { name: 'About' })
+    expect(about).not.toHaveTextContent('IELTS')
+    expect(about).not.toHaveTextContent('Interpass')
+  })
+
+  it('credits Interpass, says the licence differs and that the Thai is not human-verified', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('ielts')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    const about = screen.getByRole('region', { name: 'About' })
+    expect(about).toHaveTextContent('credited to Interpass (interpass.in.th)')
+    expect(about).toHaveTextContent('not covered by this project’s MIT licence')
+    expect(about).toHaveTextContent('AI-assisted and have not been checked by a person')
+    expect(about).toHaveTextContent('removed on request')
+  })
+
+  it('is not shown for another pack', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('extra')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    expect(screen.getByRole('region', { name: 'About' })).not.toHaveTextContent('Interpass')
   })
 })
 
