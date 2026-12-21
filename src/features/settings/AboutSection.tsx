@@ -49,9 +49,10 @@ export default function AboutSection() {
       {accountAvailable() && <p className="text-sm">{t('settings.about.privacy')}</p>}
       <p className="text-sm text-slate-600 dark:text-slate-400">{t('settings.about.credit')}</p>
       {hasIelts && (
-        <p className="text-sm text-slate-600 dark:text-slate-400">
-          {t('settings.about.creditIelts')}
-        </p>
+        <div className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
+          <p>{t('settings.about.creditIelts')}</p>
+          <p>{t('settings.about.ieltsExamples')}</p>
+        </div>
       )}
       <p className="text-sm">
         <a

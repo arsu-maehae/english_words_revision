@@ -1,17 +1,26 @@
+import AlsoForms from '../../components/AlsoForms.tsx'
 import LevelBadge from '../../components/LevelBadge.tsx'
 import SpeakerButton from '../../components/SpeakerButton.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
-import { splitByHeadword } from '../../lib/review/highlight.ts'
+import { highlightExample } from '../../lib/review/highlight.ts'
+import { shownForm, spokenForm } from '../../lib/vocab/forms.ts'
 import { meaningHints } from '../../lib/vocab/listName.ts'
 import type { PartOfSpeech } from '../../types/vocab.ts'
 import type { CardView } from './useReviewSession.ts'
 
 const posKey = (pos: PartOfSpeech): TranslationKey => `pos.${pos}`
 
-function HighlightedExample({ text, headword }: { text: string; headword: string }) {
+interface HighlightedExampleProps {
+  text: string
+  headword: string
+  /** The exact words to highlight, when the translation names them. */
+  mark: string | undefined
+}
+
+function HighlightedExample({ text, headword, mark }: HighlightedExampleProps) {
   return (
     <p lang="en" className="text-lg leading-snug">
-      {splitByHeadword(text, headword).map((part, i) =>
+      {highlightExample(text, headword, mark).map((part, i) =>
         part.highlight ? (
           <mark
             key={i}
@@ -50,6 +59,7 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
       <LevelBadge level={word.level} />
     </p>
   )
+  const shown = shownForm(word)
   const hints = meaningHints(word)
   const note = hints.length > 0 && (
     <p lang="en" className="text-sm text-slate-500 italic dark:text-slate-400">
@@ -59,12 +69,15 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
   // The spacer balances the speaker button, so the word itself is centred. It
   // gives way first when a long word needs the room.
   const englishWord = (
-    <div className="flex items-center justify-center gap-1">
-      {onSpeak && <span aria-hidden="true" className="w-11 shrink-[999]" />}
-      <p lang="en" className="min-w-0 text-4xl font-semibold break-words">
-        {word.word}
-      </p>
-      {onSpeak && <SpeakerButton word={word.word} onSpeak={onSpeak} />}
+    <div className="space-y-1">
+      <div className="flex items-center justify-center gap-1">
+        {onSpeak && <span aria-hidden="true" className="w-11 shrink-[999]" />}
+        <p lang="en" className="min-w-0 text-4xl font-semibold break-words">
+          {shown}
+        </p>
+        {onSpeak && <SpeakerButton word={shown} speech={spokenForm(word)} onSpeak={onSpeak} />}
+      </div>
+      <AlsoForms forms={word.also} />
     </div>
   )
 
@@ -107,7 +120,11 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
               </>
             )}
             {entry.exampleEn !== undefined && (
-              <HighlightedExample text={entry.exampleEn} headword={word.word} />
+              <HighlightedExample
+                text={entry.exampleEn}
+                headword={shown}
+                mark={entry.exampleMark}
+              />
             )}
             {entry.exampleTh !== undefined && (
               <p lang="th" className="text-base leading-snug text-slate-600 dark:text-slate-300">

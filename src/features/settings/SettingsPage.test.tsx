@@ -293,6 +293,9 @@ describe('about, the IELTS list notice', () => {
     expect(about).toHaveTextContent('not covered by this project’s MIT licence')
     expect(about).toHaveTextContent('AI-assisted and have not been checked by a person')
     expect(about).toHaveTextContent('removed on request')
+    expect(about).toHaveTextContent(
+      'example sentences of the IELTS C1 words are AI-written and have not been verified',
+    )
   })
 
   it('is not shown for another pack', async () => {

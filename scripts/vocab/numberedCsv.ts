@@ -26,6 +26,7 @@ import {
 } from '../../src/types/vocab.ts'
 import { cleanWord } from './cleanWord.ts'
 import { DataError } from './errors.ts'
+import { formsOf, spokenText, type Forms } from './forms.ts'
 import type { InvalidRow } from './types.ts'
 
 export const NUMBERED_CSV_HEADER = [
@@ -64,7 +65,8 @@ export interface NumberedRow {
 
 export interface NumberedOverride {
   match: { no: number; word: string }
-  set: { pos?: string; sense?: string }
+  /** `pos` and `sense` correct the source; the others replace a generated form. */
+  set: { pos?: string; sense?: string; display?: string; also?: string[]; speech?: string }
   reason: string
 }
 
@@ -156,6 +158,9 @@ export function parseNumberedCsv(
   return { rows, invalid, rowsRead: result.data.length }
 }
 
+const SOURCE_KEYS = ['pos', 'sense']
+const SETTABLE = [...SOURCE_KEYS, 'display', 'also', 'speech']
+
 /** Check the shape of a pack's overrides file. */
 export function parseNumberedOverrides(json: unknown): NumberedOverride[] {
   if (!Array.isArray(json)) throw new DataError('the overrides file must be a list')
@@ -171,12 +176,17 @@ export function parseNumberedOverrides(json: unknown): NumberedOverride[] {
     if (typeof reason !== 'string' || reason.trim() === '') {
       throw new DataError(`${where}: every override needs a "reason"`)
     }
-    const keys = Object.keys(set)
-    if (keys.length === 0 || keys.some((key) => key !== 'pos' && key !== 'sense')) {
-      throw new DataError(`${where}: "set" may only change "pos" and "sense"`)
+    const entries = Object.entries(set)
+    if (entries.length === 0 || entries.some(([key]) => !SETTABLE.includes(key))) {
+      throw new DataError(`${where}: "set" may only change ${SETTABLE.join(', ')}`)
     }
-    if (Object.values(set).some((value) => typeof value !== 'string')) {
-      throw new DataError(`${where}: "set" values must be strings`)
+    for (const [key, value] of entries) {
+      const isList = Array.isArray(value) && value.every((item) => typeof item === 'string')
+      if (
+        key === 'also' ? !isList : typeof value !== 'string' || (value === '' && key === 'speech')
+      ) {
+        throw new DataError(`${where}: "set.${key}" has the wrong type`)
+      }
     }
     return {
       match: { no: match.no, word: match.word },
@@ -184,6 +194,28 @@ export function parseNumberedOverrides(json: unknown): NumberedOverride[] {
       reason,
     }
   })
+}
+
+const labelOf = (override: NumberedOverride) =>
+  `override for no ${String(override.match.no)} ("${override.match.word}")`
+
+/** True if the override corrects the source itself, not only a generated form. */
+const changesSource = (override: NumberedOverride) =>
+  Object.keys(override.set).some((key) => SOURCE_KEYS.includes(key))
+
+/** Replace generated forms where an override says so. One that changes nothing fails. */
+function overrideForms(forms: Forms, override: NumberedOverride): Forms {
+  const { display = forms.display, also = forms.also, speech } = override.set
+  // A new display form is read by the same rules, unless the speech is given too.
+  const result = {
+    display,
+    also,
+    speech: speech ?? (display === forms.display ? forms.speech : spokenText(display)),
+  }
+  if (JSON.stringify(result) === JSON.stringify(forms)) {
+    throw new DataError(`${labelOf(override)} changes nothing: the rules already give this`)
+  }
+  return result
 }
 
 /** Apply the corrections. One that finds no row, or changes nothing, fails the build. */
@@ -196,9 +228,15 @@ export function applyNumberedOverrides(
   const applied: AppliedOverride[] = []
   for (const override of overrides) {
     const target = result.find((row) => row.no === override.match.no)
-    const label = `override for no ${String(override.match.no)} ("${override.match.word}")`
+    const label = labelOf(override)
     if (target?.word !== override.match.word) {
       throw new DataError(`${label} matches no row of ${fileName}`)
+    }
+    if (!changesSource(override)) {
+      // Applied to the generated forms, once they exist.
+      const { no, word, pos, sense } = target
+      applied.push({ override, before: { no, word, pos, sense } })
+      continue
     }
     const before = { no: target.no, word: target.word, pos: target.pos, sense: target.sense }
     const { pos = target.pos, sense = target.sense } = override.set
@@ -258,6 +296,12 @@ export function buildNumberedCsv(
       continue
     }
     const id = numberedId(options.idPrefix, row.no)
+    const forms = applied
+      .filter(({ override, before }) => {
+        const { display, also, speech } = override.set
+        return before.no === row.no && [display, also, speech].some((value) => value !== undefined)
+      })
+      .reduce((current, { override }) => overrideForms(current, override), formsOf(word))
     entries.push({
       id,
       word,
@@ -266,6 +310,9 @@ export function buildNumberedCsv(
       level: row.level,
       list: options.list,
       ...(row.sense === '' ? {} : { sense: row.sense }),
+      ...(forms.display === word ? {} : { display: forms.display }),
+      ...(forms.also.length === 0 ? {} : { also: forms.also }),
+      ...(forms.speech === forms.display ? {} : { speech: forms.speech }),
       flags: [],
     })
     translations[id] = { thai: row.thai, verified: false }

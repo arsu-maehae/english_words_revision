@@ -73,6 +73,38 @@ describe('buildPack', () => {
     )
   })
 
+  it('puts each example beside its Thai', () => {
+    const examples = {
+      'sample-a-0002': {
+        exampleEn: 'We zigzagged past the gate.',
+        exampleTh: 'ประโยค',
+        exampleMark: 'zigzagged past',
+      },
+    }
+    const { pack } = buildPack(CONFIG, { source: CSV, overrides: OVERRIDES, examples })
+    expect(pack.translations['sample-a-0002']).toEqual({
+      thai: 'คำสอง',
+      verified: false,
+      ...examples['sample-a-0002'],
+    })
+    expect(pack.translations['sample-a-0001']).toEqual({ thai: 'คำหนึ่ง', verified: false })
+  })
+
+  it.each([
+    ['an unknown id', { 'sample-a-0009': { exampleEn: 'A.' } }, /not in the pack/],
+    ['a changed Thai meaning', { 'sample-a-0001': { thai: 'x' } }, /bad "thai"/],
+    [
+      'a span that is not in the sentence',
+      { 'sample-a-0001': { exampleEn: 'An alpha.', exampleMark: 'beta' } },
+      /is not in its example/,
+    ],
+    ['a list', [], /keyed by id/],
+  ])('refuses examples with %s', (_name, examples, message) => {
+    expect(() => buildPack(CONFIG, { source: CSV, overrides: OVERRIDES, examples })).toThrow(
+      message,
+    )
+  })
+
   it('fails when the number of rows is not the one promised', () => {
     expect(() =>
       buildPack({ ...CONFIG, expectedRows: 5 }, { source: CSV, overrides: OVERRIDES }),

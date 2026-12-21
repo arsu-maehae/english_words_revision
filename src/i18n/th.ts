@@ -125,6 +125,8 @@ export const th: Dictionary = {
   'word.pos': 'ชนิดของคำ',
   'word.note': 'ความหมายที่หมายถึง',
   'word.sense': 'ความหมายย่อย',
+  'word.also': 'ใช้ได้อีกแบบ',
+  'word.sourceForm': 'รูปตามรายการต้นฉบับ',
   'word.id': 'รหัสคำ',
   'word.flags': 'หมายเหตุข้อมูล',
   'word.translation': 'คำแปล',
@@ -293,6 +295,8 @@ export const th: Dictionary = {
     'รายการคำและระดับ CEFR จาก Oxford University Press (OUP) รายการ Oxford 3000 และ Oxford 5000 เป็นของ OUP แอปนี้ไม่มีความเกี่ยวข้องและไม่ได้รับการรับรองจาก OUP',
   'settings.about.creditIelts':
     'รายการคำ IELTS C1 (1,000 คำ) เครดิตให้ Interpass (interpass.in.th) และไม่อยู่ภายใต้สัญญาอนุญาต MIT ของโปรเจกต์นี้ คำแปลภาษาไทยสร้างด้วย AI ช่วย และยังไม่มีคนตรวจสอบ จะนำออกทันทีเมื่อมีการร้องขอ',
+  'settings.about.ieltsExamples':
+    'ประโยคตัวอย่างของคำ IELTS C1 เขียนโดย AI และยังไม่มีคนตรวจสอบ อาจมีข้อผิดพลาด',
   'settings.about.source': 'ซอร์สโค้ดบน GitHub',
   'settings.about.version': 'เวอร์ชัน {version}',
   'settings.danger': 'พื้นที่อันตราย',

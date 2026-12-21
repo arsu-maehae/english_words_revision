@@ -8,11 +8,13 @@ import { EXPECTED_VOCAB_COUNT } from '../src/lib/vocab/constants.ts'
 import { mergePacks } from '../src/lib/vocab/mergePacks.ts'
 import { validateVocab } from '../src/lib/vocab/validateVocab.ts'
 import { validatePack } from '../src/lib/packs/validatePack.ts'
+import { spokenForm } from '../src/lib/vocab/forms.ts'
+import { checkExamples } from './vocab/checkExamples.ts'
 
 /**
- * Checks the optional local data packs that were built on this machine
- * (src/data/local/<id>/pack.json, which git ignores). It does nothing where
- * there is none, so CI skips it. It reads no word: only counts and ids.
+ * Checks the data packs that were built into src/data/local/<id>/pack.json: the
+ * public ones (tracked) and any private one on this machine. It does nothing
+ * where there is none.
  */
 const root = path.resolve(import.meta.dirname, '..')
 const packsDir = path.join(root, 'src', 'data', 'local')
@@ -45,5 +47,24 @@ describe.runIf(built.length > 0)('the local data packs built here', () => {
       .filter((deck) => pack.decks.some((own) => own.id === deck.id))
       .flatMap((deck) => getDeckWordIds(deck, merged))
     expect([...inDecks].sort()).toEqual(pack.vocab.map((e) => e.id).sort())
+  })
+
+  it.each(built)('pack %s: what is read aloud has no template notation', (id) => {
+    const pack = validatePack(
+      JSON.parse(readFileSync(path.join(packsDir, id, 'pack.json'), 'utf8')) as unknown,
+    )
+    const unread = pack.vocab
+      .filter((entry) => /\b(sth|sb|etc)\b|[()/]/.test(spokenForm(entry)))
+      .map((entry) => entry.id)
+    expect(unread).toEqual([])
+  })
+
+  // A pack with examples has one for every entry, and every one passes the checks.
+  it.each(built)('pack %s: its examples, if it has any, are complete and sound', (id) => {
+    const pack = validatePack(
+      JSON.parse(readFileSync(path.join(packsDir, id, 'pack.json'), 'utf8')) as unknown,
+    )
+    if (Object.values(pack.translations).every((entry) => entry.exampleEn === undefined)) return
+    expect(checkExamples(pack.vocab, pack.translations)).toEqual([])
   })
 })

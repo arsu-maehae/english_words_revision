@@ -11,6 +11,8 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import path from 'node:path'
 import { PACK_FORMAT, type LocalPack } from '../../src/lib/packs/types.ts'
 import { validatePack } from '../../src/lib/packs/validatePack.ts'
+import { splitByMark } from '../../src/lib/review/highlight.ts'
+import type { TranslationEntry } from '../../src/types/translation.ts'
 import { LEVELS, type Level } from '../../src/types/vocab.ts'
 import { DataError } from './errors.ts'
 import {
@@ -31,6 +33,8 @@ export interface PackConfig {
   source: string
   /** The corrections, relative to the pack folder. Optional. */
   overrides?: string
+  /** Example sentences by entry id, relative to the pack folder. Optional. */
+  examples?: string
   /** When set, the build fails if the file has another number of data rows. */
   expectedRows?: number
   deck: { id: string; name: string; levels: Level[] }
@@ -65,12 +69,15 @@ export function parsePackConfig(json: unknown, folder: string): PackConfig {
   ) {
     throw new DataError(`${where}: "deck" needs an "id", a "name" and "levels"`)
   }
-  const { expectedRows, overrides } = json
+  const { expectedRows, overrides, examples } = json
   if (expectedRows !== undefined && typeof expectedRows !== 'number') {
     throw new DataError(`${where}: "expectedRows" must be a number`)
   }
   if (overrides !== undefined && typeof overrides !== 'string') {
     throw new DataError(`${where}: "overrides" must be a file name`)
+  }
+  if (examples !== undefined && typeof examples !== 'string') {
+    throw new DataError(`${where}: "examples" must be a file name`)
   }
   return {
     format: 'numbered-csv',
@@ -80,9 +87,47 @@ export function parsePackConfig(json: unknown, folder: string): PackConfig {
     idPrefix: text('idPrefix'),
     source: text('source'),
     ...(overrides === undefined ? {} : { overrides }),
+    ...(examples === undefined ? {} : { examples }),
     ...(expectedRows === undefined ? {} : { expectedRows }),
     deck: { id: deck.id, name: deck.name, levels: deck.levels as Level[] },
   }
+}
+
+const EXAMPLE_KEYS = ['exampleEn', 'exampleTh', 'exampleMark'] as const
+
+/**
+ * Put each entry's example beside its Thai. The sentences live in their own
+ * file so that they can be rewritten without touching the source.
+ */
+function addExamples(
+  translations: Record<string, TranslationEntry>,
+  json: unknown,
+  packId: string,
+): Record<string, TranslationEntry> {
+  const fail = (problem: string) => {
+    throw new DataError(`pack "${packId}": ${problem}`)
+  }
+  if (!isRecord(json)) return fail('the examples file must be an object keyed by id')
+  const result = { ...translations }
+  for (const [id, example] of Object.entries(json)) {
+    const translation = translations[id]
+    if (translation === undefined) return fail(`an example for "${id}", which is not in the pack`)
+    if (!isRecord(example)) return fail(`the example of "${id}" is not an object`)
+    const added: Partial<TranslationEntry> = {}
+    for (const [key, value] of Object.entries(example)) {
+      const known = EXAMPLE_KEYS.find((name) => name === key)
+      if (known === undefined || typeof value !== 'string' || value === '') {
+        return fail(`the example of "${id}" has a bad "${key}"`)
+      }
+      added[known] = value
+    }
+    const { exampleEn = '', exampleMark } = added
+    if (exampleMark !== undefined && splitByMark(exampleEn, exampleMark) === undefined) {
+      return fail(`"${id}": "${exampleMark}" is not in its example`)
+    }
+    result[id] = { ...translation, ...added }
+  }
+  return result
 }
 
 export interface BuiltPack {
@@ -93,7 +138,7 @@ export interface BuiltPack {
 /** Build one pack from its config and the text of its files. Pure. */
 export function buildPack(
   config: PackConfig,
-  files: { source: string; overrides?: unknown },
+  files: { source: string; overrides?: unknown; examples?: unknown },
 ): BuiltPack {
   const options: NumberedCsvOptions = {
     fileName: config.source,
@@ -115,6 +160,10 @@ export function buildPack(
       `pack "${config.id}": expected ${String(config.expectedRows)} data rows but found ${String(built.rowsRead)}`,
     )
   }
+  const translations =
+    files.examples === undefined
+      ? built.translations
+      : addExamples(built.translations, files.examples, config.id)
   const pack = validatePack({
     format: PACK_FORMAT,
     id: config.id,
@@ -124,7 +173,7 @@ export function buildPack(
       ({ id, name, filter }) => ({ id, name, filter }),
     ),
     vocab: built.entries,
-    translations: built.translations,
+    translations,
   })
   return { pack, report }
 }
@@ -161,6 +210,9 @@ export function buildLocalPacks(root: string): PackBuildSummary[] {
       ...(config.overrides === undefined
         ? {}
         : { overrides: JSON.parse(readText(config.overrides)) as unknown }),
+      ...(config.examples === undefined
+        ? {}
+        : { examples: JSON.parse(readText(config.examples)) as unknown }),
     })
     const out = path.join(root, 'src', 'data', 'local', folder)
     mkdirSync(out, { recursive: true })

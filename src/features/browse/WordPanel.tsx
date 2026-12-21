@@ -3,11 +3,13 @@ import { useBlocker, type BlockerFunction } from 'react-router-dom'
 import { CloseIcon, EyeIcon, EyeOffIcon } from '../../components/icons.tsx'
 import LevelBadge from '../../components/LevelBadge.tsx'
 import Modal from '../../components/Modal.tsx'
+import AlsoForms from '../../components/AlsoForms.tsx'
 import SpeakerButton from '../../components/SpeakerButton.tsx'
 import { formatNumber, useT, useUiLanguage, type TranslationKey } from '../../i18n/index.ts'
 import { useSpeech } from '../../lib/speech/useSpeech.ts'
 import type { DisplayEntry } from '../../lib/translations/displayEntry.ts'
 import type { TranslationEntry, WordEdit } from '../../types/translation.ts'
+import { shownForm, spokenForm } from '../../lib/vocab/forms.ts'
 import type { VocabEntry } from '../../types/vocab.ts'
 import StatusIcons from './StatusIcons.tsx'
 import StudyInfo from './StudyInfo.tsx'
@@ -157,10 +159,17 @@ export default function WordPanel({
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1">
                 <h2 id={titleId} lang="en" className="text-3xl font-semibold break-words">
-                  {word.word}
+                  {shownForm(word)}
                 </h2>
-                {speech.supported && <SpeakerButton word={word.word} onSpeak={speech.speak} />}
+                {speech.supported && (
+                  <SpeakerButton
+                    word={shownForm(word)}
+                    speech={spokenForm(word)}
+                    onSpeak={speech.speak}
+                  />
+                )}
               </div>
+              <AlsoForms forms={word.also} />
               <div className="mt-1 flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
                 <span>{posNames.join(' · ')}</span>
                 <LevelBadge level={word.level} />
@@ -256,6 +265,9 @@ export default function WordPanel({
         </section>
 
         <dl className="space-y-2 text-sm">
+          {word.word !== shownForm(word) && (
+            <Field label={t('word.sourceForm')} value={word.word} lang="en" />
+          )}
           <Field label={t('word.list')} value={listLabel} />
           <Field label={t('word.level')} value={word.level} />
           <Field label={t('word.pos')} value={posNames.join(' · ')} />

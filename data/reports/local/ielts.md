@@ -6,7 +6,7 @@
 
 Source: Interpass IELTS vocab 7.0. Ids are `ielts-c1-<no>`, from the file's `no` column; the Thai comes from the file and is never marked verified.
 
-## Overrides (8)
+## Overrides (12)
 
 | no | word | pos before | sense before | set | reason |
 | --- | --- | --- | --- | --- | --- |
@@ -18,4 +18,8 @@ Source: Interpass IELTS vocab 7.0. Ids are `ielts-c1-<no>`, from the file's `no`
 | 108 | arts |  |  | {"pos":"noun"} | a single word with no part of speech; plural noun |
 | 415 | days |  |  | {"pos":"noun"} | a single word with no part of speech; plural noun |
 | 544 | dozens |  |  | {"pos":"noun"} | a single word with no part of speech; plural noun |
+| 411 | How dare she/you, etc. |  |  | {"speech":"How dare you"} | "she/you" offers two people: the usual way to say it is to the person |
+| 744 | from then/that day, etc. on |  |  | {"speech":"from that day on"} | the first choices, "then day", are not a phrase |
+| 568 | how/what/why, etc. on earth? |  |  | {"speech":"what on earth?"} | "what on earth" is the common form, and the one in the example |
+| 256 | catch up (sb) or catch (sb) up |  | BE AS GOOD AS | {"speech":"catch up"} | "catch up somebody" is not how it is said; the person is optional |
 

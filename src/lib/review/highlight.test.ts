@@ -1,4 +1,4 @@
-import { splitByHeadword } from './highlight.ts'
+import { highlightExample, splitByHeadword, splitByMark, type TextPart } from './highlight.ts'
 
 const marked = (text: string, headword: string) =>
   splitByHeadword(text, headword)
@@ -73,5 +73,42 @@ describe('splitByHeadword', () => {
         .map((p) => p.text)
         .join(''),
     ).toBe(text)
+  })
+})
+
+const show = (parts: TextPart[] | undefined) =>
+  parts?.map((p) => (p.highlight ? `[${p.text}]` : p.text)).join('')
+
+describe('splitByMark', () => {
+  it('highlights exactly the named words', () => {
+    expect(show(splitByMark('They zigged off the page.', 'zigged off'))).toBe(
+      'They [zigged off] the page.',
+    )
+  })
+
+  it('highlights parts that are apart, in order, with "..." or "…"', () => {
+    for (const mark of ['zig ... off', 'zig … off']) {
+      expect(show(splitByMark('Please zig the meeting off.', mark))).toBe(
+        'Please [zig] the meeting [off].',
+      )
+    }
+  })
+
+  it('takes whole words only', () => {
+    expect(show(splitByMark('The official is off.', 'off'))).toBe('The official is [off].')
+  })
+
+  it('is undefined when a part is missing or out of order', () => {
+    expect(splitByMark('Zig it now.', 'zig ... off')).toBeUndefined()
+    expect(splitByMark('Off we zig.', 'zig ... off')).toBeUndefined()
+    expect(splitByMark('Zig it now.', '')).toBeUndefined()
+  })
+})
+
+describe('highlightExample', () => {
+  it('uses the span, and the headword when there is none or it is not there', () => {
+    expect(show(highlightExample('A zagged zig.', 'zagging', 'zig'))).toBe('A zagged [zig].')
+    expect(show(highlightExample('A zagged zig.', 'zagging'))).toBe('A [zagged] zig.')
+    expect(show(highlightExample('A zagged zig.', 'zagging', 'gone'))).toBe('A [zagged] zig.')
   })
 })

@@ -15,6 +15,16 @@ const edit = (fields: Partial<WordEdit> = {}): WordEdit => ({
 })
 
 describe('mergeDisplayEntry', () => {
+  it('keeps the highlighted span only while the sentence is the shipped one', () => {
+    const shipped = { ...translation, exampleEn: 'A zig.', exampleMark: 'zig' }
+    expect(mergeDisplayEntry(shipped, undefined)?.exampleMark).toBe('zig')
+    expect(mergeDisplayEntry(shipped, edit({ thai: 'คำ' }))?.exampleMark).toBe('zig')
+    expect(mergeDisplayEntry(shipped, edit({ exampleEn: 'A zig.' }))?.exampleMark).toBe('zig')
+    expect(mergeDisplayEntry(shipped, edit({ exampleEn: 'A zag.' }))).not.toHaveProperty(
+      'exampleMark',
+    )
+  })
+
   it('returns undefined when neither source exists', () => {
     expect(mergeDisplayEntry(undefined, undefined)).toBeUndefined()
   })

@@ -39,7 +39,7 @@ export function validateTranslations(json: unknown): LoadedTranslations {
     if (typeof entry.thai !== 'string' || entry.thai === '') {
       throw new TranslationsLoadError(`Translation "${wordId}" has no "thai" string`)
     }
-    if (!isOptionalString(entry.exampleEn) || !isOptionalString(entry.exampleTh)) {
+    if (![entry.exampleEn, entry.exampleTh, entry.exampleMark].every(isOptionalString)) {
       throw new TranslationsLoadError(`Translation "${wordId}" has a non-string example`)
     }
     if (typeof entry.verified !== 'boolean') {

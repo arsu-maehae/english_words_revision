@@ -130,6 +130,8 @@ export const en = {
   'word.pos': 'Part of speech',
   'word.note': 'Sense note',
   'word.sense': 'Sense',
+  'word.also': 'also',
+  'word.sourceForm': 'As in the source list',
   'word.id': 'Word ID',
   'word.flags': 'Data notes',
   'word.translation': 'Translation',
@@ -301,6 +303,8 @@ export const en = {
     'Word lists and CEFR levels: Oxford University Press. The Oxford 3000 and Oxford 5000 lists belong to OUP. This app is not affiliated with or endorsed by OUP.',
   'settings.about.creditIelts':
     'The IELTS C1 word list (1,000 words) is credited to Interpass (interpass.in.th). It is not covered by this project’s MIT licence. Its Thai meanings are AI-assisted and have not been checked by a person. It will be removed on request.',
+  'settings.about.ieltsExamples':
+    'The example sentences of the IELTS C1 words are AI-written and have not been verified by a person. They may contain errors.',
   'settings.about.source': 'Source code on GitHub',
   'settings.about.version': 'Version {version}',
   'settings.danger': 'Danger zone',

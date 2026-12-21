@@ -7,7 +7,7 @@ A flashcard app for learning English vocabulary with Thai meanings. It runs enti
 
 **Live demo:** <https://tickettriag.me/english_words_revision/>
 
-> **Notice about the IELTS C1 word list.** The 1,000-word IELTS C1 deck is **not covered by the MIT license**. The list is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)), and this project is not affiliated with or endorsed by Interpass. Its Thai meanings are AI-assisted and **not human-verified**. It is included at the repository owner's own risk, and it will be removed on request: please open an issue. See [Data and licensing](#data-and-licensing).
+> **Notice about the IELTS C1 word list.** The 1,000-word IELTS C1 deck is **not covered by the MIT license**. The list is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)), and this project is not affiliated with or endorsed by Interpass. Its Thai meanings are AI-assisted and **not human-verified**, and its example sentences are AI-written and **not human-verified**. It is included at the repository owner's own risk, and it will be removed on request: please open an issue. See [Data and licensing](#data-and-licensing).
 
 ![The back of a flashcard: the word, its Thai meaning, an example in both languages, and four rating buttons](docs/screenshots/review-card-back.png)
 
@@ -156,7 +156,7 @@ No review recorded yet.
 npm test
 ```
 
-1413 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1474 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
@@ -217,7 +217,7 @@ The **code** is under the [MIT license](LICENSE).
 
 The **Oxford 3000 and Oxford 5000 word lists and their CEFR levels are © Oxford University Press**. They are included for educational use. This project is not affiliated with or endorsed by Oxford University Press, and the lists (the files in `data/raw/`, and the words and levels derived from them) are **not** covered by the MIT license. If you hold rights in this data and object to its use here, please open an issue and it will be removed.
 
-The **IELTS C1 word list** (1,000 words, in `data/local/ielts/`, with the pack and report built from it) is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)) and is **not covered by the MIT license**. This project is not affiliated with or endorsed by Interpass. Its **Thai meanings are AI-assisted and have not been verified by a person**, and may contain errors. The repository owner included it at their own risk, and it **will be removed on request**: please open an issue. The same notice is in the app, under _Settings → About_.
+The **IELTS C1 word list** (1,000 words, in `data/local/ielts/`, with the pack and report built from it) is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)) and is **not covered by the MIT license**. This project is not affiliated with or endorsed by Interpass. Its **Thai meanings are AI-assisted and have not been verified by a person**, and may contain errors. Its **example sentences, in English and Thai, are AI-written and have not been verified by a person**. The repository owner included it at their own risk, and it **will be removed on request**: please open an issue. The same notice is in the app, under _Settings → About_.
 
 The **Thai translations and example sentences** of the Oxford lists are AI-assisted original content, included under this repository's MIT license. They may contain errors.
 

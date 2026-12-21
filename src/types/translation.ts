@@ -3,6 +3,12 @@ export interface TranslationEntry {
   thai: string
   exampleEn?: string
   exampleTh?: string
+  /**
+   * The words of `exampleEn` to highlight, as they appear there; parts that are
+   * apart in the sentence are joined with " ... ". Without it the headword is
+   * matched instead.
+   */
+  exampleMark?: string
   /** True once a human has checked the translation. */
   verified: boolean
 }

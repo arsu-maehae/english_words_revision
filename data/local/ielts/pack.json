@@ -6,6 +6,7 @@
   "idPrefix": "ielts-c1",
   "source": "source.csv",
   "overrides": "overrides.json",
+  "examples": "examples.json",
   "expectedRows": 1000,
   "deck": { "id": "ielts-c1", "name": "IELTS · C1", "levels": ["C1"] }
 }

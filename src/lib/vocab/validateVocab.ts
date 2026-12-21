@@ -41,6 +41,11 @@ function problemWith(item: unknown): string | undefined {
   if (!isNonEmptyString(item.list)) return '"list" is not a non-empty string'
   if (item.note !== undefined && typeof item.note !== 'string') return '"note" is not a string'
   if (item.sense !== undefined && typeof item.sense !== 'string') return '"sense" is not a string'
+  if (item.display !== undefined && !isNonEmptyString(item.display)) return '"display" is not text'
+  if (item.speech !== undefined && !isNonEmptyString(item.speech)) return '"speech" is not text'
+  if (item.also !== undefined && !(Array.isArray(item.also) && item.also.every(isNonEmptyString))) {
+    return '"also" is not a list of texts'
+  }
   if (!Array.isArray(item.flags) || !item.flags.every((f: unknown) => typeof f === 'string')) {
     return '"flags" is not a list of strings'
   }

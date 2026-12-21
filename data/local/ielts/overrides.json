@@ -82,5 +82,40 @@
       "pos": "noun"
     },
     "reason": "a single word with no part of speech; plural noun"
+  },
+  {
+    "match": {
+      "no": 411,
+      "word": "How dare she/you, etc."
+    },
+    "set": {
+      "speech": "How dare you"
+    },
+    "reason": "\"she/you\" offers two people: the usual way to say it is to the person"
+  },
+  {
+    "match": {
+      "no": 744,
+      "word": "from then/that day, etc. on"
+    },
+    "set": {
+      "speech": "from that day on"
+    },
+    "reason": "the first choices, \"then day\", are not a phrase"
+  },
+  {
+    "match": {
+      "no": 568,
+      "word": "how/what/why, etc. on earth?"
+    },
+    "set": {
+      "speech": "what on earth?"
+    },
+    "reason": "\"what on earth\" is the common form, and the one in the example"
+  },
+  {
+    "match": { "no": 256, "word": "catch up (sb) or catch (sb) up" },
+    "set": { "speech": "catch up" },
+    "reason": "\"catch up somebody\" is not how it is said; the person is optional"
   }
 ]

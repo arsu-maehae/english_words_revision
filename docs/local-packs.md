@@ -4,19 +4,19 @@ A **pack** is an extra word list that is studied in the same app as a deck of it
 
 A pack is **private by default**: it stays on the machine that built it and is never committed, pushed or deployed. A pack becomes **public** only on purpose, by being listed in `PUBLIC_PACKS` in `scripts/noPrivateData.test.ts` and un-ignored in `.gitignore`. One is public today:
 
-| Pack    | What                                  | Credit                                  | Licence                             |
-| ------- | ------------------------------------- | --------------------------------------- | ----------------------------------- |
+| Pack    | What                                  | Credit                                                 | Licence                            |
+| ------- | ------------------------------------- | ------------------------------------------------------ | ---------------------------------- |
 | `ielts` | The IELTS C1 word list, 1,000 entries | Interpass ([interpass.in.th](https://interpass.in.th)) | **Not covered by the MIT licence** |
 
 Its Thai meanings are AI-assisted and not human-verified, and it is removed on request. The notice is in the README and under Settings → About; the owner of the repository included it at their own risk. Make the same decision, and write the same notices, before you publish any other pack.
 
 ## Where a pack lives
 
-| Path                         | What it is                                   | Private pack | Public pack (`ielts`) |
-| ---------------------------- | -------------------------------------------- | ------------ | --------------------- |
-| `data/local/<id>/`           | The source files and the pack's `pack.json`  | ignored      | tracked               |
-| `src/data/local/<id>/`       | The built pack the app loads                 | ignored      | tracked               |
-| `data/reports/local/<id>.md` | The pack's build report                      | ignored      | tracked               |
+| Path                         | What it is                                  | Private pack | Public pack (`ielts`) |
+| ---------------------------- | ------------------------------------------- | ------------ | --------------------- |
+| `data/local/<id>/`           | The source files and the pack's `pack.json` | ignored      | tracked               |
+| `src/data/local/<id>/`       | The built pack the app loads                | ignored      | tracked               |
+| `data/reports/local/<id>.md` | The pack's build report                     | ignored      | tracked               |
 
 `.gitignore` ignores everything under the three `local/` folders and then un-ignores the public pack's paths, so a new pack is private until someone changes both that file and `PUBLIC_PACKS`.
 
@@ -42,6 +42,7 @@ A public pack is built from tracked sources, so CI rebuilds it and the check `gi
   "idPrefix": "mypack-a",
   "source": "source.csv",
   "overrides": "overrides.json",
+  "examples": "examples.json",
   "expectedRows": 500,
   "deck": { "id": "mypack-a", "name": "My pack · C1", "levels": ["C1"] }
 }
@@ -60,6 +61,36 @@ Columns `no,word,pos,sense,thai,level,source`, one header row.
 - **`thai`** is used as given and is never marked verified. There are no example sentences.
 - **`level`** is one of A1, A2, B1, B2 or C1.
 - **Overrides** (`overrides.json`) correct a row without touching the source: `{ "match": { "no": 12, "word": "…" }, "set": { "pos": "…", "sense": "…" }, "reason": "…" }`. Each needs a reason; one that matches no row, or changes nothing, fails the build.
+
+### Generated forms
+
+A source often writes headwords as dictionary templates. The source word is never changed; the build adds the fields below when they differ from it (`scripts/vocab/forms.ts`).
+
+| Field     | What it is                              | Rule                                                                                                                                 |
+| --------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| `display` | Shown on the card, in Browse, the panel | The first of the variants split by `;`, or by `or` when both sides start with the same word. `sth`, `sb`, brackets and slashes stay. |
+| `also`    | The "also:" line                        | The other variants.                                                                                                                  |
+| `speech`  | What the speaker button reads           | `sth` "something", `sb` "somebody", brackets read, the first of the choices around `/`, no "etc.".                                   |
+
+An override can replace any of them: `"set": { "speech": "How dare you" }`, with a reason like any other. One that the rules already satisfy fails the build.
+
+### Example sentences
+
+`examples.json` (named by `"examples"` in `pack.json`) holds one sentence per entry id, apart from the source so that it can be rewritten:
+
+```json
+{
+  "mypack-a-0001": {
+    "exampleEn": "Please put the meeting off until Friday.",
+    "exampleTh": "…",
+    "exampleMark": "put ... off"
+  }
+}
+```
+
+The fields are those of the Oxford translations, so the card, the word panel and word edits treat them alike. `exampleMark` names the words to highlight, as they stand in the sentence, with `...` between parts that are apart. Without it, or if the user has rewritten the sentence, the headword is matched instead. The build fails if an id is unknown or a mark is not in its sentence.
+
+`npm run examples:check` lists sentences that are missing, too short or too long (4 to 15 words), repeated, without Thai, not about the headword, or that repeat the sense label. The headword check is loose; it does not replace reading them. The IELTS sentences were written by AI and are not human-verified.
 
 A pack's entries are separate from the Oxford ones even when a word is the same: they have their own cards and their own progress.
 

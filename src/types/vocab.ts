@@ -51,6 +51,13 @@ export interface VocabEntry {
    * sources that label senses. Kept apart from `note`.
    */
   sense?: string
+  /**
+   * Generated forms of a data pack's template headword, when they differ from
+   * `word`: what to show, its other variants, and what to read aloud.
+   */
+  display?: string
+  also?: string[]
+  speech?: string
   /** Data-quality flags, e.g. "duplicate-no-note". */
   flags: string[]
 }

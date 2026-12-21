@@ -6,6 +6,8 @@ export interface DisplayEntry {
   thai: string
   exampleEn?: string
   exampleTh?: string
+  /** The span to highlight in the shipped `exampleEn`. */
+  exampleMark?: string
   verified: boolean
   /** True if a user edit supplied at least one of the fields. */
   edited: boolean
@@ -31,10 +33,13 @@ export function mergeDisplayEntry(
 
   const exampleEn = edit?.exampleEn ?? translation?.exampleEn
   const exampleTh = edit?.exampleTh ?? translation?.exampleTh
+  // The span belongs to the shipped sentence, not to one the user wrote.
+  const exampleMark = exampleEn === translation?.exampleEn ? translation?.exampleMark : undefined
   return {
     thai,
     ...(exampleEn === undefined || exampleEn === '' ? {} : { exampleEn }),
     ...(exampleTh === undefined || exampleTh === '' ? {} : { exampleTh }),
+    ...(exampleMark === undefined ? {} : { exampleMark }),
     verified: edit?.verified ?? translation?.verified ?? false,
     edited: edit !== undefined,
   }

@@ -159,6 +159,46 @@ describe('overrides', () => {
   })
 })
 
+describe('generated forms', () => {
+  const template = 'zig off sth or zig sth off'
+  const text = csv(row(1, template, ''), row(2, 'alpha'))
+  const fix = (set: NumberedOverride['set']): NumberedOverride => ({
+    match: { no: 1, word: template },
+    set,
+    reason: 'because',
+  })
+
+  it('adds them only where they differ from the source word, which stays', () => {
+    const built = build(text)
+    expect(built.entries[0]).toMatchObject({
+      word: template,
+      display: 'zig off sth',
+      also: ['zig sth off'],
+      speech: 'zig off something',
+    })
+    expect(built.entries[1]).not.toHaveProperty('display')
+    expect(built.entries[1]).not.toHaveProperty('speech')
+    expect(built.entries[1]).not.toHaveProperty('also')
+  })
+
+  it('lets an override replace one, and keeps the id', () => {
+    const built = build(text, [fix({ speech: 'zig it off' })])
+    expect(built.entries[0]).toMatchObject({ id: 'sample-a-0001', speech: 'zig it off' })
+    expect(build(text, [fix({ display: 'zig sth off' })]).entries[0]).toMatchObject({
+      display: 'zig sth off',
+      speech: 'zig something off',
+    })
+    expect(build(text, [fix({ also: [] })]).entries[0]).not.toHaveProperty('also')
+  })
+
+  it('fails on an override the rules already satisfy, or with the wrong type', () => {
+    expect(() => build(text, [fix({ speech: 'zig off something' })])).toThrow(/changes nothing/)
+    const raw = (set: unknown) => ({ match: { no: 1, word: 'a' }, set, reason: 'because' })
+    expect(() => parseNumberedOverrides([raw({ also: 'x' })])).toThrow(/wrong type/)
+    expect(() => parseNumberedOverrides([raw({ speech: '' })])).toThrow(/wrong type/)
+  })
+})
+
 describe('buildNumberedCsv', () => {
   it('keeps the sense as its own field, only when there is one', () => {
     const built = build(csv(row(1, 'alpha', 'verb', 'FIRST'), row(2, 'beta', 'adjective')))

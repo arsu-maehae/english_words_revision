@@ -57,9 +57,7 @@ try {
   const packs = buildLocalPacks(root)
   if (packs.length === 0) console.log('local packs: none (data/local/ is absent or empty)')
   for (const pack of packs) {
-    console.log(
-      `local pack: src/data/local/${pack.id}/pack.json (${String(pack.entries)} entries)`,
-    )
+    console.log(`local pack: src/data/local/${pack.id}/pack.json (${String(pack.entries)} entries)`)
   }
 } catch (error) {
   if (error instanceof DataError) {

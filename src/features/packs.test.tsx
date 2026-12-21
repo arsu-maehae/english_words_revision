@@ -129,6 +129,78 @@ describe('Browse', () => {
   })
 })
 
+describe('a pack word with a template headword', () => {
+  const template = {
+    display: 'zig sth off',
+    also: ['zig off sth'],
+    speech: 'zig something off',
+    word: 'zig sth off or zig off sth',
+  }
+
+  function setTemplate() {
+    const second = PACK.vocab[1]
+    if (second === undefined) throw new Error('empty pack')
+    const vocab = mergePacks(makeVocab(OXFORD), [{ ...PACK, vocab: [{ ...second, ...template }] }])
+    vi.mocked(useVocab).mockReturnValue({ status: 'ready', data: vocab, retry: vi.fn() })
+    vi.mocked(useTranslations).mockReturnValue({
+      status: 'ready',
+      data: createLoadedTranslations({
+        [second.id]: {
+          thai: 'คำ',
+          exampleEn: 'Please zig the meeting off today.',
+          exampleTh: 'ประโยคตัวอย่าง',
+          exampleMark: 'zig ... off',
+          verified: false,
+        },
+      }),
+      retry: vi.fn(),
+    })
+  }
+
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    Reflect.deleteProperty(window, 'speechSynthesis')
+  })
+
+  it('shows the first form in Browse and the panel, with the rest, the source and the example', async () => {
+    const speak = vi.fn()
+    Object.defineProperty(window, 'speechSynthesis', {
+      value: { getVoices: () => [{ lang: 'en-US' }], speak, cancel: vi.fn() },
+      configurable: true,
+    })
+    vi.stubGlobal(
+      'SpeechSynthesisUtterance',
+      class {
+        text: string
+        lang = ''
+        voice: unknown = null
+        constructor(text: string) {
+          this.text = text
+        }
+      },
+    )
+    const user = userEvent.setup()
+    setTemplate()
+    inApp(<BrowsePage />, '/browse?list=extra')
+
+    const row = await screen.findByRole('button', { name: /^zig sth off/ })
+    expect(row).toHaveTextContent('also: zig off sth')
+    expect(row).not.toHaveTextContent('zig sth off or zig off sth')
+
+    await user.click(row)
+    const panel = await screen.findByRole('dialog')
+    expect(within(panel).getByRole('heading', { level: 2 })).toHaveTextContent('zig sth off')
+    expect(panel).toHaveTextContent('also: zig off sth')
+    // The source's own wording stays visible.
+    expect(panel).toHaveTextContent('zig sth off or zig off sth')
+    expect(panel).toHaveTextContent('Please zig the meeting off today.')
+    expect(panel).toHaveTextContent('ประโยคตัวอย่าง')
+
+    await user.click(within(panel).getByRole('button', { name: 'Pronounce zig sth off' }))
+    expect((speak.mock.calls[0]?.[0] as { text: string }).text).toBe('zig something off')
+  })
+})
+
 describe('Review', () => {
   it('studies the pack’s deck, and shows the sense of a word', async () => {
     setVocab(true)

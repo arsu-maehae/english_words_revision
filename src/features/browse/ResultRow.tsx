@@ -2,6 +2,7 @@ import LevelBadge from '../../components/LevelBadge.tsx'
 import { EyeIcon, EyeOffIcon } from '../../components/icons.tsx'
 import { useT, type TranslationKey } from '../../i18n/index.ts'
 import type { DisplayEntry } from '../../lib/translations/displayEntry.ts'
+import { shownForm } from '../../lib/vocab/forms.ts'
 import { meaningHints } from '../../lib/vocab/listName.ts'
 import type { VocabEntry } from '../../types/vocab.ts'
 import StatusIcons from './StatusIcons.tsx'
@@ -29,18 +30,19 @@ export default function ResultRow({
   onOpen,
 }: ResultRowProps) {
   const t = useT()
+  const shown = shownForm(word)
   const hints = meaningHints(word)
   const posNames = word.pos.map((pos) => {
     const key: TranslationKey = `pos.${pos}`
     return t(key)
   })
-  const ignoreLabel = t(ignored ? 'ignore.undoWord' : 'ignore.word', { word: word.word })
+  const ignoreLabel = t(ignored ? 'ignore.undoWord' : 'ignore.word', { word: shown })
   return (
     <li className="flex items-stretch rounded-xl border border-slate-200 bg-white md:rounded-none md:border-0 md:border-b dark:border-slate-800 dark:bg-slate-900">
       <label className="flex w-11 shrink-0 cursor-pointer items-center justify-center">
         <input
           type="checkbox"
-          aria-label={t('select.word', { word: word.word })}
+          aria-label={t('select.word', { word: shown })}
           checked={selected}
           onChange={(event) => {
             onSelect(word.id, event.target.checked)
@@ -58,12 +60,17 @@ export default function ResultRow({
       >
         <span className="min-w-0 basis-full md:basis-auto">
           <span lang="en" className="block font-medium break-words">
-            {word.word}
+            {shown}
           </span>
           <span className="block text-xs text-slate-500 dark:text-slate-400">
             {posNames.join(' · ')}
             {hints.length > 0 && <span lang="en"> ({hints.join(' · ')})</span>}
           </span>
+          {word.also !== undefined && (
+            <span className="block text-xs break-words text-slate-500 dark:text-slate-400">
+              {t('word.also')}: <span lang="en">{word.also.join('; ')}</span>
+            </span>
+          )}
         </span>
         <span>
           <LevelBadge level={word.level} />

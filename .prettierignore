@@ -6,3 +6,4 @@ data/reports
 src/data/*.json
 package-lock.json
 data/translations
+src/data/local
