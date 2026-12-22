@@ -1,0 +1,5227 @@
+{
+  "format": 1,
+  "id": "ielts-reading",
+  "list": "ielts-reading",
+  "listLabel": "One-Ielts",
+  "decks": [
+    {
+      "id": "ielts-reading",
+      "name": "One-Ielts",
+      "filter": {
+        "list": "ielts-reading"
+      }
+    }
+  ],
+  "vocab": [
+    {
+      "id": "ielts-reading-0001",
+      "word": "wetness",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0002",
+      "word": "deltas",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "plural of delta",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0003",
+      "word": "remnants",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0004",
+      "word": "evaporating",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0005",
+      "word": "shrouded",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "usually \"shrouded in\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0006",
+      "word": "permitted",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "past participle of permit",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0007",
+      "word": "clement",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "mostly about weather",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0008",
+      "word": "parched",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0009",
+      "word": "potent",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0010",
+      "word": "pervasive",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0011",
+      "word": "boost",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "could also be noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0012",
+      "word": "minuscule",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0013",
+      "word": "starring",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0014",
+      "word": "conundrum",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0015",
+      "word": "astounding",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0016",
+      "word": "limestone",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0017",
+      "word": "sequestered",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "in IELTS texts: carbon sequestration",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0018",
+      "word": "spewed",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "past of spew",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0019",
+      "word": "stifling",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0020",
+      "word": "sequestration",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0021",
+      "word": "capped",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "\"cap\" = limit; other meaning: covered the top",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0022",
+      "word": "feasible",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0023",
+      "word": "cites",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0024",
+      "word": "defrosted",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0025",
+      "word": "quibble",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "could also be noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0026",
+      "word": "puddles",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0027",
+      "word": "rover",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "space context",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0028",
+      "word": "diffractometer",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0029",
+      "word": "fore",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "\"come to the fore\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0030",
+      "word": "lavish",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0031",
+      "word": "insurmountable",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0032",
+      "word": "stringent",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0033",
+      "word": "stipulated",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0034",
+      "word": "benign",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0035",
+      "word": "shuddering",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0036",
+      "word": "antennae",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "plural of antenna (insect)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0037",
+      "word": "phobic",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0038",
+      "word": "odour",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0039",
+      "word": "microbes",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0040",
+      "word": "cohabitation",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0041",
+      "word": "pests",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0042",
+      "word": "loathsome",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0043",
+      "word": "wasp",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0044",
+      "word": "swoop",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "could also be noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0045",
+      "word": "paralysis",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0046",
+      "word": "sting",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "could also be a verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0047",
+      "word": "subdued",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0048",
+      "word": "docile",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0049",
+      "word": "doomed",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0050",
+      "word": "predation",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0051",
+      "word": "nook",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0052",
+      "word": "crevice",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0053",
+      "word": "cranny",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "from \"nook and cranny\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0054",
+      "word": "slim",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also: thin (body)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0055",
+      "word": "agile",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0056",
+      "word": "postage",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0057",
+      "word": "capsules",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0058",
+      "word": "relatively",
+      "pos": [
+        "adverb"
+      ],
+      "posRaw": "adverb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0059",
+      "word": "infested",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "usually \"infested with\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0060",
+      "word": "centipede",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0061",
+      "word": "eradicate",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0062",
+      "word": "gregarious",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0063",
+      "word": "repulsive",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0064",
+      "word": "monstrous",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0065",
+      "word": "despised",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0066",
+      "word": "outcast",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0067",
+      "word": "mistreated",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0068",
+      "word": "holocaust",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "capital H = the Holocaust (WWII)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0069",
+      "word": "scorched",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0070",
+      "word": "dart",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "could also be noun (small arrow)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0071",
+      "word": "squash",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "also noun: a vegetable / a sport",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0072",
+      "word": "membranous",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0073",
+      "word": "appalling",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0074",
+      "word": "ought",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "\"ought to\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0075",
+      "word": "shredding",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0076",
+      "word": "stout",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0077",
+      "word": "jargon",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0078",
+      "word": "incomprehensible",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0079",
+      "word": "accompanying",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0080",
+      "word": "chorus",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also: a choir",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0081",
+      "word": "congratulatory",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0082",
+      "word": "policyholders",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0083",
+      "word": "sulfites",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "American spelling (sulphites in British)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0084",
+      "word": "photochemical",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0085",
+      "word": "demise",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0086",
+      "word": "megafaunal",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0087",
+      "word": "menagerie",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0088",
+      "word": "genus",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "plural: genera",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0089",
+      "word": "proboscideans",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0090",
+      "word": "tusks",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0091",
+      "word": "epoch",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0092",
+      "word": "bore",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: bore can also mean \"to make bored\". Chosen: past of bear (gestation context)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0093",
+      "word": "gestation",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0094",
+      "word": "herds",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0095",
+      "word": "headed",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0096",
+      "word": "matriarch",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0097",
+      "word": "whilst",
+      "pos": [
+        "conjunction"
+      ],
+      "posRaw": "conjunction",
+      "list": "ielts-reading",
+      "reviewNote": "British = while",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0098",
+      "word": "bulls",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0099",
+      "word": "solitary",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0100",
+      "word": "sprawl",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb: lie with limbs spread out",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0101",
+      "word": "automobiles",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0102",
+      "word": "formidable",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0103",
+      "word": "paleoecologist",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0104",
+      "word": "plausible",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0105",
+      "word": "slaughtering",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0106",
+      "word": "implausible",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0107",
+      "word": "hyperlethal disease",
+      "pos": [
+        "phrase"
+      ],
+      "posRaw": "",
+      "list": "ielts-reading",
+      "reviewNote": "phrase from a reading text",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0108",
+      "word": "hitchhiking",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0109",
+      "word": "vermin",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0110",
+      "word": "immunologically",
+      "pos": [
+        "adverb"
+      ],
+      "posRaw": "adverb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0111",
+      "word": "naive",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "in science also \"immunologically naive\" = no prior exposure",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0112",
+      "word": "empirical",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0113",
+      "word": "perish",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0114",
+      "word": "murderous",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0115",
+      "word": "proponents",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0116",
+      "word": "viable",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0117",
+      "word": "fluctuation",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0118",
+      "word": "demolished",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0119",
+      "word": "esteemed",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0120",
+      "word": "spearheaded",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0121",
+      "word": "contentment",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0122",
+      "word": "altruism",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0123",
+      "word": "heroism",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0124",
+      "word": "bucked",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "\"buck the trend\"; also: a horse bucks",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0125",
+      "word": "furnished",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also verb: to supply",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0126",
+      "word": "snorkel",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0127",
+      "word": "fajitas",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0128",
+      "word": "pods",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also: a group of whales",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0129",
+      "word": "awe",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0130",
+      "word": "vague",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0131",
+      "word": "famine",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0132",
+      "word": "belittled",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0133",
+      "word": "Pleistocene",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "capitalised",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0134",
+      "word": "turmoil",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0135",
+      "word": "glaciers",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0136",
+      "word": "ferocious",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0137",
+      "word": "sabre-toothed cat",
+      "pos": [
+        "phrase"
+      ],
+      "posRaw": "",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0138",
+      "word": "persistent",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "\"persistent mould\" removed as duplicate",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0139",
+      "word": "catastrophic",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0140",
+      "word": "ingrained",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0141",
+      "word": "psyche",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0142",
+      "word": "vividly",
+      "pos": [
+        "adverb"
+      ],
+      "posRaw": "adverb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0143",
+      "word": "dwell",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "\"dwell on\" / \"dwell in\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0144",
+      "word": "underlies",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0145",
+      "word": "primitive",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0146",
+      "word": "amygdala",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0147",
+      "word": "nucleus accumbens",
+      "pos": [
+        "phrase"
+      ],
+      "posRaw": "",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0148",
+      "word": "liner",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: also a lining (bin liner). Chosen: ship",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0149",
+      "word": "recalled",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0150",
+      "word": "bleak",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0151",
+      "word": "chilling",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0152",
+      "word": "exhilarating",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0153",
+      "word": "high-rise",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0154",
+      "word": "airships",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0155",
+      "word": "mind-numbing",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0156",
+      "word": "presiding",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "\"presiding over\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0157",
+      "word": "satisfaction",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0158",
+      "word": "dials",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0159",
+      "word": "levers",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0160",
+      "word": "gauges",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0161",
+      "word": "shift-change",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0162",
+      "word": "dead-eyed",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0163",
+      "word": "leisure",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0164",
+      "word": "demented",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0165",
+      "word": "perverse",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0166",
+      "word": "parody",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0167",
+      "word": "enlightening",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0168",
+      "word": "monetary",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0169",
+      "word": "panoramic",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0170",
+      "word": "obsolete",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0171",
+      "word": "impeccable",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0172",
+      "word": "symbolism",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0173",
+      "word": "cynicism",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0174",
+      "word": "sentimental",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0175",
+      "word": "visionary",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0176",
+      "word": "pseudo-religious",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0177",
+      "word": "preaches",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0178",
+      "word": "rebel",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0179",
+      "word": "screenplay",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0180",
+      "word": "constant",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun (math)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0181",
+      "word": "platitudes",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0182",
+      "word": "uncompromisingly",
+      "pos": [
+        "adverb"
+      ],
+      "posRaw": "adverb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0183",
+      "word": "caustic",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also chemistry: corrosive",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0184",
+      "word": "mediate",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0185",
+      "word": "elusive",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0186",
+      "word": "figureheads",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also: carved figure on a ship's bow",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0187",
+      "word": "ingenious",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0188",
+      "word": "invention",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0189",
+      "word": "manure",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0190",
+      "word": "kiln",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0191",
+      "word": "terracotta",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0192",
+      "word": "compliant",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0193",
+      "word": "hulls",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: could also be seed husks. Chosen: ship",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0194",
+      "word": "stiff",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0195",
+      "word": "cylindrical",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0196",
+      "word": "pot",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0197",
+      "word": "mound",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0198",
+      "word": "scarce",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0199",
+      "word": "insulation",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0200",
+      "word": "porosity",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0201",
+      "word": "porous",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0202",
+      "word": "pathogens",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0203",
+      "word": "forefinger",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0204",
+      "word": "anthropologists",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0205",
+      "word": "spurt",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb: to gush out",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0206",
+      "word": "fend",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "\"fend for yourself\", \"fend off\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0207",
+      "word": "sparse",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0208",
+      "word": "discrepancies",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0209",
+      "word": "plentiful",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0210",
+      "word": "proficient",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0211",
+      "word": "upright",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also: honest",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0212",
+      "word": "locomotion",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0213",
+      "word": "ridges",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0214",
+      "word": "enamel",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0215",
+      "word": "trunk",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: tree trunk / elephant trunk / car boot. Chosen: elephant (context)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0216",
+      "word": "expedition",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0217",
+      "word": "breadth",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0218",
+      "word": "lush",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0219",
+      "word": "archipelago",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "\"archipelagoes\" removed as duplicate",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0220",
+      "word": "paddling",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0221",
+      "word": "marvelling",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "British spelling (marveling in US)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0222",
+      "word": "ubiquity",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0223",
+      "word": "seafaring",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0224",
+      "word": "voyagers",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0225",
+      "word": "gleaned",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0226",
+      "word": "alpine lakes",
+      "pos": [
+        "phrase"
+      ],
+      "posRaw": "",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0227",
+      "word": "sediments",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0228",
+      "word": "excavating",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0229",
+      "word": "backhoe",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0230",
+      "word": "topsoil",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0231",
+      "word": "derelict",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0232",
+      "word": "scraped",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0233",
+      "word": "cache",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also: computer cache",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0234",
+      "word": "pottery",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0235",
+      "word": "roved",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0236",
+      "word": "livestock",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0237",
+      "word": "taro",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0238",
+      "word": "surmised",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0239",
+      "word": "obsidian",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0240",
+      "word": "flakes",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: also snow flakes. Chosen: stone flakes",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0241",
+      "word": "oblique",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0242",
+      "word": "linguistics",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0243",
+      "word": "peculiar",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0244",
+      "word": "enshrined",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0245",
+      "word": "unmistakably",
+      "pos": [
+        "adverb"
+      ],
+      "posRaw": "adverb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0246",
+      "word": "undergird",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0247",
+      "word": "radiocarbon",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0248",
+      "word": "springboard",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0249",
+      "word": "thrust",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: also verb \"to push hard\". Chosen: noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0250",
+      "word": "isotope",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "capitalised in source",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0251",
+      "word": "outward",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also adverb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0252",
+      "word": "stubborn",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0253",
+      "word": "rigging",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0254",
+      "word": "segue",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0255",
+      "word": "moon landing",
+      "pos": [
+        "phrase"
+      ],
+      "posRaw": "",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0256",
+      "word": "eastward",
+      "pos": [
+        "adverb"
+      ],
+      "posRaw": "adverb",
+      "list": "ielts-reading",
+      "reviewNote": "also adjective",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0257",
+      "word": "prevailing",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0258",
+      "word": "nagging",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0259",
+      "word": "headwinds",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0260",
+      "word": "reconnoiter",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "American spelling (reconnoitre)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0261",
+      "word": "seabirds",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0262",
+      "word": "seafarers",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0263",
+      "word": "twigs",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0264",
+      "word": "broadcast",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0265",
+      "word": "subtlety",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "\"subtleties\" removed as duplicate",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0266",
+      "word": "plumes",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0267",
+      "word": "overshooting",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0268",
+      "word": "merits",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0269",
+      "word": "quirky",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0270",
+      "word": "wing-flapping",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0271",
+      "word": "womb",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0272",
+      "word": "unhinge",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0273",
+      "word": "mating",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb form",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0274",
+      "word": "primates",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0275",
+      "word": "resonance",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0276",
+      "word": "posterior",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0277",
+      "word": "cingulate",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0278",
+      "word": "hypothalamus",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0279",
+      "word": "fetus",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0280",
+      "word": "charting",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "reviewNote": "AMBIGUOUS: also \"making a chart / map\". Chosen: record",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0281",
+      "word": "prenatal",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0282",
+      "word": "trimester",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0283",
+      "word": "paralyzed",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "American spelling (paralysed in British)",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0284",
+      "word": "prominent",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0285",
+      "word": "hemiplegics",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0286",
+      "word": "startled",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also verb past",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0287",
+      "word": "mystified",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0288",
+      "word": "innervating",
+      "pos": [
+        "verb"
+      ],
+      "posRaw": "verb",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0289",
+      "word": "limb",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0290",
+      "word": "therapeutic",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0291",
+      "word": "reinnervation",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0292",
+      "word": "atrophy",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "also verb",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0293",
+      "word": "spontaneous",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0294",
+      "word": "respiratory",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0295",
+      "word": "vasomotor",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0296",
+      "word": "medulla",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0297",
+      "word": "anencephalic",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0298",
+      "word": "oblongata",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "usually appears as \"medulla oblongata\"",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0299",
+      "word": "stimuli",
+      "pos": [
+        "noun"
+      ],
+      "posRaw": "noun",
+      "list": "ielts-reading",
+      "reviewNote": "plural of stimulus",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0300",
+      "word": "contagious",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0301",
+      "word": "superior",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "reviewNote": "also noun",
+      "flags": []
+    },
+    {
+      "id": "ielts-reading-0302",
+      "word": "affirmative",
+      "pos": [
+        "adjective"
+      ],
+      "posRaw": "adjective",
+      "list": "ielts-reading",
+      "flags": []
+    }
+  ],
+  "translations": {
+    "ielts-reading-0001": {
+      "thai": "ความเปียกชื้น",
+      "verified": false,
+      "exampleEn": "The wetness of the grass soaked through my shoes.",
+      "exampleTh": "ความเปียกชื้นของหญ้าซึมเข้ามาในรองเท้าของฉัน",
+      "exampleMark": "wetness"
+    },
+    "ielts-reading-0002": {
+      "thai": "สามเหลี่ยมปากแม่น้ำ",
+      "verified": false,
+      "exampleEn": "Rich soil makes river deltas good places to grow rice.",
+      "exampleTh": "ดินอุดมสมบูรณ์ทำให้สามเหลี่ยมปากแม่น้ำเหมาะกับการปลูกข้าว",
+      "exampleMark": "deltas"
+    },
+    "ielts-reading-0003": {
+      "thai": "ซากที่เหลืออยู่, ส่วนที่หลงเหลือ",
+      "verified": false,
+      "exampleEn": "Only a few remnants of the old wall can be seen today.",
+      "exampleTh": "ทุกวันนี้เหลือซากกำแพงเก่าให้เห็นเพียงไม่กี่ส่วน",
+      "exampleMark": "remnants"
+    },
+    "ielts-reading-0004": {
+      "thai": "กำลังระเหยไป",
+      "verified": false,
+      "exampleEn": "The water in the pot is slowly evaporating.",
+      "exampleTh": "น้ำในหม้อกำลังค่อยๆ ระเหยไป",
+      "exampleMark": "evaporating"
+    },
+    "ielts-reading-0005": {
+      "thai": "ปกคลุม, ถูกบดบัง",
+      "verified": false,
+      "exampleEn": "The mountain was shrouded in mist all morning.",
+      "exampleTh": "ภูเขาถูกหมอกปกคลุมตลอดเช้า",
+      "exampleMark": "shrouded"
+    },
+    "ielts-reading-0006": {
+      "thai": "อนุญาต",
+      "verified": false,
+      "exampleEn": "Visitors are not permitted to take photos inside.",
+      "exampleTh": "ผู้เข้าชมไม่ได้รับอนุญาตให้ถ่ายภาพภายใน",
+      "exampleMark": "permitted"
+    },
+    "ielts-reading-0007": {
+      "thai": "(อากาศ) อ่อนโยน, ไม่รุนแรง",
+      "verified": false,
+      "exampleEn": "We hope for clement weather on the day of the picnic.",
+      "exampleTh": "เราหวังว่าวันปิกนิกอากาศจะเป็นใจ",
+      "exampleMark": "clement"
+    },
+    "ielts-reading-0008": {
+      "thai": "แห้งผาก, แห้งแล้ง",
+      "verified": false,
+      "exampleEn": "After the hike, my throat felt parched.",
+      "exampleTh": "หลังเดินป่า คอของฉันแห้งผาก",
+      "exampleMark": "parched"
+    },
+    "ielts-reading-0009": {
+      "thai": "ทรงพลัง, ออกฤทธิ์แรง",
+      "verified": false,
+      "exampleEn": "This medicine is very potent, so take only one pill.",
+      "exampleTh": "ยานี้ออกฤทธิ์แรงมาก ให้กินแค่เม็ดเดียว",
+      "exampleMark": "potent"
+    },
+    "ielts-reading-0010": {
+      "thai": "แพร่กระจายไปทั่ว",
+      "verified": false,
+      "exampleEn": "A pervasive smell of smoke filled the town.",
+      "exampleTh": "กลิ่นควันแพร่ไปทั่วเมือง",
+      "exampleMark": "pervasive"
+    },
+    "ielts-reading-0011": {
+      "thai": "เพิ่ม, กระตุ้น",
+      "verified": false,
+      "exampleEn": "A good breakfast can boost your energy for the day.",
+      "exampleTh": "อาหารเช้าดีๆ ช่วยเพิ่มพลังให้คุณทั้งวัน",
+      "exampleMark": "boost"
+    },
+    "ielts-reading-0012": {
+      "thai": "เล็กจิ๋ว, น้อยมาก",
+      "verified": false,
+      "exampleEn": "The difference between the two prices is minuscule.",
+      "exampleTh": "ราคาทั้งสองต่างกันนิดเดียวเท่านั้น",
+      "exampleMark": "minuscule"
+    },
+    "ielts-reading-0013": {
+      "thai": "นำแสดง",
+      "verified": false,
+      "exampleEn": "I watched a comedy starring my favourite actor.",
+      "exampleTh": "ฉันดูหนังตลกที่นักแสดงคนโปรดของฉันนำแสดง",
+      "exampleMark": "starring"
+    },
+    "ielts-reading-0014": {
+      "thai": "ปัญหาที่ไขยาก, ปริศนา",
+      "verified": false,
+      "exampleEn": "How to save money and still travel is a real conundrum.",
+      "exampleTh": "จะประหยัดเงินแต่ยังเที่ยวได้อย่างไรเป็นปัญหาที่ไขยากจริงๆ",
+      "exampleMark": "conundrum"
+    },
+    "ielts-reading-0015": {
+      "thai": "น่าตกตะลึง",
+      "verified": false,
+      "exampleEn": "The team made an astounding recovery in the second half.",
+      "exampleTh": "ทีมกลับมาได้อย่างน่าตะลึงในครึ่งหลัง",
+      "exampleMark": "astounding"
+    },
+    "ielts-reading-0016": {
+      "thai": "หินปูน",
+      "verified": false,
+      "exampleEn": "The cave walls are made of limestone.",
+      "exampleTh": "ผนังถ้ำทำจากหินปูน",
+      "exampleMark": "limestone"
+    },
+    "ielts-reading-0017": {
+      "thai": "แยกไว้, กักเก็บ",
+      "verified": false,
+      "exampleEn": "Forests have sequestered carbon from the air for centuries.",
+      "exampleTh": "ป่าไม้กักเก็บคาร์บอนจากอากาศมานานหลายศตวรรษ",
+      "exampleMark": "sequestered"
+    },
+    "ielts-reading-0018": {
+      "thai": "พ่นออกมา, ไหลทะลัก",
+      "verified": false,
+      "exampleEn": "The volcano spewed ash high into the sky.",
+      "exampleTh": "ภูเขาไฟพ่นเถ้าถ่านขึ้นสูงสู่ท้องฟ้า",
+      "exampleMark": "spewed"
+    },
+    "ielts-reading-0019": {
+      "thai": "อบอ้าว, อึดอัด",
+      "verified": false,
+      "exampleEn": "The room was stifling, so we opened the windows.",
+      "exampleTh": "ห้องอบอ้าวมาก เราจึงเปิดหน้าต่าง",
+      "exampleMark": "stifling"
+    },
+    "ielts-reading-0020": {
+      "thai": "การกักเก็บ (เช่น คาร์บอน)",
+      "verified": false,
+      "exampleEn": "Carbon sequestration may help to slow climate change.",
+      "exampleTh": "การกักเก็บคาร์บอนอาจช่วยชะลอการเปลี่ยนแปลงสภาพภูมิอากาศ",
+      "exampleMark": "sequestration"
+    },
+    "ielts-reading-0021": {
+      "thai": "กำหนดเพดาน, จำกัดไว้ไม่ให้เกิน",
+      "verified": false,
+      "exampleEn": "The government capped the price of rice.",
+      "exampleTh": "รัฐบาลกำหนดเพดานราคาข้าว",
+      "exampleMark": "capped"
+    },
+    "ielts-reading-0022": {
+      "thai": "ทำได้จริง, เป็นไปได้",
+      "verified": false,
+      "exampleEn": "It is not feasible to finish the project in one week.",
+      "exampleTh": "ไม่สามารถทำโครงการให้เสร็จภายในหนึ่งสัปดาห์ได้",
+      "exampleMark": "feasible"
+    },
+    "ielts-reading-0023": {
+      "thai": "อ้างถึง, ยกตัวอย่าง",
+      "verified": false,
+      "exampleEn": "The report cites three studies to support its claim.",
+      "exampleTh": "รายงานอ้างถึงงานวิจัยสามชิ้นเพื่อสนับสนุนข้อสรุป",
+      "exampleMark": "cites"
+    },
+    "ielts-reading-0024": {
+      "thai": "ละลายน้ำแข็ง (อาหาร), ทำให้หายแข็ง",
+      "verified": false,
+      "exampleEn": "I defrosted the chicken before cooking it.",
+      "exampleTh": "ฉันนำไก่ออกมาละลายก่อนนำไปปรุง",
+      "exampleMark": "defrosted"
+    },
+    "ielts-reading-0025": {
+      "thai": "เถียงเรื่องจุกจิก",
+      "verified": false,
+      "exampleEn": "They quibble over small details instead of the main issue.",
+      "exampleTh": "พวกเขาเถียงกันเรื่องจุกจิกแทนที่จะคุยประเด็นหลัก",
+      "exampleMark": "quibble"
+    },
+    "ielts-reading-0026": {
+      "thai": "แอ่งน้ำเล็กๆ",
+      "verified": false,
+      "exampleEn": "The children jumped in the puddles after the rain.",
+      "exampleTh": "เด็กๆ กระโดดเล่นในแอ่งน้ำหลังฝนตก",
+      "exampleMark": "puddles"
+    },
+    "ielts-reading-0027": {
+      "thai": "ยานสำรวจ (ที่เคลื่อนที่บนพื้นผิว)",
+      "verified": false,
+      "exampleEn": "The rover sent new pictures of the planet back to Earth.",
+      "exampleTh": "ยานสำรวจส่งภาพใหม่ของดาวเคราะห์กลับมายังโลก",
+      "exampleMark": "rover"
+    },
+    "ielts-reading-0028": {
+      "thai": "เครื่องวัดการเลี้ยวเบน (ของรังสีเอ็กซ์)",
+      "verified": false,
+      "exampleEn": "The scientist used a diffractometer to study the crystal.",
+      "exampleTh": "นักวิทยาศาสตร์ใช้เครื่องวัดการเลี้ยวเบนศึกษาผลึก",
+      "exampleMark": "diffractometer"
+    },
+    "ielts-reading-0029": {
+      "thai": "ส่วนหน้า, ตำแหน่งเด่น",
+      "verified": false,
+      "exampleEn": "Climate change has come to the fore in public debate.",
+      "exampleTh": "การเปลี่ยนแปลงสภาพภูมิอากาศขึ้นมาเป็นประเด็นเด่นในการอภิปรายสาธารณะ",
+      "exampleMark": "fore"
+    },
+    "ielts-reading-0030": {
+      "thai": "หรูหรา, ฟุ่มเฟือย",
+      "verified": false,
+      "exampleEn": "They held a lavish party for their wedding.",
+      "exampleTh": "พวกเขาจัดงานเลี้ยงแต่งงานอย่างหรูหรา",
+      "exampleMark": "lavish"
+    },
+    "ielts-reading-0031": {
+      "thai": "ที่ข้ามผ่านไม่ได้, ยากเกินจะเอาชนะ",
+      "verified": false,
+      "exampleEn": "The language barrier was not insurmountable.",
+      "exampleTh": "อุปสรรคด้านภาษาไม่ได้ยากเกินจะเอาชนะ",
+      "exampleMark": "insurmountable"
+    },
+    "ielts-reading-0032": {
+      "thai": "เข้มงวด, ตึงตัว",
+      "verified": false,
+      "exampleEn": "The country has stringent rules on food safety.",
+      "exampleTh": "ประเทศนี้มีกฎเข้มงวดเรื่องความปลอดภัยของอาหาร",
+      "exampleMark": "stringent"
+    },
+    "ielts-reading-0033": {
+      "thai": "ระบุเป็นเงื่อนไข",
+      "verified": false,
+      "exampleEn": "The contract stipulated that payment must be made in advance.",
+      "exampleTh": "สัญญาระบุเป็นเงื่อนไขว่าต้องชำระเงินล่วงหน้า",
+      "exampleMark": "stipulated"
+    },
+    "ielts-reading-0034": {
+      "thai": "ไม่เป็นอันตราย, อ่อนโยน",
+      "verified": false,
+      "exampleEn": "The doctor said the lump was benign.",
+      "exampleTh": "หมอบอกว่าก้อนเนื้อนั้นไม่เป็นอันตราย",
+      "exampleMark": "benign"
+    },
+    "ielts-reading-0035": {
+      "thai": "สั่นสะท้าน",
+      "verified": false,
+      "exampleEn": "She stood shuddering in the cold wind.",
+      "exampleTh": "เธอยืนสั่นสะท้านท่ามกลางลมหนาว",
+      "exampleMark": "shuddering"
+    },
+    "ielts-reading-0036": {
+      "thai": "หนวด (ของแมลง)",
+      "verified": false,
+      "exampleEn": "The ant touched the leaf with its antennae.",
+      "exampleTh": "มดแตะใบไม้ด้วยหนวดของมัน",
+      "exampleMark": "antennae"
+    },
+    "ielts-reading-0037": {
+      "thai": "ที่กลัวอย่างรุนแรง (โรคกลัว)",
+      "verified": false,
+      "exampleEn": "He is phobic about spiders and will not enter the shed.",
+      "exampleTh": "เขากลัวแมงมุมอย่างรุนแรงและไม่ยอมเข้าโรงเก็บของ",
+      "exampleMark": "phobic"
+    },
+    "ielts-reading-0038": {
+      "thai": "กลิ่น (มักไม่น่าพึงใจ)",
+      "verified": false,
+      "exampleEn": "A strong odour came from the old fridge.",
+      "exampleTh": "กลิ่นแรงลอยออกมาจากตู้เย็นเก่า",
+      "exampleMark": "odour"
+    },
+    "ielts-reading-0039": {
+      "thai": "จุลินทรีย์",
+      "verified": false,
+      "exampleEn": "Some microbes in the gut help us digest food.",
+      "exampleTh": "จุลินทรีย์บางชนิดในลำไส้ช่วยให้เราย่อยอาหาร",
+      "exampleMark": "microbes"
+    },
+    "ielts-reading-0040": {
+      "thai": "การอยู่ร่วมกัน (เช่น คู่รัก/สัตว์ต่างชนิด)",
+      "verified": false,
+      "exampleEn": "Cohabitation between people and wild animals can cause problems.",
+      "exampleTh": "การอยู่ร่วมกันของคนกับสัตว์ป่าอาจก่อให้เกิดปัญหา",
+      "exampleMark": "Cohabitation"
+    },
+    "ielts-reading-0041": {
+      "thai": "ศัตรูพืช, สัตว์รบกวน",
+      "verified": false,
+      "exampleEn": "Farmers use nets to keep pests away from the crops.",
+      "exampleTh": "เกษตรกรใช้ตาข่ายกันศัตรูพืชไม่ให้เข้ามาในแปลง",
+      "exampleMark": "pests"
+    },
+    "ielts-reading-0042": {
+      "thai": "น่ารังเกียจ",
+      "verified": false,
+      "exampleEn": "He found the smell of the rubbish loathsome.",
+      "exampleTh": "เขารู้สึกว่ากลิ่นขยะน่ารังเกียจ",
+      "exampleMark": "loathsome"
+    },
+    "ielts-reading-0043": {
+      "thai": "ตัวต่อ",
+      "verified": false,
+      "exampleEn": "A wasp flew into the kitchen and landed on the jam.",
+      "exampleTh": "ตัวต่อบินเข้ามาในครัวและเกาะที่แยม",
+      "exampleMark": "wasp"
+    },
+    "ielts-reading-0044": {
+      "thai": "โฉบลงมา",
+      "verified": false,
+      "exampleEn": "The eagle will swoop down to catch a fish.",
+      "exampleTh": "นกอินทรีโฉบลงมาจับปลา",
+      "exampleMark": "swoop"
+    },
+    "ielts-reading-0045": {
+      "thai": "อาการอัมพาต",
+      "verified": false,
+      "exampleEn": "The injury caused paralysis in his left arm.",
+      "exampleTh": "การบาดเจ็บทำให้แขนซ้ายของเขาเป็นอัมพาต",
+      "exampleMark": "paralysis"
+    },
+    "ielts-reading-0046": {
+      "thai": "การต่อย/ทิ่ม, เหล็กใน",
+      "verified": false,
+      "exampleEn": "A bee sting can be dangerous for some people.",
+      "exampleTh": "ผึ้งต่อยอาจเป็นอันตรายสำหรับบางคน",
+      "exampleMark": "sting"
+    },
+    "ielts-reading-0047": {
+      "thai": "เงียบสงบ, ลดลง, ไม่ฉูดฉาด",
+      "verified": false,
+      "exampleEn": "The mood at the funeral was quiet and subdued.",
+      "exampleTh": "บรรยากาศในงานศพเงียบและสงบ",
+      "exampleMark": "subdued"
+    },
+    "ielts-reading-0048": {
+      "thai": "เชื่อง, ว่านอนสอนง่าย",
+      "verified": false,
+      "exampleEn": "The horse was calm and docile with children.",
+      "exampleTh": "ม้าตัวนี้ใจเย็นและเชื่องกับเด็กๆ",
+      "exampleMark": "docile"
+    },
+    "ielts-reading-0049": {
+      "thai": "ถูกกำหนดให้ล้มเหลว, ถึงคราวสิ้น",
+      "verified": false,
+      "exampleEn": "Without enough money, the project was doomed from the start.",
+      "exampleTh": "เมื่อไม่มีเงินพอ โครงการนี้ก็ถูกกำหนดให้ล้มเหลวตั้งแต่ต้น",
+      "exampleMark": "doomed"
+    },
+    "ielts-reading-0050": {
+      "thai": "การล่าเหยื่อ",
+      "verified": false,
+      "exampleEn": "Predation by cats is a threat to small birds.",
+      "exampleTh": "การที่แมวล่าเหยื่อเป็นภัยต่อนกตัวเล็ก",
+      "exampleMark": "Predation"
+    },
+    "ielts-reading-0051": {
+      "thai": "มุมเล็กๆ ที่เงียบสงบ",
+      "verified": false,
+      "exampleEn": "She found a quiet nook in the library to read.",
+      "exampleTh": "เธอหามุมเงียบๆ ในห้องสมุดเพื่ออ่านหนังสือ",
+      "exampleMark": "nook"
+    },
+    "ielts-reading-0052": {
+      "thai": "รอยแยก, ซอกแคบ",
+      "verified": false,
+      "exampleEn": "A small lizard hid in a crevice in the rock.",
+      "exampleTh": "จิ้งจกตัวเล็กซ่อนอยู่ในรอยแยกของหิน",
+      "exampleMark": "crevice"
+    },
+    "ielts-reading-0053": {
+      "thai": "ซอกหลืบเล็กๆ",
+      "verified": false,
+      "exampleEn": "The dust gets into every nook and cranny of the house.",
+      "exampleTh": "ฝุ่นเข้าไปทุกซอกทุกมุมของบ้าน",
+      "exampleMark": "cranny"
+    },
+    "ielts-reading-0054": {
+      "thai": "เรียวบาง, ริบหรี่ (โอกาส)",
+      "verified": false,
+      "exampleEn": "There is only a slim chance of rain tomorrow.",
+      "exampleTh": "พรุ่งนี้มีโอกาสฝนตกเพียงริบหรี่",
+      "exampleMark": "slim"
+    },
+    "ielts-reading-0055": {
+      "thai": "คล่องแคล่ว, ว่องไว",
+      "verified": false,
+      "exampleEn": "The cat is agile enough to climb any fence.",
+      "exampleTh": "แมวตัวนี้คล่องแคล่วพอที่จะปีนรั้วได้ทุกแบบ",
+      "exampleMark": "agile"
+    },
+    "ielts-reading-0056": {
+      "thai": "ค่าส่งไปรษณีย์",
+      "verified": false,
+      "exampleEn": "The postage for this parcel is ten dollars.",
+      "exampleTh": "ค่าส่งพัสดุชิ้นนี้สิบดอลลาร์",
+      "exampleMark": "postage"
+    },
+    "ielts-reading-0057": {
+      "thai": "แคปซูล, เม็ดยา",
+      "verified": false,
+      "exampleEn": "Take two capsules after each meal.",
+      "exampleTh": "ให้กินยาแคปซูลสองเม็ดหลังอาหารทุกมื้อ",
+      "exampleMark": "capsules"
+    },
+    "ielts-reading-0058": {
+      "thai": "ค่อนข้าง, เมื่อเทียบกัน",
+      "verified": false,
+      "exampleEn": "The test was relatively easy compared with last year.",
+      "exampleTh": "ข้อสอบค่อนข้างง่ายเมื่อเทียบกับปีที่แล้ว",
+      "exampleMark": "relatively"
+    },
+    "ielts-reading-0059": {
+      "thai": "เต็มไปด้วย (สัตว์/แมลงรบกวน)",
+      "verified": false,
+      "exampleEn": "The old house was infested with rats.",
+      "exampleTh": "บ้านหลังเก่าเต็มไปด้วยหนู",
+      "exampleMark": "infested"
+    },
+    "ielts-reading-0060": {
+      "thai": "ตะขาบ",
+      "verified": false,
+      "exampleEn": "A centipede ran across the bathroom floor.",
+      "exampleTh": "ตะขาบวิ่งผ่านพื้นห้องน้ำ",
+      "exampleMark": "centipede"
+    },
+    "ielts-reading-0061": {
+      "thai": "กำจัดให้สิ้นซาก",
+      "verified": false,
+      "exampleEn": "The aim is to eradicate the disease within ten years.",
+      "exampleTh": "เป้าหมายคือกำจัดโรคนี้ให้หมดไปภายในสิบปี",
+      "exampleMark": "eradicate"
+    },
+    "ielts-reading-0062": {
+      "thai": "ชอบเข้าสังคม, อยู่เป็นฝูง",
+      "verified": false,
+      "exampleEn": "She is gregarious and loves meeting new people.",
+      "exampleTh": "เธอชอบเข้าสังคมและรักการพบปะผู้คนใหม่ๆ",
+      "exampleMark": "gregarious"
+    },
+    "ielts-reading-0063": {
+      "thai": "น่ารังเกียจมาก",
+      "verified": false,
+      "exampleEn": "The smell from the bin was repulsive.",
+      "exampleTh": "กลิ่นจากถังขยะน่ารังเกียจมาก",
+      "exampleMark": "repulsive"
+    },
+    "ielts-reading-0064": {
+      "thai": "มหึมา, โหดร้ายเกินไป",
+      "verified": false,
+      "exampleEn": "The storm caused a monstrous wave to hit the coast.",
+      "exampleTh": "พายุทำให้คลื่นมหึมากระทบชายฝั่ง",
+      "exampleMark": "monstrous"
+    },
+    "ielts-reading-0065": {
+      "thai": "ดูถูก, เกลียดชัง",
+      "verified": false,
+      "exampleEn": "The villagers despised the king for his cruelty.",
+      "exampleTh": "ชาวบ้านเกลียดชังกษัตริย์เพราะความโหดร้าย",
+      "exampleMark": "despised"
+    },
+    "ielts-reading-0066": {
+      "thai": "คนที่ถูกสังคมรังเกียจ, คนนอกสังคม",
+      "verified": false,
+      "exampleEn": "He felt like an outcast at his new school.",
+      "exampleTh": "เขารู้สึกเหมือนเป็นคนนอกที่โรงเรียนใหม่",
+      "exampleMark": "outcast"
+    },
+    "ielts-reading-0067": {
+      "thai": "ปฏิบัติไม่ดี, ทารุณ",
+      "verified": false,
+      "exampleEn": "The dog had been mistreated by its former owner.",
+      "exampleTh": "สุนัขตัวนี้เคยถูกเจ้าของเก่าทารุณ",
+      "exampleMark": "mistreated"
+    },
+    "ielts-reading-0068": {
+      "thai": "การล้างผลาญครั้งใหญ่",
+      "verified": false,
+      "exampleEn": "The film is about the horror of the Holocaust.",
+      "exampleTh": "หนังเรื่องนี้เล่าถึงความโหดร้ายของเหตุการณ์ล้างเผ่าพันธุ์",
+      "exampleMark": "Holocaust"
+    },
+    "ielts-reading-0069": {
+      "thai": "ไหม้เกรียม",
+      "verified": false,
+      "exampleEn": "The scorched grass showed where the fire had been.",
+      "exampleTh": "หญ้าไหม้เกรียมบอกให้รู้ว่าไฟลุกไหม้ตรงไหน",
+      "exampleMark": "scorched"
+    },
+    "ielts-reading-0070": {
+      "thai": "พุ่งไปอย่างรวดเร็ว",
+      "verified": false,
+      "exampleEn": "The fish dart between the rocks.",
+      "exampleTh": "ปลาพุ่งไปมาระหว่างก้อนหิน",
+      "exampleMark": "dart"
+    },
+    "ielts-reading-0071": {
+      "thai": "บีบอัด, ทับให้แบน",
+      "verified": false,
+      "exampleEn": "Don't squash the bread at the bottom of the bag.",
+      "exampleTh": "อย่าทับขนมปังที่อยู่ก้นถุง",
+      "exampleMark": "squash"
+    },
+    "ielts-reading-0072": {
+      "thai": "เป็นเยื่อบางๆ",
+      "verified": false,
+      "exampleEn": "The insect has thin, membranous wings.",
+      "exampleTh": "แมลงชนิดนี้มีปีกบางเป็นเยื่อ",
+      "exampleMark": "membranous"
+    },
+    "ielts-reading-0073": {
+      "thai": "เลวร้ายน่าตกใจ",
+      "verified": false,
+      "exampleEn": "The prisoners lived in appalling conditions.",
+      "exampleTh": "นักโทษอยู่ในสภาพที่เลวร้ายน่าตกใจ",
+      "exampleMark": "appalling"
+    },
+    "ielts-reading-0074": {
+      "thai": "ควรจะ",
+      "verified": false,
+      "exampleEn": "You ought to see a doctor about that cough.",
+      "exampleTh": "คุณควรไปหาหมอเรื่องอาการไอนั้น",
+      "exampleMark": "ought"
+    },
+    "ielts-reading-0075": {
+      "thai": "ฉีก/หั่นเป็นชิ้นเล็กๆ",
+      "verified": false,
+      "exampleEn": "She is shredding old papers before throwing them away.",
+      "exampleTh": "เธอกำลังทำลายกระดาษเก่าให้เป็นชิ้นเล็กๆ ก่อนทิ้ง",
+      "exampleMark": "shredding"
+    },
+    "ielts-reading-0076": {
+      "thai": "อ้วนท้วน, แข็งแรง, แน่วแน่",
+      "verified": false,
+      "exampleEn": "He walked with a stout wooden stick.",
+      "exampleTh": "เขาเดินด้วยไม้เท้าไม้ที่แข็งแรง",
+      "exampleMark": "stout"
+    },
+    "ielts-reading-0077": {
+      "thai": "ศัพท์เฉพาะวงการ, ภาษาเฉพาะกลุ่ม",
+      "verified": false,
+      "exampleEn": "The manual is full of technical jargon that few people understand.",
+      "exampleTh": "คู่มือเต็มไปด้วยศัพท์เฉพาะที่คนเข้าใจได้ไม่กี่คน",
+      "exampleMark": "jargon"
+    },
+    "ielts-reading-0078": {
+      "thai": "เข้าใจไม่ได้",
+      "verified": false,
+      "exampleEn": "The instructions were incomprehensible to most of us.",
+      "exampleTh": "พวกเราส่วนใหญ่อ่านคำแนะนำนั้นแล้วไม่เข้าใจเลย",
+      "exampleMark": "incomprehensible"
+    },
+    "ielts-reading-0079": {
+      "thai": "ที่มาพร้อมกัน, ที่ประกอบ",
+      "verified": false,
+      "exampleEn": "Please read the accompanying notes before you start.",
+      "exampleTh": "กรุณาอ่านบันทึกที่แนบมาก่อนเริ่มทำ",
+      "exampleMark": "accompanying"
+    },
+    "ielts-reading-0080": {
+      "thai": "ท่อนฮุก, คณะประสานเสียง",
+      "verified": false,
+      "exampleEn": "Everyone joined in on the chorus of the song.",
+      "exampleTh": "ทุกคนร่วมร้องท่อนฮุกของเพลง",
+      "exampleMark": "chorus"
+    },
+    "ielts-reading-0081": {
+      "thai": "แสดงความยินดี",
+      "verified": false,
+      "exampleEn": "She received a congratulatory message from her teacher.",
+      "exampleTh": "เธอได้รับข้อความแสดงความยินดีจากครู",
+      "exampleMark": "congratulatory"
+    },
+    "ielts-reading-0082": {
+      "thai": "ผู้ถือกรมธรรม์ประกันภัย",
+      "verified": false,
+      "exampleEn": "Policyholders can make a claim within thirty days.",
+      "exampleTh": "ผู้ถือกรมธรรม์สามารถเรียกร้องค่าสินไหมได้ภายในสามสิบวัน",
+      "exampleMark": "Policyholders"
+    },
+    "ielts-reading-0083": {
+      "thai": "ซัลไฟต์ (สารกันเสียในอาหาร/ไวน์)",
+      "verified": false,
+      "exampleEn": "Some people react badly to sulfites in wine.",
+      "exampleTh": "บางคนแพ้ซัลไฟต์ในไวน์",
+      "exampleMark": "sulfites"
+    },
+    "ielts-reading-0084": {
+      "thai": "เกี่ยวกับปฏิกิริยาเคมีจากแสง",
+      "verified": false,
+      "exampleEn": "Photochemical smog is common in sunny, crowded cities.",
+      "exampleTh": "หมอกควันเคมีจากแสงเกิดบ่อยในเมืองที่แดดจัดและคนหนาแน่น",
+      "exampleMark": "Photochemical"
+    },
+    "ielts-reading-0085": {
+      "thai": "การล่มสลาย, การสิ้นสุด, ความตาย",
+      "verified": false,
+      "exampleEn": "The company's demise came after years of losses.",
+      "exampleTh": "บริษัทล่มสลายหลังขาดทุนมาหลายปี",
+      "exampleMark": "demise"
+    },
+    "ielts-reading-0086": {
+      "thai": "เกี่ยวกับสัตว์ขนาดใหญ่ (ในอดีต)",
+      "verified": false,
+      "exampleEn": "Many megafaunal species disappeared at the end of the ice age.",
+      "exampleTh": "สัตว์ขนาดใหญ่หลายชนิดสูญพันธุ์เมื่อสิ้นยุคน้ำแข็ง",
+      "exampleMark": "megafaunal"
+    },
+    "ielts-reading-0087": {
+      "thai": "สัตว์หลากหลายชนิดที่เลี้ยงรวมกัน",
+      "verified": false,
+      "exampleEn": "Her house is a menagerie of cats, birds and rabbits.",
+      "exampleTh": "บ้านของเธอมีสัตว์เลี้ยงสารพัดทั้งแมว นก และกระต่าย",
+      "exampleMark": "menagerie"
+    },
+    "ielts-reading-0088": {
+      "thai": "สกุล (ในการจำแนกสิ่งมีชีวิต)",
+      "verified": false,
+      "exampleEn": "Lions belong to the same genus as tigers.",
+      "exampleTh": "สิงโตอยู่ในสกุลเดียวกับเสือ",
+      "exampleMark": "genus"
+    },
+    "ielts-reading-0089": {
+      "thai": "สัตว์ในอันดับงวง (เช่น ช้าง แมมมอธ)",
+      "verified": false,
+      "exampleEn": "Elephants and mammoths are both proboscideans.",
+      "exampleTh": "ช้างและแมมมอธต่างก็เป็นสัตว์ในอันดับงวง",
+      "exampleMark": "proboscideans"
+    },
+    "ielts-reading-0090": {
+      "thai": "งา (ของช้าง ฯลฯ)",
+      "verified": false,
+      "exampleEn": "Elephants use their tusks to dig for water.",
+      "exampleTh": "ช้างใช้งาขุดหาน้ำ",
+      "exampleMark": "tusks"
+    },
+    "ielts-reading-0091": {
+      "thai": "ยุค, สมัย (ทางธรณีวิทยา)",
+      "verified": false,
+      "exampleEn": "The Pleistocene epoch ended about twelve thousand years ago.",
+      "exampleTh": "ยุคไพลสโตซีนสิ้นสุดลงเมื่อประมาณหนึ่งหมื่นสองพันปีก่อน",
+      "exampleMark": "epoch"
+    },
+    "ielts-reading-0092": {
+      "thai": "ให้กำเนิด, แบก, ทน (past of bear)",
+      "verified": false,
+      "exampleEn": "The queen bore three sons during her reign.",
+      "exampleTh": "ราชินีให้กำเนิดโอรสสามองค์ในรัชสมัยของพระนาง",
+      "exampleMark": "bore"
+    },
+    "ielts-reading-0093": {
+      "thai": "ระยะตั้งครรภ์",
+      "verified": false,
+      "exampleEn": "The gestation period of an elephant is almost two years.",
+      "exampleTh": "ระยะตั้งครรภ์ของช้างยาวเกือบสองปี",
+      "exampleMark": "gestation"
+    },
+    "ielts-reading-0094": {
+      "thai": "ฝูง (สัตว์กินพืช)",
+      "verified": false,
+      "exampleEn": "Large herds of deer moved across the valley.",
+      "exampleTh": "กวางฝูงใหญ่เคลื่อนผ่านหุบเขา",
+      "exampleMark": "herds"
+    },
+    "ielts-reading-0095": {
+      "thai": "มุ่งหน้าไป",
+      "verified": false,
+      "exampleEn": "The ship headed north towards the island.",
+      "exampleTh": "เรือมุ่งหน้าไปทางเหนือสู่เกาะ",
+      "exampleMark": "headed"
+    },
+    "ielts-reading-0096": {
+      "thai": "หัวหน้าฝูง/ครอบครัวที่เป็นเพศหญิง",
+      "verified": false,
+      "exampleEn": "The oldest female elephant is the matriarch of the herd.",
+      "exampleTh": "ช้างตัวเมียที่แก่ที่สุดเป็นผู้นำของฝูง",
+      "exampleMark": "matriarch"
+    },
+    "ielts-reading-0097": {
+      "thai": "ในขณะที่ (แบบอังกฤษ)",
+      "verified": false,
+      "exampleEn": "She read a magazine whilst waiting for the bus.",
+      "exampleTh": "เธออ่านนิตยสารในขณะที่รอรถเมล์",
+      "exampleMark": "whilst"
+    },
+    "ielts-reading-0098": {
+      "thai": "วัวตัวผู้, ช้าง/สัตว์ตัวผู้ขนาดใหญ่",
+      "verified": false,
+      "exampleEn": "The bulls fought for the right to lead the herd.",
+      "exampleTh": "ตัวผู้ต่อสู้กันเพื่อสิทธิ์ในการนำฝูง",
+      "exampleMark": "bulls"
+    },
+    "ielts-reading-0099": {
+      "thai": "อยู่ตัวเดียว, โดดเดี่ยว",
+      "verified": false,
+      "exampleEn": "The leopard is a solitary animal that hunts alone.",
+      "exampleTh": "เสือดาวเป็นสัตว์ที่อยู่ตัวเดียวและล่าเหยื่อเพียงลำพัง",
+      "exampleMark": "solitary"
+    },
+    "ielts-reading-0100": {
+      "thai": "การขยายตัวของเมืองอย่างไร้ระเบียบ",
+      "verified": false,
+      "exampleEn": "Urban sprawl is eating up the farmland around the city.",
+      "exampleTh": "การขยายตัวของเมืองอย่างไร้ระเบียบกำลังกลืนพื้นที่เกษตรรอบเมือง",
+      "exampleMark": "sprawl"
+    },
+    "ielts-reading-0101": {
+      "thai": "รถยนต์ (แบบเป็นทางการ/อเมริกัน)",
+      "verified": false,
+      "exampleEn": "The factory produces automobiles for export.",
+      "exampleTh": "โรงงานผลิตรถยนต์เพื่อส่งออก",
+      "exampleMark": "automobiles"
+    },
+    "ielts-reading-0102": {
+      "thai": "น่าเกรงขาม, น่ากลัว, ยากจะรับมือ",
+      "verified": false,
+      "exampleEn": "They faced a formidable opponent in the final.",
+      "exampleTh": "พวกเขาเจอคู่แข่งที่น่าเกรงขามในรอบชิง",
+      "exampleMark": "formidable"
+    },
+    "ielts-reading-0103": {
+      "thai": "นักนิเวศวิทยาโบราณ",
+      "verified": false,
+      "exampleEn": "A paleoecologist studies how ancient environments changed over time.",
+      "exampleTh": "นักนิเวศวิทยาโบราณศึกษาการเปลี่ยนแปลงของสิ่งแวดล้อมในอดีต",
+      "exampleMark": "paleoecologist"
+    },
+    "ielts-reading-0104": {
+      "thai": "น่าเชื่อ, มีเหตุผลฟังขึ้น",
+      "verified": false,
+      "exampleEn": "His explanation sounded plausible, but it was false.",
+      "exampleTh": "คำอธิบายของเขาฟังดูน่าเชื่อ แต่ไม่เป็นความจริง",
+      "exampleMark": "plausible"
+    },
+    "ielts-reading-0105": {
+      "thai": "เชือด, สังหารหมู่",
+      "verified": false,
+      "exampleEn": "Farmers were slaughtering cattle to stop the disease.",
+      "exampleTh": "เกษตรกรกำลังเชือดวัวเพื่อหยุดโรค",
+      "exampleMark": "slaughtering"
+    },
+    "ielts-reading-0106": {
+      "thai": "ฟังไม่ขึ้น, ไม่น่าเชื่อ",
+      "verified": false,
+      "exampleEn": "The story was so implausible that nobody believed it.",
+      "exampleTh": "เรื่องนั้นฟังไม่ขึ้นจนไม่มีใครเชื่อ",
+      "exampleMark": "implausible"
+    },
+    "ielts-reading-0107": {
+      "thai": "โรคที่ร้ายแรงถึงตายสูงมาก",
+      "verified": false,
+      "exampleEn": "A hyperlethal disease could wipe out a small population.",
+      "exampleTh": "โรคร้ายแรงถึงตายสูงอาจทำลายประชากรกลุ่มเล็กได้",
+      "exampleMark": "hyperlethal disease"
+    },
+    "ielts-reading-0108": {
+      "thai": "การโบกรถขอติดไป",
+      "verified": false,
+      "exampleEn": "They travelled across the country by hitchhiking.",
+      "exampleTh": "พวกเขาเดินทางข้ามประเทศด้วยการโบกรถ",
+      "exampleMark": "hitchhiking"
+    },
+    "ielts-reading-0109": {
+      "thai": "สัตว์รบกวน (เช่น หนู แมลง)",
+      "verified": false,
+      "exampleEn": "Vermin such as rats spread disease in the market.",
+      "exampleTh": "สัตว์รบกวนอย่างหนูแพร่โรคในตลาด",
+      "exampleMark": "Vermin"
+    },
+    "ielts-reading-0110": {
+      "thai": "ในทางภูมิคุ้มกันวิทยา",
+      "verified": false,
+      "exampleEn": "The animals were immunologically weak against the new virus.",
+      "exampleTh": "สัตว์เหล่านั้นอ่อนแอทางภูมิคุ้มกันต่อไวรัสชนิดใหม่",
+      "exampleMark": "immunologically"
+    },
+    "ielts-reading-0111": {
+      "thai": "ซื่อ, ไร้เดียงสา, ไม่เคยสัมผัส (เช่น โรค)",
+      "verified": false,
+      "exampleEn": "It was naive to believe everything he said.",
+      "exampleTh": "การเชื่อทุกอย่างที่เขาพูดเป็นความซื่อเกินไป",
+      "exampleMark": "naive"
+    },
+    "ielts-reading-0112": {
+      "thai": "ที่ได้จากการสังเกตหรือทดลองจริง",
+      "verified": false,
+      "exampleEn": "The theory needs empirical evidence from experiments.",
+      "exampleTh": "ทฤษฎีนี้ต้องการหลักฐานเชิงประจักษ์จากการทดลอง",
+      "exampleMark": "empirical"
+    },
+    "ielts-reading-0113": {
+      "thai": "ตาย, สูญสิ้น",
+      "verified": false,
+      "exampleEn": "Many plants perish in the frost.",
+      "exampleTh": "พืชหลายชนิดตายเพราะน้ำค้างแข็ง",
+      "exampleMark": "perish"
+    },
+    "ielts-reading-0114": {
+      "thai": "ที่ถึงตาย, ดุร้ายเหมือนฆาตกร",
+      "verified": false,
+      "exampleEn": "The soldiers marched through murderous heat.",
+      "exampleTh": "ทหารเดินทัพท่ามกลางอากาศร้อนจนเกือบเอาชีวิตไม่รอด",
+      "exampleMark": "murderous"
+    },
+    "ielts-reading-0115": {
+      "thai": "ผู้สนับสนุน, ผู้เห็นด้วย",
+      "verified": false,
+      "exampleEn": "Proponents of the plan say it will create jobs.",
+      "exampleTh": "ผู้สนับสนุนแผนนี้บอกว่าจะสร้างงาน",
+      "exampleMark": "Proponents"
+    },
+    "ielts-reading-0116": {
+      "thai": "ใช้ได้จริง, อยู่รอดได้",
+      "verified": false,
+      "exampleEn": "Solar power is now a viable option for many homes.",
+      "exampleTh": "พลังงานแสงอาทิตย์เป็นทางเลือกที่ใช้ได้จริงสำหรับหลายบ้านแล้ว",
+      "exampleMark": "viable"
+    },
+    "ielts-reading-0117": {
+      "thai": "การเปลี่ยนแปลงขึ้นๆ ลงๆ",
+      "verified": false,
+      "exampleEn": "There was a big fluctuation in temperature during the week.",
+      "exampleTh": "อุณหภูมิขึ้นๆ ลงๆ มากในช่วงสัปดาห์นั้น",
+      "exampleMark": "fluctuation"
+    },
+    "ielts-reading-0118": {
+      "thai": "รื้อถอน, ทำลายราบ",
+      "verified": false,
+      "exampleEn": "The old stadium was demolished last year.",
+      "exampleTh": "สนามกีฬาเก่าถูกรื้อถอนเมื่อปีที่แล้ว",
+      "exampleMark": "demolished"
+    },
+    "ielts-reading-0119": {
+      "thai": "ที่ได้รับการเคารพนับถือ",
+      "verified": false,
+      "exampleEn": "We are honoured to welcome our esteemed guest.",
+      "exampleTh": "เรารู้สึกเป็นเกียรติที่ได้ต้อนรับแขกผู้มีเกียรติ",
+      "exampleMark": "esteemed"
+    },
+    "ielts-reading-0120": {
+      "thai": "เป็นผู้นำริเริ่ม",
+      "verified": false,
+      "exampleEn": "She spearheaded a campaign to clean the river.",
+      "exampleTh": "เธอเป็นผู้นำการรณรงค์ทำความสะอาดแม่น้ำ",
+      "exampleMark": "spearheaded"
+    },
+    "ielts-reading-0121": {
+      "thai": "ความพอใจ, ความสุขใจ",
+      "verified": false,
+      "exampleEn": "He found contentment in a simple life.",
+      "exampleTh": "เขาพบความสุขใจในชีวิตที่เรียบง่าย",
+      "exampleMark": "contentment"
+    },
+    "ielts-reading-0122": {
+      "thai": "การเสียสละเพื่อผู้อื่น, ความมีน้ำใจ",
+      "verified": false,
+      "exampleEn": "Her altruism led her to give most of her money away.",
+      "exampleTh": "ความเสียสละของเธอทำให้เธอแจกเงินส่วนใหญ่ไป",
+      "exampleMark": "altruism"
+    },
+    "ielts-reading-0123": {
+      "thai": "วีรกรรม, ความกล้าหาญ",
+      "verified": false,
+      "exampleEn": "The firefighter was praised for his heroism.",
+      "exampleTh": "นักดับเพลิงได้รับคำชมในความกล้าหาญ",
+      "exampleMark": "heroism"
+    },
+    "ielts-reading-0124": {
+      "thai": "ฝืน (แนวโน้ม), กระโดดผลัก (ม้า)",
+      "verified": false,
+      "exampleEn": "The company bucked the trend and made a profit.",
+      "exampleTh": "บริษัทสวนทางกับแนวโน้มและทำกำไรได้",
+      "exampleMark": "bucked"
+    },
+    "ielts-reading-0125": {
+      "thai": "ที่มีเฟอร์นิเจอร์ตกแต่งไว้",
+      "verified": false,
+      "exampleEn": "We rented a furnished flat near the station.",
+      "exampleTh": "เราเช่าห้องที่มีเฟอร์นิเจอร์ใกล้สถานี",
+      "exampleMark": "furnished"
+    },
+    "ielts-reading-0126": {
+      "thai": "ท่อหายใจสำหรับดำน้ำตื้น",
+      "verified": false,
+      "exampleEn": "You need a mask and a snorkel to see the fish.",
+      "exampleTh": "คุณต้องมีหน้ากากและท่อหายใจจึงจะเห็นปลาได้",
+      "exampleMark": "snorkel"
+    },
+    "ielts-reading-0127": {
+      "thai": "ฟาจิตา (อาหารเม็กซิกันห่อด้วยแผ่นแป้ง)",
+      "verified": false,
+      "exampleEn": "We ordered chicken fajitas for dinner.",
+      "exampleTh": "เราสั่งฟาจิตาไก่เป็นมื้อเย็น",
+      "exampleMark": "fajitas"
+    },
+    "ielts-reading-0128": {
+      "thai": "ฝัก (ของพืช), กลุ่มวาฬ",
+      "verified": false,
+      "exampleEn": "Peas grow inside green pods.",
+      "exampleTh": "ถั่วลันเตาอยู่ในฝักสีเขียว",
+      "exampleMark": "pods"
+    },
+    "ielts-reading-0129": {
+      "thai": "ความตื่นตะลึงด้วยความเคารพ",
+      "verified": false,
+      "exampleEn": "They stood in awe at the size of the waterfall.",
+      "exampleTh": "พวกเขายืนตะลึงกับความใหญ่ของน้ำตก",
+      "exampleMark": "awe"
+    },
+    "ielts-reading-0130": {
+      "thai": "คลุมเครือ, ไม่ชัดเจน",
+      "verified": false,
+      "exampleEn": "He gave a vague answer and left the room.",
+      "exampleTh": "เขาให้คำตอบคลุมเครือแล้วเดินออกจากห้อง",
+      "exampleMark": "vague"
+    },
+    "ielts-reading-0131": {
+      "thai": "ทุพภิกขภัย, ภาวะอดอยาก",
+      "verified": false,
+      "exampleEn": "The famine forced thousands to leave their homes.",
+      "exampleTh": "ภาวะอดอยากทำให้คนนับพันต้องทิ้งบ้าน",
+      "exampleMark": "famine"
+    },
+    "ielts-reading-0132": {
+      "thai": "ดูถูก, ทำให้ดูไม่สำคัญ",
+      "verified": false,
+      "exampleEn": "He felt belittled when his idea was laughed at.",
+      "exampleTh": "เขารู้สึกถูกดูถูกเมื่อความคิดของเขาถูกหัวเราะเยาะ",
+      "exampleMark": "belittled"
+    },
+    "ielts-reading-0133": {
+      "thai": "ยุคไพลสโตซีน (ยุคน้ำแข็งล่าสุด)",
+      "verified": false,
+      "exampleEn": "Mammoths lived during the Pleistocene.",
+      "exampleTh": "แมมมอธมีชีวิตอยู่ในยุคไพลสโตซีน",
+      "exampleMark": "Pleistocene"
+    },
+    "ielts-reading-0134": {
+      "thai": "ความวุ่นวาย, ความปั่นป่วน",
+      "verified": false,
+      "exampleEn": "The country was in turmoil after the election.",
+      "exampleTh": "ประเทศอยู่ในความวุ่นวายหลังการเลือกตั้ง",
+      "exampleMark": "turmoil"
+    },
+    "ielts-reading-0135": {
+      "thai": "ธารน้ำแข็ง",
+      "verified": false,
+      "exampleEn": "Glaciers are melting faster because of rising temperatures.",
+      "exampleTh": "ธารน้ำแข็งละลายเร็วขึ้นเพราะอุณหภูมิที่สูงขึ้น",
+      "exampleMark": "Glaciers"
+    },
+    "ielts-reading-0136": {
+      "thai": "ดุร้าย, รุนแรง",
+      "verified": false,
+      "exampleEn": "A ferocious dog guarded the gate.",
+      "exampleTh": "สุนัขดุร้ายเฝ้าประตูอยู่",
+      "exampleMark": "ferocious"
+    },
+    "ielts-reading-0137": {
+      "thai": "แมวเขี้ยวดาบ (สัตว์โบราณ)",
+      "verified": false,
+      "exampleEn": "The sabre-toothed cat hunted large animals.",
+      "exampleTh": "แมวเขี้ยวดาบล่าสัตว์ตัวใหญ่",
+      "exampleMark": "sabre-toothed cat"
+    },
+    "ielts-reading-0138": {
+      "thai": "ต่อเนื่อง, ไม่ยอมหาย, ยืนกราน",
+      "verified": false,
+      "exampleEn": "A persistent cough kept him awake at night.",
+      "exampleTh": "อาการไอที่ไม่ยอมหายทำให้เขานอนไม่หลับ",
+      "exampleMark": "persistent"
+    },
+    "ielts-reading-0139": {
+      "thai": "หายนะ, ร้ายแรงอย่างยิ่ง",
+      "verified": false,
+      "exampleEn": "The floods had a catastrophic effect on local farms.",
+      "exampleTh": "น้ำท่วมสร้างผลกระทบหายนะต่อไร่นาในพื้นที่",
+      "exampleMark": "catastrophic"
+    },
+    "ielts-reading-0140": {
+      "thai": "ฝังรากลึก",
+      "verified": false,
+      "exampleEn": "Politeness is deeply ingrained in their culture.",
+      "exampleTh": "ความสุภาพฝังรากลึกในวัฒนธรรมของพวกเขา",
+      "exampleMark": "ingrained"
+    },
+    "ielts-reading-0141": {
+      "thai": "จิตใจ, จิตวิญญาณ",
+      "verified": false,
+      "exampleEn": "The war left a deep mark on the nation's psyche.",
+      "exampleTh": "สงครามทิ้งรอยลึกไว้ในจิตใจของชาติ",
+      "exampleMark": "psyche"
+    },
+    "ielts-reading-0142": {
+      "thai": "อย่างชัดเจนเห็นภาพ",
+      "verified": false,
+      "exampleEn": "I remember my first day at school vividly.",
+      "exampleTh": "ฉันจำวันแรกที่โรงเรียนได้อย่างชัดเจนเห็นภาพ",
+      "exampleMark": "vividly"
+    },
+    "ielts-reading-0143": {
+      "thai": "พักอาศัย, จมอยู่กับ (ความคิด)",
+      "verified": false,
+      "exampleEn": "Try not to dwell on your mistakes.",
+      "exampleTh": "พยายามอย่าจมอยู่กับความผิดพลาดของตัวเอง",
+      "exampleMark": "dwell"
+    },
+    "ielts-reading-0144": {
+      "thai": "เป็นรากฐานของ, อยู่เบื้องหลัง",
+      "verified": false,
+      "exampleEn": "Fear often underlies angry behaviour.",
+      "exampleTh": "ความกลัวมักเป็นรากเหง้าของพฤติกรรมโกรธเกรี้ยว",
+      "exampleMark": "underlies"
+    },
+    "ielts-reading-0145": {
+      "thai": "ดั้งเดิม, ล้าสมัย, เป็นขั้นต้น",
+      "verified": false,
+      "exampleEn": "Early humans used primitive tools made of stone.",
+      "exampleTh": "มนุษย์ยุคแรกใช้เครื่องมือแบบดั้งเดิมที่ทำจากหิน",
+      "exampleMark": "primitive"
+    },
+    "ielts-reading-0146": {
+      "thai": "อะมิกดาลา (ส่วนของสมองเกี่ยวกับความกลัว)",
+      "verified": false,
+      "exampleEn": "The amygdala helps the brain respond to danger.",
+      "exampleTh": "อะมิกดาลาช่วยให้สมองตอบสนองต่ออันตราย",
+      "exampleMark": "amygdala"
+    },
+    "ielts-reading-0147": {
+      "thai": "นิวเคลียสแอคคัมเบนส์ (ส่วนของสมองเกี่ยวกับความสุข)",
+      "verified": false,
+      "exampleEn": "The nucleus accumbens is linked to feelings of pleasure.",
+      "exampleTh": "นิวเคลียสแอคคัมเบนส์เกี่ยวข้องกับความรู้สึกสุข",
+      "exampleMark": "nucleus accumbens"
+    },
+    "ielts-reading-0148": {
+      "thai": "เรือสำราญ/เรือโดยสารขนาดใหญ่",
+      "verified": false,
+      "exampleEn": "The ocean liner left the port at midnight.",
+      "exampleTh": "เรือโดยสารขนาดใหญ่ออกจากท่าตอนเที่ยงคืน",
+      "exampleMark": "liner"
+    },
+    "ielts-reading-0149": {
+      "thai": "ระลึกได้, เรียกคืน",
+      "verified": false,
+      "exampleEn": "She recalled the day they first met.",
+      "exampleTh": "เธอนึกถึงวันที่พวกเขาพบกันครั้งแรก",
+      "exampleMark": "recalled"
+    },
+    "ielts-reading-0150": {
+      "thai": "มืดมน, ทึมเทา, เลวร้าย",
+      "verified": false,
+      "exampleEn": "The future looked bleak for the small farm.",
+      "exampleTh": "อนาคตของฟาร์มเล็กๆ ดูมืดมน",
+      "exampleMark": "bleak"
+    },
+    "ielts-reading-0151": {
+      "thai": "น่าขนลุก, เย็นยะเยือก",
+      "verified": false,
+      "exampleEn": "The film ends with a chilling scene.",
+      "exampleTh": "หนังจบด้วยฉากที่น่าขนลุก",
+      "exampleMark": "chilling"
+    },
+    "ielts-reading-0152": {
+      "thai": "ตื่นเต้นสนุกสุดๆ",
+      "verified": false,
+      "exampleEn": "Riding the roller coaster was an exhilarating experience.",
+      "exampleTh": "การขี่รถไฟเหาะเป็นประสบการณ์ที่ตื่นเต้นสนุกสุดๆ",
+      "exampleMark": "exhilarating"
+    },
+    "ielts-reading-0153": {
+      "thai": "(อาคาร) สูงหลายชั้น",
+      "verified": false,
+      "exampleEn": "They live in a high-rise apartment block in the city centre.",
+      "exampleTh": "พวกเขาอยู่ในอพาร์ตเมนต์ตึกสูงกลางเมือง",
+      "exampleMark": "high-rise"
+    },
+    "ielts-reading-0154": {
+      "thai": "เรือเหาะ",
+      "verified": false,
+      "exampleEn": "Airships were once used to carry passengers across the ocean.",
+      "exampleTh": "เรือเหาะเคยใช้บรรทุกผู้โดยสารข้ามมหาสมุทร",
+      "exampleMark": "Airships"
+    },
+    "ielts-reading-0155": {
+      "thai": "น่าเบื่อจนสมองชา",
+      "verified": false,
+      "exampleEn": "The meeting was a mind-numbing list of figures.",
+      "exampleTh": "การประชุมเป็นรายการตัวเลขที่น่าเบื่อจนสมองชา",
+      "exampleMark": "mind-numbing"
+    },
+    "ielts-reading-0156": {
+      "thai": "ทำหน้าที่ประธาน, ควบคุมดูแล",
+      "verified": false,
+      "exampleEn": "The judge is presiding over the trial.",
+      "exampleTh": "ผู้พิพากษาทำหน้าที่ประธานในการพิจารณาคดี",
+      "exampleMark": "presiding"
+    },
+    "ielts-reading-0157": {
+      "thai": "ความพึงพอใจ",
+      "verified": false,
+      "exampleEn": "She felt great satisfaction after finishing the marathon.",
+      "exampleTh": "เธอรู้สึกพึงพอใจอย่างมากหลังวิ่งมาราธอนจบ",
+      "exampleMark": "satisfaction"
+    },
+    "ielts-reading-0158": {
+      "thai": "หน้าปัด, ปุ่มหมุน",
+      "verified": false,
+      "exampleEn": "The pilot checked the dials before take-off.",
+      "exampleTh": "นักบินตรวจหน้าปัดก่อนขึ้นบิน",
+      "exampleMark": "dials"
+    },
+    "ielts-reading-0159": {
+      "thai": "คันโยก",
+      "verified": false,
+      "exampleEn": "The worker pulled two levers to start the machine.",
+      "exampleTh": "คนงานดึงคันโยกสองอันเพื่อเริ่มเครื่องจักร",
+      "exampleMark": "levers"
+    },
+    "ielts-reading-0160": {
+      "thai": "มาตรวัด",
+      "verified": false,
+      "exampleEn": "The gauges showed that the tank was almost empty.",
+      "exampleTh": "มาตรวัดแสดงว่าถังเกือบจะว่างแล้ว",
+      "exampleMark": "gauges"
+    },
+    "ielts-reading-0161": {
+      "thai": "การเปลี่ยนกะทำงาน",
+      "verified": false,
+      "exampleEn": "Many workers leave the factory at shift-change.",
+      "exampleTh": "คนงานจำนวนมากออกจากโรงงานตอนเปลี่ยนกะ",
+      "exampleMark": "shift-change"
+    },
+    "ielts-reading-0162": {
+      "thai": "ตาไร้ชีวิตชีวา",
+      "verified": false,
+      "exampleEn": "The dead-eyed guard stared at us without a word.",
+      "exampleTh": "ยามตาไร้ชีวิตชีวาจ้องเรามาโดยไม่พูดสักคำ",
+      "exampleMark": "dead-eyed"
+    },
+    "ielts-reading-0163": {
+      "thai": "เวลาว่าง, การพักผ่อน",
+      "verified": false,
+      "exampleEn": "People now have more leisure time than before.",
+      "exampleTh": "ตอนนี้คนมีเวลาว่างมากกว่าเดิม",
+      "exampleMark": "leisure"
+    },
+    "ielts-reading-0164": {
+      "thai": "วิกลจริต, เลอะเลือน",
+      "verified": false,
+      "exampleEn": "The old king became demented in his final years.",
+      "exampleTh": "กษัตริย์องค์เก่าเลอะเลือนในช่วงปีสุดท้าย",
+      "exampleMark": "demented"
+    },
+    "ielts-reading-0165": {
+      "thai": "ดื้อรั้นแบบตรงข้ามกับเหตุผล, ผิดปกติ",
+      "verified": false,
+      "exampleEn": "He took a perverse pleasure in making others wait.",
+      "exampleTh": "เขาสนุกอย่างผิดปกติกับการให้คนอื่นรอ",
+      "exampleMark": "perverse"
+    },
+    "ielts-reading-0166": {
+      "thai": "งานล้อเลียน",
+      "verified": false,
+      "exampleEn": "The film is a funny parody of old horror movies.",
+      "exampleTh": "หนังเรื่องนี้เป็นงานล้อเลียนหนังสยองขวัญเก่าอย่างตลก",
+      "exampleMark": "parody"
+    },
+    "ielts-reading-0167": {
+      "thai": "ให้ความรู้ความเข้าใจใหม่ๆ",
+      "verified": false,
+      "exampleEn": "The talk was short but very enlightening.",
+      "exampleTh": "การบรรยายสั้นแต่ให้ความรู้ความเข้าใจมาก",
+      "exampleMark": "enlightening"
+    },
+    "ielts-reading-0168": {
+      "thai": "เกี่ยวกับเงินตรา, ทางการเงิน",
+      "verified": false,
+      "exampleEn": "The bank has changed its monetary policy.",
+      "exampleTh": "ธนาคารเปลี่ยนนโยบายการเงิน",
+      "exampleMark": "monetary"
+    },
+    "ielts-reading-0169": {
+      "thai": "เห็นทิวทัศน์กว้างไกล",
+      "verified": false,
+      "exampleEn": "The hotel room has a panoramic view of the bay.",
+      "exampleTh": "ห้องพักโรงแรมมองเห็นทิวทัศน์อ่าวได้กว้างไกล",
+      "exampleMark": "panoramic"
+    },
+    "ielts-reading-0170": {
+      "thai": "ล้าสมัยเลิกใช้แล้ว",
+      "verified": false,
+      "exampleEn": "Floppy disks are now obsolete.",
+      "exampleTh": "ฟลอปปีดิสก์ล้าสมัยเลิกใช้แล้ว",
+      "exampleMark": "obsolete"
+    },
+    "ielts-reading-0171": {
+      "thai": "ไร้ที่ติ",
+      "verified": false,
+      "exampleEn": "Her English is impeccable after years in London.",
+      "exampleTh": "ภาษาอังกฤษของเธอไร้ที่ติหลังอยู่ลอนดอนหลายปี",
+      "exampleMark": "impeccable"
+    },
+    "ielts-reading-0172": {
+      "thai": "สัญลักษณ์นิยม, การใช้สัญลักษณ์",
+      "verified": false,
+      "exampleEn": "The poem is full of symbolism about the sea.",
+      "exampleTh": "บทกวีนี้เต็มไปด้วยสัญลักษณ์เกี่ยวกับทะเล",
+      "exampleMark": "symbolism"
+    },
+    "ielts-reading-0173": {
+      "thai": "ความคลางแคลงสงสัย, ความเห็นแก่ตัวที่มองโลกในแง่ร้าย",
+      "verified": false,
+      "exampleEn": "His cynicism made him distrust every politician.",
+      "exampleTh": "ความมองโลกในแง่ร้ายทำให้เขาไม่เชื่อใจนักการเมืองทุกคน",
+      "exampleMark": "cynicism"
+    },
+    "ielts-reading-0174": {
+      "thai": "อ่อนไหว, ผูกพันกับความทรงจำ",
+      "verified": false,
+      "exampleEn": "She kept the old toy for sentimental reasons.",
+      "exampleTh": "เธอเก็บของเล่นเก่าไว้เพราะผูกพันทางใจ",
+      "exampleMark": "sentimental"
+    },
+    "ielts-reading-0175": {
+      "thai": "มีวิสัยทัศน์, มองการณ์ไกล",
+      "verified": false,
+      "exampleEn": "The architect was a visionary thinker.",
+      "exampleTh": "สถาปนิกผู้นี้เป็นนักคิดที่มองการณ์ไกล",
+      "exampleMark": "visionary"
+    },
+    "ielts-reading-0176": {
+      "thai": "คล้ายศาสนาแต่ไม่ใช่ของจริง",
+      "verified": false,
+      "exampleEn": "The group had a pseudo-religious ceremony every Friday.",
+      "exampleTh": "กลุ่มนั้นมีพิธีที่คล้ายศาสนาทุกวันศุกร์",
+      "exampleMark": "pseudo-religious"
+    },
+    "ielts-reading-0177": {
+      "thai": "เทศนา, สั่งสอน",
+      "verified": false,
+      "exampleEn": "He preaches about honesty but never keeps his word.",
+      "exampleTh": "เขาเทศนาเรื่องความซื่อสัตย์แต่ไม่เคยรักษาคำพูด",
+      "exampleMark": "preaches"
+    },
+    "ielts-reading-0178": {
+      "thai": "ผู้ขัดขืน, กบฏ",
+      "verified": false,
+      "exampleEn": "As a teenager she was a rebel who hated rules.",
+      "exampleTh": "ตอนวัยรุ่นเธอเป็นคนขัดขืนที่เกลียดกฎระเบียบ",
+      "exampleMark": "rebel"
+    },
+    "ielts-reading-0179": {
+      "thai": "บทภาพยนตร์",
+      "verified": false,
+      "exampleEn": "He wrote the screenplay in just three weeks.",
+      "exampleTh": "เขาเขียนบทภาพยนตร์เสร็จภายในสามสัปดาห์",
+      "exampleMark": "screenplay"
+    },
+    "ielts-reading-0180": {
+      "thai": "คงที่, ต่อเนื่องไม่หยุด",
+      "verified": false,
+      "exampleEn": "The constant noise made it hard to sleep.",
+      "exampleTh": "เสียงดังไม่หยุดทำให้นอนหลับยาก",
+      "exampleMark": "constant"
+    },
+    "ielts-reading-0181": {
+      "thai": "คำพูดซ้ำซากที่ไร้ความหมาย",
+      "verified": false,
+      "exampleEn": "The speech was full of platitudes and empty promises.",
+      "exampleTh": "คำปราศรัยเต็มไปด้วยคำพูดซ้ำซากและสัญญาลมๆ แล้งๆ",
+      "exampleMark": "platitudes"
+    },
+    "ielts-reading-0182": {
+      "thai": "อย่างไม่ยอมประนีประนอม",
+      "verified": false,
+      "exampleEn": "The film looks uncompromisingly at the harsh life of the poor.",
+      "exampleTh": "หนังมองชีวิตที่โหดร้ายของคนจนอย่างไม่ประนีประนอม",
+      "exampleMark": "uncompromisingly"
+    },
+    "ielts-reading-0183": {
+      "thai": "เหน็บแนมแรง, กัดกร่อน",
+      "verified": false,
+      "exampleEn": "Her caustic remarks upset the whole team.",
+      "exampleTh": "คำเหน็บแนมของเธอทำให้ทั้งทีมไม่พอใจ",
+      "exampleMark": "caustic"
+    },
+    "ielts-reading-0184": {
+      "thai": "ไกล่เกลี่ย",
+      "verified": false,
+      "exampleEn": "A neutral person was asked to mediate between the two sides.",
+      "exampleTh": "มีการขอให้บุคคลที่เป็นกลางมาไกล่เกลี่ยระหว่างสองฝ่าย",
+      "exampleMark": "mediate"
+    },
+    "ielts-reading-0185": {
+      "thai": "จับยาก, หายาก, เข้าใจยาก",
+      "verified": false,
+      "exampleEn": "The snow leopard is an elusive animal.",
+      "exampleTh": "เสือดาวหิมะเป็นสัตว์ที่พบเห็นได้ยากมาก",
+      "exampleMark": "elusive"
+    },
+    "ielts-reading-0186": {
+      "thai": "ผู้นำในนามที่ไม่มีอำนาจจริง",
+      "verified": false,
+      "exampleEn": "The leaders were only figureheads with no real power.",
+      "exampleTh": "ผู้นำเหล่านั้นเป็นเพียงหุ่นเชิดที่ไม่มีอำนาจจริง",
+      "exampleMark": "figureheads"
+    },
+    "ielts-reading-0187": {
+      "thai": "ชาญฉลาด, ประดิษฐ์ได้อย่างแยบยล",
+      "verified": false,
+      "exampleEn": "She found an ingenious way to save water.",
+      "exampleTh": "เธอหาวิธีประหยัดน้ำที่แยบยลได้",
+      "exampleMark": "ingenious"
+    },
+    "ielts-reading-0188": {
+      "thai": "สิ่งประดิษฐ์, การประดิษฐ์",
+      "verified": false,
+      "exampleEn": "The telephone was a great invention.",
+      "exampleTh": "โทรศัพท์เป็นสิ่งประดิษฐ์ที่ยอดเยี่ยม",
+      "exampleMark": "invention"
+    },
+    "ielts-reading-0189": {
+      "thai": "ปุ๋ยคอก",
+      "verified": false,
+      "exampleEn": "Farmers spread manure on the fields in spring.",
+      "exampleTh": "เกษตรกรหว่านปุ๋ยคอกลงในแปลงตอนฤดูใบไม้ผลิ",
+      "exampleMark": "manure"
+    },
+    "ielts-reading-0190": {
+      "thai": "เตาเผา (เซรามิก/อิฐ)",
+      "verified": false,
+      "exampleEn": "The potter put the bowls in the kiln.",
+      "exampleTh": "ช่างปั้นนำชามเข้าไปในเตาเผา",
+      "exampleMark": "kiln"
+    },
+    "ielts-reading-0191": {
+      "thai": "ดินเผา",
+      "verified": false,
+      "exampleEn": "The garden was decorated with terracotta pots.",
+      "exampleTh": "สวนตกแต่งด้วยกระถางดินเผา",
+      "exampleMark": "terracotta"
+    },
+    "ielts-reading-0192": {
+      "thai": "ปฏิบัติตาม, ว่านอนสอนง่าย",
+      "verified": false,
+      "exampleEn": "All the products must be compliant with safety rules.",
+      "exampleTh": "ผลิตภัณฑ์ทั้งหมดต้องเป็นไปตามกฎความปลอดภัย",
+      "exampleMark": "compliant"
+    },
+    "ielts-reading-0193": {
+      "thai": "ตัวเรือ, เปลือก (เมล็ดพืช)",
+      "verified": false,
+      "exampleEn": "The ship's steel hulls were damaged by the ice.",
+      "exampleTh": "ตัวเรือเหล็กของเรือเสียหายจากน้ำแข็ง",
+      "exampleMark": "hulls"
+    },
+    "ielts-reading-0194": {
+      "thai": "แข็ง, เกร็ง, เข้มงวด",
+      "verified": false,
+      "exampleEn": "My neck felt stiff after the long flight.",
+      "exampleTh": "คอของฉันรู้สึกแข็งเกร็งหลังบินไกล",
+      "exampleMark": "stiff"
+    },
+    "ielts-reading-0195": {
+      "thai": "เป็นทรงกระบอก",
+      "verified": false,
+      "exampleEn": "The water tank is cylindrical and made of steel.",
+      "exampleTh": "ถังน้ำเป็นทรงกระบอกและทำจากเหล็ก",
+      "exampleMark": "cylindrical"
+    },
+    "ielts-reading-0196": {
+      "thai": "หม้อ, กระถาง",
+      "verified": false,
+      "exampleEn": "She boiled the soup in a large pot.",
+      "exampleTh": "เธอต้มซุปในหม้อใบใหญ่",
+      "exampleMark": "pot"
+    },
+    "ielts-reading-0197": {
+      "thai": "เนินดิน, กองพะเนิน",
+      "verified": false,
+      "exampleEn": "Ants built a mound of earth near the tree.",
+      "exampleTh": "มดสร้างเนินดินใกล้ต้นไม้",
+      "exampleMark": "mound"
+    },
+    "ielts-reading-0198": {
+      "thai": "หายาก, ขาดแคลน",
+      "verified": false,
+      "exampleEn": "Fresh water is scarce in the desert.",
+      "exampleTh": "น้ำจืดหายากในทะเลทราย",
+      "exampleMark": "scarce"
+    },
+    "ielts-reading-0199": {
+      "thai": "ฉนวน, การเก็บความร้อน/ความเย็น",
+      "verified": false,
+      "exampleEn": "Good insulation keeps the house warm in winter.",
+      "exampleTh": "ฉนวนที่ดีช่วยให้บ้านอบอุ่นในฤดูหนาว",
+      "exampleMark": "insulation"
+    },
+    "ielts-reading-0200": {
+      "thai": "ความพรุน",
+      "verified": false,
+      "exampleEn": "The porosity of the rock lets water pass through it.",
+      "exampleTh": "ความพรุนของหินทำให้น้ำซึมผ่านได้",
+      "exampleMark": "porosity"
+    },
+    "ielts-reading-0201": {
+      "thai": "พรุน, ซึมผ่านได้",
+      "verified": false,
+      "exampleEn": "Sand is porous, so rain drains away quickly.",
+      "exampleTh": "ทรายมีรูพรุน น้ำฝนจึงระบายไปเร็ว",
+      "exampleMark": "porous"
+    },
+    "ielts-reading-0202": {
+      "thai": "เชื้อก่อโรค",
+      "verified": false,
+      "exampleEn": "Soap helps remove pathogens from our hands.",
+      "exampleTh": "สบู่ช่วยล้างเชื้อก่อโรคออกจากมือเรา",
+      "exampleMark": "pathogens"
+    },
+    "ielts-reading-0203": {
+      "thai": "นิ้วชี้",
+      "verified": false,
+      "exampleEn": "He pointed at the map with his forefinger.",
+      "exampleTh": "เขาชี้แผนที่ด้วยนิ้วชี้",
+      "exampleMark": "forefinger"
+    },
+    "ielts-reading-0204": {
+      "thai": "นักมานุษยวิทยา",
+      "verified": false,
+      "exampleEn": "Anthropologists lived with the tribe for two years.",
+      "exampleTh": "นักมานุษยวิทยาอยู่กับชนเผ่านั้นสองปี",
+      "exampleMark": "Anthropologists"
+    },
+    "ielts-reading-0205": {
+      "thai": "การพุ่งขึ้นอย่างรวดเร็วชั่วขณะ",
+      "verified": false,
+      "exampleEn": "The child had a growth spurt last summer.",
+      "exampleTh": "เด็กโตพรวดในช่วงฤดูร้อนที่ผ่านมา",
+      "exampleMark": "spurt"
+    },
+    "ielts-reading-0206": {
+      "thai": "ป้องกันตัว, ดูแลตัวเอง",
+      "verified": false,
+      "exampleEn": "After his parents left, he had to fend for himself.",
+      "exampleTh": "หลังพ่อแม่จากไป เขาต้องดูแลตัวเอง",
+      "exampleMark": "fend"
+    },
+    "ielts-reading-0207": {
+      "thai": "เบาบาง, กระจัดกระจาย",
+      "verified": false,
+      "exampleEn": "The desert has sparse vegetation.",
+      "exampleTh": "ทะเลทรายมีพืชพรรณเบาบาง",
+      "exampleMark": "sparse"
+    },
+    "ielts-reading-0208": {
+      "thai": "ความไม่ตรงกัน, ความขัดแย้งของข้อมูล",
+      "verified": false,
+      "exampleEn": "The auditor found several discrepancies in the accounts.",
+      "exampleTh": "ผู้ตรวจสอบพบความไม่ตรงกันหลายจุดในบัญชี",
+      "exampleMark": "discrepancies"
+    },
+    "ielts-reading-0209": {
+      "thai": "มีมากมาย, อุดมสมบูรณ์",
+      "verified": false,
+      "exampleEn": "Fish were plentiful in the river that year.",
+      "exampleTh": "ปีนั้นมีปลามากมายในแม่น้ำ",
+      "exampleMark": "plentiful"
+    },
+    "ielts-reading-0210": {
+      "thai": "ชำนาญ, เก่ง",
+      "verified": false,
+      "exampleEn": "She is proficient in three languages.",
+      "exampleTh": "เธอเชี่ยวชาญสามภาษา",
+      "exampleMark": "proficient"
+    },
+    "ielts-reading-0211": {
+      "thai": "ตั้งตรง, ซื่อตรง",
+      "verified": false,
+      "exampleEn": "Please keep your seat upright during take-off.",
+      "exampleTh": "กรุณาปรับที่นั่งให้ตั้งตรงขณะเครื่องขึ้น",
+      "exampleMark": "upright"
+    },
+    "ielts-reading-0212": {
+      "thai": "การเคลื่อนที่, การเดินทาง",
+      "verified": false,
+      "exampleEn": "Walking is the main form of human locomotion.",
+      "exampleTh": "การเดินเป็นรูปแบบหลักของการเคลื่อนที่ของมนุษย์",
+      "exampleMark": "locomotion"
+    },
+    "ielts-reading-0213": {
+      "thai": "สันเขา, สัน/ร่อง",
+      "verified": false,
+      "exampleEn": "Clouds covered the ridges above the village.",
+      "exampleTh": "เมฆปกคลุมสันเขาเหนือหมู่บ้าน",
+      "exampleMark": "ridges"
+    },
+    "ielts-reading-0214": {
+      "thai": "เคลือบฟัน, สีเคลือบ",
+      "verified": false,
+      "exampleEn": "Sugary drinks can damage the enamel of your teeth.",
+      "exampleTh": "เครื่องดื่มหวานอาจทำลายเคลือบฟันของคุณ",
+      "exampleMark": "enamel"
+    },
+    "ielts-reading-0215": {
+      "thai": "ลำต้น, งวงช้าง, ท้ายรถ",
+      "verified": false,
+      "exampleEn": "The elephant lifted the log with its trunk.",
+      "exampleTh": "ช้างยกท่อนไม้ด้วยงวง",
+      "exampleMark": "trunk"
+    },
+    "ielts-reading-0216": {
+      "thai": "การเดินทางสำรวจ",
+      "verified": false,
+      "exampleEn": "The team set out on an expedition to the South Pole.",
+      "exampleTh": "ทีมออกเดินทางสำรวจไปยังขั้วโลกใต้",
+      "exampleMark": "expedition"
+    },
+    "ielts-reading-0217": {
+      "thai": "ความกว้าง, ความหลากหลาย",
+      "verified": false,
+      "exampleEn": "The course covers a great breadth of topics.",
+      "exampleTh": "หลักสูตรนี้ครอบคลุมหัวข้อหลากหลายมาก",
+      "exampleMark": "breadth"
+    },
+    "ielts-reading-0218": {
+      "thai": "เขียวชอุ่ม, อุดมสมบูรณ์",
+      "verified": false,
+      "exampleEn": "Lush green forests cover the island.",
+      "exampleTh": "ป่าเขียวชอุ่มปกคลุมเกาะ",
+      "exampleMark": "Lush"
+    },
+    "ielts-reading-0219": {
+      "thai": "หมู่เกาะ",
+      "verified": false,
+      "exampleEn": "Indonesia is an archipelago of thousands of islands.",
+      "exampleTh": "อินโดนีเซียเป็นหมู่เกาะที่มีเกาะนับพัน",
+      "exampleMark": "archipelago"
+    },
+    "ielts-reading-0220": {
+      "thai": "พายเรือ, เดินย่ำน้ำตื้น",
+      "verified": false,
+      "exampleEn": "They spent the morning paddling down the river.",
+      "exampleTh": "พวกเขาใช้เวลาตอนเช้าพายเรือไปตามแม่น้ำ",
+      "exampleMark": "paddling"
+    },
+    "ielts-reading-0221": {
+      "thai": "ตื่นตาตื่นใจ, อัศจรรย์ใจ",
+      "verified": false,
+      "exampleEn": "The tourists stood marvelling at the ancient temple.",
+      "exampleTh": "นักท่องเที่ยวยืนตื่นตาตื่นใจกับวัดโบราณ",
+      "exampleMark": "marvelling"
+    },
+    "ielts-reading-0222": {
+      "thai": "การมีอยู่ทุกหนแห่ง",
+      "verified": false,
+      "exampleEn": "The ubiquity of smartphones has changed daily life.",
+      "exampleTh": "การที่สมาร์ตโฟนมีอยู่ทุกที่เปลี่ยนชีวิตประจำวัน",
+      "exampleMark": "ubiquity"
+    },
+    "ielts-reading-0223": {
+      "thai": "เกี่ยวกับการเดินเรือ",
+      "verified": false,
+      "exampleEn": "The island has a long seafaring tradition.",
+      "exampleTh": "เกาะนี้มีประเพณีการเดินเรือมายาวนาน",
+      "exampleMark": "seafaring"
+    },
+    "ielts-reading-0224": {
+      "thai": "นักเดินทางทางทะเล",
+      "verified": false,
+      "exampleEn": "Ancient voyagers crossed the ocean in small boats.",
+      "exampleTh": "นักเดินเรือโบราณข้ามมหาสมุทรด้วยเรือเล็ก",
+      "exampleMark": "voyagers"
+    },
+    "ielts-reading-0225": {
+      "thai": "รวบรวม/ได้ข้อมูลมาทีละเล็กละน้อย",
+      "verified": false,
+      "exampleEn": "We gleaned most of our information from local people.",
+      "exampleTh": "เราได้ข้อมูลส่วนใหญ่จากคนท้องถิ่นทีละเล็กละน้อย",
+      "exampleMark": "gleaned"
+    },
+    "ielts-reading-0226": {
+      "thai": "ทะเลสาบบนภูเขาสูง",
+      "verified": false,
+      "exampleEn": "Alpine lakes are usually cold and very clear.",
+      "exampleTh": "ทะเลสาบบนภูเขาสูงมักเย็นและใสมาก",
+      "exampleMark": "Alpine lakes"
+    },
+    "ielts-reading-0227": {
+      "thai": "ตะกอน",
+      "verified": false,
+      "exampleEn": "Sediments at the bottom of the lake hold clues about the past.",
+      "exampleTh": "ตะกอนก้นทะเลสาบมีเบาะแสเกี่ยวกับอดีต",
+      "exampleMark": "Sediments"
+    },
+    "ielts-reading-0228": {
+      "thai": "ขุดค้น, ขุดเจาะ",
+      "verified": false,
+      "exampleEn": "Workers are excavating the site of an old temple.",
+      "exampleTh": "คนงานกำลังขุดค้นบริเวณที่ตั้งของวัดเก่า",
+      "exampleMark": "excavating"
+    },
+    "ielts-reading-0229": {
+      "thai": "รถขุดตักดิน",
+      "verified": false,
+      "exampleEn": "A backhoe dug a trench along the road.",
+      "exampleTh": "รถขุดตักดินขุดร่องไปตามถนน",
+      "exampleMark": "backhoe"
+    },
+    "ielts-reading-0230": {
+      "thai": "ดินชั้นบน",
+      "verified": false,
+      "exampleEn": "Heavy rain washed away the topsoil from the hill.",
+      "exampleTh": "ฝนตกหนักชะล้างดินชั้นบนออกจากเนินเขา",
+      "exampleMark": "topsoil"
+    },
+    "ielts-reading-0231": {
+      "thai": "ถูกทิ้งร้างทรุดโทรม",
+      "verified": false,
+      "exampleEn": "A derelict factory stood beside the river.",
+      "exampleTh": "โรงงานร้างทรุดโทรมตั้งอยู่ข้างแม่น้ำ",
+      "exampleMark": "derelict"
+    },
+    "ielts-reading-0232": {
+      "thai": "ขูด, ถูจนเป็นรอย",
+      "verified": false,
+      "exampleEn": "He scraped the mud off his boots.",
+      "exampleTh": "เขาขูดโคลนออกจากรองเท้าบู๊ต",
+      "exampleMark": "scraped"
+    },
+    "ielts-reading-0233": {
+      "thai": "ที่เก็บสิ่งของซ่อนไว้, แคช",
+      "verified": false,
+      "exampleEn": "Archaeologists found a cache of ancient coins.",
+      "exampleTh": "นักโบราณคดีพบที่ซ่อนเหรียญโบราณ",
+      "exampleMark": "cache"
+    },
+    "ielts-reading-0234": {
+      "thai": "เครื่องปั้นดินเผา",
+      "verified": false,
+      "exampleEn": "The museum has a fine collection of ancient pottery.",
+      "exampleTh": "พิพิธภัณฑ์มีเครื่องปั้นดินเผาโบราณชั้นดี",
+      "exampleMark": "pottery"
+    },
+    "ielts-reading-0235": {
+      "thai": "ท่องไปทั่ว, เร่ร่อน",
+      "verified": false,
+      "exampleEn": "Herds of cattle roved freely across the plains.",
+      "exampleTh": "ฝูงวัวเดินท่องไปทั่วที่ราบอย่างอิสระ",
+      "exampleMark": "roved"
+    },
+    "ielts-reading-0236": {
+      "thai": "ปศุสัตว์",
+      "verified": false,
+      "exampleEn": "The farmers moved their livestock to higher ground.",
+      "exampleTh": "เกษตรกรย้ายปศุสัตว์ไปยังที่สูง",
+      "exampleMark": "livestock"
+    },
+    "ielts-reading-0237": {
+      "thai": "เผือก",
+      "verified": false,
+      "exampleEn": "Taro is grown on many Pacific islands.",
+      "exampleTh": "เผือกปลูกกันในเกาะแปซิฟิกหลายแห่ง",
+      "exampleMark": "Taro"
+    },
+    "ielts-reading-0238": {
+      "thai": "คาดเดา, สันนิษฐาน",
+      "verified": false,
+      "exampleEn": "Experts surmised that the bridge was built by hand.",
+      "exampleTh": "ผู้เชี่ยวชาญสันนิษฐานว่าสะพานนี้สร้างด้วยมือ",
+      "exampleMark": "surmised"
+    },
+    "ielts-reading-0239": {
+      "thai": "หินออบซิเดียน (แก้วภูเขาไฟ)",
+      "verified": false,
+      "exampleEn": "Early people made sharp tools from obsidian.",
+      "exampleTh": "ผู้คนยุคแรกทำเครื่องมือมีคมจากหินออบซิเดียน",
+      "exampleMark": "obsidian"
+    },
+    "ielts-reading-0240": {
+      "thai": "เกล็ด, เศษชิ้นบางๆ",
+      "verified": false,
+      "exampleEn": "Stone flakes were left behind where tools were made.",
+      "exampleTh": "เศษหินชิ้นบางๆ ถูกทิ้งไว้ตรงที่ทำเครื่องมือ",
+      "exampleMark": "flakes"
+    },
+    "ielts-reading-0241": {
+      "thai": "เฉียง, ไม่ตรงไปตรงมา",
+      "verified": false,
+      "exampleEn": "He made an oblique reference to the problem.",
+      "exampleTh": "เขากล่าวถึงปัญหาอย่างอ้อมๆ",
+      "exampleMark": "oblique"
+    },
+    "ielts-reading-0242": {
+      "thai": "ภาษาศาสตร์",
+      "verified": false,
+      "exampleEn": "She studied linguistics at university.",
+      "exampleTh": "เธอเรียนภาษาศาสตร์ที่มหาวิทยาลัย",
+      "exampleMark": "linguistics"
+    },
+    "ielts-reading-0243": {
+      "thai": "แปลก, พิเศษเฉพาะตัว",
+      "verified": false,
+      "exampleEn": "There was a peculiar smell in the kitchen.",
+      "exampleTh": "มีกลิ่นแปลกๆ ในครัว",
+      "exampleMark": "peculiar"
+    },
+    "ielts-reading-0244": {
+      "thai": "บัญญัติไว้, ยกย่องเทิดทูน",
+      "verified": false,
+      "exampleEn": "The right to vote is enshrined in the constitution.",
+      "exampleTh": "สิทธิ์ในการเลือกตั้งถูกบัญญัติไว้ในรัฐธรรมนูญ",
+      "exampleMark": "enshrined"
+    },
+    "ielts-reading-0245": {
+      "thai": "อย่างไม่ผิดแน่",
+      "verified": false,
+      "exampleEn": "The song was unmistakably written by her.",
+      "exampleTh": "เพลงนั้นเขียนโดยเธออย่างไม่ผิดแน่",
+      "exampleMark": "unmistakably"
+    },
+    "ielts-reading-0246": {
+      "thai": "เป็นรากฐานค้ำจุน",
+      "verified": false,
+      "exampleEn": "Strong laws undergird a fair society.",
+      "exampleTh": "กฎหมายที่เข้มแข็งเป็นรากฐานค้ำจุนสังคมที่ยุติธรรม",
+      "exampleMark": "undergird"
+    },
+    "ielts-reading-0247": {
+      "thai": "คาร์บอนกัมมันตรังสี (ใช้หาอายุ)",
+      "verified": false,
+      "exampleEn": "Radiocarbon dating showed the bones were 3,000 years old.",
+      "exampleTh": "การหาอายุด้วยคาร์บอนกัมมันตรังสีแสดงว่ากระดูกมีอายุสามพันปี",
+      "exampleMark": "Radiocarbon"
+    },
+    "ielts-reading-0248": {
+      "thai": "ฐานส่งให้ก้าวหน้า, กระดานกระโดดน้ำ",
+      "verified": false,
+      "exampleEn": "The job was a springboard for her career.",
+      "exampleTh": "งานนั้นเป็นฐานส่งให้อาชีพของเธอก้าวหน้า",
+      "exampleMark": "springboard"
+    },
+    "ielts-reading-0249": {
+      "thai": "แรงผลัก, ใจความสำคัญ",
+      "verified": false,
+      "exampleEn": "The main thrust of the report is that costs must fall.",
+      "exampleTh": "ใจความหลักของรายงานคือต้องลดต้นทุน",
+      "exampleMark": "thrust"
+    },
+    "ielts-reading-0250": {
+      "thai": "ไอโซโทป",
+      "verified": false,
+      "exampleEn": "Carbon-14 is an isotope used to date old objects.",
+      "exampleTh": "คาร์บอน-14 เป็นไอโซโทปที่ใช้หาอายุของโบราณ",
+      "exampleMark": "isotope"
+    },
+    "ielts-reading-0251": {
+      "thai": "ภายนอก, มุ่งออกไปข้างนอก",
+      "verified": false,
+      "exampleEn": "His calm outward appearance hid his fear.",
+      "exampleTh": "ท่าทางสงบภายนอกของเขาซ่อนความกลัวไว้",
+      "exampleMark": "outward"
+    },
+    "ielts-reading-0252": {
+      "thai": "ดื้อ, ดื้อรั้น, (คราบ) ล้างออกยาก",
+      "verified": false,
+      "exampleEn": "The old man is too stubborn to ask for help.",
+      "exampleTh": "ชายชราดื้อเกินกว่าจะขอความช่วยเหลือ",
+      "exampleMark": "stubborn"
+    },
+    "ielts-reading-0253": {
+      "thai": "เชือกและอุปกรณ์ค้ำใบเรือ",
+      "verified": false,
+      "exampleEn": "The sailors climbed the rigging to fix the sail.",
+      "exampleTh": "ลูกเรือปีนเชือกค้ำใบเรือเพื่อซ่อมใบ",
+      "exampleMark": "rigging"
+    },
+    "ielts-reading-0254": {
+      "thai": "การเปลี่ยนต่อเนื่อง (เรื่อง/เพลง)",
+      "verified": false,
+      "exampleEn": "The speaker made a smooth segue into the next topic.",
+      "exampleTh": "ผู้พูดเปลี่ยนไปหัวข้อต่อไปอย่างลื่นไหล",
+      "exampleMark": "segue"
+    },
+    "ielts-reading-0255": {
+      "thai": "การลงจอดบนดวงจันทร์",
+      "verified": false,
+      "exampleEn": "The moon landing was watched by millions of people.",
+      "exampleTh": "การลงจอดบนดวงจันทร์มีผู้ชมนับล้านคน",
+      "exampleMark": "moon landing"
+    },
+    "ielts-reading-0256": {
+      "thai": "ไปทางตะวันออก",
+      "verified": false,
+      "exampleEn": "The ships sailed eastward for many weeks.",
+      "exampleTh": "เรือแล่นไปทางตะวันออกหลายสัปดาห์",
+      "exampleMark": "eastward"
+    },
+    "ielts-reading-0257": {
+      "thai": "ที่พบมากที่สุด, ที่เป็นอยู่ทั่วไป",
+      "verified": false,
+      "exampleEn": "The prevailing wind here comes from the west.",
+      "exampleTh": "ลมที่พัดบ่อยที่สุดที่นี่มาจากทิศตะวันตก",
+      "exampleMark": "prevailing"
+    },
+    "ielts-reading-0258": {
+      "thai": "ที่รบกวนใจอยู่เรื่อย, ที่คอยจู้จี้",
+      "verified": false,
+      "exampleEn": "A nagging doubt kept him awake all night.",
+      "exampleTh": "ความสงสัยที่รบกวนใจทำให้เขานอนไม่หลับทั้งคืน",
+      "exampleMark": "nagging"
+    },
+    "ielts-reading-0259": {
+      "thai": "ลมต้านหน้า, อุปสรรค",
+      "verified": false,
+      "exampleEn": "The airline faced strong headwinds from rising fuel costs.",
+      "exampleTh": "สายการบินเผชิญอุปสรรคหนักจากต้นทุนน้ำมันที่สูงขึ้น",
+      "exampleMark": "headwinds"
+    },
+    "ielts-reading-0260": {
+      "thai": "สำรวจเบื้องต้น (โดยเฉพาะทางทหาร)",
+      "verified": false,
+      "exampleEn": "Scouts were sent ahead to reconnoiter the area.",
+      "exampleTh": "หน่วยสอดแนมถูกส่งไปข้างหน้าเพื่อสำรวจพื้นที่",
+      "exampleMark": "reconnoiter"
+    },
+    "ielts-reading-0261": {
+      "thai": "นกทะเล",
+      "verified": false,
+      "exampleEn": "Seabirds nest on the cliffs every spring.",
+      "exampleTh": "นกทะเลทำรังบนหน้าผาทุกฤดูใบไม้ผลิ",
+      "exampleMark": "Seabirds"
+    },
+    "ielts-reading-0262": {
+      "thai": "นักเดินเรือ",
+      "verified": false,
+      "exampleEn": "Seafarers used the stars to find their way.",
+      "exampleTh": "นักเดินเรือใช้ดวงดาวหาทาง",
+      "exampleMark": "Seafarers"
+    },
+    "ielts-reading-0263": {
+      "thai": "กิ่งไม้เล็กๆ",
+      "verified": false,
+      "exampleEn": "The birds built a nest from twigs and grass.",
+      "exampleTh": "นกสร้างรังจากกิ่งไม้เล็กๆ และหญ้า",
+      "exampleMark": "twigs"
+    },
+    "ielts-reading-0264": {
+      "thai": "ออกอากาศ, กระจายเสียง",
+      "verified": false,
+      "exampleEn": "The match will be broadcast live on television.",
+      "exampleTh": "การแข่งขันจะถ่ายทอดสดทางโทรทัศน์",
+      "exampleMark": "broadcast"
+    },
+    "ielts-reading-0265": {
+      "thai": "ความละเอียดอ่อน, ความแนบเนียน",
+      "verified": false,
+      "exampleEn": "The film is praised for its subtlety.",
+      "exampleTh": "หนังเรื่องนี้ได้รับคำชมเรื่องความละเอียดอ่อน",
+      "exampleMark": "subtlety"
+    },
+    "ielts-reading-0266": {
+      "thai": "ปุยควัน, ขนนกขนาดใหญ่",
+      "verified": false,
+      "exampleEn": "Plumes of smoke rose from the chimney.",
+      "exampleTh": "ปุยควันลอยขึ้นจากปล่องไฟ",
+      "exampleMark": "Plumes"
+    },
+    "ielts-reading-0267": {
+      "thai": "พุ่งเลยเป้า, เกินเป้าหมาย",
+      "verified": false,
+      "exampleEn": "The plane was overshooting the runway.",
+      "exampleTh": "เครื่องบินพุ่งเลยปลายรันเวย์",
+      "exampleMark": "overshooting"
+    },
+    "ielts-reading-0268": {
+      "thai": "ข้อดี, คุณค่า",
+      "verified": false,
+      "exampleEn": "We discussed the merits of both plans.",
+      "exampleTh": "เราคุยกันถึงข้อดีของทั้งสองแผน",
+      "exampleMark": "merits"
+    },
+    "ielts-reading-0269": {
+      "thai": "แปลกเก๋, มีเอกลักษณ์เฉพาะตัว",
+      "verified": false,
+      "exampleEn": "She runs a quirky little café full of old clocks.",
+      "exampleTh": "เธอเปิดร้านกาแฟเล็กๆ สไตล์แปลกเก๋ที่เต็มไปด้วยนาฬิกาเก่า",
+      "exampleMark": "quirky"
+    },
+    "ielts-reading-0270": {
+      "thai": "การกระพือปีก",
+      "verified": false,
+      "exampleEn": "The wing-flapping of the birds filled the air.",
+      "exampleTh": "เสียงกระพือปีกของนกดังไปทั่ว",
+      "exampleMark": "wing-flapping"
+    },
+    "ielts-reading-0271": {
+      "thai": "มดลูก, ครรภ์",
+      "verified": false,
+      "exampleEn": "A baby grows inside its mother's womb.",
+      "exampleTh": "ทารกเติบโตในครรภ์ของแม่",
+      "exampleMark": "womb"
+    },
+    "ielts-reading-0272": {
+      "thai": "ทำให้เสียสติ, ถอดบานพับ",
+      "verified": false,
+      "exampleEn": "The shock of the news almost unhinged him.",
+      "exampleTh": "ข่าวที่ช็อกทำให้เขาเกือบเสียสติ",
+      "exampleMark": "unhinged"
+    },
+    "ielts-reading-0273": {
+      "thai": "การผสมพันธุ์",
+      "verified": false,
+      "exampleEn": "The mating season for deer starts in autumn.",
+      "exampleTh": "ฤดูผสมพันธุ์ของกวางเริ่มในฤดูใบไม้ร่วง",
+      "exampleMark": "mating"
+    },
+    "ielts-reading-0274": {
+      "thai": "สัตว์ในอันดับไพรเมต (ลิง ฯลฯ)",
+      "verified": false,
+      "exampleEn": "Monkeys and apes are primates.",
+      "exampleTh": "ลิงและเอปเป็นสัตว์ไพรเมต",
+      "exampleMark": "primates"
+    },
+    "ielts-reading-0275": {
+      "thai": "การสั่นพ้อง, ความรู้สึกร่วม",
+      "verified": false,
+      "exampleEn": "The song has a deep emotional resonance.",
+      "exampleTh": "เพลงนี้ให้ความรู้สึกสะเทือนใจอย่างลึกซึ้ง",
+      "exampleMark": "resonance"
+    },
+    "ielts-reading-0276": {
+      "thai": "ด้านหลัง (ทางกายวิภาค)",
+      "verified": false,
+      "exampleEn": "The posterior part of the brain handles vision.",
+      "exampleTh": "ส่วนหลังของสมองรับผิดชอบการมองเห็น",
+      "exampleMark": "posterior"
+    },
+    "ielts-reading-0277": {
+      "thai": "เกี่ยวกับสมองส่วนซิงกูเลต",
+      "verified": false,
+      "exampleEn": "The cingulate cortex is involved in emotion.",
+      "exampleTh": "สมองส่วนซิงกูเลตเกี่ยวข้องกับอารมณ์",
+      "exampleMark": "cingulate"
+    },
+    "ielts-reading-0278": {
+      "thai": "ไฮโปทาลามัส (ส่วนของสมองควบคุมร่างกาย)",
+      "verified": false,
+      "exampleEn": "The hypothalamus controls body temperature and hunger.",
+      "exampleTh": "ไฮโปทาลามัสควบคุมอุณหภูมิร่างกายและความหิว",
+      "exampleMark": "hypothalamus"
+    },
+    "ielts-reading-0279": {
+      "thai": "ทารกในครรภ์",
+      "verified": false,
+      "exampleEn": "The doctor checked the heartbeat of the fetus.",
+      "exampleTh": "หมอตรวจการเต้นของหัวใจทารกในครรภ์",
+      "exampleMark": "fetus"
+    },
+    "ielts-reading-0280": {
+      "thai": "บันทึก/วาดแผนภูมิ, สำรวจ",
+      "verified": false,
+      "exampleEn": "Scientists are charting how the climate is changing.",
+      "exampleTh": "นักวิทยาศาสตร์กำลังบันทึกว่าภูมิอากาศเปลี่ยนไปอย่างไร",
+      "exampleMark": "charting"
+    },
+    "ielts-reading-0281": {
+      "thai": "ก่อนคลอด",
+      "verified": false,
+      "exampleEn": "Prenatal care is important for a healthy baby.",
+      "exampleTh": "การดูแลก่อนคลอดสำคัญต่อสุขภาพของทารก",
+      "exampleMark": "Prenatal"
+    },
+    "ielts-reading-0282": {
+      "thai": "ไตรมาสของการตั้งครรภ์ (สามเดือน)",
+      "verified": false,
+      "exampleEn": "She felt very tired in the first trimester.",
+      "exampleTh": "เธอรู้สึกเหนื่อยมากในช่วงไตรมาสแรกของการตั้งครรภ์",
+      "exampleMark": "trimester"
+    },
+    "ielts-reading-0283": {
+      "thai": "เป็นอัมพาต",
+      "verified": false,
+      "exampleEn": "The accident left him paralyzed from the waist down.",
+      "exampleTh": "อุบัติเหตุทำให้เขาเป็นอัมพาตตั้งแต่เอวลงไป",
+      "exampleMark": "paralyzed"
+    },
+    "ielts-reading-0284": {
+      "thai": "โดดเด่น, มีชื่อเสียง",
+      "verified": false,
+      "exampleEn": "She is a prominent scientist in her field.",
+      "exampleTh": "เธอเป็นนักวิทยาศาสตร์ชื่อดังในสาขาของเธอ",
+      "exampleMark": "prominent"
+    },
+    "ielts-reading-0285": {
+      "thai": "ผู้ป่วยอัมพาตครึ่งซีก",
+      "verified": false,
+      "exampleEn": "Therapy can help hemiplegics move their arms.",
+      "exampleTh": "การบำบัดช่วยให้ผู้ป่วยอัมพาตครึ่งซีกขยับแขนได้",
+      "exampleMark": "hemiplegics"
+    },
+    "ielts-reading-0286": {
+      "thai": "ตกใจ, สะดุ้ง",
+      "verified": false,
+      "exampleEn": "The loud noise startled the horse.",
+      "exampleTh": "เสียงดังทำให้ม้าตกใจ",
+      "exampleMark": "startled"
+    },
+    "ielts-reading-0287": {
+      "thai": "งงงวย, สับสน",
+      "verified": false,
+      "exampleEn": "The doctors were mystified by the strange symptoms.",
+      "exampleTh": "แพทย์งงงวยกับอาการแปลกประหลาด",
+      "exampleMark": "mystified"
+    },
+    "ielts-reading-0288": {
+      "thai": "ส่งเส้นประสาทไปเลี้ยง (กล้ามเนื้อ/อวัยวะ)",
+      "verified": false,
+      "exampleEn": "The nerve is innervating the muscles of the hand.",
+      "exampleTh": "เส้นประสาทนี้ส่งไปเลี้ยงกล้ามเนื้อมือ",
+      "exampleMark": "innervating"
+    },
+    "ielts-reading-0289": {
+      "thai": "แขนหรือขา, อวัยวะส่วนปลาย",
+      "verified": false,
+      "exampleEn": "He broke a limb in the fall.",
+      "exampleTh": "เขาตกลงมาจนแขนหรือขาหัก",
+      "exampleMark": "limb"
+    },
+    "ielts-reading-0290": {
+      "thai": "ที่ช่วยบำบัด, ที่ช่วยผ่อนคลาย",
+      "verified": false,
+      "exampleEn": "Walking by the sea can be very therapeutic.",
+      "exampleTh": "การเดินริมทะเลช่วยบำบัดจิตใจได้มาก",
+      "exampleMark": "therapeutic"
+    },
+    "ielts-reading-0291": {
+      "thai": "การกลับมาของเส้นประสาทไปเลี้ยงอวัยวะ",
+      "verified": false,
+      "exampleEn": "Reinnervation of the muscle took several months.",
+      "exampleTh": "เส้นประสาทกลับไปเลี้ยงกล้ามเนื้อใหม่ใช้เวลาหลายเดือน",
+      "exampleMark": "Reinnervation"
+    },
+    "ielts-reading-0292": {
+      "thai": "การฝ่อลีบ",
+      "verified": false,
+      "exampleEn": "Long periods in bed can cause muscle atrophy.",
+      "exampleTh": "การนอนบนเตียงนานๆ ทำให้กล้ามเนื้อฝ่อลีบได้",
+      "exampleMark": "atrophy"
+    },
+    "ielts-reading-0293": {
+      "thai": "เกิดขึ้นเองโดยไม่ได้วางแผน",
+      "verified": false,
+      "exampleEn": "The crowd gave a spontaneous round of applause.",
+      "exampleTh": "ผู้ชมปรบมือขึ้นมาเองโดยไม่ได้นัดหมาย",
+      "exampleMark": "spontaneous"
+    },
+    "ielts-reading-0294": {
+      "thai": "เกี่ยวกับการหายใจ",
+      "verified": false,
+      "exampleEn": "Smoking can cause serious respiratory problems.",
+      "exampleTh": "การสูบบุหรี่ทำให้เกิดปัญหาระบบหายใจร้ายแรง",
+      "exampleMark": "respiratory"
+    },
+    "ielts-reading-0295": {
+      "thai": "เกี่ยวกับการขยายหรือหดตัวของหลอดเลือด",
+      "verified": false,
+      "exampleEn": "Vasomotor changes can make the skin turn red.",
+      "exampleTh": "การเปลี่ยนแปลงของหลอดเลือดอาจทำให้ผิวแดง",
+      "exampleMark": "Vasomotor"
+    },
+    "ielts-reading-0296": {
+      "thai": "เมดัลลา (ส่วนของก้านสมอง)",
+      "verified": false,
+      "exampleEn": "The medulla controls breathing and heart rate.",
+      "exampleTh": "เมดัลลาควบคุมการหายใจและอัตราการเต้นของหัวใจ",
+      "exampleMark": "medulla"
+    },
+    "ielts-reading-0297": {
+      "thai": "(ทารก) ไม่มีสมองส่วนบนโดยกำเนิด",
+      "verified": false,
+      "exampleEn": "An anencephalic baby is born without parts of the brain.",
+      "exampleTh": "ทารกที่เกิดมาไม่มีสมองส่วนบนบางส่วนจะเรียกว่า anencephalic",
+      "exampleMark": "anencephalic"
+    },
+    "ielts-reading-0298": {
+      "thai": "สมองส่วนเมดัลลาออบลองกาตา",
+      "verified": false,
+      "exampleEn": "The medulla oblongata connects the brain to the spinal cord.",
+      "exampleTh": "เมดัลลาออบลองกาตาเชื่อมสมองกับไขสันหลัง",
+      "exampleMark": "oblongata"
+    },
+    "ielts-reading-0299": {
+      "thai": "สิ่งเร้า",
+      "verified": false,
+      "exampleEn": "Babies respond to light and other stimuli.",
+      "exampleTh": "ทารกตอบสนองต่อแสงและสิ่งเร้าอื่นๆ",
+      "exampleMark": "stimuli"
+    },
+    "ielts-reading-0300": {
+      "thai": "ติดต่อได้, ติดกันได้",
+      "verified": false,
+      "exampleEn": "Yawning is contagious, so one person starts and others follow.",
+      "exampleTh": "การหาวติดต่อกันได้ คนหนึ่งเริ่มแล้วคนอื่นก็ตาม",
+      "exampleMark": "contagious"
+    },
+    "ielts-reading-0301": {
+      "thai": "เหนือกว่า, ดีกว่า",
+      "verified": false,
+      "exampleEn": "This phone has a superior camera to the old one.",
+      "exampleTh": "โทรศัพท์เครื่องนี้มีกล้องที่ดีกว่าเครื่องเก่า",
+      "exampleMark": "superior"
+    },
+    "ielts-reading-0302": {
+      "thai": "ยืนยัน, ตอบรับ",
+      "verified": false,
+      "exampleEn": "The committee gave an affirmative answer.",
+      "exampleTh": "คณะกรรมการให้คำตอบรับ",
+      "exampleMark": "affirmative"
+    }
+  }
+}

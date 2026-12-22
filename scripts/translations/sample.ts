@@ -8,6 +8,7 @@
  */
 import { createHash } from 'node:crypto'
 import { BUILT_IN_DECKS } from '../../src/lib/decks/builtInDecks.ts'
+import { matchesDeckFilter } from '../../src/lib/decks/matchesDeckFilter.ts'
 import type { TranslationEntry, TranslationMap } from '../../src/types/translation.ts'
 import type { VocabEntry } from '../../src/types/vocab.ts'
 
@@ -65,7 +66,7 @@ export function drawSample(
   const groups = BUILT_IN_DECKS.map(({ name, filter }) => ({
     title: name,
     rows: pick(
-      open.filter(({ entry }) => entry.list === filter.list && filter.levels.includes(entry.level)),
+      open.filter(({ entry }) => matchesDeckFilter(entry, filter)),
       String(seed),
       perGroup,
     ),

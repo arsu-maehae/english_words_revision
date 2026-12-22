@@ -13,9 +13,20 @@ const found = import.meta.glob<string>('../../data/local/*/pack.json', {
   eager: true,
 })
 
+/**
+ * Pack file paths in the order of their pack ids (the folder names), so that
+ * "ielts" comes before "ielts-reading": sorting whole paths would put "-" before "/".
+ */
+export const sortPackPaths = (paths: readonly string[]): string[] => {
+  const folder = (path: string) => path.split('/').at(-2) ?? path
+  return [...paths].sort((a, b) => {
+    const [x, y] = [folder(a), folder(b)]
+    return x < y ? -1 : x > y ? 1 : 0
+  })
+}
+
 /** The URLs of the packs built into this copy of the app, in a fixed order. */
-export const localPackUrls: readonly string[] = Object.keys(found)
-  .sort()
+export const localPackUrls: readonly string[] = sortPackPaths(Object.keys(found))
   .map((path) => found[path] ?? '')
   .filter((url) => url !== '')
 

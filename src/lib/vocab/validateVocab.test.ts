@@ -35,6 +35,9 @@ describe('validateVocab', () => {
     ['list that is not a string', (e) => (e.list = 4000), /"list"/],
     ['non-string sense', (e) => (e.sense = 5), /"sense"/],
     ['non-string note', (e) => (e.note = 5), /"note"/],
+    ['empty review note', (e) => (e.reviewNote = ''), /"reviewNote"/],
+    ['non-string review note', (e) => (e.reviewNote = 5), /"reviewNote"/],
+    ['an empty level', (e) => (e.level = ''), /"level"/],
     ['flags not an array', (e) => (e.flags = 'x'), /"flags"/],
     ['non-string flag', (e) => (e.flags = [1]), /"flags"/],
   ]
@@ -43,6 +46,15 @@ describe('validateVocab', () => {
     mutate(entries[1] ?? {})
     expect(() => validateVocab(entries, 2)).toThrow(message)
     expect(() => validateVocab(entries, 2)).toThrow(/entry 1 /)
+  })
+
+  it('accepts an entry with no level, and a review note, as a pack may have', () => {
+    const entry: Record<string, unknown> = { ...makeEntry({ id: 'extra-0001', list: 'extra' }) }
+    delete entry.level
+    entry.reviewNote = 'plural of something'
+    const loaded = validateVocab([entry], 1)
+    expect(loaded.byId.get('extra-0001')).not.toHaveProperty('level')
+    expect(loaded.byId.get('extra-0001')?.reviewNote).toBe('plural of something')
   })
 
   it('accepts the entry of a local pack: its own list, a sense, and the phrase part of speech', () => {

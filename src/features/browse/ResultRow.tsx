@@ -72,9 +72,7 @@ export default function ResultRow({
             </span>
           )}
         </span>
-        <span>
-          <LevelBadge level={word.level} />
-        </span>
+        <span>{word.level !== undefined && <LevelBadge level={word.level} />}</span>
         <span
           lang="th"
           className="min-w-0 flex-1 text-sm break-words text-slate-700 dark:text-slate-300"

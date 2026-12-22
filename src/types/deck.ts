@@ -17,7 +17,8 @@ export interface CustomDeck {
 export interface BuiltInDeck {
   id: string
   name: string
-  filter: { list: ListId; levels: Level[] }
+  /** `levels` left out means every entry of the list, whatever its level. */
+  filter: { list: ListId; levels?: Level[] }
 }
 
 export type Deck = BuiltInDeck | CustomDeck

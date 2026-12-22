@@ -1,0 +1,52 @@
+[
+  {
+    "match": {
+      "no": 107,
+      "word": "hyperlethal disease"
+    },
+    "set": {
+      "pos": ""
+    },
+    "reason": "the owner's list: a multi-word entry is a phrase, not a noun"
+  },
+  {
+    "match": {
+      "no": 137,
+      "word": "sabre-toothed cat"
+    },
+    "set": {
+      "pos": ""
+    },
+    "reason": "the owner's list: a multi-word entry is a phrase, not a noun"
+  },
+  {
+    "match": {
+      "no": 147,
+      "word": "nucleus accumbens"
+    },
+    "set": {
+      "pos": ""
+    },
+    "reason": "the owner's list: a multi-word entry is a phrase, not a noun"
+  },
+  {
+    "match": {
+      "no": 226,
+      "word": "alpine lakes"
+    },
+    "set": {
+      "pos": ""
+    },
+    "reason": "the owner's list: a multi-word entry is a phrase, not a noun"
+  },
+  {
+    "match": {
+      "no": 255,
+      "word": "moon landing"
+    },
+    "set": {
+      "pos": ""
+    },
+    "reason": "the owner's list: a multi-word entry is a phrase, not a noun"
+  }
+]

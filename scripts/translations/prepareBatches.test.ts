@@ -30,7 +30,7 @@ describe('prepareBatches', () => {
 
   it('orders list 3000 before 5000, then level A1 -> C1, then word', () => {
     const [batch] = prepareBatches(vocab, 100)
-    expect(batch?.entries.map((e) => `${e.list} ${e.level} ${e.word}`)).toEqual([
+    expect(batch?.entries.map((e) => `${e.list} ${e.level ?? ''} ${e.word}`)).toEqual([
       '3000 A1 apple',
       '3000 A1 résumé',
       '3000 A1 zebra',

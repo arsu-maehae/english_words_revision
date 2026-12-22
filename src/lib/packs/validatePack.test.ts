@@ -11,10 +11,23 @@ describe('validatePack', () => {
     expect(result.decks[0]?.filter).toEqual({ list: 'extra', levels: ['C1'] })
   })
 
+  it('accepts a pack whose deck has no levels and whose entries have none', () => {
+    const pack = makePack('extra', 2, {
+      decks: [{ id: 'extra', name: 'Extra', filter: { list: 'extra' } }],
+    })
+    pack.vocab = pack.vocab.map((entry) => {
+      const { level: _level, ...rest } = entry
+      return rest
+    })
+    const result = validatePack(JSON.parse(JSON.stringify(pack)))
+    expect(result.decks[0]?.filter).toEqual({ list: 'extra' })
+    expect(result.vocab.every((entry) => entry.level === undefined)).toBe(true)
+  })
+
   interface RawDeck {
     id?: unknown
     name?: unknown
-    filter: { list: unknown; levels: unknown }
+    filter: { list: unknown; levels?: unknown }
   }
   interface Raw {
     format: unknown
@@ -121,7 +134,7 @@ describe('validatePack', () => {
       (p) => {
         p.decks = [deck({ filter: { levels: ['Z9'] } })]
       },
-      /known levels/,
+      /known ones/,
     ],
     [
       'a deck with no name',

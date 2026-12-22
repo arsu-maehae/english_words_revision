@@ -130,6 +130,7 @@ export const en = {
   'word.pos': 'Part of speech',
   'word.note': 'Sense note',
   'word.sense': 'Sense',
+  'word.reviewNote': 'Your note',
   'word.also': 'also',
   'word.sourceForm': 'As in the source list',
   'word.id': 'Word ID',
@@ -305,6 +306,8 @@ export const en = {
     'The IELTS C1 word list (1,000 words) is credited to Interpass (interpass.in.th). It is not covered by this project’s MIT licence. Its Thai meanings are AI-assisted and have not been checked by a person. It will be removed on request.',
   'settings.about.ieltsExamples':
     'The example sentences of the IELTS C1 words are AI-written and have not been verified by a person. They may contain errors.',
+  'settings.about.creditReading':
+    'The One-Ielts word list (302 words) is the repository owner’s own word list from IELTS reading practice. Its Thai meanings and example sentences are AI-written and have not been verified by a person. They may contain errors.',
   'settings.about.source': 'Source code on GitHub',
   'settings.about.version': 'Version {version}',
   'settings.danger': 'Danger zone',

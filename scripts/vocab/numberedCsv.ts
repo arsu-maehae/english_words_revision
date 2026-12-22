@@ -1,6 +1,9 @@
 /**
- * The "numbered CSV" format of a local data pack: columns no, word, pos, sense,
- * thai, level, source (see docs/local-packs.md).
+ * The "numbered CSV" formats of a local data pack (see docs/local-packs.md):
+ * - `classic`: columns no, word, pos, sense, thai, level, source;
+ * - `examples`: columns no, word, pos, meaning_th, example_en, example_th, note,
+ *   source. It has no level and no sense, brings an example sentence for every
+ *   word, and keeps each word once.
  *
  * It has its own small pipeline, apart from the Oxford one, because such a
  * source numbers its rows, carries its own Thai, and writes parts of speech out
@@ -24,8 +27,10 @@ import {
   type PartOfSpeech,
   type VocabEntry,
 } from '../../src/types/vocab.ts'
+import { splitByMark } from '../../src/lib/review/highlight.ts'
 import { cleanWord } from './cleanWord.ts'
 import { DataError } from './errors.ts'
+import { generateMark } from './exampleMark.ts'
 import { formsOf, spokenText, type Forms } from './forms.ts'
 import type { InvalidRow } from './types.ts'
 
@@ -39,6 +44,19 @@ export const NUMBERED_CSV_HEADER = [
   'source',
 ] as const
 
+export const EXAMPLE_CSV_HEADER = [
+  'no',
+  'word',
+  'pos',
+  'meaning_th',
+  'example_en',
+  'example_th',
+  'note',
+  'source',
+] as const
+
+export type CsvLayout = 'classic' | 'examples'
+
 /** What the format needs to know about the pack it reads. */
 export interface NumberedCsvOptions {
   /** For messages. */
@@ -47,6 +65,8 @@ export interface NumberedCsvOptions {
   list: string
   /** Ids are `${idPrefix}-${no}`, `no` padded to four digits. */
   idPrefix: string
+  /** The columns of the file. Default `classic`. */
+  layout?: CsvLayout
 }
 
 /** A row of the source file, checked but not yet corrected. */
@@ -59,15 +79,36 @@ export interface NumberedRow {
   pos: string
   sense: string
   thai: string
-  level: Level
+  /** None in the `examples` layout. */
+  level?: Level
   source: string
+  /** The `examples` layout only. */
+  exampleEn?: string
+  exampleTh?: string
+  note?: string
 }
 
 export interface NumberedOverride {
   match: { no: number; word: string }
   /** `pos` and `sense` correct the source; the others replace a generated form. */
-  set: { pos?: string; sense?: string; display?: string; also?: string[]; speech?: string }
+  set: {
+    pos?: string
+    sense?: string
+    display?: string
+    also?: string[]
+    speech?: string
+    exampleMark?: string
+  }
   reason: string
+}
+
+/** A cell the build left out, with why. */
+export interface IgnoredCell {
+  no: number
+  word: string
+  column: string
+  value: string
+  why: string
 }
 
 export interface AppliedOverride {
@@ -84,6 +125,8 @@ export interface NumberedBuild {
   applied: AppliedOverride[]
   rowsRead: number
   sources: string[]
+  /** Cells that were not usable and were left out (the file itself is not changed). */
+  ignored: IgnoredCell[]
 }
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
@@ -96,14 +139,20 @@ export const numberedId = (idPrefix: string, no: number): string =>
   `${idPrefix}-${String(no).padStart(4, '0')}`
 
 /** Read the file. Invalid rows are collected, never dropped silently. */
+/** What a spreadsheet writes into a cell whose formula failed ("#NAME?", "#REF!"). */
+const SPREADSHEET_ERROR = /^#(?:NAME\?|REF!|VALUE!|N\/A|DIV\/0!|NULL!|NUM!)$/i
+
 export function parseNumberedCsv(
   text: string,
   fileName: string,
+  layout: CsvLayout = 'classic',
 ): {
   rows: NumberedRow[]
   invalid: InvalidRow[]
   rowsRead: number
+  ignored: IgnoredCell[]
 } {
+  const header = layout === 'examples' ? EXAMPLE_CSV_HEADER : NUMBERED_CSV_HEADER
   const result = Papa.parse<Record<string, string>>(text.startsWith('﻿') ? text.slice(1) : text, {
     header: true,
     skipEmptyLines: 'greedy',
@@ -116,50 +165,82 @@ export function parseNumberedCsv(
     throw new DataError(`Malformed CSV ${fileName}${where}: ${firstError.message}`)
   }
   const fields = result.meta.fields ?? []
-  if (fields.join(',') !== NUMBERED_CSV_HEADER.join(',')) {
+  if (fields.join(',') !== header.join(',')) {
     throw new DataError(
-      `Unexpected header in ${fileName}: got "${fields.join(',')}", expected "${NUMBERED_CSV_HEADER.join(',')}"`,
+      `Unexpected header in ${fileName}: got "${fields.join(',')}", expected "${header.join(',')}"`,
     )
   }
 
   const rows: NumberedRow[] = []
   const invalid: InvalidRow[] = []
+  const ignored: IgnoredCell[] = []
   const seenNo = new Set<number>()
+  const seenWord = new Map<string, number>()
   result.data.forEach((fieldsOfRow, index) => {
     const row = index + 1
-    const get = (name: (typeof NUMBERED_CSV_HEADER)[number]) => fieldsOfRow[name] ?? ''
+    const get = (name: string) => fieldsOfRow[name] ?? ''
     const no = /^\d+$/.test(get('no')) ? Number(get('no')) : 0
-    const level = get('level')
 
+    const withExamples = layout === 'examples'
+    const thai = withExamples ? get('meaning_th') : get('thai')
+    const level = get('level')
     let problem: string | undefined
     if (no < 1) problem = `"no" is not a positive whole number: "${get('no')}"`
     else if (seenNo.has(no)) problem = `"no" ${String(no)} appears twice`
     else if (get('word') === '') problem = 'empty word'
-    else if (!isLevel(level)) problem = `invalid level "${level}" (expected ${LEVELS.join('/')})`
-    else if (get('thai') === '') problem = 'empty thai'
-    else if (!hasThaiCharacters(get('thai'))) problem = 'thai has no Thai characters'
+    else if (!withExamples && !isLevel(level)) {
+      problem = `invalid level "${level}" (expected ${LEVELS.join('/')})`
+    } else if (thai === '') problem = withExamples ? 'empty meaning_th' : 'empty thai'
+    else if (!hasThaiCharacters(thai)) {
+      problem = `${withExamples ? 'meaning_th' : 'thai'} has no Thai characters`
+    } else if (withExamples) {
+      const key = get('word').toLowerCase()
+      const other = seenWord.get(key)
+      if (other !== undefined) problem = `the word "${get('word')}" is also no ${String(other)}`
+      else if (get('pos') === '') problem = 'empty pos'
+      else if (get('example_en') === '') problem = 'empty example_en'
+      else if (get('example_th') === '') problem = 'empty example_th'
+      else if (!hasThaiCharacters(get('example_th'))) {
+        problem = 'example_th has no Thai characters'
+      }
+    }
 
-    if (problem !== undefined || !isLevel(level)) {
-      invalid.push({ list: '', row, reason: problem ?? 'invalid row', fields: fieldsOfRow })
+    if (problem !== undefined) {
+      invalid.push({ list: '', row, reason: problem, fields: fieldsOfRow })
       return
     }
     seenNo.add(no)
+    seenWord.set(get('word').toLowerCase(), no)
+    const base = { no, row, word: get('word'), pos: get('pos'), thai, source: get('source') }
+    if (!withExamples) {
+      if (!isLevel(level)) return
+      rows.push({ ...base, sense: get('sense'), level })
+      return
+    }
+    let note = get('note')
+    if (SPREADSHEET_ERROR.test(note)) {
+      ignored.push({
+        no,
+        word: get('word'),
+        column: 'note',
+        value: note,
+        why: 'a spreadsheet error, not a note',
+      })
+      note = ''
+    }
     rows.push({
-      no,
-      row,
-      word: get('word'),
-      pos: get('pos'),
-      sense: get('sense'),
-      thai: get('thai'),
-      level,
-      source: get('source'),
+      ...base,
+      sense: '',
+      exampleEn: get('example_en'),
+      exampleTh: get('example_th'),
+      ...(note === '' ? {} : { note }),
     })
   })
-  return { rows, invalid, rowsRead: result.data.length }
+  return { rows, invalid, rowsRead: result.data.length, ignored }
 }
 
 const SOURCE_KEYS = ['pos', 'sense']
-const SETTABLE = [...SOURCE_KEYS, 'display', 'also', 'speech']
+const SETTABLE = [...SOURCE_KEYS, 'display', 'also', 'speech', 'exampleMark']
 
 /** Check the shape of a pack's overrides file. */
 export function parseNumberedOverrides(json: unknown): NumberedOverride[] {
@@ -183,7 +264,9 @@ export function parseNumberedOverrides(json: unknown): NumberedOverride[] {
     for (const [key, value] of entries) {
       const isList = Array.isArray(value) && value.every((item) => typeof item === 'string')
       if (
-        key === 'also' ? !isList : typeof value !== 'string' || (value === '' && key === 'speech')
+        key === 'also'
+          ? !isList
+          : typeof value !== 'string' || (value === '' && ['speech', 'exampleMark'].includes(key))
       ) {
         throw new DataError(`${where}: "set.${key}" has the wrong type`)
       }
@@ -277,7 +360,7 @@ export function buildNumberedCsv(
   overrides: readonly NumberedOverride[],
   options: NumberedCsvOptions,
 ): NumberedBuild {
-  const parsed = parseNumberedCsv(text, options.fileName)
+  const parsed = parseNumberedCsv(text, options.fileName, options.layout)
   const { rows, applied } = applyNumberedOverrides(parsed.rows, overrides, options.fileName)
   const invalid = [...parsed.invalid]
   const entries: VocabEntry[] = []
@@ -296,6 +379,27 @@ export function buildNumberedCsv(
       continue
     }
     const id = numberedId(options.idPrefix, row.no)
+    // The span to highlight: found from the sentence, unless an override gives it.
+    let exampleMark: string | undefined
+    if (row.exampleEn !== undefined) {
+      const found = generateMark(row.exampleEn, word)
+      const given = applied.find(
+        ({ override }) => override.match.no === row.no && override.set.exampleMark !== undefined,
+      )?.override
+      if (given?.set.exampleMark !== undefined && given.set.exampleMark === found) {
+        throw new DataError(`${labelOf(given)} changes nothing: the rules already give this`)
+      }
+      exampleMark = given?.set.exampleMark ?? found
+      if (exampleMark === undefined || splitByMark(row.exampleEn, exampleMark) === undefined) {
+        invalid.push({
+          list: options.list,
+          row: row.row,
+          reason: `the example does not use "${word}" (or the highlighted span is not in it)`,
+          fields: { no: String(row.no), word: row.word, example_en: row.exampleEn },
+        })
+        continue
+      }
+    }
     const forms = applied
       .filter(({ override, before }) => {
         const { display, also, speech } = override.set
@@ -307,15 +411,22 @@ export function buildNumberedCsv(
       word,
       pos,
       posRaw: row.pos,
-      level: row.level,
+      ...(row.level === undefined ? {} : { level: row.level }),
       list: options.list,
       ...(row.sense === '' ? {} : { sense: row.sense }),
       ...(forms.display === word ? {} : { display: forms.display }),
       ...(forms.also.length === 0 ? {} : { also: forms.also }),
       ...(forms.speech === forms.display ? {} : { speech: forms.speech }),
+      ...(row.note === undefined ? {} : { reviewNote: row.note }),
       flags: [],
     })
-    translations[id] = { thai: row.thai, verified: false }
+    translations[id] = {
+      thai: row.thai,
+      verified: false,
+      ...(row.exampleEn === undefined ? {} : { exampleEn: row.exampleEn }),
+      ...(row.exampleTh === undefined ? {} : { exampleTh: row.exampleTh }),
+      ...(exampleMark === undefined ? {} : { exampleMark }),
+    }
   }
 
   return {
@@ -325,6 +436,7 @@ export function buildNumberedCsv(
     applied,
     rowsRead: parsed.rowsRead,
     sources: [...new Set(rows.map((row) => row.source))].sort(),
+    ignored: parsed.ignored,
   }
 }
 
@@ -375,6 +487,13 @@ export function buildNumberedReport(
         JSON.stringify(override.set),
         override.reason,
       ]),
+    )
+  }
+  if (result.ignored.length > 0) {
+    out.push(`## Cells left out (${String(result.ignored.length)})`, '')
+    table(
+      ['no', 'word', 'column', 'value', 'why'],
+      result.ignored.map((cell) => [String(cell.no), cell.word, cell.column, cell.value, cell.why]),
     )
   }
   if (result.invalid.length > 0) {

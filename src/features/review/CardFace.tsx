@@ -56,7 +56,7 @@ export default function CardFace({ view, onSpeak, onReveal }: CardFaceProps) {
   const meta = (
     <p className="flex flex-wrap items-center justify-center gap-2 text-sm text-slate-500 dark:text-slate-400">
       <span>{word.pos.map((pos) => t(posKey(pos))).join(' · ')}</span>
-      <LevelBadge level={word.level} />
+      {word.level !== undefined && <LevelBadge level={word.level} />}
     </p>
   )
   const shown = shownForm(word)

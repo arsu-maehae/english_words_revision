@@ -1,5 +1,5 @@
 import type { BuiltInDeck, CustomDeck } from '../../types/deck.ts'
-import { makeEntries, makeVocab } from '../vocab/testFixtures.ts'
+import { makeEntries, makeEntry, makeVocab } from '../vocab/testFixtures.ts'
 import { getDeckWordIds } from './deckWordIds.ts'
 
 const vocab = makeVocab([
@@ -64,5 +64,24 @@ describe('getDeckWordIds: custom decks', () => {
 
   it('handles an empty deck', () => {
     expect(getDeckWordIds(custom([]), vocab)).toEqual([])
+  })
+})
+
+describe('getDeckWordIds: a list with no levels', () => {
+  const noLevel = makeEntry({ id: 'own-0001', word: 'ownone', list: 'own', level: undefined })
+  const noLevel2 = makeEntry({ id: 'own-0002', word: 'owntwo', list: 'own', level: undefined })
+  const mixed = makeVocab([...makeEntries('3000', 'A1', 2), noLevel, noLevel2])
+  const deck = (filter: BuiltInDeck['filter']): BuiltInDeck => ({ id: 'own', name: 'Own', filter })
+
+  it('is every entry of the list when the deck names no levels', () => {
+    expect(getDeckWordIds(deck({ list: 'own' }), mixed)).toEqual(['own-0001', 'own-0002'])
+  })
+
+  it('is not part of a deck that names levels', () => {
+    expect(getDeckWordIds(deck({ list: 'own', levels: ['A1'] }), mixed)).toEqual([])
+  })
+
+  it('does not take other lists', () => {
+    expect(getDeckWordIds(deck({ list: '3000' }), mixed)).toEqual(['3000-A1-0', '3000-A1-1'])
   })
 })

@@ -24,11 +24,12 @@ const root = path.resolve(import.meta.dirname, '..')
  * Adding an id here is a decision about a third party's data: also add its
  * notice to the README and to the About text in Settings.
  */
-export const PUBLIC_PACKS: readonly string[] = ['ielts']
+export const PUBLIC_PACKS: readonly string[] = ['ielts', 'ielts-reading']
 
 /** What the README must say about each public pack (checked below). */
 export const PACK_NOTICES: Readonly<Record<string, readonly string[]>> = {
   ielts: ['interpass.in.th', 'not covered by the MIT'],
+  'ielts-reading': ['One-Ielts', 'own word list', 'AI-written'],
 }
 
 /** Text that must not appear in any tracked file (case does not matter). */
@@ -127,6 +128,10 @@ describe('findViolations', () => {
         file('data/local/ielts/source.csv', 'no,word'),
         file('src/data/local/ielts/pack.json', '{}'),
         file('data/reports/local/ielts.md', '# report'),
+        file('data/local/ielts-reading/pack.json', '{}'),
+        file('data/local/ielts-reading/source.csv', 'no,word'),
+        file('src/data/local/ielts-reading/pack.json', '{}'),
+        file('data/reports/local/ielts-reading.md', '# report'),
       ]),
     ).toEqual([])
   })
@@ -148,6 +153,9 @@ describe('findViolations', () => {
     'src/data/local/other/pack.json',
     'data/reports/local/other.md',
     'data/local/ielts-extra/pack.json',
+    'data/local/ielts-reading-extra/pack.json',
+    'src/data/local/ielts-readings/pack.json',
+    'data/reports/local/ielts-reading-2.md',
   ])('refuses a pack that is not public: %s', (name) => {
     expect(findViolations([file(name, 'harmless')])).toHaveLength(1)
   })

@@ -1,4 +1,4 @@
-import { loadLocalPacks, localPackUrls, resetPacksCache } from './loadPacks.ts'
+import { loadLocalPacks, localPackUrls, resetPacksCache, sortPackPaths } from './loadPacks.ts'
 import { fakeFetch, makePack } from './testFixtures.ts'
 
 beforeEach(resetPacksCache)
@@ -38,5 +38,30 @@ describe('loadLocalPacks', () => {
     expect(Array.isArray(localPackUrls)).toBe(true)
     const none = await loadLocalPacks({ urls: [] })
     expect(none).toEqual({ packs: [], failed: [] })
+  })
+})
+
+describe('sortPackPaths', () => {
+  it('orders by pack id, so a pack comes before the packs whose id starts with its own', () => {
+    const paths = [
+      '../../data/local/ielts-reading/pack.json',
+      '../../data/local/zzz/pack.json',
+      '../../data/local/ielts/pack.json',
+      '../../data/local/aaa/pack.json',
+    ]
+    expect(sortPackPaths(paths).map((path) => path.split('/').at(-2))).toEqual([
+      'aaa',
+      'ielts',
+      'ielts-reading',
+      'zzz',
+    ])
+    // Plain sorting of the paths would not.
+    expect([...paths].sort().map((path) => path.split('/').at(-2))[1]).toBe('ielts-reading')
+  })
+
+  it('does not change the list it is given', () => {
+    const paths = ['b/x/pack.json', 'a/x/pack.json']
+    sortPackPaths(paths)
+    expect(paths).toEqual(['b/x/pack.json', 'a/x/pack.json'])
   })
 })

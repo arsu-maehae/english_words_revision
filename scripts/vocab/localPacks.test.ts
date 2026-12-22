@@ -47,8 +47,66 @@ describe('parsePackConfig', () => {
     ['no source', { source: undefined }],
     ['a bad deck', { deck: { id: 'x', name: 'X', levels: ['Z9'] } }],
     ['rows that are not a number', { expectedRows: '2' }],
+    ['levels that are not a list', { deck: { id: 'x', name: 'X', levels: 'C1' } }],
   ])('refuses %s', (_name, patch) => {
     expect(() => parsePackConfig({ ...ok, ...patch }, 'sample')).toThrow(DataError)
+  })
+})
+
+describe('a pack in the examples format', () => {
+  const CONFIG_EX: PackConfig = {
+    format: 'numbered-csv-examples',
+    id: 'sample',
+    list: 'sample',
+    listLabel: 'Sample list',
+    idPrefix: 'sample-b',
+    source: 'source.csv',
+    expectedRows: 2,
+    deck: { id: 'sample-b', name: 'Sample deck' },
+  }
+  const CSV_EX = [
+    'no,word,pos,meaning_th,example_en,example_th,note,source',
+    '1,zorble,verb,คำหนึ่ง,They zorbled all afternoon.,พวกเขากลิ้งทั้งบ่าย,a hint,Own list',
+    '2,blue frond,noun,คำสอง,A blue frond fell on the path.,ใบไม้สีฟ้าตกบนทาง,,Own list',
+  ].join('\n')
+
+  it('reads the config, with a deck that has no levels', () => {
+    const json = JSON.parse(JSON.stringify(CONFIG_EX)) as Record<string, unknown>
+    expect(parsePackConfig(json, 'sample')).toEqual(CONFIG_EX)
+    expect(parsePackConfig({ ...json, format: 'numbered-csv' }, 'sample').format).toBe(
+      'numbered-csv',
+    )
+  })
+
+  it('builds a pack the app accepts: the deck is the whole list, no entry has a level', () => {
+    const { pack, report } = buildPack(CONFIG_EX, {
+      source: CSV_EX,
+      overrides: [
+        { match: { no: 2, word: 'blue frond' }, set: { pos: '' }, reason: 'a multi-word entry' },
+      ],
+    })
+    const checked = validatePack(JSON.parse(JSON.stringify(pack)))
+    expect(checked.decks).toEqual([
+      { id: 'sample-b', name: 'Sample deck', filter: { list: 'sample' } },
+    ])
+    expect(checked.listLabel).toBe('Sample list')
+    expect(
+      checked.vocab.map((entry) => [entry.id, entry.pos, entry.level, entry.reviewNote]),
+    ).toEqual([
+      ['sample-b-0001', ['verb'], undefined, 'a hint'],
+      ['sample-b-0002', ['phrase'], undefined, undefined],
+    ])
+    expect(checked.translations['sample-b-0002']).toMatchObject({
+      exampleEn: 'A blue frond fell on the path.',
+      exampleMark: 'blue frond',
+    })
+    expect(report).toContain('Data pack: sample')
+  })
+
+  it('fails when the number of rows is not the one promised', () => {
+    expect(() => buildPack({ ...CONFIG_EX, expectedRows: 9 }, { source: CSV_EX })).toThrow(
+      /expected 9 data rows but found 2/,
+    )
   })
 })
 

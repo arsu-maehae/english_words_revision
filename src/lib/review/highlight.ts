@@ -6,6 +6,12 @@ export interface TextPart {
 
 const escapeRegExp = (text: string) => text.replaceAll(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
+/** What `base`, one lower-case word of a headword, may look like in a sentence (the rule below). */
+export const headwordPattern = (base: string): string =>
+  base.length >= 4
+    ? `${escapeRegExp(base.slice(0, 4))}[\\p{L}\\p{M}'’-]*`
+    : `(?:${escapeRegExp(base)}(?:s|es|ed|d|ing)?${base.endsWith('e') ? `|${escapeRegExp(base.slice(0, -1))}ing` : ''})`
+
 /**
  * Split an example sentence into plain and highlighted parts, highlighting the
  * headword or an inflection of it. Same idea as the translation checker:
@@ -22,11 +28,7 @@ export function splitByHeadword(text: string, headword: string): TextPart[] {
     .split(',')
     .map((variant) => variant.trim().toLowerCase().split(/\s+/)[0] ?? '')
     .filter((base) => base !== '')
-    .map((base) =>
-      base.length >= 4
-        ? `${escapeRegExp(base.slice(0, 4))}[\\p{L}\\p{M}'’-]*`
-        : `(?:${escapeRegExp(base)}(?:s|es|ed|d|ing)?${base.endsWith('e') ? `|${escapeRegExp(base.slice(0, -1))}ing` : ''})`,
-    )
+    .map(headwordPattern)
   if (patterns.length === 0) return text === '' ? [] : [{ text, highlight: false }]
 
   const regex = new RegExp(`(?<![\\p{L}\\p{N}])(?:${patterns.join('|')})(?![\\p{L}\\p{N}])`, 'giu')

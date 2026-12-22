@@ -32,7 +32,11 @@ export default function AboutSection() {
 
   // The deployed site includes the published IELTS pack (docs/local-packs.md),
   // whose licence differs from the code's, so its notice shows whenever it is loaded.
-  const hasIelts = vocab.status === 'ready' && vocab.data.packs.some((pack) => pack.id === 'ielts')
+  const hasPack = (id: string) =>
+    vocab.status === 'ready' && vocab.data.packs.some((pack) => pack.id === id)
+  const hasIelts = hasPack('ielts')
+  // The owner's own list: no third-party credit, but its Thai and examples are AI-written.
+  const hasReading = hasPack('ielts-reading')
 
   return (
     <Section title={t('settings.about')}>
@@ -53,6 +57,11 @@ export default function AboutSection() {
           <p>{t('settings.about.creditIelts')}</p>
           <p>{t('settings.about.ieltsExamples')}</p>
         </div>
+      )}
+      {hasReading && (
+        <p className="text-sm text-slate-600 dark:text-slate-400">
+          {t('settings.about.creditReading')}
+        </p>
       )}
       <p className="text-sm">
         <a

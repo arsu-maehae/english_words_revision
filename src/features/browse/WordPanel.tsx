@@ -172,7 +172,7 @@ export default function WordPanel({
               <AlsoForms forms={word.also} />
               <div className="mt-1 flex flex-wrap items-center gap-2 text-sm text-slate-500 dark:text-slate-400">
                 <span>{posNames.join(' · ')}</span>
-                <LevelBadge level={word.level} />
+                {word.level !== undefined && <LevelBadge level={word.level} />}
                 <StatusIcons
                   verified={entry?.verified === true}
                   edited={edit !== undefined}
@@ -269,11 +269,14 @@ export default function WordPanel({
             <Field label={t('word.sourceForm')} value={word.word} lang="en" />
           )}
           <Field label={t('word.list')} value={listLabel} />
-          <Field label={t('word.level')} value={word.level} />
+          {word.level !== undefined && <Field label={t('word.level')} value={word.level} />}
           <Field label={t('word.pos')} value={posNames.join(' · ')} />
           <Field label={t('word.note')} value={word.note ?? '—'} lang="en" />
           {word.sense !== undefined && (
             <Field label={t('word.sense')} value={word.sense} lang="en" />
+          )}
+          {word.reviewNote !== undefined && (
+            <Field label={t('word.reviewNote')} value={word.reviewNote} lang="en" />
           )}
           {word.flags.length > 0 && <Field label={t('word.flags')} value={word.flags.join(', ')} />}
           <Field label={t('word.id')} value={word.id} />

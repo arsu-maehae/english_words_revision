@@ -120,3 +120,24 @@ describe('a card with no example', () => {
     expect(container.querySelector('mark')).toBeNull()
   })
 })
+
+describe('a card of a list with no level', () => {
+  const noLevel = (extra: Partial<VocabEntry> = {}) =>
+    makeEntry({ word: 'zig', level: undefined, ...extra })
+
+  it('shows the part of speech and no level badge', () => {
+    const { container } = show(noLevel(), entryWith())
+    expect(screen.getByText('noun')).toBeInTheDocument()
+    expect(container.querySelector('[aria-label^="Level"]')).toBeNull()
+  })
+
+  it('still shows the level badge of a word that has one', () => {
+    const { container } = show(makeEntry({ word: 'zig', level: 'B2' }), entryWith())
+    expect(container.querySelector('[aria-label="Level B2"]')).not.toBeNull()
+  })
+
+  it('keeps the review note off the card, front and back', () => {
+    const { container } = show(noLevel({ reviewNote: 'could also be a verb' }), entryWith())
+    expect(container).not.toHaveTextContent('could also be a verb')
+  })
+})

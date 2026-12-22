@@ -42,7 +42,11 @@ data/review/
 data/local/*
 src/data/local/*
 data/reports/local/*
-# Published on purpose: the IELTS C1 pack (credited to Interpass in the README).
+# Published on purpose: the IELTS C1 pack (credited to Interpass in the README)
+# and the One-Ielts pack (the owner's own word list).
 !data/local/ielts/
 !src/data/local/ielts/
 !data/reports/local/ielts.md
+!data/local/ielts-reading/
+!src/data/local/ielts-reading/
+!data/reports/local/ielts-reading.md

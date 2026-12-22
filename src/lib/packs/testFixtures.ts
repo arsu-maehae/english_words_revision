@@ -27,6 +27,35 @@ export function makePack(id = 'extra', count = 3, overrides: Partial<LocalPack> 
   }
 }
 
+/**
+ * A pack of a list with no CEFR level: no entry has one and its deck names none.
+ * The first entry carries a review note, the others none.
+ */
+export function makeLevellessPack(id = 'own', count = 3): LocalPack {
+  const base = makePack(id, count)
+  return {
+    ...base,
+    listLabel: `List ${id}`,
+    decks: [{ id, name: `Deck ${id}`, filter: { list: base.list } }],
+    vocab: base.vocab.map((entry, index) => {
+      const { level: _level, ...rest } = entry
+      return index === 0 ? { ...rest, reviewNote: 'my own hint' } : rest
+    }),
+    translations: Object.fromEntries(
+      base.vocab.map((entry) => [
+        entry.id,
+        {
+          thai: 'คำ',
+          verified: false,
+          exampleEn: `We saw the ${entry.word} yesterday.`,
+          exampleTh: 'ประโยคตัวอย่าง',
+          exampleMark: entry.word,
+        },
+      ]),
+    ),
+  }
+}
+
 /** A fetch that serves the given JSON by URL, and 404s otherwise. */
 export function fakeFetch(files: Record<string, unknown>): typeof fetch {
   return (input: string | URL | Request) => {

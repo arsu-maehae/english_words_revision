@@ -1,6 +1,7 @@
 import type { Deck } from '../../types/deck.ts'
 import type { LoadedVocab } from '../vocab/validateVocab.ts'
 import { isBuiltInDeck } from './builtInDecks.ts'
+import { matchesDeckFilter } from './matchesDeckFilter.ts'
 
 /**
  * The word ids in a deck.
@@ -10,9 +11,8 @@ import { isBuiltInDeck } from './builtInDecks.ts'
  */
 export function getDeckWordIds(deck: Deck, vocab: LoadedVocab): string[] {
   if (isBuiltInDeck(deck)) {
-    const { list, levels } = deck.filter
     return vocab.entries
-      .filter((entry) => entry.list === list && levels.includes(entry.level))
+      .filter((entry) => matchesDeckFilter(entry, deck.filter))
       .map((entry) => entry.id)
   }
   return [...new Set(deck.wordIds)].filter((id) => vocab.byId.has(id))

@@ -56,3 +56,16 @@ describe('searchWords', () => {
     expect(search('zzz')).toEqual([])
   })
 })
+
+describe('buildSearchIndex: entries with no level', () => {
+  it('puts the same headword with no level after the levelled ones', () => {
+    const levelled = makeEntry({ id: 'a-1', word: 'zork', level: 'C1', list: 'a' })
+    const none = makeEntry({ id: 'b-1', word: 'zork', level: undefined, list: 'b' })
+    const first = makeEntry({ id: 'c-1', word: 'zork', level: 'A1', list: 'c' })
+    expect(buildSearchIndex([none, levelled, first]).map((item) => item.entry.id)).toEqual([
+      'c-1',
+      'a-1',
+      'b-1',
+    ])
+  })
+})

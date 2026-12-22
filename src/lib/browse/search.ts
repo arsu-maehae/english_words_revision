@@ -1,4 +1,4 @@
-import { LEVELS, type VocabEntry } from '../../types/vocab.ts'
+import { levelRank, type VocabEntry } from '../../types/vocab.ts'
 
 /** One word of the search index, with its headword ready for matching. */
 export interface SearchItem {
@@ -21,7 +21,7 @@ export function buildSearchIndex(entries: readonly VocabEntry[]): SearchItem[] {
     .sort(
       (a, b) =>
         collator.compare(a.key, b.key) ||
-        LEVELS.indexOf(a.entry.level) - LEVELS.indexOf(b.entry.level) ||
+        levelRank(a.entry.level) - levelRank(b.entry.level) ||
         collator.compare(a.entry.id, b.entry.id),
     )
 }

@@ -37,10 +37,15 @@ function problemWith(item: unknown): string | undefined {
     return '"pos" is not a non-empty list of known parts of speech'
   }
   if (typeof item.posRaw !== 'string') return 'has no "posRaw" string'
-  if (!isOneOf(LEVELS, item.level)) return '"level" is not one of A1-C1'
+  if (item.level !== undefined && !isOneOf(LEVELS, item.level)) {
+    return '"level" is not one of A1-C1'
+  }
   if (!isNonEmptyString(item.list)) return '"list" is not a non-empty string'
   if (item.note !== undefined && typeof item.note !== 'string') return '"note" is not a string'
   if (item.sense !== undefined && typeof item.sense !== 'string') return '"sense" is not a string'
+  if (item.reviewNote !== undefined && !isNonEmptyString(item.reviewNote)) {
+    return '"reviewNote" is not text'
+  }
   if (item.display !== undefined && !isNonEmptyString(item.display)) return '"display" is not text'
   if (item.speech !== undefined && !isNonEmptyString(item.speech)) return '"speech" is not text'
   if (item.also !== undefined && !(Array.isArray(item.also) && item.also.every(isNonEmptyString))) {

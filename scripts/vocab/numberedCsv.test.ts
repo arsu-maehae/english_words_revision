@@ -226,3 +226,185 @@ describe('buildNumberedCsv', () => {
     expect(build(csv(row(1, 'a'))).sources).toEqual([SOURCE])
   })
 })
+
+describe('the examples layout', () => {
+  const HEADER_EX = 'no,word,pos,meaning_th,example_en,example_th,note,source'
+  const exRow = (
+    no: number,
+    word: string,
+    {
+      pos = 'noun',
+      thai = 'คำ',
+      en = `The ${word} was seen by all of us.`,
+      th = 'ประโยคตัวอย่าง',
+      note = '',
+    } = {},
+  ) => `${String(no)},${word},${pos},${thai},${en},${th},${note},${SOURCE}`
+  const exCsv = (...rows: string[]) => `${BOM}${[HEADER_EX, ...rows].join('\r\n')}\r\n`
+  const EX_OPTIONS: NumberedCsvOptions = { ...OPTIONS, idPrefix: 'sample-b', layout: 'examples' }
+  const buildEx = (text: string, overrides: readonly NumberedOverride[] = []) =>
+    buildNumberedCsv(text, overrides, EX_OPTIONS)
+
+  it('builds entries with no level and no sense, ids from the number', () => {
+    const built = buildEx(exCsv(exRow(7, 'zorble'), exRow(8, 'plonk', { pos: 'verb' })))
+    expect(built.invalid).toEqual([])
+    expect(built.entries).toEqual([
+      {
+        id: 'sample-b-0007',
+        word: 'zorble',
+        pos: ['noun'],
+        posRaw: 'noun',
+        list: 'sample',
+        flags: [],
+      },
+      {
+        id: 'sample-b-0008',
+        word: 'plonk',
+        pos: ['verb'],
+        posRaw: 'verb',
+        list: 'sample',
+        flags: [],
+      },
+    ])
+    expect(built.entries[0]).not.toHaveProperty('level')
+    expect(built.entries[0]).not.toHaveProperty('sense')
+  })
+
+  it('takes the Thai meaning and the example from the file, and finds the mark', () => {
+    const built = buildEx(
+      exCsv(
+        exRow(1, 'zorble', {
+          thai: 'ความหมาย',
+          en: 'They zorbled all afternoon.',
+          th: 'พวกเขากลิ้งทั้งบ่าย',
+        }),
+      ),
+    )
+    expect(built.translations['sample-b-0001']).toEqual({
+      thai: 'ความหมาย',
+      verified: false,
+      exampleEn: 'They zorbled all afternoon.',
+      exampleTh: 'พวกเขากลิ้งทั้งบ่าย',
+      exampleMark: 'zorbled',
+    })
+  })
+
+  it('keeps the note as a review note, apart from the sense', () => {
+    const built = buildEx(
+      exCsv(exRow(1, 'zorble', { note: 'could also be a verb' }), exRow(2, 'plonk')),
+    )
+    expect(built.entries[0]).toMatchObject({ reviewNote: 'could also be a verb' })
+    expect(built.entries[0]).not.toHaveProperty('note')
+    expect(built.entries[1]).not.toHaveProperty('reviewNote')
+  })
+
+  it('leaves out a note that is a spreadsheet error, and says so', () => {
+    const built = buildEx(
+      exCsv(exRow(4, 'zorble', { note: '#NAME?' }), exRow(5, 'plonk', { note: '#REF!' })),
+    )
+    expect(built.entries.map((entry) => entry.reviewNote)).toEqual([undefined, undefined])
+    expect(built.ignored).toEqual([
+      {
+        no: 4,
+        word: 'zorble',
+        column: 'note',
+        value: '#NAME?',
+        why: 'a spreadsheet error, not a note',
+      },
+      {
+        no: 5,
+        word: 'plonk',
+        column: 'note',
+        value: '#REF!',
+        why: 'a spreadsheet error, not a note',
+      },
+    ])
+    const report = buildNumberedReport(built, { ...EX_OPTIONS, title: 'sample' })
+    expect(report).toContain('## Cells left out (2)')
+    expect(report).toContain('#NAME?')
+  })
+
+  it('makes a multi-word entry a phrase when an override empties its part of speech', () => {
+    const word = 'blue frond'
+    const override: NumberedOverride = {
+      match: { no: 3, word },
+      set: { pos: '' },
+      reason: 'a multi-word entry',
+    }
+    const built = buildEx(exCsv(exRow(3, word, { en: 'A blue frond fell on the path.' })), [
+      override,
+    ])
+    expect(built.entries[0]?.pos).toEqual(['phrase'])
+    expect(built.translations['sample-b-0003']?.exampleMark).toBe('blue frond')
+  })
+
+  it.each([
+    [
+      'a word that appears twice, in any case',
+      [exRow(1, 'zorble'), exRow(2, 'Zorble')],
+      'is also no 1',
+    ],
+    ['no example', [exRow(1, 'zorble', { en: '' })], 'empty example_en'],
+    ['no Thai example', [exRow(1, 'zorble', { th: '' })], 'empty example_th'],
+    [
+      'a Thai example without Thai',
+      [exRow(1, 'zorble', { th: 'sentence' })],
+      'example_th has no Thai',
+    ],
+    ['no Thai meaning', [exRow(1, 'zorble', { thai: '' })], 'empty meaning_th'],
+    [
+      'a Thai meaning without Thai',
+      [exRow(1, 'zorble', { thai: 'meaning' })],
+      'meaning_th has no Thai',
+    ],
+    ['no part of speech', [exRow(1, 'zorble', { pos: '' })], 'empty pos'],
+    [
+      'an unknown part of speech',
+      [exRow(1, 'zorble', { pos: 'thingy' })],
+      'unknown part of speech',
+    ],
+    [
+      'an example that does not use the word',
+      [exRow(1, 'zorble', { en: 'Nothing about it here.' })],
+      'the example does not use "zorble"',
+    ],
+  ])('reports %s as an invalid row', (_name, rows, reason) => {
+    const built = buildEx(exCsv(...rows))
+    expect(built.invalid.map((entry) => entry.reason).join('; ')).toContain(reason)
+    expect(built.invalid.every((entry) => entry.list === 'sample')).toBe(true)
+  })
+
+  it('refuses the other layout’s header, both ways', () => {
+    expect(() => parseNumberedCsv(csv(row(1, 'alpha')), 'x.csv', 'examples')).toThrow(
+      /Unexpected header/,
+    )
+    expect(() => parseNumberedCsv(exCsv(exRow(1, 'zorble')), 'x.csv')).toThrow(/Unexpected header/)
+  })
+
+  it('lets an override give the mark, and fails one the rules already give', () => {
+    const base = exRow(1, 'zorble', { en: 'They zorbled all afternoon.' })
+    const give = (exampleMark: string): NumberedOverride => ({
+      match: { no: 1, word: 'zorble' },
+      set: { exampleMark },
+      reason: 'because',
+    })
+    expect(
+      buildEx(exCsv(base), [give('all afternoon')]).translations['sample-b-0001'],
+    ).toMatchObject({
+      exampleMark: 'all afternoon',
+    })
+    expect(() => buildEx(exCsv(base), [give('zorbled')])).toThrow(/changes nothing/)
+    // A mark that is not in the sentence is an invalid row, not a stored lie.
+    expect(buildEx(exCsv(base), [give('elsewhere')]).invalid[0]?.reason).toContain(
+      'highlighted span',
+    )
+    const raw = (set: unknown) => ({ match: { no: 1, word: 'a' }, set, reason: 'because' })
+    expect(() => parseNumberedOverrides([raw({ exampleMark: '' })])).toThrow(/wrong type/)
+  })
+
+  it('leaves the classic layout as it was: a level is required there', () => {
+    const built = build(csv(row(1, 'alpha', 'verb', '', 'คำ', '')))
+    expect(built.invalid[0]?.reason).toContain('invalid level')
+    expect(build(csv(row(1, 'alpha'))).entries[0]).toMatchObject({ level: 'C1' })
+  })
+})

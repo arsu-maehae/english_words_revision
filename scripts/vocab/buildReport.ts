@@ -17,7 +17,7 @@ function entryRow(entry: VocabEntry): string[] {
     `\`${entry.id}\``,
     entry.word,
     entry.posRaw,
-    entry.level,
+    entry.level ?? '',
     entry.list,
     entry.note ?? '',
     entry.flags.join(', '),

@@ -1,4 +1,4 @@
-import { LEVELS, type VocabEntry } from '../../src/types/vocab.ts'
+import { levelRank, type VocabEntry } from '../../src/types/vocab.ts'
 import type { TodoBatch, TodoEntry } from './types.ts'
 
 export const BATCH_SIZE = 100
@@ -12,7 +12,7 @@ const wordKey = (word: string) => word.normalize('NFD').replace(/\p{M}/gu, '').t
 function compareEntries(a: VocabEntry, b: VocabEntry): number {
   return (
     compareText(a.list, b.list) ||
-    LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) ||
+    levelRank(a.level) - levelRank(b.level) ||
     compareText(wordKey(a.word), wordKey(b.word)) ||
     compareText(a.word, b.word) ||
     compareText(a.id, b.id)
@@ -25,7 +25,7 @@ function toTodoEntry(entry: VocabEntry): TodoEntry {
     word: entry.word,
     pos: entry.pos,
     posRaw: entry.posRaw,
-    level: entry.level,
+    ...(entry.level === undefined ? {} : { level: entry.level }),
     list: entry.list,
     ...(entry.note === undefined ? {} : { note: entry.note }),
   }

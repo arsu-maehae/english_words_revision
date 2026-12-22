@@ -125,6 +125,7 @@ export const th: Dictionary = {
   'word.pos': 'ชนิดของคำ',
   'word.note': 'ความหมายที่หมายถึง',
   'word.sense': 'ความหมายย่อย',
+  'word.reviewNote': 'บันทึกของคุณ',
   'word.also': 'ใช้ได้อีกแบบ',
   'word.sourceForm': 'รูปตามรายการต้นฉบับ',
   'word.id': 'รหัสคำ',
@@ -297,6 +298,8 @@ export const th: Dictionary = {
     'รายการคำ IELTS C1 (1,000 คำ) เครดิตให้ Interpass (interpass.in.th) และไม่อยู่ภายใต้สัญญาอนุญาต MIT ของโปรเจกต์นี้ คำแปลภาษาไทยสร้างด้วย AI ช่วย และยังไม่มีคนตรวจสอบ จะนำออกทันทีเมื่อมีการร้องขอ',
   'settings.about.ieltsExamples':
     'ประโยคตัวอย่างของคำ IELTS C1 เขียนโดย AI และยังไม่มีคนตรวจสอบ อาจมีข้อผิดพลาด',
+  'settings.about.creditReading':
+    'รายการคำ One-Ielts (302 คำ) เป็นรายการคำของเจ้าของที่เก็บโค้ดเอง จากการฝึกอ่าน IELTS คำแปลภาษาไทยและประโยคตัวอย่างเขียนโดย AI และยังไม่มีคนตรวจสอบ อาจมีข้อผิดพลาด',
   'settings.about.source': 'ซอร์สโค้ดบน GitHub',
   'settings.about.version': 'เวอร์ชัน {version}',
   'settings.danger': 'พื้นที่อันตราย',

@@ -74,10 +74,15 @@ export function validatePack(json: unknown): LocalPack {
     if (
       !isRecord(filter) ||
       filter.list !== list ||
-      !Array.isArray(filter.levels) ||
-      !filter.levels.every((level: unknown) => (LEVELS as readonly unknown[]).includes(level))
+      (filter.levels !== undefined &&
+        !(
+          Array.isArray(filter.levels) &&
+          filter.levels.every((level: unknown) => (LEVELS as readonly unknown[]).includes(level))
+        ))
     ) {
-      throw new PackLoadError(`${label} needs a filter on list "${list}" and known levels`)
+      throw new PackLoadError(
+        `${label} needs a filter on list "${list}" and, if it has levels, known ones`,
+      )
     }
     return deck as unknown as LocalPack['decks'][number]
   })

@@ -8,7 +8,7 @@ export interface TodoEntry {
   word: string
   pos: PartOfSpeech[]
   posRaw: string
-  level: Level
+  level?: Level
   list: ListId
   note?: string
 }

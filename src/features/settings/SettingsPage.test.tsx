@@ -309,6 +309,52 @@ describe('about, the IELTS list notice', () => {
   })
 })
 
+describe('about, the One-Ielts list notice', () => {
+  it('is not shown on a site without that pack', async () => {
+    await renderSettings()
+    expect(screen.getByRole('region', { name: 'About' })).not.toHaveTextContent('One-Ielts')
+  })
+
+  it('says it is the owner’s own list, and that its Thai and examples are AI-written, with no credit', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('ielts-reading')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    const about = screen.getByRole('region', { name: 'About' })
+    expect(about).toHaveTextContent('The One-Ielts word list (302 words)')
+    expect(about).toHaveTextContent('own word list from IELTS reading practice')
+    expect(about).toHaveTextContent(
+      'Thai meanings and example sentences are AI-written and have not been verified',
+    )
+    expect(about).not.toHaveTextContent('Interpass')
+    expect(about).not.toHaveTextContent('MIT licence')
+  })
+
+  it('is shown beside the IELTS C1 notice, each only for its own pack', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('ielts'), makePack('ielts-reading')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    const about = screen.getByRole('region', { name: 'About' })
+    expect(about).toHaveTextContent('credited to Interpass')
+    expect(about).toHaveTextContent('The One-Ielts word list')
+  })
+
+  it('is not shown for the IELTS C1 pack alone', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('ielts')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    expect(screen.getByRole('region', { name: 'About' })).not.toHaveTextContent('One-Ielts')
+  })
+})
+
 describe('danger zone', () => {
   async function seed() {
     await db.cards.add(newStoredCard('3000-cat', 'en-th', 0))

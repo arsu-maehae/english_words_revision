@@ -1,0 +1,11 @@
+{
+  "format": "numbered-csv-examples",
+  "id": "ielts-reading",
+  "list": "ielts-reading",
+  "listLabel": "One-Ielts",
+  "idPrefix": "ielts-reading",
+  "source": "source.csv",
+  "overrides": "overrides.json",
+  "expectedRows": 302,
+  "deck": { "id": "ielts-reading", "name": "One-Ielts" }
+}

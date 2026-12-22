@@ -2,6 +2,10 @@
 export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'] as const
 export type Level = (typeof LEVELS)[number]
 
+/** Where a level sorts: A1 first, an entry with no level after them all. */
+export const levelRank = (level: Level | undefined): number =>
+  level === undefined ? LEVELS.length : LEVELS.indexOf(level)
+
 /** The two Oxford lists that ship with the app. */
 export const LISTS = ['3000', '5000'] as const
 
@@ -42,7 +46,8 @@ export interface VocabEntry {
   pos: PartOfSpeech[]
   /** Original part-of-speech text from the CSV, kept for traceability. */
   posRaw: string
-  level: Level
+  /** The CEFR level. Oxford entries all have one; a data pack's may have none. */
+  level?: Level
   list: ListId
   /** Sense note from the CSV, e.g. "money" / "river". */
   note?: string
@@ -58,6 +63,11 @@ export interface VocabEntry {
   display?: string
   also?: string[]
   speech?: string
+  /**
+   * The owner's own hint about the word (a data pack's `note` column). Shown in
+   * the word panel only, never on a card.
+   */
+  reviewNote?: string
   /** Data-quality flags, e.g. "duplicate-no-note". */
   flags: string[]
 }

@@ -23,8 +23,14 @@ import {
 } from './numberedCsv.ts'
 
 /** The `pack.json` of a pack folder. */
+export const PACK_FORMATS = ['numbered-csv', 'numbered-csv-examples'] as const
+export type PackFormat = (typeof PACK_FORMATS)[number]
+
+/** The file layout a format reads. */
+const layoutOf = (format: PackFormat) => (format === 'numbered-csv' ? 'classic' : 'examples')
+
 export interface PackConfig {
-  format: 'numbered-csv'
+  format: PackFormat
   id: string
   list: string
   listLabel: string
@@ -37,7 +43,8 @@ export interface PackConfig {
   examples?: string
   /** When set, the build fails if the file has another number of data rows. */
   expectedRows?: number
-  deck: { id: string; name: string; levels: Level[] }
+  /** `levels` left out: the deck is every entry of the list (a list with no levels). */
+  deck: { id: string; name: string; levels?: Level[] }
 }
 
 const isRecord = (value: unknown): value is Record<string, unknown> =>
@@ -52,8 +59,9 @@ export function parsePackConfig(json: unknown, folder: string): PackConfig {
       throw new DataError(`${where}: "${key}" is missing`)
     return value
   }
-  if (json.format !== 'numbered-csv') {
-    throw new DataError(`${where}: "format" must be "numbered-csv"`)
+  const format = PACK_FORMATS.find((name) => name === json.format)
+  if (format === undefined) {
+    throw new DataError(`${where}: "format" must be one of ${PACK_FORMATS.join(', ')}`)
   }
   const id = text('id')
   if (id !== folder || !/^[a-z0-9][a-z0-9-]*$/.test(id)) {
@@ -64,10 +72,13 @@ export function parsePackConfig(json: unknown, folder: string): PackConfig {
     !isRecord(deck) ||
     typeof deck.id !== 'string' ||
     typeof deck.name !== 'string' ||
-    !Array.isArray(deck.levels) ||
-    !deck.levels.every((level: unknown) => (LEVELS as readonly unknown[]).includes(level))
+    (deck.levels !== undefined &&
+      !(
+        Array.isArray(deck.levels) &&
+        deck.levels.every((level: unknown) => (LEVELS as readonly unknown[]).includes(level))
+      ))
   ) {
-    throw new DataError(`${where}: "deck" needs an "id", a "name" and "levels"`)
+    throw new DataError(`${where}: "deck" needs an "id" and a "name", and its "levels" if any`)
   }
   const { expectedRows, overrides, examples } = json
   if (expectedRows !== undefined && typeof expectedRows !== 'number') {
@@ -80,7 +91,7 @@ export function parsePackConfig(json: unknown, folder: string): PackConfig {
     throw new DataError(`${where}: "examples" must be a file name`)
   }
   return {
-    format: 'numbered-csv',
+    format,
     id,
     list: text('list'),
     listLabel: text('listLabel'),
@@ -89,7 +100,11 @@ export function parsePackConfig(json: unknown, folder: string): PackConfig {
     ...(overrides === undefined ? {} : { overrides }),
     ...(examples === undefined ? {} : { examples }),
     ...(expectedRows === undefined ? {} : { expectedRows }),
-    deck: { id: deck.id, name: deck.name, levels: deck.levels as Level[] },
+    deck: {
+      id: deck.id,
+      name: deck.name,
+      ...(deck.levels === undefined ? {} : { levels: deck.levels as Level[] }),
+    },
   }
 }
 
@@ -144,6 +159,7 @@ export function buildPack(
     fileName: config.source,
     list: config.list,
     idPrefix: config.idPrefix,
+    layout: layoutOf(config.format),
   }
   const overrides = files.overrides === undefined ? [] : parseNumberedOverrides(files.overrides)
   const built = buildNumberedCsv(files.source, overrides, options)
@@ -169,9 +185,16 @@ export function buildPack(
     id: config.id,
     list: config.list,
     listLabel: config.listLabel,
-    decks: [{ ...config.deck, filter: { list: config.list, levels: config.deck.levels } }].map(
-      ({ id, name, filter }) => ({ id, name, filter }),
-    ),
+    decks: [
+      {
+        id: config.deck.id,
+        name: config.deck.name,
+        filter: {
+          list: config.list,
+          ...(config.deck.levels === undefined ? {} : { levels: config.deck.levels }),
+        },
+      },
+    ],
     vocab: built.entries,
     translations,
   })
