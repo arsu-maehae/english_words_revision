@@ -408,3 +408,61 @@ describe('the examples layout', () => {
     expect(build(csv(row(1, 'alpha'))).entries[0]).toMatchObject({ level: 'C1' })
   })
 })
+
+describe('the idioms layout', () => {
+  const HEADER_ID = 'no,idiom,pos,meaning_en,meaning_th,example_en,example_th,note'
+  const idRow = (
+    no: number,
+    idiom: string,
+    {
+      pos = 'phrase',
+      men = 'a made-up meaning',
+      thai = 'คำ',
+      en = `They ${idiom} again today.`,
+      th = 'ประโยคตัวอย่าง',
+      note = '',
+    } = {},
+  ) => `${String(no)},${idiom},${pos},${men},${thai},${en},${th},${note}`
+  const idCsv = (...rows: string[]) => `${BOM}${[HEADER_ID, ...rows].join('\r\n')}\r\n`
+  const ID_OPTIONS: NumberedCsvOptions = { ...OPTIONS, idPrefix: 'sample-c', layout: 'idioms' }
+  const buildId = (text: string) => buildNumberedCsv(text, [], ID_OPTIONS)
+
+  it('keeps the made-up meaning as the sense, with no source and no level', () => {
+    const built = buildId(idCsv(idRow(3, 'zig zag', { men: 'to go left and then right' })))
+    expect(built.invalid).toEqual([])
+    expect(built.entries).toEqual([
+      {
+        id: 'sample-c-0003',
+        word: 'zig zag',
+        pos: ['phrase'],
+        posRaw: 'phrase',
+        list: 'sample',
+        sense: 'to go left and then right',
+        flags: [],
+      },
+    ])
+    expect(buildNumberedReport(built, { ...ID_OPTIONS, title: 'sample' })).not.toContain('Source:')
+  })
+
+  it('takes the part of speech of a single word, and refuses "phrase" for one', () => {
+    const built = buildId(
+      idCsv(idRow(1, 'zork', { pos: 'noun' }), idRow(2, 'plonk', { pos: 'phrase' })),
+    )
+    expect(built.entries.map((entry) => entry.pos)).toEqual([['noun']])
+    expect(built.invalid.map((problem) => problem.reason)).toEqual([
+      expect.stringContaining('"phrase" on a single word'),
+    ])
+  })
+
+  it('refuses a row with no meaning_en', () => {
+    const built = buildId(idCsv(idRow(1, 'zig zag', { men: '' })))
+    expect(built.entries).toEqual([])
+    expect(built.invalid[0]?.reason).toBe('empty meaning_en')
+  })
+
+  it('refuses the examples header, which has no meaning_en and no idiom column', () => {
+    expect(() =>
+      buildId(`${BOM}no,word,pos,meaning_th,example_en,example_th,note,source\r\n`),
+    ).toThrow(DataError)
+  })
+})

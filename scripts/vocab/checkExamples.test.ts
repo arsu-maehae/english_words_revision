@@ -68,6 +68,10 @@ describe('usesHeadword', () => {
     ['zagged a dream', 'zag an ambition/dream, etc.'],
     ['am zagged to', 'be zagged to do sth'],
     ['zigging with', 'zig (over) with zags/zigs, etc.'],
+    // A slot such as "oneself" or "sb" is not a word the sentence must hold.
+    ['was beside himself', 'be beside oneself'],
+    ['stank of', 'stink of sth'],
+    ['bit the dust', 'bite the dust'],
   ])('accepts "%s" for "%s"', (mark, headword) => {
     expect(usesHeadword(mark, headword)).toBe(true)
   })

@@ -19,15 +19,21 @@ import {
   buildNumberedCsv,
   buildNumberedReport,
   parseNumberedOverrides,
+  type CsvLayout,
   type NumberedCsvOptions,
 } from './numberedCsv.ts'
 
 /** The `pack.json` of a pack folder. */
-export const PACK_FORMATS = ['numbered-csv', 'numbered-csv-examples'] as const
+export const PACK_FORMATS = [
+  'numbered-csv',
+  'numbered-csv-examples',
+  'numbered-csv-idioms',
+] as const
 export type PackFormat = (typeof PACK_FORMATS)[number]
 
 /** The file layout a format reads. */
-const layoutOf = (format: PackFormat) => (format === 'numbered-csv' ? 'classic' : 'examples')
+const layoutOf = (format: PackFormat): CsvLayout =>
+  format === 'numbered-csv' ? 'classic' : format === 'numbered-csv-idioms' ? 'idioms' : 'examples'
 
 export interface PackConfig {
   format: PackFormat

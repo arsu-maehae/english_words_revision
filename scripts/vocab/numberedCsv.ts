@@ -4,6 +4,9 @@
  * - `examples`: columns no, word, pos, meaning_th, example_en, example_th, note,
  *   source. It has no level and no sense, brings an example sentence for every
  *   word, and keeps each word once.
+ * - `idioms`: columns no, idiom, pos, meaning_en, meaning_th, example_en,
+ *   example_th, note. Like `examples`, but the headword is an expression, the
+ *   English meaning is kept as the entry's `sense`, and there is no source column.
  *
  * It has its own small pipeline, apart from the Oxford one, because such a
  * source numbers its rows, carries its own Thai, and writes parts of speech out
@@ -55,7 +58,18 @@ export const EXAMPLE_CSV_HEADER = [
   'source',
 ] as const
 
-export type CsvLayout = 'classic' | 'examples'
+export const IDIOM_CSV_HEADER = [
+  'no',
+  'idiom',
+  'pos',
+  'meaning_en',
+  'meaning_th',
+  'example_en',
+  'example_th',
+  'note',
+] as const
+
+export type CsvLayout = 'classic' | 'examples' | 'idioms'
 
 /** What the format needs to know about the pack it reads. */
 export interface NumberedCsvOptions {
@@ -79,10 +93,10 @@ export interface NumberedRow {
   pos: string
   sense: string
   thai: string
-  /** None in the `examples` layout. */
+  /** None in the `examples` and `idioms` layouts. */
   level?: Level
   source: string
-  /** The `examples` layout only. */
+  /** The `examples` and `idioms` layouts only. */
   exampleEn?: string
   exampleTh?: string
   note?: string
@@ -152,7 +166,13 @@ export function parseNumberedCsv(
   rowsRead: number
   ignored: IgnoredCell[]
 } {
-  const header = layout === 'examples' ? EXAMPLE_CSV_HEADER : NUMBERED_CSV_HEADER
+  const header =
+    layout === 'examples'
+      ? EXAMPLE_CSV_HEADER
+      : layout === 'idioms'
+        ? IDIOM_CSV_HEADER
+        : NUMBERED_CSV_HEADER
+  const wordColumn = layout === 'idioms' ? 'idiom' : 'word'
   const result = Papa.parse<Record<string, string>>(text.startsWith('﻿') ? text.slice(1) : text, {
     header: true,
     skipEmptyLines: 'greedy',
@@ -181,23 +201,25 @@ export function parseNumberedCsv(
     const get = (name: string) => fieldsOfRow[name] ?? ''
     const no = /^\d+$/.test(get('no')) ? Number(get('no')) : 0
 
-    const withExamples = layout === 'examples'
+    const withExamples = layout !== 'classic'
     const thai = withExamples ? get('meaning_th') : get('thai')
     const level = get('level')
+    const word = get(wordColumn)
     let problem: string | undefined
     if (no < 1) problem = `"no" is not a positive whole number: "${get('no')}"`
     else if (seenNo.has(no)) problem = `"no" ${String(no)} appears twice`
-    else if (get('word') === '') problem = 'empty word'
+    else if (word === '') problem = `empty ${wordColumn}`
     else if (!withExamples && !isLevel(level)) {
       problem = `invalid level "${level}" (expected ${LEVELS.join('/')})`
     } else if (thai === '') problem = withExamples ? 'empty meaning_th' : 'empty thai'
     else if (!hasThaiCharacters(thai)) {
       problem = `${withExamples ? 'meaning_th' : 'thai'} has no Thai characters`
     } else if (withExamples) {
-      const key = get('word').toLowerCase()
+      const key = word.toLowerCase()
       const other = seenWord.get(key)
-      if (other !== undefined) problem = `the word "${get('word')}" is also no ${String(other)}`
+      if (other !== undefined) problem = `the ${wordColumn} "${word}" is also no ${String(other)}`
       else if (get('pos') === '') problem = 'empty pos'
+      else if (layout === 'idioms' && get('meaning_en') === '') problem = 'empty meaning_en'
       else if (get('example_en') === '') problem = 'empty example_en'
       else if (get('example_th') === '') problem = 'empty example_th'
       else if (!hasThaiCharacters(get('example_th'))) {
@@ -210,8 +232,8 @@ export function parseNumberedCsv(
       return
     }
     seenNo.add(no)
-    seenWord.set(get('word').toLowerCase(), no)
-    const base = { no, row, word: get('word'), pos: get('pos'), thai, source: get('source') }
+    seenWord.set(word.toLowerCase(), no)
+    const base = { no, row, word, pos: get('pos'), thai, source: get('source') }
     if (!withExamples) {
       if (!isLevel(level)) return
       rows.push({ ...base, sense: get('sense'), level })
@@ -221,7 +243,7 @@ export function parseNumberedCsv(
     if (SPREADSHEET_ERROR.test(note)) {
       ignored.push({
         no,
-        word: get('word'),
+        word,
         column: 'note',
         value: note,
         why: 'a spreadsheet error, not a note',
@@ -230,7 +252,7 @@ export function parseNumberedCsv(
     }
     rows.push({
       ...base,
-      sense: '',
+      sense: get('meaning_en'),
       exampleEn: get('example_en'),
       exampleTh: get('example_th'),
       ...(note === '' ? {} : { note }),
@@ -349,6 +371,10 @@ export function numberedPos(raw: string, word: string): PartOfSpeech[] | { probl
       : { problem: 'a single word with no part of speech (add an override)' }
   }
   const parts = raw.split(',').map((part) => part.trim().toLowerCase())
+  // "phrase" says what an empty cell says for a multi-word entry; a single word is never one.
+  if (parts.length === 1 && parts[0] === 'phrase') {
+    return /\s/.test(word) ? ['phrase'] : { problem: '"phrase" on a single word' }
+  }
   const unknown = parts.find((part) => !isCanonical(part))
   if (unknown !== undefined) return { problem: `unknown part of speech "${unknown}"` }
   return [...new Set(parts as PartOfSpeech[])]
@@ -435,7 +461,7 @@ export function buildNumberedCsv(
     invalid: invalid.map((row) => ({ ...row, list: options.list })),
     applied,
     rowsRead: parsed.rowsRead,
-    sources: [...new Set(rows.map((row) => row.source))].sort(),
+    sources: [...new Set(rows.map((row) => row.source))].filter((source) => source !== '').sort(),
     ignored: parsed.ignored,
   }
 }
@@ -470,7 +496,7 @@ export function buildNumberedReport(
     ],
   )
   out.push(
-    `Source: ${result.sources.join('; ')}. Ids are \`${options.idPrefix}-<no>\`, from the file's \`no\` column; the Thai comes from the file and is never marked verified.`,
+    `${result.sources.length === 0 ? '' : `Source: ${result.sources.join('; ')}. `}Ids are \`${options.idPrefix}-<no>\`, from the file's \`no\` column; the Thai comes from the file and is never marked verified.`,
     '',
     `## Overrides (${String(result.applied.length)})`,
     '',

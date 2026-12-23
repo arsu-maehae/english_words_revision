@@ -355,6 +355,34 @@ describe('about, the One-Ielts list notice', () => {
   })
 })
 
+describe('about, the Idiom list notice', () => {
+  it('is not shown without that pack, nor beside the other packs', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('ielts'), makePack('ielts-reading')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    expect(screen.getByRole('region', { name: 'About' })).not.toHaveTextContent('Idiom list')
+  })
+
+  it('says it is an own list whose definitions and examples are AI-written, with no credit', async () => {
+    vi.mocked(useVocab).mockReturnValue({
+      status: 'ready',
+      data: makeVocab(WORDS, [makePack('idioms')]),
+      retry: vi.fn(),
+    })
+    await renderSettings()
+    const about = screen.getByRole('region', { name: 'About' })
+    expect(about).toHaveTextContent('The Idiom list (800 expressions) is an own word list')
+    expect(about).toHaveTextContent(
+      'definitions, translations and examples are AI-written and have not been verified by a human',
+    )
+    expect(about).not.toHaveTextContent('Interpass')
+    expect(about).not.toHaveTextContent('One-Ielts')
+  })
+})
+
 describe('danger zone', () => {
   async function seed() {
     await db.cards.add(newStoredCard('3000-cat', 'en-th', 0))

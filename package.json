@@ -24,6 +24,7 @@
     "test:watch": "vitest",
     "build:vocab": "tsx scripts/build-vocab.ts",
     "examples:check": "tsx scripts/check-examples.ts",
+    "idioms:check": "tsx scripts/check-book-overlap.ts",
     "translations:prepare": "tsx scripts/translations-prepare.ts",
     "translations:build": "tsx scripts/translations-build.ts",
     "translations:apply-edits": "tsx scripts/translations-apply-edits.ts",

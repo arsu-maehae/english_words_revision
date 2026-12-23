@@ -2,22 +2,23 @@
 
 A **pack** is an extra word list that is studied in the same app as a deck of its own, with the same scheduling, statistics, backup and sync. It is built from a source file by `npm run build:vocab`, kept apart from the Oxford data, and loaded by the app when it has been built.
 
-A pack is **private by default**: it stays on the machine that built it and is never committed, pushed or deployed. A pack becomes **public** only on purpose, by being listed in `PUBLIC_PACKS` in `scripts/noPrivateData.test.ts` and un-ignored in `.gitignore`. Two are public today:
+A pack is **private by default**: it stays on the machine that built it and is never committed, pushed or deployed. A pack becomes **public** only on purpose, by being listed in `PUBLIC_PACKS` in `scripts/noPrivateData.test.ts` and un-ignored in `.gitignore`. Three are public today:
 
 | Pack            | What                                                                            | Credit                                                 | Licence                            |
 | --------------- | ------------------------------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------- |
 | `ielts`         | The IELTS C1 word list, 1,000 entries                                           | Interpass ([interpass.in.th](https://interpass.in.th)) | **Not covered by the MIT licence** |
 | `ielts-reading` | "One-Ielts": the owner's own word list from IELTS reading practice, 302 entries | The repository owner, no third party                   | Not from a third party             |
+| `idioms`        | "Idiom": the owner's own word list of common idioms, 800 entries                | The repository owner, no third party                   | Not from a third party             |
 
-The IELTS C1 Thai meanings are AI-assisted and not human-verified, and it is removed on request. The One-Ielts Thai meanings and example sentences are AI-written and not human-verified. The notice is in the README and under Settings → About; the owner of the repository included it at their own risk. Make the same decision, and write the same notices, before you publish any other pack.
+The IELTS C1 Thai meanings are AI-assisted and not human-verified, and it is removed on request. The One-Ielts Thai meanings and example sentences are AI-written and not human-verified. The Idiom definitions, translations and examples are AI-written and not verified by a human, and the deck is deleted on request. The notice is in the README and under Settings → About; the owner of the repository included it at their own risk. Make the same decision, and write the same notices, before you publish any other pack.
 
 ## Where a pack lives
 
-| Path                         | What it is                                  | Private pack | Public pack (`ielts`, `ielts-reading`) |
-| ---------------------------- | ------------------------------------------- | ------------ | -------------------------------------- |
-| `data/local/<id>/`           | The source files and the pack's `pack.json` | ignored      | tracked                                |
-| `src/data/local/<id>/`       | The built pack the app loads                | ignored      | tracked                                |
-| `data/reports/local/<id>.md` | The pack's build report                     | ignored      | tracked                                |
+| Path                         | What it is                                  | Private pack | Public pack (`ielts`, `ielts-reading`, `idioms`) |
+| ---------------------------- | ------------------------------------------- | ------------ | ------------------------------------------------ |
+| `data/local/<id>/`           | The source files and the pack's `pack.json` | ignored      | tracked                                          |
+| `src/data/local/<id>/`       | The built pack the app loads                | ignored      | tracked                                          |
+| `data/reports/local/<id>.md` | The pack's build report                     | ignored      | tracked                                          |
 
 `.gitignore` ignores everything under the three `local/` folders and then un-ignores the public pack's paths, so a new pack is private until someone changes both that file and `PUBLIC_PACKS`.
 
@@ -87,6 +88,19 @@ Columns `no,word,pos,meaning_th,example_en,example_th,note,source`, one header r
   "deck": { "id": "ielts-reading", "name": "One-Ielts" }
 }
 ```
+
+### The `numbered-csv-idioms` format
+
+Columns `no,idiom,pos,meaning_en,meaning_th,example_en,example_th,note`, one header row, no source column. For a list of expressions that brings its own English definition and examples, and has no CEFR level. It works like the examples format, with these differences:
+
+- **`idiom`** is the headword, written with the usual slots (`sb`, `sth`, `one's`, `oneself`), `;` between variants, and a label in brackets when two entries share a headword (`hot (stolen)`; give such an entry a `speech` override so the label is not read aloud).
+- **`pos`** is `phrase` for an expression of several words (`phrase` on a single word is an invalid row) and a real part of speech for a single word.
+- **`meaning_en`** is a short English definition. It is kept as the entry's `sense`, so the card shows it in italics under the headword and the word panel lists it as "Sense". It is required.
+- **Generated marks** also cover irregular forms (`was`, `bit`, `stank`), a doubled last letter (`nipped`), and a slot filled by a short phrase (`ants in their pants`).
+
+### Checking a pack against a private source
+
+A list that was written from a source you may not republish can be compared with it without the source ever being tracked: keep the source in `data/private/` (git-ignored and never staged; `scripts/noPrivateData.test.ts` fails if a tracked file sits in that folder or shares a run of six words with the private text, apart from the Idiom pack's own files, which are compared idiom by idiom with the headword left out). `npm run idioms:check` compares the `meaning_en` and `example_en` columns of `data/local/idioms/source.csv` with `data/private/book-idioms.csv` and fails when a definition or example is identical to the source, or shares a run of six or more words with any of its cells (the headword is left out of the comparison). It lists shorter shared runs and close definitions as advice, and skips with a message when either file is missing, as on CI.
 
 ### Generated forms
 

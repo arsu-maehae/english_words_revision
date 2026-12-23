@@ -37,6 +37,8 @@ export default function AboutSection() {
   const hasIelts = hasPack('ielts')
   // The owner's own list: no third-party credit, but its Thai and examples are AI-written.
   const hasReading = hasPack('ielts-reading')
+  // The owner's own word list of idioms: no third-party credit, AI-written and unverified.
+  const hasIdioms = hasPack('idioms')
 
   return (
     <Section title={t('settings.about')}>
@@ -61,6 +63,11 @@ export default function AboutSection() {
       {hasReading && (
         <p className="text-sm text-slate-600 dark:text-slate-400">
           {t('settings.about.creditReading')}
+        </p>
+      )}
+      {hasIdioms && (
+        <p className="text-sm text-slate-600 dark:text-slate-400">
+          {t('settings.about.creditIdioms')}
         </p>
       )}
       <p className="text-sm">

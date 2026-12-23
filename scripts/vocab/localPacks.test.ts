@@ -110,6 +110,45 @@ describe('a pack in the examples format', () => {
   })
 })
 
+describe('a pack in the idioms format', () => {
+  const CONFIG_ID: PackConfig = {
+    format: 'numbered-csv-idioms',
+    id: 'sample',
+    list: 'sample',
+    listLabel: 'Sample idioms',
+    idPrefix: 'sample-c',
+    source: 'source.csv',
+    expectedRows: 2,
+    deck: { id: 'sample-c', name: 'Sample idioms' },
+  }
+  const CSV_ID = [
+    'no,idiom,pos,meaning_en,meaning_th,example_en,example_th,note',
+    '1,zig sb zag,phrase,to turn left then right,คำหนึ่ง,They zigged him and zagged again.,ประโยคหนึ่ง,',
+    '2,plonk,verb,to drop with a thud,คำสอง,She plonked the bag down.,ประโยคสอง,a hint',
+  ].join('\n')
+
+  it('builds a pack with the meaning as the sense and the mark found in the sentence', () => {
+    const { pack } = buildPack(CONFIG_ID, { source: CSV_ID })
+    const checked = validatePack(JSON.parse(JSON.stringify(pack)))
+    expect(checked.decks).toEqual([
+      { id: 'sample-c', name: 'Sample idioms', filter: { list: 'sample' } },
+    ])
+    expect(
+      checked.vocab.map((entry) => [entry.id, entry.sense, entry.level, entry.speech]),
+    ).toEqual([
+      ['sample-c-0001', 'to turn left then right', undefined, 'zig somebody zag'],
+      ['sample-c-0002', 'to drop with a thud', undefined, undefined],
+    ])
+    expect(checked.translations['sample-c-0001']?.exampleMark).toBe('zigged ... zagged')
+    expect(checked.translations['sample-c-0002']?.exampleMark).toBe('plonked')
+  })
+
+  it('fails when a sentence does not use the idiom', () => {
+    const bad = CSV_ID.replace('She plonked the bag down.', 'She dropped the bag down.')
+    expect(() => buildPack(CONFIG_ID, { source: bad })).toThrow(/does not use "plonk"/)
+  })
+})
+
 describe('buildPack', () => {
   it('builds a pack the app accepts, with the corrections, the Thai and the deck', () => {
     const { pack, report } = buildPack(CONFIG, { source: CSV, overrides: OVERRIDES })

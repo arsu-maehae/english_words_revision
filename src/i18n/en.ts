@@ -308,6 +308,8 @@ export const en = {
     'The example sentences of the IELTS C1 words are AI-written and have not been verified by a person. They may contain errors.',
   'settings.about.creditReading':
     'The One-Ielts word list (302 words) is the repository owner’s own word list from IELTS reading practice. Its Thai meanings and example sentences are AI-written and have not been verified by a person. They may contain errors.',
+  'settings.about.creditIdioms':
+    'The Idiom list (800 expressions) is an own word list of common idioms. Its definitions, translations and examples are AI-written and have not been verified by a human. They may contain errors, and the list will be removed on request.',
   'settings.about.source': 'Source code on GitHub',
   'settings.about.version': 'Version {version}',
   'settings.danger': 'Danger zone',

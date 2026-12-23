@@ -7,6 +7,8 @@ A flashcard app for learning English vocabulary with Thai meanings. It runs enti
 
 **Live demo:** <https://tickettriag.me/english_words_revision/>
 
+> **Notice about the Idiom word list.** The 800-expression Idiom deck is an own word list of common idioms. Its definitions, translations and examples are **AI-written and not verified by a human**, and may contain errors. It will be removed on request: please open an issue. See [Data and licensing](#data-and-licensing).
+>
 > **Notice about the One-Ielts word list.** The 302-word One-Ielts deck is the repository owner's own word list from IELTS reading practice. It is not from Interpass or any other third party. Its Thai meanings and its example sentences are **AI-written and not human-verified**, and may contain errors. See [Data and licensing](#data-and-licensing).
 >
 > **Notice about the IELTS C1 word list.** The 1,000-word IELTS C1 deck is **not covered by the MIT license**. The list is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)), and this project is not affiliated with or endorsed by Interpass. Its Thai meanings are AI-assisted and **not human-verified**, and its example sentences are AI-written and **not human-verified**. It is included at the repository owner's own risk, and it will be removed on request: please open an issue. See [Data and licensing](#data-and-licensing).
@@ -30,8 +32,8 @@ _The statistics screenshot uses generated sample data, not anyone's real history
 
 **Vocabulary**
 
-- Decks for every level of the Oxford 3000 and Oxford 5000, a 1,000-word IELTS C1 deck, a 302-word One-Ielts deck, plus your own decks
-- Search and filter all 7,223 entries (5,921 Oxford, 1,000 IELTS C1 and 302 One-Ielts) by list, level, part of speech and status
+- Decks for every level of the Oxford 3000 and Oxford 5000, a 1,000-word IELTS C1 deck, a 302-word One-Ielts deck, an 800-expression Idiom deck, plus your own decks
+- Search and filter all 8,023 entries (5,921 Oxford, 1,000 IELTS C1, 302 One-Ielts and 800 Idiom) by list, level, part of speech and status
 - Correct a translation or an example, and export your corrections
 - Ignore words you don't want to study, without losing their history
 
@@ -121,7 +123,7 @@ The fixes live in [`data/overrides.json`](data/overrides.json), each with a reas
 
 Every entry has a readable, stable id such as `3000-cat-n`. Your progress is stored against it, so ids never change once released.
 
-**Data packs.** The IELTS C1 list and the One-Ielts list are _packs_: extra vocabulary with its own ids, deck and list label, built from `data/local/<id>/` by `npm run build:vocab` into `src/data/local/<id>/pack.json`, which CI regenerates and checks like the Oxford data and the app loads next to it. They are kept apart from `vocab.json` and the Oxford counts above, because their licences differ (see below). One-Ielts has no CEFR level, so its cards show none. A pack that is not listed as public stays on the machine that built it. See [docs/local-packs.md](docs/local-packs.md).
+**Data packs.** The IELTS C1, One-Ielts and Idiom lists are _packs_: extra vocabulary with its own ids, deck and list label, built from `data/local/<id>/` by `npm run build:vocab` into `src/data/local/<id>/pack.json`, which CI regenerates and checks like the Oxford data and the app loads next to it. They are kept apart from `vocab.json` and the Oxford counts above, because their licences differ (see below). One-Ielts and Idiom have no CEFR level, so their cards show none. A pack that is not listed as public stays on the machine that built it. See [docs/local-packs.md](docs/local-packs.md).
 
 ## Translations
 
@@ -158,7 +160,7 @@ No review recorded yet.
 npm test
 ```
 
-1542 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
+1595 tests cover the business logic (queue building, scheduling, the 04:00 day boundary, statistics, backup validation), database migrations, sync (simulated devices merging random changes until they agree), sign-in and accounts (against stand-ins for the server), the integrity of the vocabulary and translation files, and the pages as a user would drive them. CI runs the suite twice, with `TZ=UTC` and `TZ=Asia/Bangkok`, because dates are where this kind of app breaks.
 
 ## Getting started
 
@@ -222,6 +224,8 @@ The **Oxford 3000 and Oxford 5000 word lists and their CEFR levels are © Oxford
 The **IELTS C1 word list** (1,000 words, in `data/local/ielts/`, with the pack and report built from it) is credited to **Interpass** ([interpass.in.th](https://interpass.in.th)) and is **not covered by the MIT license**. This project is not affiliated with or endorsed by Interpass. Its **Thai meanings are AI-assisted and have not been verified by a person**, and may contain errors. Its **example sentences, in English and Thai, are AI-written and have not been verified by a person**. The repository owner included it at their own risk, and it **will be removed on request**: please open an issue. The same notice is in the app, under _Settings → About_.
 
 The **One-Ielts word list** (302 words, in `data/local/ielts-reading/`, with the pack and report built from it) is the repository owner's **own word list** from IELTS reading practice. It is not from Interpass, Oxford University Press or any other third party. Its **Thai meanings and its example sentences, in English and Thai, are AI-written and have not been verified by a person**, and may contain errors. The same notice is in the app, under _Settings → About_.
+
+The **Idiom word list** (800 expressions, in `data/local/idioms/`, with the pack and report built from it) is an **own word list of common idioms**. Its **definitions, translations and examples are AI-written and not verified by a human**, and may contain errors. If someone asks for its removal, the deck will be deleted: please open an issue. The same notice is in the app, under _Settings → About_.
 
 The **Thai translations and example sentences** of the Oxford lists are AI-assisted original content, included under this repository's MIT license. They may contain errors.
 

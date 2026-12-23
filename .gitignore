@@ -42,11 +42,22 @@ data/review/
 data/local/*
 src/data/local/*
 data/reports/local/*
-# Published on purpose: the IELTS C1 pack (credited to Interpass in the README)
-# and the One-Ielts pack (the owner's own word list).
+# Published on purpose: the IELTS C1 pack (credited to Interpass in the README),
+# the One-Ielts pack (the owner's own word list) and the Idiom pack (the owner's
+# own word list of common idioms, written in our own words).
 !data/local/ielts/
 !src/data/local/ielts/
 !data/reports/local/ielts.md
 !data/local/ielts-reading/
 !src/data/local/ielts-reading/
 !data/reports/local/ielts-reading.md
+!data/local/idioms/
+!src/data/local/idioms/
+!data/reports/local/idioms.md
+# The working files the Idiom entries were written in: the source.csv holds the same text.
+data/local/idioms/batches/
+
+# Source files that must never be published (copyrighted material that is only
+# here to check our own text against). scripts/noPrivateData.test.ts fails if
+# any tracked file or path comes from here.
+data/private/

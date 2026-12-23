@@ -64,3 +64,31 @@ describe('generateMark', () => {
     ).toEqual([])
   })
 })
+
+describe('generateMark for idioms', () => {
+  it.each([
+    // A slot (sb, sth, one's) is skipped, so the words around it are joined with "...".
+    ['zig sb zag', 'They zigged him and zagged again.', 'zigged ... zagged'],
+    ['flim sth off', 'She flimmed it off at once.', 'flimmed ... off'],
+    // A possessive slot may be filled by a short phrase.
+    ["lose one's flim", 'He lost his old flim.', 'lost his old flim'],
+    ['zork up the flam', 'They zorked up the flam.', 'zorked up the flam'],
+    // An irregular form is found, and the exact word is preferred to a form.
+    ['bite the dust', 'The old wall bit the dust.', 'bit the dust'],
+    ['fly off the handle', 'He flew off the handle.', 'flew off the handle'],
+    // "oneself" takes the word after it, and "(optional)" words are not needed.
+    ['be beside oneself', 'He was beside himself with joy.', 'was beside himself'],
+    ['flim (about)', 'We flimmed all day.', 'flimmed'],
+    // A doubled last letter and a dropped "e".
+    ['nip in the bud', 'She nipped it in the bud.', 'nipped ... in the bud'],
+    ['make waves', 'He was making waves again.', 'making waves'],
+    // Variants: the one the sentence uses.
+    ["use one's noodle; use one's head", 'Use your head, please.', 'Use your head'],
+  ])('finds "%s" in "%s"', (headword, sentence, mark) => {
+    expect(generateMark(sentence, headword)).toBe(mark)
+  })
+
+  it('finds nothing when the sentence does not use the idiom', () => {
+    expect(generateMark('The cat slept all day.', 'zig sb zag')).toBeUndefined()
+  })
+})
