@@ -1,0 +1,14 @@
+{
+  "format": "numbered-csv-idioms",
+  "id": "idioms",
+  "list": "idioms",
+  "listLabel": "Idiom",
+  "idPrefix": "idiom",
+  "source": "source.csv",
+  "overrides": "overrides.json",
+  "expectedRows": 800,
+  "deck": {
+    "id": "idiom",
+    "name": "Idiom"
+  }
+}

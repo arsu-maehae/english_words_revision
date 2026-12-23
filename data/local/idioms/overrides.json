@@ -1,0 +1,62 @@
+[
+  {
+    "match": {
+      "no": 225,
+      "word": "get off the ground (begin)"
+    },
+    "set": {
+      "speech": "get off the ground"
+    },
+    "reason": "the label in brackets tells two entries of the same expression apart; it is not read aloud"
+  },
+  {
+    "match": {
+      "no": 228,
+      "word": "get off the ground (progress)"
+    },
+    "set": {
+      "speech": "get off the ground"
+    },
+    "reason": "the label in brackets tells two entries of the same expression apart; it is not read aloud"
+  },
+  {
+    "match": {
+      "no": 327,
+      "word": "hot (stolen)"
+    },
+    "set": {
+      "speech": "hot"
+    },
+    "reason": "the label in brackets tells two entries of the same expression apart; it is not read aloud"
+  },
+  {
+    "match": {
+      "no": 328,
+      "word": "hot (in great demand)"
+    },
+    "set": {
+      "speech": "hot"
+    },
+    "reason": "the label in brackets tells two entries of the same expression apart; it is not read aloud"
+  },
+  {
+    "match": {
+      "no": 408,
+      "word": "loaded (rich)"
+    },
+    "set": {
+      "speech": "loaded"
+    },
+    "reason": "the label in brackets tells two entries of the same expression apart; it is not read aloud"
+  },
+  {
+    "match": {
+      "no": 409,
+      "word": "loaded (drunk)"
+    },
+    "set": {
+      "speech": "loaded"
+    },
+    "reason": "the label in brackets tells two entries of the same expression apart; it is not read aloud"
+  }
+]
